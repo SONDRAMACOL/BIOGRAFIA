@@ -12,7 +12,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
 - [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
-- [ ] **Los duelos y el renacer (1995 a 2003).** Tras César guardó un año de silencio y volvió poco a poco; luego vinieron las muertes de Jaimito y de Jaime. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
+- [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
 ## 🏠 La casa de la esquina (posible eje del libro)
 
@@ -31,7 +31,6 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 - [ ] ¿Existen **grabaciones, fotos o videos** de César cantando?
 - [ ] ¿Hubo **denuncia o proceso** ante la Fiscalía? ¿Hay algún documento? (Solo para dejar constancia de que el caso quedó sin resolver.)
 - [ ] ¿Quién de los hermanos querría escribir sobre él?
-- [ ] ¿Qué hizo Dora entre 1996 y 2001: recitales, talleres, viajes? Los documentos casi no tienen registros de esos años.
 - [ ] ¿Dora escribió algo después de 1995 sobre César, aunque no fuera para publicar? Revisar cuadernos.
 
 ## 🕯️ Jaimito, el nieto mayor (tú lo completas)
