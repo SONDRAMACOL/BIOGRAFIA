@@ -1,32 +1,58 @@
-# Preguntas para resolver con la familia
+# Tareas de Sondra: datos y material por conseguir
 
-Estas dudas salieron al revisar los documentos. Resolverlas es necesario antes de escribir la biografía.
+Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla, o simplemente envíame la respuesta y yo la actualizo.
 
-## Datos esenciales
-1. **Nacimiento:** ✅ 24 de julio, en el Tolima. **Pendiente:** el año (¿1943?) y el municipio (¿Junín?). Junín es un municipio de Cundinamarca, así que conviene revisar si es una vereda o un corregimiento del Tolima, o si se trata de otro pueblo. También falta saber dónde creció: *Recuerdos* describe una infancia junto al mar, y la prensa habla de "raíces cartageneras". ¿Cuándo y por qué se fue la familia a la costa?
-2. **Nombre:** ✅ Dora Lice Pinto Ramírez, "de Izquierdo" por su matrimonio con Jaime Izquierdo. **Pendiente:** ¿de dónde sale "Alexandra"? ¿Desde cuándo lo usaba?
-3. **"Yajaira":** ⏳ Sondra lo confirma pronto.
-4. **Sangre pijao:** ✅ Es coherente con su nacimiento en el Tolima.
-5. **Padres y hermanos:** ✅ Carlos Julio Pinto y Doralice Ramírez. Hermanos: Carlos, María Teresa, Blanca Nelly y Humberto Alonso. Medios hermanos por parte de madre: Carmen Elena y Richard Ernesto. **Pendiente:** ¿cuál de ellas es la mamá de Sondra? ¿Qué lugar ocupaba Dora entre los hermanos? ¿Cuál es el apellido de Carmen Elena y Richard Ernesto?
+**Última actualización:** 29 nov. 2026
 
-## Matrimonio e hijos
-6. **El esposo.** La prensa de 2003 dice que su esposo había muerto un año antes, pero la Alcaldía, en 2015, da condolencias "a su esposo el licenciado Jaime Izquierdo". ¿Fueron dos matrimonios? ¿Quién fue el padre de sus hijos?
-7. **Los ocho hijos:** nombres, en orden de nacimiento, y dónde vive hoy cada uno.
-8. **Los dos hijos fallecidos:** nombres y fechas, para dedicarles un espacio en el libro. En 2003 ya había fallecido uno. *Angustia* habla de una madre ante el cuerpo de su hijo pequeño: ¿tiene que ver con su vida?
+---
 
-## Obra
-9. ¿Alguien conserva un ejemplar de **"Un grito liberado" (1984)** o de **"Desde mi propio corazón"**?
-10. ¿Existe una copia del disco **"Lloras Panamá querida" (1973)** o grabaciones de sus recitales (casetes, videos)?
-11. **Pinturas y cerámicas:** ¿quién las tiene? Hay que fotografiarlas para el libro.
-12. ¿Hay más poemas en cuadernos, carpetas o cartas?
-13. **Epitafio:** ¿alguien tiene la segunda hoja con el final?
-14. **Heme aquí:** ¿es de ella, o era un poema de otro autor que ella declamaba?
+## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
-## Vida en Palmira
-15. ¿En qué año llegó a Palmira y por qué?
-16. ¿Cómo fue el acto del 7 de noviembre de 2014, cuando la biblioteca recibió su nombre? ¿Alguien tiene fotos?
-17. ¿Qué alumnas, alumnos o colegas podrían dar su testimonio?
+- [ ] **Año de nacimiento.** Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
+- [ ] **Municipio de nacimiento en el Tolima.** ¿Junín? Ojo: Junín es un municipio de Cundinamarca. Revisar si es una vereda o un corregimiento del Tolima, o si se trata de otro pueblo.
+- [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia del Tolima al mar? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
+- [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
+- [ ] **Jaime Izquierdo:** ¿cuándo murió? ¿Dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde?
+- [ ] **¿Cuál de las hermanas de Dora es tu mamá?** (María Teresa, Blanca Nelly o Carmen Elena)
+- [ ] **El silencio de 2002.** La prensa de 2003 dice que dejó de escribir un tiempo. ¿Qué pasó entonces?
 
-## Fechas por confirmar
-18. Primer premio "Luis Carlos López" en Cartagena: ¿1967 o 1971?
-19. ¿En qué año ganó el premio "Guaca de Oro"?
+## 🟡 Material por buscar y enviar
+
+Tú dijiste que lo gestionas:
+- [ ] Poemario **"Un grito liberado" (1984)**: buscar un ejemplar. Si aparece, escanear o fotografiar todas las páginas.
+- [ ] Poemario **"Desde mi propio corazón"** (Cali): ídem.
+- [ ] **Segunda hoja de "Epitafio"**, con el final del poema.
+- [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
+- [ ] **Videos de sus recitales:** ✅ existen. Falta enviarme una lista de lo que hay: fecha, lugar y poemas. Se pueden digitalizar y usar en el lanzamiento o con un código QR en el libro.
+- [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
+- [ ] **Foto del vestido de época junto al piano:** enviarla como **archivo**, porque pegada en el chat no se guarda.
+- [ ] **Originales de las fotos** que están en mala resolución, como la de ella declamando con micrófono. Escanear a 600 ppp si es posible.
+- [ ] **Fotos familiares:** boda, hijos pequeños, nietos, celebraciones.
+
+## 🟢 Vida en Palmira (tú lo averiguas)
+
+- [ ] ¿En qué año llegó a Palmira y por qué? (La prensa sugiere ~1971.)
+- [ ] Acto del **7 de noviembre de 2014**, cuando la biblioteca recibió su nombre: fotos, quiénes hablaron, si ella asistió.
+- [ ] Nombres y contacto de **alumnas, alumnos o colegas** que puedan dar su testimonio.
+- [ ] ¿Hay alguna placa, retrato o exhibición suya en la biblioteca?
+
+## ⚪ Datos por confirmar
+
+- [ ] **"Yajaira":** ¿era su seudónimo? ¿Por qué ese nombre?
+- [ ] **"Alexandra":** ¿de dónde sale el nombre artístico? ¿Desde cuándo lo usaba?
+- [ ] Primer premio "Luis Carlos López", Cartagena: ¿1967 o 1971?
+- [ ] Año del premio "Guaca de Oro".
+- [ ] Lugar de Dora entre sus hermanos, y apellido de los medios hermanos Carmen Elena y Richard Ernesto.
+- [ ] ¿Algún poema suyo habla de la muerte de César? Si existe, sería un texto central del libro.
+- [ ] ¿Dónde vive hoy cada uno de los hijos? (Para coordinar sus relatos.)
+
+---
+
+## ✅ Ya resuelto
+
+- **Nombre:** Dora Lice Pinto Ramírez, en honor a su madre Doralice. "De Izquierdo" por su matrimonio.
+- **Nacimiento:** 24 de julio, en el Tolima. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
+- **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
+- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta su muerte. La nota de prensa de 2003 sobre un "esposo fallecido" fue un error del periódico.
+- **Hijos fallecidos:** César (asesinado en 1995, a los 30 años) y Jaime Eduardo (infarto, 2024, ~64 años).
+- **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.

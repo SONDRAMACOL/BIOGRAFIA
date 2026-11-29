@@ -11,7 +11,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `01-inventario-material.md` | Qué material tenemos y dónde está cada cosa |
 | `02-cronologia.md` | Línea de tiempo de su vida, con la fuente de cada dato |
 | `03-poemario-transcrito.md` | 30 poemas y textos transcritos con notas de edición |
-| `04-preguntas-para-la-familia.md` | Dudas por resolver antes de escribir la biografía |
+| `04-preguntas-para-la-familia.md` | **Lista de tareas de Sondra**: datos y material por conseguir |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

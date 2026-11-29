@@ -32,7 +32,8 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 |---|---|---|
 | **24 de julio**, ~1943 | Nace en el **Tolima**, posiblemente en Junín ⚠️ (pendiente de confirmar). Su poema *Mi raza* coincide: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao", el pueblo indígena del Tolima. La prensa le atribuye "profundas raíces cartageneras", quizá por su crianza en la costa. En sept. de 2003 la prensa dice que tiene 60 años. ⚠️ Falta confirmar el año | Sondra, B p.2, B p.9, E p.20 |
 | Infancia | Crece junto al mar: poema *Recuerdos* ("desnudo de pie sobre la arena ardiente… la inmensa red para sacar pescado") | Word de poemas |
-| Muy joven | "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" (*Recuerdos*). Madre de **ocho hijos** | Word, B p.2 |
+| ~1956, a los 13 años | **Se casa con Jaime Izquierdo**, profesor respetado, admirado y erudito. Siguen casados hasta la muerte de Dora en 2015. Ella lo cuenta en *Recuerdos*: "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" | Sondra, Word |
+| ~1960 en adelante | Nacen sus **ocho hijos** (el orden está pendiente de confirmar): **Jaime Eduardo** (~1960), **Dora Lice**, **Héctor Hernán**, **Magdalena**, **Martha**, **César** (~1965), **Gloria Consuelo** y **Luis Carlos** | Sondra |
 
 ## Formación y comienzos
 
@@ -72,7 +73,8 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| ~2002 ⚠️ | Muere su esposo. "Tras la muerte de su esposo, esta poetisa decidió guardar silencio" (artículo de sept. 2003: "su esposo fallecido hace un año") | B p.2 |
+| 1995 | **Asesinan a su hijo César**, a los 30 años, por razones que aún se desconocen | Sondra |
+| ~2002 ⚠️ | Etapa de silencio. La prensa de 2003 dice "tras la muerte de su esposo, esta poetisa decidió guardar silencio", pero **es un error del periódico**: Jaime Izquierdo vivía en 2015. ⚠️ ¿Qué pérdida o qué motivo explica ese silencio? | B p.2, Sondra |
 | Nov. 2001 | Reconocimiento de la Asociación de Artes Plásticas y Literatura de Palmira, Segundo Encuentro Regional de Pintura y Literatura | A p.8, B p.11 |
 | 27 sep. 2003 | *Palmira Hoy*: **"Dora Alexandra, una poetisa que 'volvió a nacer'"**. "Ser poeta es lo que siempre quise". En su tiempo libre planta, pinta y hace cerámica. "Cada poema es como otro hijo más, al que se le quiere, pero al que se corrige" | B p.2 |
 | Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro | A p.7, A p.8, B p.7 |
@@ -86,13 +88,14 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 |---|---|---|
 | 7 nov. 2014 | La **biblioteca del Centro Cultural Guillermo Barney Materón** de Palmira recibe su nombre, bajo la administración del alcalde José Ritter López Peña | B p.5 |
 | **12 ene. 2015** | **Fallece en Palmira** | B p.4 |
-| 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia" ⚠️ | B p.4, B p.5 |
+| 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia" | B p.4, B p.5 |
+| 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años | Sondra |
 
 ---
 
 ## ⚠️ Contradicciones por resolver
 
-1. **El esposo.** En 2003 la prensa habla de "su esposo fallecido hace un año", pero la resolución del alcalde en 2015 envía condolencias "a su esposo el licenciado Jaime Izquierdo". ¿Hubo dos matrimonios? ¿La prensa se equivocó? ¿Quién era Jaime Izquierdo?
+1. ✅ **El esposo:** resuelto. Fue un solo matrimonio, con Jaime Izquierdo, desde que ella tenía 13 años hasta su muerte. Lo de "esposo fallecido" en la prensa de 2003 es un error del periódico. Queda abierto qué la llevó a guardar silencio cerca de 2002.
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
-3. **Fecha y lugar de nacimiento.** ¿Cartagena? ¿Un pueblo costero? *Recuerdos* describe una infancia junto al mar y los pescadores.
-4. **Hijos fallecidos.** En 2003 había "ocho hijos, uno ya fallecido". Hoy viven 6. ¿Quiénes fueron los dos hijos fallecidos y cuándo murieron?
+3. **Nacimiento:** ✅ 24 de julio, en el Tolima. Falta el año y el municipio. ¿Cómo llegó a la costa?
+4. ✅ **Hijos fallecidos:** César (asesinado en 1995) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".

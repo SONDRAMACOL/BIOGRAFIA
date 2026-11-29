@@ -1065,7 +1065,7 @@ y que solo me despierte la alborada
 ---
 
 ### Heme aquí
-*Fuente: scan D, p. 5. Encabezado: "Autora: Dora Alexandra de Izquierdo"; pie: "Intérprete: Dora Alexandra de Izquierdo". Tiene una nota manuscrita al margen ("Mendoza…", ilegible). ⚠️ Confirmar la autoría, porque el encabezado podría corresponder a un poema de otro autor que ella declamaba.*
+*Fuente: scan D, p. 5. Encabezado: "Autora: Dora Alexandra de Izquierdo"; pie: "Intérprete: Dora Alexandra de Izquierdo". Tiene una nota manuscrita al margen ("Mendoza…", ilegible). Una búsqueda web (29 nov. 2026) no encontró este poema atribuido a otro autor, y el encabezado la nombra como autora: se considera suyo.*
 
 Heme aquí,
 tendida sobre el lecho,
