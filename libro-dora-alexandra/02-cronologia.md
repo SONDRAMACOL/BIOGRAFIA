@@ -74,9 +74,10 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| 1995 | **Asesinan a su hijo César**, a los 30 años, por razones que aún se desconocen | Sondra |
-| **18 abr. 2002** | **Muere Jaime Izquierdo.** "Tras la muerte de su esposo, esta poetisa decidió guardar silencio." Un año y medio después vuelve a los escenarios: "una poetisa que volvió a nacer" | Sondra, B p.2 |
+| **Sept. 1995**, un miércoles (por confirmar), ~8 p. m. | **Asesinan a César ("Cesitar")**, de 30 años. Era el único de los ocho hijos que fue artista como ella: cantante y guitarrista de un mariachi, introvertido y talentoso. Salía de un ensayo en la Casa de la Cultura, en el centro de Palmira. Esa noche había dejado la billetera con sus documentos en la mesa de noche. En la "casa de la esquina", Dora empezó a preguntar por él con un mal presentimiento. Según testigos, unos hombres en moto lo interceptaron llamándolo por otro nombre; él repetía que no era, y se oyó un disparo. **El crimen nunca se esclareció.** La familia cree que fue obra del "F2", señalado en esos años en Palmira por "limpieza social", y que lo confundieron con otra persona. Dora murió responsabilizándolos. **Tras su muerte, Dora deja de escribir y de presentarse.** Lo velan en la casa de la esquina | Sondra |
+| 1995 a 2003 | **Los años del silencio.** El último reconocimiento internacional registrado antes de esta etapa es de oct. de 1992, y no hay registros de recitales hasta 2003 | Sondra, A p.9 |
 | Nov. 2001 | Reconocimiento de la Asociación de Artes Plásticas y Literatura de Palmira, Segundo Encuentro Regional de Pintura y Literatura | A p.8, B p.11 |
+| **18 abr. 2002** | **Muere Jaime Izquierdo**, "el profesor Izquierdo". Lo velan en la casa de la esquina. La prensa de 2003 solo menciona este duelo ("tras la muerte de su esposo, esta poetisa decidió guardar silencio"), pero el silencio había empezado en 1995 con la muerte de César. Un año y medio después, Dora vuelve a los escenarios: "una poetisa que volvió a nacer" | Sondra, B p.2 |
 | 27 sep. 2003 | *Palmira Hoy*: **"Dora Alexandra, una poetisa que 'volvió a nacer'"**. "Ser poeta es lo que siempre quise". En su tiempo libre planta, pinta y hace cerámica. "Cada poema es como otro hijo más, al que se le quiere, pero al que se corrige" | B p.2 |
 | Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro | A p.7, A p.8, B p.7 |
 | 1 may. 2004 | *Palmira Hoy*: **"Escritora palmirana junto al Nobel de la Paz"**. Invitada por **Adolfo Pérez Esquivel** a declamar en el paraninfo de la Universidad de Panamá ("Desafíos en la construcción de una cultura de paz") | B p.13 |
@@ -99,4 +100,4 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 1. ✅ **El esposo:** resuelto. Fue un solo matrimonio, con Jaime Izquierdo, desde que ella tenía 13 años hasta la muerte de él, el 18 de abril de 2002. La prensa de 2003 tenía razón; el error está en la resolución de la Alcaldía de 2015.
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
 3. **Nacimiento:** ✅ 24 de julio, en Rovira, Tolima. Falta el año. ¿Cómo llegó a la costa?
-4. ✅ **Hijos fallecidos:** César (asesinado en 1995) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".
+4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".

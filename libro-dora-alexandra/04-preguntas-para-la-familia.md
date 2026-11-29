@@ -12,7 +12,26 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
 - [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
-- [ ] **El duelo y el renacer (2002 a 2003).** ¿Cómo vivió Dora la muerte de Jaime? ¿Qué la animó a volver a los escenarios? ¿Escribió algún poema para él?
+- [ ] **El duelo y el renacer (1995 a 2003).** ¿Cómo vivió Dora esos años después de perder a César y a Jaime? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
+
+## 🏠 La casa de la esquina (posible eje del libro)
+
+- [ ] **Dirección exacta** y barrio. ¿Sigue en pie? ¿Quién vive hoy allí?
+- [ ] **¿Desde qué año** vivió allí la familia, y hasta cuándo?
+- [ ] **Fotos de la casa**: fachada, sala, patio, el cuarto de Dora, su taller de pintura y cerámica. Antiguas y actuales.
+- [ ] **Recuerdos de la casa**: cómo era por dentro, qué se oía, las tertulias, los ensayos, las plantas que ella sembraba, quién vivía en cada cuarto. Tu propio recuerdo de niña allí puede abrir el libro.
+- [ ] ¿Velaron también a Dora en la casa, o solo hubo exequias en la iglesia de Jardines del Palmar?
+
+## 🕯️ César ("Cesitar")
+
+Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la familia quiera contar.
+- [ ] **Fecha exacta** de la muerte (¿un miércoles de septiembre de 1995?) y su fecha de nacimiento.
+- [ ] **Ubicación exacta** de la Casa de la Cultura donde ensayaba (pendiente, ya lo estás averiguando).
+- [ ] **Nombre del mariachi** en el que cantaba. ¿Hay compañeros que lo recuerden?
+- [ ] ¿Existen **grabaciones, fotos o videos** de César cantando?
+- [ ] ¿Hubo **denuncia o proceso** ante la Fiscalía? ¿Hay algún documento? (Solo para dejar constancia de que el caso quedó sin resolver.)
+- [ ] ¿Quién de los hermanos querría escribir sobre él?
+- [ ] ¿Dora escribió algo después de 1995 sobre César, aunque no fuera para publicar? Revisar cuadernos.
 
 ## 🟡 Material por buscar y enviar
 
@@ -41,7 +60,6 @@ Tú dijiste que lo gestionas:
 - [ ] Primer premio "Luis Carlos López", Cartagena: ¿1967 o 1971?
 - [ ] Año del premio "Guaca de Oro".
 - [ ] Lugar de Dora entre sus hermanos, y apellido de los medios hermanos Carmen Elena y Richard Ernesto.
-- [ ] ¿Algún poema suyo habla de la muerte de César? Si existe, sería un texto central del libro.
 - [ ] ¿Dónde vive hoy cada uno de los hijos? (Para coordinar sus relatos.)
 
 ---
@@ -53,5 +71,5 @@ Tú dijiste que lo gestionas:
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta la muerte de él, el **18 de abril de 2002**: 46 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
-- **Hijos fallecidos:** César (asesinado en 1995, a los 30 años) y Jaime Eduardo (infarto, 2024, ~64 años).
+- **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 30 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, ~64 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
