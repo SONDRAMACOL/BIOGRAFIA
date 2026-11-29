@@ -3,11 +3,11 @@
 Estas dudas salieron al revisar los documentos. Resolverlas es necesario antes de escribir la biografía.
 
 ## Datos esenciales
-1. **Nacimiento:** fecha exacta y lugar. El poema *Mi raza* dice "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata". La prensa habla de "raíces cartageneras", y *Recuerdos* describe una infancia junto al mar. ¿Dónde nació y dónde creció?
-2. **Nombre:** ¿por qué usaba "Dora Alexandra" si su nombre de registro era "Dora Lice Pinto Ramírez"? ¿Desde cuándo?
-3. **"Yajaira":** muchos poemas mecanografiados llevan esa firma a mano. ¿Era su seudónimo? ¿Por qué ese nombre?
-4. **Sangre pijao:** *Mi raza* dice "por tener esta sangre de pijao". ¿Su familia venía del Tolima o del Huila?
-5. **Padres y hermanos:** nombres. Sondra es su sobrina por línea materna: ¿cómo se llamaba la hermana de Dora, mamá de Sondra?
+1. **Nacimiento:** ✅ 24 de julio, en el Tolima. **Pendiente:** el año (¿1943?) y el municipio (¿Junín?). Junín es un municipio de Cundinamarca, así que conviene revisar si es una vereda o un corregimiento del Tolima, o si se trata de otro pueblo. También falta saber dónde creció: *Recuerdos* describe una infancia junto al mar, y la prensa habla de "raíces cartageneras". ¿Cuándo y por qué se fue la familia a la costa?
+2. **Nombre:** ✅ Dora Lice Pinto Ramírez, "de Izquierdo" por su matrimonio con Jaime Izquierdo. **Pendiente:** ¿de dónde sale "Alexandra"? ¿Desde cuándo lo usaba?
+3. **"Yajaira":** ⏳ Sondra lo confirma pronto.
+4. **Sangre pijao:** ✅ Es coherente con su nacimiento en el Tolima.
+5. **Padres y hermanos:** ✅ Carlos Julio Pinto y Doralice Ramírez. Hermanos: Carlos, María Teresa, Blanca Nelly y Humberto Alonso. Medios hermanos por parte de madre: Carmen Elena y Richard Ernesto. **Pendiente:** ¿cuál de ellas es la mamá de Sondra? ¿Qué lugar ocupaba Dora entre los hermanos? ¿Cuál es el apellido de Carmen Elena y Richard Ernesto?
 
 ## Matrimonio e hijos
 6. **El esposo.** La prensa de 2003 dice que su esposo había muerto un año antes, pero la Alcaldía, en 2015, da condolencias "a su esposo el licenciado Jaime Izquierdo". ¿Fueron dos matrimonios? ¿Quién fue el padre de sus hijos?

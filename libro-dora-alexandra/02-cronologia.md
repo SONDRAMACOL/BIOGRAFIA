@@ -15,14 +15,22 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 ## Nombre
 
 - Nombre que usaba en escena y en los documentos oficiales: **Dora Alexandra Pinto de Izquierdo** [A p.7, B p.4, B p.12].
-- Nombre de registro según Sondra: **Dora Lice Pinto Ramírez de Izquierdo**.
-- ⚠️ Confirmar cuándo y por qué adoptó el nombre "Alexandra".
+- Nombre de nacimiento: **Dora Lice Pinto Ramírez**. Lleva el nombre de su madre, Doralice. Al casarse con **Jaime Izquierdo** tomó el "de Izquierdo" [Sondra].
+- ⚠️ Confirmar cuándo y por qué adoptó el nombre artístico "Alexandra".
+- Seudónimo probable: **"Yajaira"**, la firma de muchos de sus poemas mecanografiados. Sondra lo confirmará.
+
+## Familia de origen [Sondra]
+
+- **Padres:** Carlos Julio Pinto y Doralice Ramírez.
+- **Hermanos de padre y madre:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso.
+- **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
+- ⚠️ Falta saber cuál de sus hermanas es la mamá de Sondra, el orden de nacimiento y el apellido de los medios hermanos.
 
 ## Orígenes
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| ~1943, en julio | Nace, de "profundas raíces cartageneras". En sept. de 2003 la prensa dice que tiene 60 años. En el poema *Mi raza* escribe: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao". ⚠️ Falta la fecha y el lugar exactos | B p.2, B p.9, E p.20 |
+| **24 de julio**, ~1943 | Nace en el **Tolima**, posiblemente en Junín ⚠️ (pendiente de confirmar). Su poema *Mi raza* coincide: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao", el pueblo indígena del Tolima. La prensa le atribuye "profundas raíces cartageneras", quizá por su crianza en la costa. En sept. de 2003 la prensa dice que tiene 60 años. ⚠️ Falta confirmar el año | Sondra, B p.2, B p.9, E p.20 |
 | Infancia | Crece junto al mar: poema *Recuerdos* ("desnudo de pie sobre la arena ardiente… la inmensa red para sacar pescado") | Word de poemas |
 | Muy joven | "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" (*Recuerdos*). Madre de **ocho hijos** | Word, B p.2 |
 
