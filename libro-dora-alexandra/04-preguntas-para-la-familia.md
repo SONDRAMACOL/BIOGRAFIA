@@ -12,7 +12,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
 - [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
-- [ ] **El duelo y el renacer (1995 a 2003).** ¿Cómo vivió Dora esos años después de perder a César y a Jaime? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
+- [ ] **Los duelos y el renacer (1995 a 2003).** Tras César guardó un año de silencio y volvió poco a poco; luego vinieron las muertes de Jaimito y de Jaime. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
 ## 🏠 La casa de la esquina (posible eje del libro)
 
@@ -31,7 +31,15 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 - [ ] ¿Existen **grabaciones, fotos o videos** de César cantando?
 - [ ] ¿Hubo **denuncia o proceso** ante la Fiscalía? ¿Hay algún documento? (Solo para dejar constancia de que el caso quedó sin resolver.)
 - [ ] ¿Quién de los hermanos querría escribir sobre él?
+- [ ] ¿Qué hizo Dora entre 1996 y 2001: recitales, talleres, viajes? Los documentos casi no tienen registros de esos años.
 - [ ] ¿Dora escribió algo después de 1995 sobre César, aunque no fuera para publicar? Revisar cuadernos.
+
+## 🕯️ Jaimito, el nieto mayor (tú lo completas)
+
+- [ ] ¿Qué pasó? Fecha, lugar y circunstancias, en la medida en que la familia quiera contarlo.
+- [ ] ¿De cuál de los hijos era hijo? (¿De Jaime Eduardo?) Fecha de nacimiento y edad al morir.
+- [ ] ¿Cómo lo vivió Dora? ¿Volvió a callar?
+- [ ] Fotos de Jaimito con su abuela.
 
 ## 🟡 Material por buscar y enviar
 
