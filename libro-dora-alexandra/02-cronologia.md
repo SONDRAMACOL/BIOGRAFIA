@@ -1,0 +1,90 @@
+# Cronología de Dora Alexandra
+
+Línea de tiempo armada con los documentos escaneados. Cada dato indica su fuente.
+Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse con la familia.
+
+**Fuentes:**
+- **[A]** `scan-A_prensa-hoja-de-vida` (18 págs.): recortes de prensa, hoja de vida, fotos de recitales.
+- **[B]** `scan-B_resoluciones-prensa` (16 págs.): resoluciones oficiales, artículos de prensa, homenajes.
+- **[C]** `scan-C_poemas-libro-impreso` (7 págs.): páginas de un poemario impreso.
+- **[D]** `scan-D_poemas-sueltos` (6 págs.): poemas mecanografiados y sueltos.
+- **[E]** `scan-E_poemas-mecanografiados` (30 págs.).  **[F]** `scan-F_mini-poema` (1 pág.).  **[G]** `scan-G_poemas-libro-impreso-2` (9 págs.).
+
+---
+
+## Nombre
+
+- Nombre que usaba en escena y en los documentos oficiales: **Dora Alexandra Pinto de Izquierdo** [A p.7, B p.4, B p.12].
+- Nombre de registro según Sondra: **Dora Lice Pinto Ramírez de Izquierdo**.
+- ⚠️ Confirmar cuándo y por qué adoptó el nombre "Alexandra".
+
+## Orígenes
+
+| Año | Hecho | Fuente |
+|---|---|---|
+| ~1943, en julio | Nace, de "profundas raíces cartageneras". En sept. de 2003 la prensa dice que tiene 60 años. En el poema *Mi raza* escribe: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao". ⚠️ Falta la fecha y el lugar exactos | B p.2, B p.9, E p.20 |
+| Infancia | Crece junto al mar: poema *Recuerdos* ("desnudo de pie sobre la arena ardiente… la inmensa red para sacar pescado") | Word de poemas |
+| Muy joven | "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" (*Recuerdos*). Madre de **ocho hijos** | Word, B p.2 |
+
+## Formación y comienzos
+
+| Año | Hecho | Fuente |
+|---|---|---|
+| — | Cinco años de estudio en la **Escuela Nacional de Bellas Artes de Bogotá**. Actriz de teatro en la compañía de Carlos Emilio Campos "Campitos" y en el Teatro Popular Ambulante (T.P.A.) de Rosario Montaña | A p.7, B p.2 |
+| 1965 | Debuta como declamadora en **Medellín**, "con los auspicios líricos de **León de Greiff**" | B p.6 |
+| 1967 o 1971 ⚠️ | **Primer lugar**, Encuentro Nacional de Declamadores "Luis Carlos López", Cartagena. El artículo de Panamá dice 1967; su hoja de vida dice 1971 | B p.6, A p.7 |
+| 1972 | En un recital de la célebre **Berta Singerman** en Caracas, Singerman la invita a participar, le dedica su repertorio y la considera "una digna sucesora" | B p.6 |
+| ~1971 | Llega a **Palmira**: en 2003 se dice "hija adoptiva de la Villa de las Palmas desde hace 32 años" | B p.2 |
+
+## Consagración (años 70 y 80)
+
+| Año | Hecho | Fuente |
+|---|---|---|
+| 1973 | **Primer lugar**, Declamadores Nacionales, Universidad de los Andes, Bogotá | A p.7 |
+| 1973 | Graba el disco **"Lloras Panamá querida"**, con poemas del panameño Julio Yao y la guitarra del maestro Gentil Montaña | A p.7, A p.9 |
+| 17 sep. 1973 | **Recital poético en la Universidad de Panamá** (Paraninfo, Departamento de Expresiones Artísticas, DEXA). Programa con García Lorca, Silva, Neruda, Storni y otros | A p.6 |
+| Nov. 1975 | **Segundo puesto**, Concurso Internacional de Declamadores, Alcaldía Mayor de Bogotá | A p.7 |
+| Mar. 1978 | Miembro de la **Junta Fundadora de la Casa de la Cultura de Palmira** | A p.9, B p.2 |
+| Nov. 1982 | Homenaje de admiración de la Casa de la Cultura Ricardo Nieto de Palmira | A p.9 |
+| Dic. 1982 | Reconocimiento al Mérito Artístico, Alcaldía de Palmira | A p.9 |
+| Mar. 1983 | Socia honoraria de la Mesa Redonda Panamericana de Panamá | A p.9 |
+| 1983 | **Primer puesto**, Encuentro de Declamadores Internacionales, Museo Guayasamín, Quito | B p.6 |
+| 1984 | Publica el poemario **"Un grito liberado"** | B p.6 |
+| — | Publica el poemario **"Desde mi propio corazón"** (Cali) | B p.6 |
+| Ene. 1986 | Reconocimiento de la Secretaría de Cultura de la Gobernación del Zulia, Venezuela | A p.9 |
+| Mar. 1990 | Medalla Grado Cultural, Cámara Júnior de Colombia, capítulo Palmaseca | A p.9 |
+| Sep. 1992 | Reconocimiento de la Fundación Maestra Lidia Aurora Zamora de Arosemena, La Chorrera, Panamá | A p.9 |
+| Oct. 1992 | Benefactora con honores, Fundación Fénix de Panamá | A p.9 |
+
+**Labor docente y teatral (sin fecha exacta):** directora del Departamento de Teatro de Extensión Cultural de Cartagena; directora del grupo de teatro de la Extensión Cultural de Cartago (Valle); directora de teatro de la Casa de la Cultura Ricardo Nieto de Palmira; profesora de teatro y expresión corporal en la Casa de la Cultura Andrés Eloy Blanco (Maracaibo) y en la Escuela de Teatro de la Universidad del Zulia; Grupo Cultural Atenea de Miami [B p.6, B p.8, B p.9].
+
+**Otros hitos sin fecha:** premio "Guaca de Oro" [B p.8]; recital en homenaje a **Rogelio Sinán** en Panamá, con 18 poemas de autores extranjeros y panameños, y recital en la Fundación Omar Torrijos [A p.1, A p.2, A p.17]; talleres en Davis, Miami, para el Instituto Atenea de la Florida [B p.9]. Se presentó en Venezuela, Ecuador, Perú, Chile, Cuba, El Salvador, Costa Rica, Estados Unidos y México [B p.2, B p.8].
+
+## Silencio y renacer (2000 a 2004)
+
+| Año | Hecho | Fuente |
+|---|---|---|
+| ~2002 ⚠️ | Muere su esposo. "Tras la muerte de su esposo, esta poetisa decidió guardar silencio" (artículo de sept. 2003: "su esposo fallecido hace un año") | B p.2 |
+| Nov. 2001 | Reconocimiento de la Asociación de Artes Plásticas y Literatura de Palmira, Segundo Encuentro Regional de Pintura y Literatura | A p.8, B p.11 |
+| 27 sep. 2003 | *Palmira Hoy*: **"Dora Alexandra, una poetisa que 'volvió a nacer'"**. "Ser poeta es lo que siempre quise". En su tiempo libre planta, pinta y hace cerámica. "Cada poema es como otro hijo más, al que se le quiere, pero al que se corrige" | B p.2 |
+| Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro | A p.7, A p.8, B p.7 |
+| 1 may. 2004 | *Palmira Hoy*: **"Escritora palmirana junto al Nobel de la Paz"**. Invitada por **Adolfo Pérez Esquivel** a declamar en el paraninfo de la Universidad de Panamá ("Desafíos en la construcción de una cultura de paz") | B p.13 |
+| 14 may. 2004 | **Resolución 220 de la Alcaldía de Palmira, "Por el cual se exalta un trabajo literario"**: la pone "como ejemplo para las nuevas generaciones" | B p.12 |
+| 20 may. 2004 | Homenaje de la Villa de las Palmas en Comfaunión. El poeta Narval le dedica el poema **"Puño libertario"** | B p.15 |
+
+## Legado y despedida
+
+| Año | Hecho | Fuente |
+|---|---|---|
+| 7 nov. 2014 | La **biblioteca del Centro Cultural Guillermo Barney Materón** de Palmira recibe su nombre, bajo la administración del alcalde José Ritter López Peña | B p.5 |
+| **12 ene. 2015** | **Fallece en Palmira** | B p.4 |
+| 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia" ⚠️ | B p.4, B p.5 |
+
+---
+
+## ⚠️ Contradicciones por resolver
+
+1. **El esposo.** En 2003 la prensa habla de "su esposo fallecido hace un año", pero la resolución del alcalde en 2015 envía condolencias "a su esposo el licenciado Jaime Izquierdo". ¿Hubo dos matrimonios? ¿La prensa se equivocó? ¿Quién era Jaime Izquierdo?
+2. **Primer premio en Cartagena:** ¿1967 o 1971?
+3. **Fecha y lugar de nacimiento.** ¿Cartagena? ¿Un pueblo costero? *Recuerdos* describe una infancia junto al mar y los pescadores.
+4. **Hijos fallecidos.** En 2003 había "ocho hijos, uno ya fallecido". Hoy viven 6. ¿Quiénes fueron los dos hijos fallecidos y cuándo murieron?
