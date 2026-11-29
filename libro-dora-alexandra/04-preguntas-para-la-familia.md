@@ -9,12 +9,10 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 ## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
 - [ ] **Año de nacimiento.** Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
-- [ ] **Municipio de nacimiento en el Tolima.** ¿Junín? Ojo: Junín es un municipio de Cundinamarca. Revisar si es una vereda o un corregimiento del Tolima, o si se trata de otro pueblo.
-- [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia del Tolima al mar? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
+- [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
 - [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
-- [ ] **Jaime Izquierdo:** ¿cuándo murió? ¿Dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde?
-- [ ] **¿Cuál de las hermanas de Dora es tu mamá?** (María Teresa, Blanca Nelly o Carmen Elena)
-- [ ] **El silencio de 2002.** La prensa de 2003 dice que dejó de escribir un tiempo. ¿Qué pasó entonces?
+- [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
+- [ ] **El duelo y el renacer (2002 a 2003).** ¿Cómo vivió Dora la muerte de Jaime? ¿Qué la animó a volver a los escenarios? ¿Escribió algún poema para él?
 
 ## 🟡 Material por buscar y enviar
 
@@ -51,8 +49,9 @@ Tú dijiste que lo gestionas:
 ## ✅ Ya resuelto
 
 - **Nombre:** Dora Lice Pinto Ramírez, en honor a su madre Doralice. "De Izquierdo" por su matrimonio.
-- **Nacimiento:** 24 de julio, en el Tolima. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
+- **Nacimiento:** 24 de julio, en **Rovira, Tolima**. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
-- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta su muerte. La nota de prensa de 2003 sobre un "esposo fallecido" fue un error del periódico.
+- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta la muerte de él, el **18 de abril de 2002**: 46 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
+- **Sondra es hija de Blanca Nelly**, hermana de Dora.
 - **Hijos fallecidos:** César (asesinado en 1995, a los 30 años) y Jaime Eduardo (infarto, 2024, ~64 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
