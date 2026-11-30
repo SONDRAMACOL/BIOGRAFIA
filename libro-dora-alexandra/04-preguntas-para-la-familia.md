@@ -41,12 +41,13 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 - [ ] ¿Es Dorita la **Doralice Izquierdo Pinto** del CD *Entre el corazón y la piel* (*Angelitos negros*)?
 - [ ] Que Dorita revise y apruebe la **versión corregida** de su relato (`06-relatos-de-la-familia.md`).
 
-## 🕯️ El nieto mayor (tú lo completas)
+## 🕯️ Jaimito, el nieto mayor (tú lo completas)
+
+Era el hijo mayor de Jaime Eduardo. Padre e hijo se llamaban Jaime y a los dos les decían "Jaimito". En el libro hay que distinguirlos con claridad: por ejemplo, "Jaimito, el nieto".
 
 - [ ] ¿Qué pasó? Fecha, lugar y circunstancias, en la medida en que la familia quiera contarlo.
-- [ ] ¿De cuál de los hijos era hijo? (¿De Jaime Eduardo?) Fecha de nacimiento y edad al morir.
+- [ ] Nombre completo, fecha de nacimiento y edad al morir.
 - [ ] ¿Cómo lo vivió Dora? ¿Volvió a callar?
-- [ ] ⚠️ **¿Cómo se llamaba?** En las notas aparecía como "Jaimito", pero ese era el apodo de Jaime Eduardo, el hijo mayor. ¿Era hijo de Jaime Eduardo y llevaba su mismo nombre?
 - [ ] Fotos del nieto con su abuela.
 
 ## 🟡 Material por buscar y enviar
@@ -112,7 +113,7 @@ Ya sabemos que era un barranco que Dora compró contra la opinión de la familia
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Matrimonio:** con Jaime Izquierdo (n. 15 ago. 1936), profesor erudito, el **24 de diciembre de 1958**: ella tenía 15 años y él 22. Duró hasta la muerte de él, el **18 de abril de 2002**: 43 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
 - **Los ocho hijos**, con su fecha de nacimiento: Jaime Eduardo (26 sep. 1959), Dora Lice (16 oct. 1960), Héctor Hernán, "Nancho" (4 nov. 1961), César (12 dic. 1962), Marta (28 mar. 1964), Magdalena (23 jun. 1965), Consuelo (26 sep. 1966) y Carlos (22 ago. 1967).
-- **"Jaimito"** era el hijo mayor, **Jaime Eduardo**, quien la ayudó a construir el Refugio.
+- **"Jaimito"** era el hijo mayor, **Jaime Eduardo**, quien la ayudó a construir el Refugio. Su hijo mayor, el nieto mayor de Dora, también era "Jaimito" y murió de forma violenta.
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
 - **Hijos fallecidos:** César, "Cesitar" (n. 12 dic. 1962, asesinado en sept. de 1995, a los 32 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, 64 o 65 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
