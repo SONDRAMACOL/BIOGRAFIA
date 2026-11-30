@@ -33,6 +33,15 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 - [ ] ¿Quién de los hermanos querría escribir sobre él?
 - [ ] ¿Dora escribió algo después de 1995 sobre César, aunque no fuera para publicar? Revisar cuadernos.
 
+## 💬 Relato de Dorita (recibido el 30 nov.): preguntas para completarlo
+
+- [ ] **Bogotá y el set de grabación:** ¿qué grababa? ¿Televisión, radio o cine? ¿Con "Campitos"? ¿En qué años?
+- [ ] **Cartagena:** ¿en qué años vivieron allí? ¿Dónde quedaba el estudio de Pedro Ángel González y Juan Marichal? ¿Qué recuerda de esas tertulias?
+- [ ] **Los poemas de los siete años de silencio:** ¿cuáles son? ¿Están entre los que ya tenemos (*Miedo*, *Poema de ausencia*, *Nostalgia*, *No me preguntes por qué*) o hay otros en cuadernos?
+- [ ] **La Fiscalía:** ¿qué quiso decir con "iba incendiando la fiscalía"? ¿En qué año fue? ¿Quién fue por ella? ¿Está de acuerdo en que la escena aparezca en el libro?
+- [ ] ¿Es Dorita la **Doralice Izquierdo Pinto** del CD *Entre el corazón y la piel* (*Angelitos negros*)?
+- [ ] Que Dorita revise y apruebe la **versión corregida** de su relato (`06-relatos-de-la-familia.md`).
+
 ## 🕯️ Jaimito, el nieto mayor (tú lo completas)
 
 - [ ] ¿Qué pasó? Fecha, lugar y circunstancias, en la medida en que la familia quiera contarlo.
