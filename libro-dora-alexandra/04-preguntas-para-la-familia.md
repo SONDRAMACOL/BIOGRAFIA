@@ -8,7 +8,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 ## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
-- [ ] **Año de nacimiento.** Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
+- [ ] **Año de nacimiento.** Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. Pero si se casó a los 13 años el 24 de diciembre de 1958, nació en 1945. ¿Tenía 13 o 15 años al casarse? ¿Dónde fue la boda? *Fuente ideal: registro civil o partida de bautismo.*
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
 - [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
@@ -42,12 +42,13 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 - [ ] ¿Es Dorita la **Doralice Izquierdo Pinto** del CD *Entre el corazón y la piel* (*Angelitos negros*)?
 - [ ] Que Dorita revise y apruebe la **versión corregida** de su relato (`06-relatos-de-la-familia.md`).
 
-## 🕯️ Jaimito, el nieto mayor (tú lo completas)
+## 🕯️ El nieto mayor (tú lo completas)
 
 - [ ] ¿Qué pasó? Fecha, lugar y circunstancias, en la medida en que la familia quiera contarlo.
 - [ ] ¿De cuál de los hijos era hijo? (¿De Jaime Eduardo?) Fecha de nacimiento y edad al morir.
 - [ ] ¿Cómo lo vivió Dora? ¿Volvió a callar?
-- [ ] Fotos de Jaimito con su abuela.
+- [ ] ⚠️ **¿Cómo se llamaba?** En las notas aparecía como "Jaimito", pero ese era el apodo de Jaime Eduardo, el hijo mayor. ¿Era hijo de Jaime Eduardo y llevaba su mismo nombre?
+- [ ] Fotos del nieto con su abuela.
 
 ## 🟡 Material por buscar y enviar
 
@@ -86,7 +87,7 @@ Tú dijiste que lo gestionas:
 
 Ya sabemos que era un barranco que Dora compró contra la opinión de la familia y que transformó con sus manos, con la ayuda de su hijo mayor y de algunos trabajadores, en el refugio de todos los fines de semana.
 - [ ] **Registro fotográfico del Refugio** (Sondra lo enviará). Ya está reservado su espacio en el libro. Si hay fotos del barranco antes de la obra, sirven para mostrar el contraste.
-- [ ] ⚠️ **"Jaimito":** aquí lo nombras como su **hijo mayor**, que en la cronología es **Jaime Eduardo** (fallecido en 2024). En otra parte, "Jaimito" es el **nieto mayor**, que murió de forma violenta. ¿A los dos les decían Jaimito? Confirmar cuál ayudó a construir el Refugio.
+- [x] **"Jaimito", quien la ayudó a construir el Refugio, era su hijo mayor, Jaime Eduardo** (confirmado el 30 nov. 2026).
 - [ ] ¿En qué año compró el terreno? ¿Cómo lo encontró? ¿Qué decía la familia?
 - [ ] ¿Qué construyó allí (casa, kiosco, huerta, jardín)? ¿Qué se hacía los fines de semana: comidas, recitales, siembras?
 - [ ] ¿Por qué López Ebratt lo llama su "última incursión social"? ¿Recibía allí a la comunidad de la vereda?
@@ -110,7 +111,8 @@ Ya sabemos que era un barranco que Dora compró contra la opinión de la familia
 - **Nombre:** Dora Lice Pinto Ramírez, en honor a su madre Doralice. "De Izquierdo" por su matrimonio.
 - **Nacimiento:** 24 de julio, en **Rovira, Tolima**. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
-- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta la muerte de él, el **18 de abril de 2002**: 46 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
+- **Matrimonio:** con Jaime Izquierdo, profesor erudito, el **24 de diciembre de 1958**, hasta la muerte de él, el **18 de abril de 2002**: 43 años juntos.
+- **"Jaimito"** era el hijo mayor, **Jaime Eduardo**, quien la ayudó a construir el Refugio. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
 - **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 30 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, ~64 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.

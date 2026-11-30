@@ -31,7 +31,7 @@ El libro no sigue etapas sino **eventos**: escenas concretas de su vida. Cada ev
 |---|---|---|---|---|
 | — | **Apertura** | Retrato y dedicatoria | *Yo te absuelvo / Mujer* | — |
 | 1 | **Barquitos de papel** | Nace en Rovira (Tolima) y se cría junto al mar | *Mi raza*, *Recuerdos*, *Barquitos de papel* | Familia |
-| 2 | **Mujer sin adolescencia** | Se casa a los 13 años con Jaime Izquierdo; nacen los ocho hijos. **Imagen del evento: su retrato a los 15 años, ya esposa y madre** | *Recuerdos* (2.ª parte), *Heme aquí* | Hijos |
+| 2 | **Mujer sin adolescencia** | Se casa en Nochebuena, el 24 de diciembre de 1958, con Jaime Izquierdo; nacen los ocho hijos. **Imagen del evento: su retrato a los 15 años, ya esposa y madre** | *Recuerdos* (2.ª parte), *Heme aquí* | Hijos |
 | 3 | **Las tablas** | Bellas Artes, "Campitos" y el teatro ambulante de Rosario Montaña. En Bogotá, tan joven y con tantos hijos, los llevaba al set de grabación porque no tenía con quién dejarlos | — | Perfil de López Ebratt; **Dorita** |
 | 3b | **Las tertulias de Cartagena** *(propuesto)* | Extensión Cultural de Bolívar con ocho hijos a cuestas. Nace como declamadora en las tertulias semanales del estudio de Pedro Ángel González y Juan Marichal, y de allí salta a los encuentros nacionales | — | **Dorita**; perfil de López Ebratt |
 | 4 | **Medellín, 1965** | Debuta como declamadora bajo el padrinazgo de León de Greiff | — | Prensa (B p. 6) |
