@@ -2,7 +2,7 @@
 
 Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla, o simplemente envíame la respuesta y yo la actualizo.
 
-**Última actualización:** 29 nov. 2026
+**Última actualización:** 30 nov. 2026
 
 ---
 
@@ -14,7 +14,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
-## 🏠 La casa de la esquina (posible eje del libro)
+## 🏠 La casa de la esquina (evento central del libro)
 
 - [ ] **Dirección exacta** y barrio. ¿Sigue en pie? ¿Quién vive hoy allí?
 - [ ] **¿Desde qué año** vivió allí la familia, y hasta cuándo?
@@ -45,7 +45,9 @@ Esta parte se trabajará con todo el cuidado que merece, y solo con lo que la fa
 Tú dijiste que lo gestionas:
 - [ ] Poemario **"Un grito liberado" (1984)**: buscar un ejemplar. Si aparece, escanear o fotografiar todas las páginas.
 - [ ] Poemario **"Desde mi propio corazón"** (Cali): ídem.
-- [ ] **Segunda hoja de "Epitafio"**, con el final del poema.
+- [ ] **Segunda hoja de "Epitafio"**, con el final del poema. ⚠️ El documento "EPITAFIO" que llegó el 30 nov. es el inicio del cuento de López Ebratt y no trae el final. El poema termina en "por qué la paz es patrimonio / de quienes todo lo tienen…".
+- [ ] Los poemas completos de los que solo conocemos versos por el cuento: **"Hablamos de soledad"** y **"Poco a poco, me olvido de las gentes"**.
+- [ ] **Foto de Dora joven con los brazos abiertos**, frente a la casa de tejas: enviarla como **archivo**. Pegada en el chat no se guarda.
 - [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
 - [ ] **Videos de sus recitales:** ✅ existen. Falta enviarme una lista de lo que hay: fecha, lugar y poemas. Se pueden digitalizar y usar en el lanzamiento o con un código QR en el libro.
 - [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
@@ -59,6 +61,28 @@ Tú dijiste que lo gestionas:
 - [ ] Acto del **7 de noviembre de 2014**, cuando la biblioteca recibió su nombre: fotos, quiénes hablaron, si ella asistió.
 - [ ] Nombres y contacto de **alumnas, alumnos o colegas** que puedan dar su testimonio.
 - [ ] ¿Hay alguna placa, retrato o exhibición suya en la biblioteca?
+
+## 📸 Fotos recibidas el 30 nov.: identificar
+
+- [ ] **`evento-tres-personas.jpg` y `celebracion-grupo-familiar.jpg`** son de la misma celebración. ¿Qué celebración fue, en qué año y dónde? ¿Quién es quién? ¿Cuál es Dora: la señora de negro con encaje o la señora mayor de blanco con la trenza? ¿El señor mayor de blanco es Jaime Izquierdo?
+- [ ] **`declamando-acto-oficial_retrato-de-Bolivar.jpg`**: ¿es Dora? ¿Qué acto fue, dónde y cuándo? ¿Quién es la señora de blusa morada?
+
+## ✍️ Autores de los textos de homenaje
+
+- [ ] **Autorización escrita** de José López Ebratt (perfil y cuento) y de Julio Yao (testimonio) para publicarlos en el libro.
+- [ ] Preguntar a **Julio Yao** por la fecha exacta y el lugar de la muerte de Dora (él dice Cali, 15 de enero de 2015), y por el año del primer recital en Panamá (¿1972 o 1973?). Quizá conserve fotos, programas o el **repertorio de Berta Singerman con la dedicatoria**.
+- [ ] Preguntar a **José López Ebratt** por la segunda vez que Dora ganó en Chinú y por el segundo lugar en Bogotá "siendo apenas una adolescente". Confirmar si él es el "José López Lisbrati" de la carta de *Inventario*.
+## 🌳 El Refugio (evento propio del libro)
+
+Ya sabemos que era un barranco que Dora compró contra la opinión de la familia y que transformó con sus manos, con la ayuda de su hijo mayor y de algunos trabajadores, en el refugio de todos los fines de semana.
+- [ ] **Registro fotográfico del Refugio** (Sondra lo enviará). Ya está reservado su espacio en el libro. Si hay fotos del barranco antes de la obra, sirven para mostrar el contraste.
+- [ ] ⚠️ **"Jaimito":** aquí lo nombras como su **hijo mayor**, que en la cronología es **Jaime Eduardo** (fallecido en 2024). En otra parte, "Jaimito" es el **nieto mayor**, que murió de forma violenta. ¿A los dos les decían Jaimito? Confirmar cuál ayudó a construir el Refugio.
+- [ ] ¿En qué año compró el terreno? ¿Cómo lo encontró? ¿Qué decía la familia?
+- [ ] ¿Qué construyó allí (casa, kiosco, huerta, jardín)? ¿Qué se hacía los fines de semana: comidas, recitales, siembras?
+- [ ] ¿Por qué López Ebratt lo llama su "última incursión social"? ¿Recibía allí a la comunidad de la vereda?
+- [ ] ¿Sigue en pie? ¿Quién lo tiene hoy?
+- [ ] El CD **"Entre el corazón y la piel"**, con *Angelitos negros* cantodeclamado junto a su hija Dora Lice: ¿alguien conserva una copia?
+- [ ] Contacto de los alumnos que nombra el perfil (Luis Mario Orejuela, Andrés Bustamante, Juan Carlos Hoyos, Teresa Escandón, Luz Estela Vargas y otros) para pedirles testimonios.
 
 ## ⚪ Datos por confirmar
 

@@ -8,6 +8,8 @@
 
 **Sobre la firma "Yajaira":** muchos poemas mecanografiados llevan la firma manuscrita *Yajaira*. Entre ellos están *Quién* (que la prensa de 2003 atribuye a Dora), *El iguazo*, *Mi hermosa Colombia* y *La risa del mico* (publicados en su poemario impreso). Todo indica que **Yajaira era un seudónimo o firma de Dora**. ⚠️ Hay que confirmarlo con la familia.
 
+**Para el libro, toda la obra se presenta como inédita** (decisión de la familia, 30 nov. 2026).
+
 **Sobre el libro impreso:** las páginas numeradas (3, 4, 14 a 22 y 25 a 29) pertenecen a un poemario impreso de Dora, probablemente **"Un grito liberado" (1984)**. ⚠️ Confirmar si alguien conserva un ejemplar completo.
 
 ---
@@ -525,7 +527,7 @@ y mudo el tic-tac de nuestro canto.
 ---
 
 ### Epitafio
-*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". ⚠️ La página termina sin cierre: probablemente falta una segunda hoja.*
+*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". ⚠️ La página termina sin cierre: probablemente falta una segunda hoja. El documento "EPITAFIO de Dora Alexandra" recibido el 30 nov. 2026 no la trae: es el inicio del cuento "Poetisa sin tiempos", que solo cita los versos "Yacen aquí los restos…".*
 
 Cuando yo me muera,
 en el sitio donde coloquen
@@ -818,8 +820,8 @@ de beberme la paz que hay en el fondo de tus ojos negros.
 
 ## III. Del documento Word "POEMAS_DORA_ALEXANDRA"
 
-### [Sin título] "Yo te absuelvo"
-*Fuente: Word. Va precedido de la línea "Desde mi propio corazón…", que es el nombre de su segundo poemario y quizá el título de este poema. ⚠️ Confirmar el título. Es un poema dirigido a la mujer, muy ligado al espíritu libre que inspiró a tantas mujeres: podría abrir el libro.*
+### [Sin título] "Yo te absuelvo" (¿"Mujer"?)
+*Fuente: Word. Va precedido de la línea "Desde mi propio corazón…", que es el nombre de su segundo poemario. El cuento "Poetisa sin tiempos" (López Ebratt, 2021) cita "Desde mi propio corazón / te estoy mirando…" como si fuera el primer verso, y llama a este poema **"Mujer"** ("un verbo le recuerda el final de Mujer"). ⚠️ Confirmar el título. Es un poema dirigido a la mujer, muy ligado al espíritu libre que inspiró a tantas mujeres: podría abrir el libro.*
 
 Te estoy mirando,
 y me duele tu piel,
@@ -864,7 +866,7 @@ de toda culpa,
 Me remonto a mi infancia soñadora,
 a través de mis intentos de poeta.
 Y salto ágil, radiante de alegría,
-desnudo de pie sobre la arena ardiente,
+desnudo el pie sobre la arena ardiente,
 mi tersa piel con su color cobrizo
 y un rayo de sol besándome la frente.
 
@@ -1098,6 +1100,34 @@ y haz que tibia mi sangre se deslice
 como el aroma sutil de un incensario.
 Levanta luego mi exangüe anatomía
 y ofréndala a tu Dios en holocausto.
+
+---
+
+## V. Fragmentos conocidos solo por citas
+
+Versos que aparecen en el cuento "Poetisa sin tiempos", de José López Ebratt (2021), como versos de Dora, pero que no están en el material recibido. ⚠️ Buscar los poemas completos.
+
+### [Fragmento] "Hablamos de soledad"
+*Fuente: cuento "Poetisa sin tiempos".*
+
+Hablamos de soledad. Nadie está solo.
+Hablamos de soledad, qué error tan grande.
+No hay soledad, nadie está solo
+cuando no nos acompaña un dolor, una tristeza,
+un desengaño; puede ser un momento feliz, una alegría,
+una pasión, un algo que ocupa la razón…
+La propia soledad es compañera en el fracaso, en la caída,
+en el momento de recibir o de entregar la vida
+y aun en lo profundo de la fosa…
+
+### [Fragmento] "Poco a poco"
+*Fuente: cuento "Poetisa sin tiempos".*
+
+Poco a poco
+me olvido de las gentes,
+no existen para mí noches ni días,
+solo existe tu imagen en mi mente,
+solo es tu nombre el que nunca se me olvida.
 
 ---
 

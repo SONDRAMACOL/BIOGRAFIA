@@ -9,6 +9,8 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 - **[C]** `scan-C_poemas-libro-impreso` (7 págs.): páginas de un poemario impreso.
 - **[D]** `scan-D_poemas-sueltos` (6 págs.): poemas mecanografiados y sueltos.
 - **[E]** `scan-E_poemas-mecanografiados` (30 págs.).  **[F]** `scan-F_mini-poema` (1 pág.).  **[G]** `scan-G_poemas-libro-impreso-2` (9 págs.).
+- **[H]** Invitación a la inauguración de la biblioteca (2014).  **[L]** *El Periódico*, 24 abr. 2004.
+- **[LE]** Perfil de José López Ebratt, aprobado en vida por Dora.  **[YAO]** Testimonio de Julio Yao. Ver `05-voces-textos-de-homenaje.md`.
 
 ---
 
@@ -40,10 +42,11 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| — | Cinco años de estudio en la **Escuela Nacional de Bellas Artes de Bogotá**. Actriz de teatro en la compañía de Carlos Emilio Campos "Campitos" y en el Teatro Popular Ambulante (T.P.A.) de Rosario Montaña | A p.7, B p.2 |
+| — | Cinco años de estudio en la **Escuela Nacional de Bellas Artes de Bogotá**. Actriz de teatro en la compañía de Carlos Emilio Campos "Campitos" y en el Teatro Popular Ambulante (T.P.A.) de Rosario Montaña. Trabaja también en la Extensión Cultural de la Gobernación de Bolívar | A p.7, B p.2, LE |
 | 1965 | Debuta como declamadora en **Medellín**, "con los auspicios líricos de **León de Greiff**" | B p.6 |
 | 1967 o 1971 ⚠️ | **Primer lugar**, Encuentro Nacional de Declamadores "Luis Carlos López", Cartagena. El artículo de Panamá dice 1967; su hoja de vida dice 1971 | B p.6, A p.7 |
-| 1972 | En un recital de la célebre **Berta Singerman** en Caracas, Singerman la invita a participar, le dedica su repertorio y la considera "una digna sucesora" | B p.6 |
+| 1972 | En un recital de la célebre **Berta Singerman** en el **Hotel Caracas Hilton**, sus alumnas corean su nombre y Singerman la hace subir. Dora declama "en ropa de faena". Singerman la abraza y le dice: **"¡Ya puedo morir en paz!"**; le regala su repertorio con dedicatoria y la considera su sucesora. Dora era entonces docente universitaria en Venezuela | B p.6, YAO, H |
+| Sep.–oct. 1972 ⚠️ | **Primer recital en Panamá**, en el Paraninfo de la Universidad, organizado por la Cancillería. Llega con referencias del poeta **Jorge Artel**. Declama a Silva, Barba Jacob, De Greiff, Artel, Storni, Ibarbourou, Sinán, Herrera Sevillano, Korsi y poemas de **Julio Yao**, entre ellos el *Canto a Camilo*, que Yao amplió a pedido de ella. El canciller **Juan Antonio Tack** le ofrece la nacionalidad panameña y le pide ser embajadora cultural de Panamá. ⚠️ El programa conservado es del 17 sep. 1973 | YAO |
 | ~1971 | Llega a **Palmira**: en 2003 se dice "hija adoptiva de la Villa de las Palmas desde hace 32 años" | B p.2 |
 
 ## Consagración (años 70 y 80)
@@ -51,10 +54,10 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Año | Hecho | Fuente |
 |---|---|---|
 | 1973 | **Primer lugar**, Declamadores Nacionales, Universidad de los Andes, Bogotá | A p.7 |
-| 1973 | Graba el disco **"Lloras Panamá querida"**, con poemas del panameño Julio Yao y la guitarra del maestro Gentil Montaña | A p.7, A p.9 |
+| 1973 | Graba en **Medellín** el disco **"Lloras Panamá querida"**, con poemas del panameño Julio Yao y la guitarra del maestro Gentil Montaña. Es el único LP que dedicó a un solo poeta | A p.7, A p.9, YAO, LE |
 | 17 sep. 1973 | **Recital poético en la Universidad de Panamá** (Paraninfo, Departamento de Expresiones Artísticas, DEXA). Programa con García Lorca, Silva, Neruda, Storni y otros | A p.6 |
-| Nov. 1975 | **Segundo puesto**, Concurso Internacional de Declamadores, Alcaldía Mayor de Bogotá | A p.7 |
-| Mar. 1978 | Miembro de la **Junta Fundadora de la Casa de la Cultura de Palmira** | A p.9, B p.2 |
+| Nov. 1975 | **Segundo puesto**, Concurso Internacional de Declamadores, Alcaldía Mayor de Bogotá. Según Yao, el certamen duró meses, fue televisado y reunió a cientos de concursantes de América, Europa, África y Asia. La final fue entre Dora y una concursante de México, y el público protestó el fallo | A p.7, YAO |
+| Mar. 1978 | Miembro de la **Junta Fundadora de la Casa de la Cultura de Palmira** (Ricardo Nieto), junto a la maestra **Mariela del Nilo** | A p.9, B p.2, LE |
 | Nov. 1982 | Homenaje de admiración de la Casa de la Cultura Ricardo Nieto de Palmira | A p.9 |
 | Dic. 1982 | Reconocimiento al Mérito Artístico, Alcaldía de Palmira | A p.9 |
 | Mar. 1983 | Socia honoraria de la Mesa Redonda Panamericana de Panamá | A p.9 |
@@ -80,8 +83,10 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Nov. 2001 | **Comienza a brillar de nuevo:** Reconocimiento de la Asociación de Artes Plásticas y Literatura de Palmira, Segundo Encuentro Regional de Pintura y Literatura | A p.8, B p.11 |
 | **18 abr. 2002** | **Muere Jaime Izquierdo**, "el profesor Izquierdo", su compañero de vida, su amor eterno, "mi viejo", como ella le decía. Muere justo cuando Dora empezaba a volver a la vida pública. Lo velan en la casa de la esquina. La prensa de 2003 menciona solo este duelo ("tras la muerte de su esposo, esta poetisa decidió guardar silencio"). Era la tercera gran pérdida, después de César (1995) y de su nieto Jaimito. Un año y medio después, Dora vuelve a los escenarios: "una poetisa que volvió a nacer" | Sondra, B p.2 |
 | 27 sep. 2003 | *Palmira Hoy*: **"Dora Alexandra, una poetisa que 'volvió a nacer'"**. "Ser poeta es lo que siempre quise". En su tiempo libre planta, pinta y hace cerámica. "Cada poema es como otro hijo más, al que se le quiere, pero al que se corrige" | B p.2 |
-| Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro | A p.7, A p.8, B p.7 |
-| 1 may. 2004 | *Palmira Hoy*: **"Escritora palmirana junto al Nobel de la Paz"**. Invitada por **Adolfo Pérez Esquivel** a declamar en el paraninfo de la Universidad de Panamá ("Desafíos en la construcción de una cultura de paz") | B p.13 |
+| Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro. Según López Ebratt, en Chinú fue elegida **Mejor Declamadora dos veces** y ganó también la categoría especial **"Ganador de Ganadores"**, frente a maestros como Uriel Salazar. ⚠️ Falta fechar la segunda vez | A p.7, A p.8, B p.7, LE |
+| Abr. 2004 | Declama en el **Paraninfo de la Universidad de Panamá**, en el evento internacional **"Desafíos en la construcción de una cultura de paz"**, organizado por el Servicio Paz y Justicia (Serpaj) de Panamá, que coordinaba Julio Yao. Interpreta "Canto por la paz" de Carlos Castro Saavedra y "Manos que amasan el día" de Julio Yao. **Adolfo Pérez Esquivel**, Nobel de la Paz, la elogia: "Maestra Dora Alexandra, su poesía es paz". Ella: "Esa noche Palmira, el Valle del Cauca y Colombia recibió el aplauso y elogio de una nación hermana" | L, H |
+| 24 abr. 2004 | *El Periódico* (Palmira), p. 9: **"Declamadora se luce en 'Desafíos en la construcción de una cultura de paz'"**. La llama "cartagenera de corazón y radicada hace más de 30 años en la ciudad de Palmira" | L |
+| 1 may. 2004 | *Palmira Hoy*: **"Escritora palmirana junto al Nobel de la Paz"** | B p.13 |
 | 14 may. 2004 | **Resolución 220 de la Alcaldía de Palmira, "Por el cual se exalta un trabajo literario"**: la pone "como ejemplo para las nuevas generaciones" | B p.12 |
 | 20 may. 2004 | Homenaje de la Villa de las Palmas en Comfaunión. El poeta Narval le dedica el poema **"Puño libertario"** | B p.15 |
 
@@ -89,8 +94,10 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| 7 nov. 2014 | La **biblioteca del Centro Cultural Guillermo Barney Materón** de Palmira recibe su nombre, bajo la administración del alcalde José Ritter López Peña | B p.5 |
-| **12 ene. 2015** | **Fallece en Palmira** | B p.4 |
+| Sin fecha ⚠️ | **El Refugio**: compra un terreno en la vereda El Rosario, sector Los Ceibos, entre Palmira y El Cerrito, **contra todos los comentarios de la familia**. Era un barranco que nadie veía habitable. Con sus propias manos, la ayuda de su hijo mayor ("Jaimito") y algunos trabajadores, lo convierte en su Refugio y en el de toda la familia los fines de semana. López Ebratt lo llama su "Refugio afectivo" junto a Jaime Izquierdo y lo describe como su última labor social. ⚠️ Falta el año de compra. Si Jaime vivía, fue antes de 2002 | LE, Sondra |
+| Sin fecha | Con su hija **Doralice (Dora Lice) Izquierdo Pinto** monta el cantodeclamado de *Angelitos negros* (Andrés Eloy Blanco) para el CD **"Entre el corazón y la piel"**. Recitales con el cantante y escritor Víctor Lerma-Nemessio en la Tertulia Centro In de la maestra Isabel Luna | LE |
+| **Viernes 7 nov. 2014**, 7 p. m. | **Inauguración de la Biblioteca Dora Alexandra Pinto de Izquierdo** en el Centro Cultural Guillermo Barney Materón de Palmira, con un evento artístico y cultural. Invitan la Alcaldía, la Secretaría de Cultura y el Concejo. Administración del alcalde José Ritter López Peña. Iniciativa del concejal y escritor **Aldemar Ramírez Cuartas**. Secretario de Cultura: Andrés Felipe Valencia Burbano; director del Centro Cultural: Mauricio Capelli | B p.5, H, LE |
+| **12 ene. 2015** ⚠️ | **Fallece.** La Resolución 131 dice Palmira, 12 de enero. Julio Yao, que la acompañó, dice **Cali, 15 de enero**. Como las exequias fueron el 14, el 15 no es posible; puede que haya muerto en una clínica de Cali | B p.4, YAO |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
 | 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años | Sondra |
 
@@ -102,3 +109,6 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
 3. **Nacimiento:** ✅ 24 de julio, en Rovira, Tolima. Falta el año. ¿Cómo llegó a la costa?
 4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".
+5. **Fecha y lugar de la muerte:** ¿12 de enero en Palmira (Resolución 131) o en Cali (Julio Yao)?
+6. **Primer recital en Panamá:** ¿1972 (Yao) o 17 sep. 1973 (programa)? ¿Fueron dos recitales?
+7. **Segundo lugar en Bogotá "siendo apenas una adolescente"** (López Ebratt) frente a nov. 1975 (hoja de vida, Yao), cuando tenía unos 32 años. ¿Hubo un concurso anterior?
