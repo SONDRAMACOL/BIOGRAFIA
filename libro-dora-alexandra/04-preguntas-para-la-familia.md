@@ -56,6 +56,7 @@ Tú dijiste que lo gestionas:
 - [ ] Poemario **"Desde mi propio corazón"** (Cali): ídem.
 - [ ] **Segunda hoja de "Epitafio"**, con el final del poema. ⚠️ El documento "EPITAFIO" que llegó el 30 nov. es el inicio del cuento de López Ebratt y no trae el final. El poema termina en "por qué la paz es patrimonio / de quienes todo lo tienen…".
 - [ ] Los poemas completos de los que solo conocemos versos por el cuento: **"Hablamos de soledad"** y **"Poco a poco, me olvido de las gentes"**.
+- [ ] ⭐ **Retrato de Dora a los 15 años**, ya esposa y madre (retrato coloreado a mano): enviarlo como **archivo**, escaneado a 600 ppp si es posible. Es la imagen ideal para el evento "Mujer sin adolescencia". ¿Quién conserva el original? ¿Dónde y en qué año se lo tomaron?
 - [ ] **Foto de Dora joven con los brazos abiertos**, frente a la casa de tejas: enviarla como **archivo**. Pegada en el chat no se guarda.
 - [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
 - [ ] **Videos de sus recitales:** ✅ existen. Falta enviarme una lista de lo que hay: fecha, lugar y poemas. Se pueden digitalizar y usar en el lanzamiento o con un código QR en el libro.

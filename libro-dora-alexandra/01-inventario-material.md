@@ -39,6 +39,7 @@ Transcritos en `05-voces-textos-de-homenaje.md`.
 | `fotos/dora-copa-en-mano.jpg` | Dora con vestido negro y dorado, copa en mano y mirada al cielo | Media (foto de una foto, con reflejo) |
 | `fotos/dora-declamando-microfono_baja-resolucion.jpg` | Dora declamando con micrófono | **Muy baja**: hace falta el original |
 | *(no recibida como archivo)* | **Dora con vestido de época, sombrero y ramo, junto a un piano antiguo** (foto sepia de estudio) | Sondra la envió en el chat, pero no llegó como archivo. **Hay que volver a enviarla como archivo** |
+| *(no recibida como archivo)* | ⭐ **Dora a los 15 años, ya esposa y madre**: retrato de estudio coloreado a mano, de tres cuartos, con el cabello negro largo, labios rojos y una cadena fina. Tiene una mancha de humedad abajo a la derecha que se puede restaurar | Enviada en el chat el 30 nov. 2026. **Hay que volver a enviarla como archivo**, idealmente escaneada a 600 ppp |
 | *(no recibida como archivo)* | **Dora joven, con los brazos abiertos y la mirada al cielo**, vestida de claro, frente a una casa de tejas (blanco y negro, con la emulsión desprendida arriba) | Enviada en el chat el 30 nov. 2026. **Hay que volver a enviarla como archivo** |
 | `fotos/invitacion-biblioteca_7-nov-2014.jpg` | Invitación a la inauguración de la biblioteca, con un retrato de perfil de Dora en sepia | Buena |
 | `fotos/evento-tres-personas.jpg` | Celebración (scan I). ⚠️ Falta identificar a las personas y el evento | Buena |
