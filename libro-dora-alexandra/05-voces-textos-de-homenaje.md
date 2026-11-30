@@ -1,6 +1,8 @@
 # Voces que la recuerdan: textos de homenaje
 
-Textos escritos **sobre** Dora Alexandra por personas que la conocieron. Para el libro *La obra inédita de Dora Alexandra. Homenaje póstumo*.
+Textos escritos **sobre** Dora Alexandra por personas que la conocieron, más su cuento *Poetisa sin tiempos*, que se transcribe aquí porque llegó junto a ellos.
+
+> **Actualización del 30 nov. 2026:** José López Ebratt, yerno de Dora (esposo de Dorita), confirmó que **el cuento *Poetisa sin tiempos* es de Dora Alexandra** y no suyo; él solo lo transcribió para publicarlo en una revista. Pasa a formar parte de su obra y se incluye en el registro ante la DNDA. Él es el autor del **perfil**. Para el libro *La obra inédita de Dora Alexandra. Homenaje póstumo*.
 
 **Criterios de transcripción:** se respeta el texto de cada autor. Solo se normalizaron las tildes invertidas del original (ò → ó), los espacios antes de comas y puntos, y erratas evidentes (por ejemplo "Jimènez", "de de", "Singermann", "Ibarborou"). Los originales están en `material-original/`.
 
@@ -10,7 +12,7 @@ Textos escritos **sobre** Dora Alexandra por personas que la conocieron. Para el
 |---|---|---|---|---|
 | 1 | Perfil: "Dora Alexandra Pinto de Izquierdo, por siempre la maestra de la declamación latinoamericana" | José López Ebratt, productor cultural | Sin fecha. **Revisado y aprobado en vida por Dora** | `perfil-Dora-Alexandra_Jose-Lopez-Ebratt.docx` |
 | 2 | Testimonio: "Vivencia y testimonio sobre Dora Alexandra en y desde Panamá" | Julio Yao, poeta, diplomático y escritor panameño | Sin fecha (posterior a 2015) | `testimonio-Panama_Julio-Yao.docx` |
-| 3 | Cuento: "Poetisa sin tiempos" | José López Ebratt | 16 ago. 2021 | `cuento-Poetisa-sin-tiempos_Jose-Lopez-Ebratt_2021.docx` |
+| 3 | Cuento: "Poetisa sin tiempos" | **Dora Alexandra** (transcripción de José López Ebratt) | Envío del 16 ago. 2021 | `cuento-Poetisa-sin-tiempos_Jose-Lopez-Ebratt_2021.docx` |
 
 > El documento que llegó como **"EPITAFIO de Dora Alexandra"** no es el poema *Epitafio*: son los primeros párrafos de este cuento, que cita solo los dos versos centrales del epitafio. Se guarda en `material-original/fragmento-EPITAFIO_inicio-del-cuento-Poetisa-sin-tiempos.docx`. **El final del poema *Epitafio* sigue faltando** (ver `03-poemario-transcrito.md`).
 
@@ -134,11 +136,11 @@ Nota: Julio Yao acompañó a Dora Alexandra hasta el momento de su fallecimiento
 
 ---
 
-## 3. Cuento, por José López Ebratt
+## 3. Cuento de Dora Alexandra, transcrito por José López Ebratt
 
 ### Poetisa sin tiempos
 
-*Ficción en homenaje a Dora: la poeta, después de muerta, recorre sus propios poemas buscando la respuesta a su epitafio. El cuento entreteje versos de Dora, que aquí aparecen entre comillas latinas «».*
+*Cuento de Dora Alexandra: la Poetisa recorre sus propios poemas buscando la respuesta a su epitafio. Entreteje versos suyos, que aquí aparecen entre comillas latinas «».*
 
 Tomándose el rostro para evitar que la incolora luz le direccione la mirada, la Poetisa logra tomar el único camino formado por sus delgadas manos para observar que, aunque no percibe calidez, el espacio a donde llegó entre dudosos parpadeos, presenta familiares colores con matices cuyos nombres desconoce.
 
@@ -402,11 +404,12 @@ Con las hojas amarillas apretándose el rostro, La Poetisa regresa al encuentro 
 
 **Yo soy.**
 
-*José López Ebratt, 16 de agosto de 2021.*
+*Transcripción de José López Ebratt, enviada el 16 de agosto de 2021.*
 
 > **Notas de edición**
 > - **Versos de Dora citados en el cuento:** *Epitafio*; *Recuerdos*; *Miedo* ("Tuve miedo entonces…"); *Inventario*; el poema que empieza "Desde mi propio corazón / te estoy mirando…" (el cuento lo llama **"Mujer"**); *Quién*; *Poema de ausencia* ("El monótono tic-tac de un reloj…"); "De un amarillento papel"; *Libertad* ("Feliz el ave…"); *Nostalgia* ("Sin poderlo evitar me iré extinguiendo…").
 > - **Dos fragmentos que no están en el poemario** y que solo conocemos por el cuento: **"Hablamos de soledad. Nadie está solo…"** y **"Poco a poco, me olvido de las gentes…"**. Ya quedaron anotados en `03-poemario-transcrito.md`.
 > - El cuento cita "Desnudo **el** pie sobre la arena ardiente". El Word de poemas dice "desnudo **de** pie". Parece más correcta la lectura del cuento.
-> - Al final, el original trae los datos de envío del autor ("Envío 16 agosto 2021, hora 5:01 p. m., 9581 caracteres sin espacio").
-> - Puede ir como **cierre del libro**: termina con "Yo soy".
+> - Al final, el archivo trae los datos de envío de José López Ebratt ("Envío 16 agosto 2021, hora 5:01 p. m., 9581 caracteres sin espacio"), quien lo transcribió.
+> - Puede ir como **cierre del libro**: termina con "Yo soy". Ahora que se sabe que es de Dora, ese "Yo soy" es su propia voz.
+> - ⚠️ Conviene encontrar el **original** (manuscrito o mecanografiado) y saber si la revista lo llegó a publicar.

@@ -6,6 +6,24 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 ---
 
+## ©️ Registro de la obra ante la DNDA (paquete en `registro-derechos-de-autor/`)
+
+Lo que hace falta para radicar:
+- [ ] **Partición adicional:** la sucesión se hizo sin incluir los derechos de autor. Hay que adjudicarlos a los herederos con una partición adicional (art. 518 del CGP), por escritura en notaría si todos están de acuerdo.
+- [ ] **César:** ¿tuvo hijos? Si los tuvo, heredan en su lugar (derecho de representación) y cambian las cuotas.
+- [ ] **Jaime Eduardo:** ¿se hizo su sucesión? ¿Dejó cónyuge o más hijos además de Javier Alejandro y Mónica?
+- [ ] Datos de la sucesión de Dora: notaría o juzgado, número y fecha de la escritura o sentencia.
+- [ ] Cédula de Dora y su registro civil de defunción. ¿Murió en Palmira o en Cali?
+- [ ] Registros civiles de defunción de Jaime Izquierdo, César y Jaime Eduardo, y de nacimiento de los hijos y de Javier Alejandro y Mónica.
+- [ ] Cédulas de los ocho herederos. **Poder** firmado por todos, con presentación personal.
+- [ ] **José López Ebratt:** firmar la declaración sobre el cuento (ojalá ante notario) y la autorización del perfil. ¿En qué revista se iba a publicar el cuento? ¿Salió publicado? ¿Dónde está el original?
+- [ ] **Julio Yao:** firmar la autorización del testimonio y de las fotos. ¿Quién tomó esas fotos?
+- [ ] **Poemas editados:** datos del poemario impreso (título, editorial, ciudad y año). ¿Es *Un grito liberado* (1984)?
+- [ ] **Mini poema:** la copia del escaneo E parece impresa, pero no tiene número de página de libro. ¿Se publicó?
+- [ ] Año o período aproximado de creación de cada grupo de obras.
+- [ ] Resolver las dos lecturas dudosas antes de radicar: *Miedo* ("a la certeza de [ilegible]") y *Mini poema* ("se disuelve en [la nada]").
+- [ ] **Fotos de Dora con Julio Yao:** enviarlas como archivo.
+
 ## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
 - [ ] **¿Dónde fue la boda** del 24 de diciembre de 1958? ¿Hay fotos?
@@ -97,7 +115,7 @@ Ya sabemos que era un barranco que Dora compró contra la opinión de la familia
 
 ## ⚪ Datos por confirmar
 
-- [ ] **"Yajaira":** ¿era su seudónimo? ¿Por qué ese nombre?
+- [x] **"Yajaira":** fue su seudónimo en una época; luego conservó "Dora Alexandra", que también era seudónimo (30 nov. 2026). Queda pendiente saber por qué eligió esos nombres.
 - [ ] **"Alexandra":** ¿de dónde sale el nombre artístico? ¿Desde cuándo lo usaba?
 - [ ] Primer premio "Luis Carlos López", Cartagena: ¿1967 o 1971?
 - [ ] Año del premio "Guaca de Oro".

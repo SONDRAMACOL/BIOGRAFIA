@@ -19,7 +19,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 - Nombre que usaba en escena y en los documentos oficiales: **Dora Alexandra Pinto de Izquierdo** [A p.7, B p.4, B p.12].
 - Nombre de nacimiento: **Dora Lice Pinto Ramírez**. Lleva el nombre de su madre, Doralice. Al casarse con **Jaime Izquierdo** tomó el "de Izquierdo" [Sondra].
 - ⚠️ Confirmar cuándo y por qué adoptó el nombre artístico "Alexandra".
-- Seudónimo probable: **"Yajaira"**, la firma de muchos de sus poemas mecanografiados. Sondra lo confirmará.
+- **Seudónimos (confirmado):** en una época firmó como **"Yajaira"**, la firma de muchos de sus poemas mecanografiados. Luego adoptó y conservó **"Dora Alexandra"**, que también era un seudónimo.
 
 ## Familia de origen [Sondra]
 

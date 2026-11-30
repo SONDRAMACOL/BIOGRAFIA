@@ -6,6 +6,8 @@
 - `[ilegible]` marca palabras que no se leen en el escaneo; `[¿palabra?]` es una lectura probable. Hay que cotejarlas con el original en papel.
 - La **fuente** indica en qué archivo y página está el original (ver `01-inventario-material.md`).
 
+**Seudónimos (confirmado por la familia, 30 nov. 2026):** en una época firmó como **«Yajaira»**; luego adoptó y conservó **«Dora Alexandra»**, que también era un seudónimo.
+
 **Sobre la firma "Yajaira":** muchos poemas mecanografiados llevan la firma manuscrita *Yajaira*. Entre ellos están *Quién* (que la prensa de 2003 atribuye a Dora), *El iguazo*, *Mi hermosa Colombia* y *La risa del mico* (publicados en su poemario impreso). Todo indica que **Yajaira era un seudónimo o firma de Dora**. ⚠️ Hay que confirmarlo con la familia.
 
 **Para el libro, toda la obra se presenta como inédita** (decisión de la familia, 30 nov. 2026).
@@ -1103,12 +1105,19 @@ y ofréndala a tu Dios en holocausto.
 
 ---
 
-## V. Fragmentos conocidos solo por citas
+## V. Cuento
 
-Versos que aparecen en el cuento "Poetisa sin tiempos", de José López Ebratt (2021), como versos de Dora, pero que no están en el material recibido. ⚠️ Buscar los poemas completos.
+### Poetisa sin tiempos
+*Cuento de Dora Alexandra, transcrito por José López Ebratt (envío del 16 ago. 2021). El texto completo está en `05-voces-textos-de-homenaje.md`, sección 3. ⚠️ Buscar el original.*
+
+---
+
+## VI. Fragmentos conocidos solo por el cuento
+
+Versos de Dora citados en su cuento *Poetisa sin tiempos* que no están en el material recibido. ⚠️ Buscar los poemas completos.
 
 ### [Fragmento] "Hablamos de soledad"
-*Fuente: cuento "Poetisa sin tiempos".*
+*Fuente: su cuento "Poetisa sin tiempos".*
 
 Hablamos de soledad. Nadie está solo.
 Hablamos de soledad, qué error tan grande.
@@ -1121,7 +1130,7 @@ en el momento de recibir o de entregar la vida
 y aun en lo profundo de la fosa…
 
 ### [Fragmento] "Poco a poco"
-*Fuente: cuento "Poetisa sin tiempos".*
+*Fuente: su cuento "Poetisa sin tiempos".*
 
 Poco a poco
 me olvido de las gentes,
