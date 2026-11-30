@@ -45,14 +45,13 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 |---|---|---|---|
 | 1 | **Jaime Eduardo**, "Jaimito" | 26 sep. 1959 | 16 |
 | 2 | **Dora Lice**, "Dorita" | 16 oct. 1960 | 17 |
-| 3 | **"Nancho"** (⚠️ ¿Héctor Hernán?) | 4 nov. 1961 | 18 |
-| 4 | **César**, "Cesitar" | 12 dic. 1963 ⚠️ | 20 |
-| 5 | **Marta** | 28 mar. 1964 ⚠️ | 20 |
+| 3 | **Héctor Hernán**, "Nancho" | 4 nov. 1961 | 18 |
+| 4 | **César**, "Cesitar" | 12 dic. 1962 | 19 |
+| 5 | **Marta** | 28 mar. 1964 | 20 |
 | 6 | **Magdalena** | 23 jun. 1965 | 21 |
 | 7 | **Consuelo** (Gloria Consuelo) | 26 sep. 1966 | 23 |
 | 8 | **Carlos** (Luis Carlos) | 22 ago. 1967 | 24 |
 
-⚠️ **César y Marta no pueden haber nacido con tres meses y medio de diferencia** (12 dic. 1963 y 28 mar. 1964). Uno de los dos años debe de estar errado; quizá César es de diciembre de **1962**, lo que dejaría intervalos de 13 a 15 meses entre todos los hermanos.
 
 ## Formación y comienzos
 
@@ -95,7 +94,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| **Sept. 1995**, un miércoles (por confirmar), ~8 p. m. | **Asesinan a César ("Cesitar")**, de 31 años (si nació en dic. de 1963; 32 si fue en 1962). Era el único de los ocho hijos que fue artista como ella: cantante y guitarrista de un mariachi, introvertido y talentoso. Salía de un ensayo en la Casa de la Cultura, en el centro de Palmira. Esa noche había dejado la billetera con sus documentos en la mesa de noche. En la "casa de la esquina", Dora empezó a preguntar por él con un mal presentimiento. Según testigos, unos hombres en moto lo interceptaron llamándolo por otro nombre; él repetía que no era, y se oyó un disparo. **El crimen nunca se esclareció.** La familia cree que fue obra del "F2", señalado en esos años en Palmira por "limpieza social", y que lo confundieron con otra persona. Dora murió responsabilizándolos. **Tras su muerte, Dora deja de escribir y de presentarse durante un año.** Lo velan en la casa de la esquina | Sondra |
+| **Sept. 1995**, un miércoles (por confirmar), ~8 p. m. | **Asesinan a César ("Cesitar")**, de 32 años (nació el 12 de diciembre de 1962). Era el único de los ocho hijos que fue artista como ella: cantante y guitarrista de un mariachi, introvertido y talentoso. Salía de un ensayo en la Casa de la Cultura, en el centro de Palmira. Esa noche había dejado la billetera con sus documentos en la mesa de noche. En la "casa de la esquina", Dora empezó a preguntar por él con un mal presentimiento. Según testigos, unos hombres en moto lo interceptaron llamándolo por otro nombre; él repetía que no era, y se oyó un disparo. **El crimen nunca se esclareció.** La familia cree que fue obra del "F2", señalado en esos años en Palmira por "limpieza social", y que lo confundieron con otra persona. Dora murió responsabilizándolos. **Tras su muerte, Dora deja de escribir y de presentarse durante un año.** Lo velan en la casa de la esquina | Sondra |
 | Sept. 1995 a 2001 | **Se aparta de la vida pública.** El primer año es de silencio total; después vuelve poco a poco a la vida, pero lejos de los escenarios. Dorita lo recuerda como **siete años de silencio y aislamiento que ella misma se impuso "para poder renacer"**, visibles en los poemas que escribió entonces. Coincide con el vacío en los documentos: no hay recitales ni premios registrados entre 1992 y 2001 | Sondra, Dorita |
 | ~1997 | **En la Fiscalía.** A dos años del crimen, sin ninguna respuesta sobre los asesinos de César, Dora va sola a la Fiscalía sin avisar a la familia. Al no obtener respuesta, estalla; la Fiscalía, que la conocía, llama a la casa para que vayan por ella. "Fue doloroso ver esa escena: cómo gritaba pidiendo justicia". ⚠️ Confirmar qué pasó exactamente ("iba incendiando la fiscalía") | Dorita |
 | ⚠️ Fecha pendiente | **Muere de forma violenta su nieto mayor** (⚠️ confirmar su nombre: "Jaimito" era el apodo de su hijo mayor, Jaime Eduardo), al salir de su casa. Sondra completará los detalles | Sondra |
@@ -127,7 +126,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 1. ✅ **El esposo:** resuelto. Fue un solo matrimonio, con Jaime Izquierdo, desde el **24 de diciembre de 1958** hasta la muerte de él, el 18 de abril de 2002 (43 años). La prensa de 2003 tenía razón; el error está en la resolución de la Alcaldía de 2015.
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
 3. **Nacimiento:** ✅ 24 de julio de **1943**, en Rovira, Tolima. Se casó a los 15, no a los 13. Falta saber cómo llegó a la costa.
-8. **Fechas de nacimiento de César (12 dic. 1963) y Marta (28 mar. 1964):** no pueden ser ambas correctas.
+8. ✅ **Fechas de César y Marta:** resuelto. César nació en 1962, no en 1963.
 4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".
 5. **Fecha y lugar de la muerte:** ¿12 de enero en Palmira (Resolución 131) o en Cali (Julio Yao)?
 6. **Primer recital en Panamá:** ¿1972 (Yao) o 17 sep. 1973 (programa)? ¿Fueron dos recitales?

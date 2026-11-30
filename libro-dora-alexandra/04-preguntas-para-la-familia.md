@@ -10,8 +10,6 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 - [ ] **¿Dónde fue la boda** del 24 de diciembre de 1958? ¿Hay fotos?
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
-- [ ] ⚠️ **Fechas de César y Marta:** César, 12 dic. 1963, y Marta, 28 mar. 1964, no pueden ser ambas correctas. ¿Cuál año está errado? ¿César es de 1962?
-- [ ] **"Nancho"** (4 nov. 1961): ¿es Héctor Hernán?
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
@@ -113,8 +111,8 @@ Ya sabemos que era un barranco que Dora compró contra la opinión de la familia
 - **Nacimiento:** 24 de julio de **1943**, en **Rovira, Tolima**. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Matrimonio:** con Jaime Izquierdo (n. 15 ago. 1936), profesor erudito, el **24 de diciembre de 1958**: ella tenía 15 años y él 22. Duró hasta la muerte de él, el **18 de abril de 2002**: 43 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
-- **Los ocho hijos**, con su fecha de nacimiento: Jaime Eduardo (26 sep. 1959), Dora Lice (16 oct. 1960), Nancho (4 nov. 1961), César (12 dic. 1963), Marta (28 mar. 1964), Magdalena (23 jun. 1965), Consuelo (26 sep. 1966) y Carlos (22 ago. 1967).
+- **Los ocho hijos**, con su fecha de nacimiento: Jaime Eduardo (26 sep. 1959), Dora Lice (16 oct. 1960), Héctor Hernán, "Nancho" (4 nov. 1961), César (12 dic. 1962), Marta (28 mar. 1964), Magdalena (23 jun. 1965), Consuelo (26 sep. 1966) y Carlos (22 ago. 1967).
 - **"Jaimito"** era el hijo mayor, **Jaime Eduardo**, quien la ayudó a construir el Refugio.
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
-- **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 31 o 32 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, 64 o 65 años).
+- **Hijos fallecidos:** César, "Cesitar" (n. 12 dic. 1962, asesinado en sept. de 1995, a los 32 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, 64 o 65 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
