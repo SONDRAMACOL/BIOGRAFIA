@@ -90,3 +90,38 @@ Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuer
 > - ¿Quiénes "reconocieron que habían sido ellos"? ¿Fue algo que oíste tú o solo lo que tu mamá te contó?
 
 > **⚠️ Cuidado antes de publicar:** la frase "reconocieron que habían sido ellos" es una acusación grave. En el libro debe aparecer como **lo que Dora dijo y creyó**, sin afirmarlo como hecho y sin nombrar a personas ni entidades que no hayan sido condenadas. Conviene que lo revise un abogado.
+
+---
+
+## Adriana Alexandra Izquierdo Palacio, nieta
+
+*Hija mayor de Nancho y Adriana Palacio. Lleva parte del nombre artístico de su abuela, y es la única de sus hijos y nietos que estudió actuación profesionalmente. Texto enviado por Sondra el 3 dic. 2026. Solo se corrigieron la ortografía y la puntuación.*
+
+*Uso en el libro: capítulo 15 (los nietos). Fragmentos: el ritual de la finca → cap. 8; "tome aire, respire y VOCALICE" → cap. 7; la última conversación → cap. 13.*
+
+Mi abuela fue en mi vida una experiencia completa. Una abuela poco convencional, siempre tan especial, única, fuerte, auténtica y sincera. Nunca le tembló la voz para decir NO, para ser fiel a sus convicciones y a sus sueños. Me enorgullece llevar su nombre y sentir que un poco de su esencia habita en mí.
+
+Tenía muchos *hobbies* y oficios: pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser, diseñar, el ajedrez, la agricultura, negociar, los cambalaches con mi papá… Pero su prioridad siempre fue amar a sus hijos y a sus nietos.
+
+Recuerdo la felicidad y la ilusión con que nos recibía a toda la familia en la finca: nos esperaba en la mañana con el desayuno, y en la noche salía al portón a darnos la bendición antes de irnos. Recuerdo lo feliz que era al despertarse, bien temprano. Lo primero que hacía era beberse su café, darle la ronda a la finca y saludar a **Pepa, su guacamaya**, que la acompañó tantos años, y ponerse a conversar con ella mientras estaba listo el desayuno. Era su ritual. No podía quedarse quieta: se ponía sus botas negras y a trabajar, a subir y bajar montañas.
+
+Pasar vacaciones con mi abuela era tener menos energía que ella: pelar maíz, desgranar arvejas, limpiar, hacerle masajes en los pies, el regaño fijo del día, no poder dormir bien… Y era saber que, sucediera lo que sucediera, ella siempre nos iba a cuidar. Ella era el lugar seguro.
+
+Cuando iba tarde a un recital, se enojaba con todos. Le irritaba que le dirigiéramos la palabra cuando estaba a punto de ganar o de perder una partida de ajedrez. Para todos había amor y apodos; a mí, por ejemplo, me decía "cuatro mechas", "pie de lancha", que parecía un gallo cantando, entre otros.
+
+Pero también crecí admirándola, viéndola brillar en cada escenario, entre luces, vestidos y su cabello negro siempre libre. Ir a sus recitales era el mejor plan. Cuando la escuchaba declamar, solo sentía lo fuerte, pura y sincera que era su interpretación; sentía su dolor y su fuerza, esa que les daba sentido a todos los versos, cargados de interrogantes y de respuestas que mostraban su caminar por la vida.
+
+Desde muy pequeña me interesé por el arte. Recuerdo mi primer recital, en primaria: ella me ayudó a practicar y me regañaba por no vocalizar. Me decía: *"Mija, tome aire, respire y VOCALICE"*. La que terminaba respirando profundo era ella.
+
+Veía a mi abuela invencible, como un roble, como si nada la pudiera doblegar. Tanto, que cuando me dieron la noticia de que estaba enferma, en mi cabeza solo pensaba: "Mi abuela saldrá bien, no hay de qué preocuparse".
+
+Recuerdo que, días antes de morir, estábamos en su habitación con mi papá. Yo le pedía a él que me dejara estudiar teatro: ya tenía la academia y eso me hacía mucha ilusión. Él me daba mil vueltas y excusas para decirme que no. Con lágrimas en los ojos, me quedé callada. Y mi abuelita, con la poca fuerza que tenía en ese momento, solo le dijo: *"Deje que la niña estudie lo que quiere"*. Mi papá la miró y asintió con la cabeza.
+
+Fue la última vez que pude cruzar palabras con mi abuelita.
+
+> **Preguntas para Adriana Alexandra:**
+> - ¿Qué jugaba la abuela con tu papá en los "cambalaches"? ¿Qué cambiaban?
+> - ¿Cuántos años vivió la guacamaya Pepa? ¿Qué le decía?
+> - ¿Con quién jugaba ajedrez?
+> - ¿Dónde estudiaste actuación y en qué año empezaste? (Es el cierre perfecto de esa última escena.)
+> - ¿Quieres agregar algo sobre lo que significó para ti llevar el nombre "Alexandra"?
