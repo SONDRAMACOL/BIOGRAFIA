@@ -13,7 +13,8 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
   - [x] ✅ **Recuerdos:** el mar del poema es el de su infancia: con los traslados de Doralice vivieron en **Barranquilla, Puerto Colombia y Cartagena**.
 - [x] **Orden de nacimiento de los 8 hijos** (resuelto en el borrador del 3 dic.), con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [x] **Jaime Izquierdo:** ✅ era profesor del colegio que dirigía Doralice en Bogotá; allí se conocieron. 43 años casados. Murió de un infarto una mañana, en la cama, antes de levantarse.
-  - [ ] ¿Qué materias enseñaba? ¿Dónde está sepultado?
+  - [x] ✅ Sepultado en Palmira (Valle). ¿En qué cementerio?
+  - [ ] ¿Qué materias enseñaba?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
 ## 🏠 La casa de la esquina (posible eje del libro)
