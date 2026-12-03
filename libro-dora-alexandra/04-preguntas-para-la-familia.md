@@ -12,7 +12,8 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [x] **Los traslados:** ✅ Doralice era docente del magisterio y la trasladaban cada dos años. Los ocho hijos de Dora nacen en Bogotá; después viven unos años en Cartagena; Doralice es trasladada a Palmira y se queda, y Dora y Jaime son los primeros hijos en seguirla.
   - [ ] **Queda una duda:** el poema *Recuerdos* habla de una **infancia** junto al mar y los pescadores. ¿Alguno de los traslados de Doralice, cuando Dora era niña, fue a la costa? ¿O el mar del poema es el de Cartagena, ya de adulta?
 - [x] **Orden de nacimiento de los 8 hijos** (resuelto en el borrador del 3 dic.), con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
-- [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
+- [x] **Jaime Izquierdo:** ✅ era profesor del colegio que dirigía Doralice en Bogotá; allí se conocieron. 43 años casados. Murió de un infarto una mañana, en la cama, antes de levantarse.
+  - [ ] ¿Qué materias enseñaba? ¿Dónde está sepultado?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
 ## 🏠 La casa de la esquina (posible eje del libro)
