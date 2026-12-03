@@ -818,8 +818,8 @@ de beberme la paz que hay en el fondo de tus ojos negros.
 
 ## III. Del documento Word "POEMAS_DORA_ALEXANDRA"
 
-### [Sin título] "Yo te absuelvo"
-*Fuente: Word. Va precedido de la línea "Desde mi propio corazón…", que es el nombre de su segundo poemario y quizá el título de este poema. ⚠️ Confirmar el título. Es un poema dirigido a la mujer, muy ligado al espíritu libre que inspiró a tantas mujeres: podría abrir el libro.*
+### Mujer
+*Fuente: Word. ✅ Título confirmado por Sondra (3 dic. 2026). En el Word iba precedido de la línea "Desde mi propio corazón…", que es el nombre de su segundo poemario: probablemente el poema pertenece a ese libro. Es un poema dirigido a la mujer, muy ligado al espíritu libre que inspiró a tantas mujeres: podría abrir el libro.*
 
 Te estoy mirando,
 y me duele tu piel,

@@ -79,7 +79,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 8b | **Dora, la guaquera** | El entierro de la cultura Bolo, la noche en "el hueco" con Blanca Nelly y la broma de José Hugo | ✅ *Chisss… Pummm…* |
 | 9 | **La mesa de noche** | Cesitar, septiembre de 1995. Su grito en la Fiscalía | *Quién* |
 | 10 | **Las ventanas cerradas** | Siete años de silencio; la partida de "su viejo" en 2002 | *Poema de ausencia* |
-| 11 | **Volver a nacer** | 2003 y 2004: Chinú, Pérez Esquivel, Palmira la exalta | *Yo te absuelvo* |
+| 11 | **Volver a nacer** | 2003 y 2004: Chinú, Pérez Esquivel, Palmira la exalta | *Mujer* ("Yo te absuelvo…") |
 | 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
 | 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
 | 14 | **La voz de sus hijos** | Los relatos de Dorita, Gloria y los demás | *Brindis al amor* |
