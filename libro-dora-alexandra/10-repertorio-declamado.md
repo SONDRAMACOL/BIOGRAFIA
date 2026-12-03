@@ -23,6 +23,7 @@
 **Fragmento:** *Ven acá, granuja. / ¿Dónde andas, so guaja?*
 **Autor:** se le atribuye el poema, también difundido como «El guaja» o «La guaja». Su nombre aparece en un programa de recital publicado en Río de Janeiro en 1928. No se han podido establecer sus fechas ni su trayectoria.
 **Circulación:** documentada desde 1928, cuando se anunció en un recital de Áurea Narval (*A Esquerda*, 24 jul. 1928, p. 6).
+**Cómo lo declamaba Dora:** era su número más pedido. La gente se lo anunciaba así: *"Dora, el Guaja, ¡nos tocó regaño!"*. Es un poema de la tradición negra, y ella, histriónica, con su voz recia y fuerte, se convertía en una madre negra regañando a su hijo. "Era impresionante" (Sondra). Era poesía en la voz de la mujer que se casó con un hombre negro y crió a sus hijos en esa raza.
 **Crédito sugerido:** Vicente Neira, «Guaja» [«El guaja»], s. f.; documentado desde 1928.
 **Consulta:** [Biblioteca Virtual Antorcha](https://www.antorcha.net/biblioteca_virtual/literatura/poesias_recuerdo/poesias_recuerdo.html) · [A Esquerda, 1928](https://hemeroteca-pdf.bn.gov.br/297984/per297984_1928_00330.pdf#page=6)
 
@@ -78,7 +79,7 @@
 ## Cuándo se los pedían
 Según Sondra (3 dic. 2026), estos poemas se los pedían **en todas partes**: en los recitales, en las reuniones familiares, en las tertulias; se los pedían los amigos, los colegas poetas y los familiares. Eran su repertorio de siempre, el que la gente esperaba oír en su voz.
 
-> **Para la introducción del capítulo 16b (borrador):** *No los escribió ella, pero eran suyos de otra manera. Bastaba que alguien dijera "Dora, ¡el de la viuda!" o "¡el Guaja!", en un recital, en una tertulia o en la sobremesa de un domingo, para que se pusiera de pie y el poema cambiara de dueño por unos minutos. Los pedían los amigos, los colegas poetas, los hijos y los sobrinos. Aquí están, con el nombre de quien los escribió y el recuerdo de quien les dio voz.*
+> **Para la introducción del capítulo 16b (borrador):** *No los escribió ella, pero eran suyos de otra manera. Bastaba que alguien dijera *"Dora, el Guaja, ¡nos tocó regaño!"*, en un recital, en una tertulia o en la sobremesa de un domingo, para que se pusiera de pie y el poema cambiara de dueño por unos minutos. Los pedían los amigos, los colegas poetas, los hijos y los sobrinos. Aquí están, con el nombre de quien los escribió y el recuerdo de quien les dio voz.*
 
 ## Para completar cada ficha (preguntar a la familia)
 - ¿Dónde y cuándo lo declamaba? ¿Era el que le pedían siempre?
