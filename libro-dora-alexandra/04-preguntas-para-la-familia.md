@@ -76,12 +76,16 @@ Tú dijiste que lo gestionas:
 - [ ] **Edad de César:** si nació el 12 dic. 1962, en septiembre de 1995 tenía **32 años**, no 30. ¿Cuál es el dato correcto?
 - [ ] **Tu abuela:** ¿Doralice Ramírez se volvió a casar con un señor **Bernal**? Gloria la llama "Dora Pinto de Bernal".
 - [ ] **"17 nietos y 2 bisnietos… hoy son 6":** ¿hoy son 6 bisnietos?
-- [ ] **La empresaria:** para cada negocio, ¿en qué años fue y cómo terminó?
-  - **El barranco y la loma:** ¿dónde quedan? ¿En qué año los compró? ¿En cuántos lotes la parceló? ¿Quiénes viven allí hoy?
-  - **Cerámicas:** ¿cómo se llamaba la empresa? ¿Qué hacía (vajillas, adornos, murales)? ¿Dónde vendía? ¿Quedan piezas?
-  - **Muebles:** ¿en qué año se la compró a Alfonso Yusti? ¿Qué tipo de muebles hacía? ¿Tenía taller o empleados?
-  - **Orellanas:** ¿en qué años? ¿Qué producción llegó a tener? ¿Qué intentó procesar (conservas, secas)? ¿Por qué no prosperó? En el borrador hay una frase que no se entiende: "pero debes posicionar religiosos, sin Dios ni ley para notar cuando se come duro". ¿Qué querías decir?
-  - ¿Hay fotos de El Refugio, del cultivo, de los muebles o de las cerámicas?
+- [x] **La empresaria:** ✅ cerámicas, luego muebles (a la par con El Refugio), luego la loma y las orellanas. El Refugio y la loma están en Los Ceibos (El Cerrito). Las orellanas fracasaron por falta de apoyo del gobierno.
+  - [ ] Fotos de El Refugio, del cultivo de orellanas, de los muebles, de las cerámicas y del buldócer.
+  - [ ] Años aproximados de cada negocio, si alguno de los hijos los recuerda.
+- [ ] **Dónde viven hoy los hijos:** Dorita y Nancho siguen en Palmira. Magdalena, Marthica, Carlitos, Gloria Consuelo y Gloria "la Chiqui" viven en el exterior: una en Panamá y la Chiqui en España. ¿Dónde viven los demás?
+- [ ] **Dora, la guaquera:**
+  - ¿En qué año fue? ¿Coincide con la fiebre de Malagana (oct. 1992 a 1993) o fue otro hallazgo?
+  - ¿En qué lugar exacto de Palmira?
+  - ¿Qué pasó con las figuras? ¿Las decomisó la policía o alguien las conserva? (Las piezas arqueológicas pertenecen a la Nación; conviene saberlo antes de publicar la foto.)
+  - Enviar la foto como archivo.
+  - ¿José Hugo Sandoval aceptaría contar su versión de la anécdota?
 - [ ] **Del Tolima a Bogotá a la costa:** en 1957 la familia estaba en Bogotá, y después Dora se fue a Cartagena con Jaime y los hijos. Entonces, ¿la infancia junto al mar de *Recuerdos* es anterior a 1957?
 - [ ] **Jaimito:** ¿hubo denuncia por su muerte? ¿Quién era su novia?
 - [ ] **Su enfermedad:** ¿qué tipo de cáncer tuvo y desde cuándo?

@@ -25,7 +25,9 @@ Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no te
 
 ---
 
-## Gloria, "la chiquita": la hija número nueve
+## Gloria, "la Chiqui": la hija número nueve
+
+*Llegó tan pequeña, y como ya había una Gloria (Gloria Consuelo), a la nueva le dijeron "la Chiqui", de cariño y para poder administrar a nueve chinos del tacajo.*
 
 Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
 
