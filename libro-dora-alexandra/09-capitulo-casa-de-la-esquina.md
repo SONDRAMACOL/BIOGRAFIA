@@ -29,7 +29,7 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 Llegó **Gloria, "la Chiqui"**, con unos cinco años, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
-Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños, pelirroja, hermosa, de grandes ojos verdes. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez. Con el tiempo, aquel idilio se fue apagando, *como cirio en portal de cementerio*, hasta que Adriana Palacio le flechó el corazón a Nanchito. Con ella formó un hogar y tuvo dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili lo tomó con tranquilidad y siguió viviendo unos años más en la casa de la esquina, hasta que su familia decidió llevarla de vuelta a Panamá.
+Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños, pelirroja, hermosa, de grandes ojos verdes. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez. Con el tiempo, aquel idilio se fue apagando, *como cirio en portal de cementerio*, hasta que Adriana Palacio le flechó el corazón a Nanchito. Con ella formó un hogar y tuvo dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili, con esa inocencia suya que no conocía el rencor, lo tomó con tranquilidad y siguió viviendo unos años más en la casa de la esquina, hasta que su familia decidió llevarla de vuelta a Panamá.
 
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 
@@ -75,6 +75,6 @@ Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó l
 
 ## ⚠️ Cuidado antes de publicar
 
-- **Lili Turner** está viva [¿?] y se menciona su salud mental. En el borrador lo omití. Si se quiere mencionar, propongo algo suave ("de una ingenuidad conmovedora") y pedirle permiso a ella o a su familia.
+- **Lili Turner:** su condición se cuenta de forma poética, sin nombrarla ("algo de niña que nunca terminó de crecer"), como pidió Sondra. Aun así, conviene que su familia lo lea antes de publicar.
 - **La separación de Nanchito y Lili** y la nueva relación con Adriana: conviene que Nanchito y Adriana lean el texto y lo aprueben.
 - **Alba y sus hijos:** también deben aprobar lo que se cuente.
