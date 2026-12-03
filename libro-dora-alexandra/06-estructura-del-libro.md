@@ -28,7 +28,9 @@
 - Retrato de escenario con la mano en el rostro (scan A, p. 13).
 - Fotos de la revista "Dora Alexandra y su cantar poético" (scan B, p. 10).
 
-**Contraportada (sugerencia):** la foto del vestido de época junto al piano, con unos versos suyos. Por ejemplo, de *Libertad*: "¡Feliz! ¡Feliz! Reina y señora del espacio".
+**✅ Contracarátula (decidido por Sondra):** la foto del vestido de época junto al piano (Miami, en los últimos días de María Teresa), sobre fondo rojo, con versos de *Libertad* ("¡Feliz! ¡Feliz! Reina y señora del espacio") y un texto breve. La foto también va en el capítulo 10.
+
+**✅ Estilo de la carátula (decidido por Sondra):** fondo rojo, como su propuesta; la foto original recortada; "HEME" arriba y "AQUÍ" sobre la foto; **el nombre de Dora grande**. Maqueta: `fotos/maquetas/caratula-roja-v2.jpg`.
 
 ---
 
