@@ -21,7 +21,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 ## Familia de origen [Sondra]
 
-- **Padres:** Carlos Julio Pinto y Doralice Ramírez.
+- **Padres:** Carlos Julio Pinto y Doralice Ramírez (en el borrador de Sondra: "Dora Lice Ramírez"), **educadora del magisterio**. En 1957 era rectora de un colegio en Bogotá. ⚠️ Gloria la llama "Dora Pinto de Bernal": ¿se volvió a casar con un señor Bernal? Eso explicaría a los medios hermanos.
 - **Hermanos de padre y madre:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso.
 - **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Blanca Nelly** es la mamá de Sondra.
@@ -31,10 +31,14 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| **24 de julio**, ~1943 | Nace en **Rovira, Tolima**. Su poema *Mi raza* coincide: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao", el pueblo indígena del Tolima. Rovira fue uno de los municipios más golpeados por la Violencia de los años 50: "un pueblo que aún no he conocido" sugiere que salió de allí muy pequeña. La prensa le atribuye "profundas raíces cartageneras", quizá por su crianza en la costa. En sept. de 2003 la prensa dice que tiene 60 años. ⚠️ Falta confirmar el año | Sondra, B p.2, B p.9, E p.20 |
+| **24 de julio de 1943** | Nace en **Rovira, Tolima**. Su poema *Mi raza* coincide: "Yo nací bajo el sol de un julio ardiente… en un pueblo que aún no he conocido y que la violencia tiñó en rojo escarlata", y se reconoce de "sangre de pijao", el pueblo indígena del Tolima. Rovira fue uno de los municipios más golpeados por la Violencia de los años 50: "un pueblo que aún no he conocido" sugiere que salió de allí muy pequeña. La prensa le atribuye "profundas raíces cartageneras", quizá por su crianza en la costa. En sept. de 2003 la prensa dice que tiene 60 años. | Sondra, borrador, B p.2, B p.9, E p.20 |
 | Infancia | Crece junto al mar: poema *Recuerdos* ("desnudo de pie sobre la arena ardiente… la inmensa red para sacar pescado") | Word de poemas |
-| ~1956, a los 13 años | **Se casa con Jaime Izquierdo**, profesor respetado, admirado y erudito. Siguen casados durante 46 años, hasta la muerte de Jaime en 2002. Ella lo cuenta en *Recuerdos*: "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" | Sondra, Word |
-| ~1960 en adelante | Nacen sus **ocho hijos** (el orden está pendiente de confirmar): **Jaime Eduardo** (~1960), **Dora Lice**, **Héctor Hernán**, **Magdalena**, **Martha**, **César** (~1965), **Gloria Consuelo** y **Luis Carlos** | Sondra |
+| 1957, a los 13 años | En Bogotá estudia, con su hermana Blanca Nelly (de 8 años), en el colegio donde su madre es rectora. Allí enseña el **profesor Jaime Izquierdo** (nacido en 1936, siete años mayor que ella), un hombre negro, respetado y erudito. Se enamoran: "¡ennoviada con su maestro y además negro!" | Borrador de Sondra |
+| **24 dic. 1958**, a los 15 años | **Se casa con Jaime Izquierdo**, con la aprobación de sus padres, Carlos Julio y Doralice. Siguen casados 43 años, hasta la muerte de Jaime en 2002. Ella lo cuenta en *Recuerdos*: "Fui mujer sin tener adolescencia… pronto mi vientre se tornó fecundo" | Borrador de Sondra, Word |
+| 1959 a 1967 | **Ocho hijos en ocho años:** **Jaime Eduardo** "Jaimito" (26 sep. 1959), **Dora Lice** "Dorita" (16 oct. 1960), **Héctor Hernán** "Nanchito" (4 nov. 1961), **César Augusto** "Cesitar" (12 dic. 1962), **Martha Cecilia** "Martica" (28 mar. 1964), **Magdalena** "Lendita" (23 jun. 1965), **Gloria Consuelo** "Chelito" (26 sep. 1966) y **Luis Carlos** "Carlitos" (22 ago. 1967) | Borrador de Sondra |
+| 1960s, Bogotá | Trabaja en grabaciones y, sin con quién dejarlos, lleva a los niños al set. Después la familia se muda a **Cartagena**, donde Dora trabaja en Extensión Cultural. Como declamadora "nace" en las tertulias semanales del estudio de **Pedro Ángel y Marichal** ⚠️ (confirmar nombres) | Testimonio de Dorita |
+| ~1973 | Llega a la casa, a los ~6 años, **Gloria Daniela González Silva** (n. 19 abr. 1967), sobrina de su amigo Pachito, el día de la primera comunión de Consuelo y Carlos. Dora y Jaime la acogen como **la hija número nueve**, "la chiquita" | Testimonio de Gloria |
+| **30 may. 1980** | Nace su primer nieto, **Jaime Izquierdo Córdoba, "Jaimito"**, hijo de Jaime Eduardo y Alba Córdoba. Lo crían Dora y Jaime como a un hijo menor | Borrador de Sondra |
 
 ## Formación y comienzos
 
@@ -74,31 +78,35 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 
 | Año | Hecho | Fuente |
 |---|---|---|
-| **Sept. 1995**, un miércoles (por confirmar), ~8 p. m. | **Asesinan a César ("Cesitar")**, de 30 años. Era el único de los ocho hijos que fue artista como ella: cantante y guitarrista de un mariachi, introvertido y talentoso. Salía de un ensayo en la Casa de la Cultura, en el centro de Palmira. Esa noche había dejado la billetera con sus documentos en la mesa de noche. En la "casa de la esquina", Dora empezó a preguntar por él con un mal presentimiento. Según testigos, unos hombres en moto lo interceptaron llamándolo por otro nombre; él repetía que no era, y se oyó un disparo. **El crimen nunca se esclareció.** La familia cree que fue obra del "F2", señalado en esos años en Palmira por "limpieza social", y que lo confundieron con otra persona. Dora murió responsabilizándolos. **Tras su muerte, Dora deja de escribir y de presentarse durante un año.** Lo velan en la casa de la esquina | Sondra |
-| Sept. 1995 a 2001 | **Se aparta de la vida pública.** El primer año es de silencio total; después vuelve poco a poco a la vida, pero lejos de los escenarios. Coincide con el vacío en los documentos: no hay recitales ni premios registrados entre 1992 y 2001 | Sondra |
-| ⚠️ Fecha pendiente | **Muere de forma violenta su nieto mayor, Jaimito**, al salir de su casa. Sondra completará los detalles | Sondra |
+| **Sept. 1995**, un miércoles (por confirmar), ~8 p. m. | **Asesinan a César Augusto ("Cesitar")**, de 32 años ⚠️ (nació el 12 dic. 1962; antes se dijo 30). Era el único de los ocho hijos que fue artista como ella: cantante y guitarrista de un mariachi, introvertido y talentoso. Salía de un ensayo en la Casa de la Cultura, en el centro de Palmira. Esa noche había dejado la billetera con sus documentos en la mesa de noche. En la "casa de la esquina", Dora empezó a preguntar por él con un mal presentimiento. Según testigos, unos hombres en moto lo interceptaron llamándolo por otro nombre; él repetía que no era, y se oyó un disparo. **El crimen nunca se esclareció.** La familia cree que fue obra del "F2", señalado en esos años en Palmira por "limpieza social", y que lo confundieron con otra persona. Dora murió responsabilizándolos. **Tras su muerte, Dora deja de escribir y de presentarse durante un año.** Lo velan en la casa de la esquina. Esa noche Sondra, de 20 años, pasaba la dieta de su primer hijo en la casa | Sondra, borrador |
+| ~1997 | Dos años después, sin respuesta de la Fiscalía, Dora va sola a pedir justicia y grita en sus oficinas; tienen que llamar a la familia para que vayan por ella | Testimonio de Dorita |
+| Sept. 1995 a 2001 | **Se aparta de la vida pública.** Dorita lo recuerda como "7 años en un silencio y un aislamiento que ella misma se impuso para poder renacer". El primer año es de silencio total; después vuelve poco a poco a la vida, pero lejos de los escenarios. Coincide con el vacío en los documentos: no hay recitales ni premios registrados entre 1992 y 2001 | Sondra, Dorita |
 | Nov. 2001 | **Comienza a brillar de nuevo:** Reconocimiento de la Asociación de Artes Plásticas y Literatura de Palmira, Segundo Encuentro Regional de Pintura y Literatura | A p.8, B p.11 |
-| **18 abr. 2002** | **Muere Jaime Izquierdo**, "el profesor Izquierdo", su compañero de vida, su amor eterno, "mi viejo", como ella le decía. Muere justo cuando Dora empezaba a volver a la vida pública. Lo velan en la casa de la esquina. La prensa de 2003 menciona solo este duelo ("tras la muerte de su esposo, esta poetisa decidió guardar silencio"). Era la tercera gran pérdida, después de César (1995) y de su nieto Jaimito. Un año y medio después, Dora vuelve a los escenarios: "una poetisa que volvió a nacer" | Sondra, B p.2 |
+| **18 abr. 2002** | **Muere Jaime Izquierdo**, "el profesor Izquierdo", su compañero de vida, su amor eterno, "mi viejo", como ella le decía. Muere justo cuando Dora empezaba a volver a la vida pública. Lo velan en la casa de la esquina. La prensa de 2003 menciona solo este duelo ("tras la muerte de su esposo, esta poetisa decidió guardar silencio"). Es la segunda gran pérdida, después de César. Un año y medio después, Dora vuelve a los escenarios: "una poetisa que volvió a nacer" | Sondra, B p.2 |
 | 27 sep. 2003 | *Palmira Hoy*: **"Dora Alexandra, una poetisa que 'volvió a nacer'"**. "Ser poeta es lo que siempre quise". En su tiempo libre planta, pinta y hace cerámica. "Cada poema es como otro hijo más, al que se le quiere, pero al que se corrige" | B p.2 |
 | Dic. 2003 | **Primer lugar**, XI Encuentro Nacional de Declamadores y Poetas y VII Concurso de Poema Musical Inédito, **Chinú, Córdoba**. Nombrada Docente Emérita del Encuentro | A p.7, A p.8, B p.7 |
 | 1 may. 2004 | *Palmira Hoy*: **"Escritora palmirana junto al Nobel de la Paz"**. Invitada por **Adolfo Pérez Esquivel** a declamar en el paraninfo de la Universidad de Panamá ("Desafíos en la construcción de una cultura de paz") | B p.13 |
 | 14 may. 2004 | **Resolución 220 de la Alcaldía de Palmira, "Por el cual se exalta un trabajo literario"**: la pone "como ejemplo para las nuevas generaciones" | B p.12 |
 | 20 may. 2004 | Homenaje de la Villa de las Palmas en Comfaunión. El poeta Narval le dedica el poema **"Puño libertario"** | B p.15 |
+| **24 jun. 2005** | **Asesinan a su nieto Jaimito**, de 25 años, en un tiroteo al salir de su casa en Palmira, donde vivía con su novia. Las circunstancias nunca se aclararon. Es su tercer gran golpe | Borrador de Sondra |
 
 ## Legado y despedida
 
 | Año | Hecho | Fuente |
 |---|---|---|
 | 7 nov. 2014 | La **biblioteca del Centro Cultural Guillermo Barney Materón** de Palmira recibe su nombre, bajo la administración del alcalde José Ritter López Peña | B p.5 |
-| **12 ene. 2015** | **Fallece en Palmira** | B p.4 |
+| — | Construye con sus propias manos **El Refugio** ("el barranco"), un terreno por el que "nadie daba un peso": muros, puentes, una piscina, la casa. Es el lugar de encuentro de la familia los fines de semana. Allí emprende un cultivo de **orellanas** ⚠️ (falta la fecha) | Borrador de Sondra |
+| **12 ene. 2015** | **Fallece en Palmira**, de cáncer, a los 71 años | B p.4, Sondra |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
 | 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años | Sondra |
+
+**Descendencia:** 8 hijos más Gloria, 17 nietos y 2 bisnietos que alcanzó a conocer.
 
 ---
 
 ## ⚠️ Contradicciones por resolver
 
-1. ✅ **El esposo:** resuelto. Fue un solo matrimonio, con Jaime Izquierdo, desde que ella tenía 13 años hasta la muerte de él, el 18 de abril de 2002. La prensa de 2003 tenía razón; el error está en la resolución de la Alcaldía de 2015.
+1. ✅ **El esposo:** resuelto. Fue un solo matrimonio, con Jaime Izquierdo, desde el 24 dic. 1958 (ella tenía 15 años; se conocieron cuando tenía 13) hasta la muerte de él, el 18 de abril de 2002. La prensa de 2003 tenía razón; el error está en la resolución de la Alcaldía de 2015.
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
 3. **Nacimiento:** ✅ 24 de julio, en Rovira, Tolima. Falta el año. ¿Cómo llegó a la costa?
 4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".

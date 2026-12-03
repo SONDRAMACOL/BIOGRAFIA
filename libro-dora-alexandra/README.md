@@ -1,6 +1,6 @@
 # HEME AQUÍ: libro homenaje a Dora Alexandra
 
-**Dora Alexandra Pinto de Izquierdo** (Dora Lice Pinto Ramírez de Izquierdo, ~1943 a 2015): poeta, declamadora, actriz, directora de teatro, pintora y maestra. La biblioteca del Centro Cultural Guillermo Barney Materón de Palmira lleva su nombre desde 2014.
+**Dora Alexandra Pinto de Izquierdo** (Dora Lice Pinto Ramírez de Izquierdo, 24 jul. 1943 a 12 ene. 2015): poeta, declamadora, actriz, directora de teatro, pintora y maestra. La biblioteca del Centro Cultural Guillermo Barney Materón de Palmira lleva su nombre desde 2014.
 
 Proyecto coordinado por su sobrina, Sondra.
 
@@ -14,6 +14,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `04-preguntas-para-la-familia.md` | **Lista de tareas de Sondra**: datos y material por conseguir |
 | `05-guia-preguntas-familia.md` | Invitación, preguntas por tipo de familiar, instrucciones y autorización |
 | `06-estructura-del-libro.md` | **Carátula, capítulos y poema de apertura de cada uno**, derechos de autor |
+| `07-relatos-editados.md` | Relatos de la familia editados (Dorita, Gloria), pendientes de aprobación |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

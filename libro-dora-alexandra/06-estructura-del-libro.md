@@ -53,38 +53,40 @@ En Colombia, una obra entra al dominio público **80 años después de la muerte
 | "Penas y alegrías del amor" | Rafael de León (1982) | ❌ Protegido |
 | Poemas de *Lloras Panamá querida* | Julio Yao | ❌ Protegido |
 | "Puño libertario" (dedicado a Dora) | Narval | ❌ Hace falta su autorización |
+| "El dulce milagro" | Juana de Ibarbourou (1979) | ❌ Protegido en Colombia hasta 2059. Opciones: pedir permiso a sus herederos, o usar solo la primera estrofa como epígrafe |
 
 **Recomendación:** para los autores protegidos, usar solo **unos pocos versos como epígrafe, citando la fuente**, o mencionar el poema sin reproducirlo. Si se quiere el poema completo, hay que pedir permiso a los herederos o a la editorial. Antes de imprimir conviene que lo revise un editor o un abogado de propiedad intelectual. Los poemas de Dora pertenecen a sus herederos: bastará con la autorización de los hijos.
 
 ---
 
-## Propuesta de capítulos y poema de apertura
+## Capítulos y poema de apertura
 
-Ordenado alrededor de **la casa de la esquina**. Es una propuesta: Sondra decide los poemas.
+Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa de la esquina. ✅ = decidido por Sondra.
 
-| # | Capítulo | Contenido | Poema de apertura propuesto | Alternativa |
-|---|---|---|---|---|
-| — | **Prólogo: La casa de la esquina** | La voz de Sondra: llegar de niña a la casa | *Heme aquí* (fragmento o versos elegidos; ver nota abajo) | — |
-| 1 | **Rovira y el mar** | Nacimiento en el Tolima, la Violencia, la infancia en la costa | *Mi raza* ("Yo nací bajo el sol de un julio ardiente…") | *Barquitos de papel* |
-| 2 | **Fui mujer sin tener adolescencia** | Matrimonio a los 13 años con el profesor Izquierdo; los ocho hijos | *Recuerdos* | *Tatuaje* (fragmento) |
-| 3 | **La voz** | Bellas Artes, el teatro, León de Greiff, Berta Singerman, Panamá, el disco, los premios | *Tú me quieres blanca*, de Alfonsina Storni (la declamó en 1973) | *Nocturno*, de José Asunción Silva |
-| 4 | **La puerta** | Llegada a Palmira, Casa de la Cultura, la casa de la esquina | *Amigo mío* ("recibe este puñado de vida que te traigo") | *La parábola del retorno*, de Barba Jacob |
-| 5 | **La sala** | La maestra, la directora de teatro, la poeta que denunciaba | *No importa que tus ojos estén ciegos* ("Yo soy el militante de la vida…") | *Cara sucia de las nieves* |
-| 6 | **El patio** | La pintora, la ceramista, la que sembraba | *Libertad* | *Chisss… Pummm…* |
-| 7 | **La mesa de noche** | Cesitar, septiembre de 1995 | *Quién* ("…a la hora exacta de un grito amordazado") | *Angustia* |
-| 8 | **Las ventanas cerradas** | El retiro (1995 a 2001), Jaimito, la partida de "su viejo" | *Poema de ausencia* | *Inventario* |
-| 9 | **Volver a nacer** | 2003: Chinú, Pérez Esquivel, Palmira la exalta | *Yo te absuelvo* ("…solo entonces, mujer…") | *La sangre derramada*, de García Lorca |
-| 10 | **Su nombre en la biblioteca** | El homenaje de 2014, la despedida de 2015, su legado | *Epitafio* ("Cuando yo me muera…") | *Nostalgia* |
-| 11 | **Voces de la casa** | Relatos de hijos, nietos, sobrinos y alumnas | *Brindis al amor* ("¡Salud, mi buen amigo! Brindemos por la vida") | — |
-| 12 | **Su obra** | Antología completa de sus poemas | — | — |
-| — | **Epílogo** | Cierre | *Mini poema* ("…con un inmenso amor estar soñando") | — |
-| — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos | — | — |
+**Subtítulo posible**, tomado del borrador de Sondra: *HEME AQUÍ: Dora Alexandra, un volcán hecho mujer*.
 
-### Nota sobre *Heme aquí*
+| # | Capítulo | Contenido | Poema de apertura |
+|---|---|---|---|
+| — | **Prólogo: La casa de la esquina** | La voz de Sondra: llegar de niña a la casa | *(por decidir)* |
+| 1 | **Mi raza** | Rovira, Tolima, 1943; la Violencia; la familia Pinto Ramírez | ✅ *Mi raza* |
+| 2 | **De niña a esposa** | Bogotá, 1957: la alumna de 13 años y su maestro. La boda del 24 de dic. de 1958 | ✅ *Barquitos de papel* |
+| 3 | **Madre de ocho, que sumaban nueve** | Ocho hijos en ocho años (1959 a 1967), y Gloria, "la chiquita" | *Recuerdos* ("…acumularon mis brazos la inocencia") |
+| 4 | **El despertar de una artista** | Los sets de grabación con los niños, Cartagena, las tertulias, De Greiff, Singerman, Panamá, el disco | *Tú me quieres blanca*, de Alfonsina Storni (la declamó en 1973) |
+| 5 | **La mujer apasionada** | El amor, el deseo, la mujer libre | ✅ *Heme aquí* |
+| 6 | **La casa de la esquina** | Palmira, la Casa de la Cultura, las tertulias, la mesa de 8 puestos donde comían 15 | *Amigo mío* |
+| 7 | **La maestra y la poeta rebelde** | El teatro, los alumnos, los poemas de denuncia | *No importa que tus ojos estén ciegos* |
+| 8 | **Sus manos** | Los vestidos que cosía, la pintura, la cerámica, El Refugio, las orellanas: la empresaria | *El dulce milagro*, de Juana de Ibarbourou ⚠️ (ver derechos) |
+| 9 | **La mesa de noche** | Cesitar, septiembre de 1995. Su grito en la Fiscalía | *Quién* |
+| 10 | **Las ventanas cerradas** | Siete años de silencio; la partida de "su viejo" en 2002 | *Poema de ausencia* |
+| 11 | **Volver a nacer** | 2003 y 2004: Chinú, Pérez Esquivel, Palmira la exalta | *Yo te absuelvo* |
+| 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
+| 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
+| 14 | **La voz de sus hijos** | Los relatos de Dorita, Gloria y los demás | *Brindis al amor* |
+| 15 | **17 nietos y 2 bisnietos** | Los relatos de los nietos | *(por decidir)* |
+| 16 | **Su obra** | Antología completa | — |
+| — | **Epílogo** | Cierre | *Mini poema* |
+| — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos | — |
 
-Como título funciona muy bien: "heme aquí" es una forma antigua de decir "aquí estoy", y resume a una mujer que vuelve a ponerse de pie después de cada pérdida. Pero el poema que lleva ese nombre es **abiertamente erótico** ("tendida sobre el lecho, ansiosa de ser crucificada en el lúbrico madero de tu cuerpo…"). Hay que decidir:
-- **Opción A:** abrir el libro con el poema completo, tal cual. Es audaz y fiel a su espíritu libre.
-- **Opción B:** usar solo el título y algunos versos ("Heme aquí… Pero hazlo ahora… tal vez mañana nos resulte tarde"), y dejar el poema completo en la antología.
-- **Opción C:** explicar en el prólogo por qué el libro se llama así.
+> **Nota sobre *Heme aquí*:** ✅ resuelto. Es el título del libro, y el poema abre el capítulo de la mujer apasionada.
 
-Conviene consultarlo con los hijos.
+> **Una conexión posible (interpretación, para comentar con la familia):** el poema *No empañes* habla de "mezclar tu raza con mi raza". Si se escribió pensando en su historia con el profesor Izquierdo, un hombre negro, podría acompañar el capítulo 2.

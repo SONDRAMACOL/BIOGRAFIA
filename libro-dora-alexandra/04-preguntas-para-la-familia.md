@@ -8,9 +8,9 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 ## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
-- [ ] **Año de nacimiento.** Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
+- [x] **Año de nacimiento:** 1943. Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
 - [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
-- [ ] **Orden de nacimiento de los 8 hijos**, con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
+- [x] **Orden de nacimiento de los 8 hijos** (resuelto en el borrador del 3 dic.), con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
 
@@ -71,12 +71,23 @@ Tú dijiste que lo gestionas:
 
 ---
 
+## 📝 Nuevas dudas tras el borrador del 3 dic.
+
+- [ ] **Edad de César:** si nació el 12 dic. 1962, en septiembre de 1995 tenía **32 años**, no 30. ¿Cuál es el dato correcto?
+- [ ] **Tu abuela:** ¿Doralice Ramírez se volvió a casar con un señor **Bernal**? Gloria la llama "Dora Pinto de Bernal".
+- [ ] **"17 nietos y 2 bisnietos… hoy son 6":** ¿hoy son 6 bisnietos?
+- [ ] **El Refugio y las orellanas:** ¿en qué año compró el terreno? ¿Dónde queda? ¿Cómo terminó el negocio? En el borrador hay una frase que no se entiende: "pero debes posicionar religiosos, sin Dios ni ley para notar cuando se come duro". ¿Qué querías decir?
+- [ ] **Del Tolima a Bogotá a la costa:** en 1957 la familia estaba en Bogotá, y después Dora se fue a Cartagena con Jaime y los hijos. Entonces, ¿la infancia junto al mar de *Recuerdos* es anterior a 1957?
+- [ ] **Jaimito:** ¿hubo denuncia por su muerte? ¿Quién era su novia?
+- [ ] **Su enfermedad:** ¿qué tipo de cáncer tuvo y desde cuándo?
+- [ ] Revisar las preguntas para Dorita y Gloria en `07-relatos-editados.md`.
+
 ## ✅ Ya resuelto
 
 - **Nombre:** Dora Lice Pinto Ramírez, en honor a su madre Doralice. "De Izquierdo" por su matrimonio.
 - **Nacimiento:** 24 de julio, en **Rovira, Tolima**. Coincide con *Mi raza*: "un julio ardiente… sangre de pijao".
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
-- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde los 13 años de ella hasta la muerte de él, el **18 de abril de 2002**: 46 años juntos. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
+- **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde el 24 dic. 1958 (ella tenía 15 años) hasta la muerte de él, el **18 de abril de 2002**: 43 años de casados. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
 - **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 30 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, ~64 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
