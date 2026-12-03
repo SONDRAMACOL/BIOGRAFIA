@@ -67,13 +67,13 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 
 | # | Capítulo | Contenido | Poema de apertura |
 |---|---|---|---|
-| — | **Prólogo: La casa de la esquina** | La voz de Sondra: llegar de niña a la casa | *(por decidir)* |
+| — | **Prólogo: Donde los conocí** *(título provisional)* | La voz de Sondra: llegar de niña a la casa, la puerta que se abre | *(por decidir)* |
 | 1 | **Mi raza** | Rovira, Tolima, 1943; la Violencia; la familia Pinto Ramírez | ✅ *Mi raza* |
 | 2 | **De niña a esposa** | Bogotá, 1957: la alumna de 13 años y su maestro. La boda del 24 de dic. de 1958 | ✅ *Barquitos de papel* |
 | 3 | **Madre de ocho, que sumaban nueve** | Ocho hijos en ocho años (1959 a 1967), y Gloria, "la Chiqui" | *Recuerdos* ("…acumularon mis brazos la inocencia") |
 | 4 | **El despertar de una artista** | Los sets de grabación con los niños, Cartagena, las tertulias, De Greiff, Singerman, Panamá, el disco | *Tú me quieres blanca*, de Alfonsina Storni (la declamó en 1973) |
 | 5 | **La mujer apasionada** | El amor, el deseo, la mujer libre | ✅ *Heme aquí* |
-| 6 | **La casa de la esquina** | Palmira, la Casa de la Cultura, las tertulias, la mesa de 8 puestos donde comían 15 | *Amigo mío* |
+| 6 | ✅ **La casa de la esquina** | El corazón del libro. Palmira; la casa siempre abierta: las tertulias, los ensayos, la mesa de 8 puestos donde comían 15, el mercado de los sábados que traía Jaime para más de 20 bocas, Gloria "la Chiqui", los sobrinos. Dora y su amiga Yasmina en la moto frente a la casa (foto F14). Allí velaron a César y a Jaime. Después de 2002: la partida a Cali, la casa arrendada, la venta en la sucesión y el edificio de 4 pisos con un restaurante que hoy ocupa su lugar | *Amigo mío* ("recibe este puñado de vida que te traigo") |
 | 7 | **La maestra y la poeta rebelde** | El teatro, los alumnos, los poemas de denuncia | *No importa que tus ojos estén ciegos* |
 | 8 | **Sus manos: la empresaria** | Los vestidos que cosía; la loma parcelada y repartida entre los hijos; El Refugio y la loma de Los Ceibos (El Cerrito), aplanada con el buldócer que ella manejaba; Jaime, que "le auspiciaba cuanto embeleco se le ocurría"; la empresa de cerámicas; la de muebles (comprada a Alfonso Yusti); la aventura pionera de las orellanas | *El dulce milagro*, de Juana de Ibarbourou ⚠️ (ver derechos) |
 | 8b | **Dora, la guaquera** | El entierro de la cultura Bolo, la noche en "el hueco" con Blanca Nelly y la broma de José Hugo | *(por decidir; quizá *Chisss… Pummm…* o *Mi raza*, por la "queja de indio")* |
