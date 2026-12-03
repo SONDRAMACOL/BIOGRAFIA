@@ -16,8 +16,11 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 ## 🏠 La casa de la esquina (posible eje del libro)
 
-- [ ] **Dirección exacta** y barrio. ¿Sigue en pie? ¿Quién vive hoy allí?
-- [ ] **¿Desde qué año** vivió allí la familia, y hasta cuándo?
+- [x] **¿Sigue en pie?** No. Después de la muerte de Jaime vivieron allí unos años más; luego se fueron a Cali y la arrendaron. En la sucesión, tras la muerte de Dora, se vendió. Hoy hay un edificio de 4 pisos con apartamentos y un restaurante en el primer piso.
+- [ ] **Dirección exacta** y barrio. ¿Es la Carrera 31 n.º 45-07, barrio Estonia, la de la tarjeta del aniversario de 2016?
+- [ ] **¿Desde qué año** vivió allí la familia? ¿En qué año se fueron a Cali?
+- [ ] Si se fueron a Cali, ¿por qué murió en Palmira? ¿Volvió al final?
+- [ ] **La foto de la moto** (Dora con su amiga Yasmina) es la única que tenemos de la casa. ¿Hay más fotos de la fachada o del interior?
 - [ ] **Fotos de la casa**: fachada, sala, patio, el cuarto de Dora, su taller de pintura y cerámica. Antiguas y actuales.
 - [ ] **Recuerdos de la casa**: cómo era por dentro, qué se oía, las tertulias, los ensayos, las plantas que ella sembraba, quién vivía en cada cuarto. Tu propio recuerdo de niña allí puede abrir el libro.
 - [ ] ¿Velaron también a Dora en la casa, o solo hubo exequias en la iglesia de Jardines del Palmar?

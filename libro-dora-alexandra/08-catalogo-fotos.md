@@ -39,7 +39,7 @@
 | # | Foto | Veredicto | Capítulo | Preguntas |
 |---|---|---|---|---|
 | F15 | **Novia muy joven con cuatro pajecitos** (dos niñas, dos niños), velo y tiara, muro de ladrillo | ⭐ Si es su boda, es LA foto del cap. 2 | Cap. 2 | ¿Es la boda de Dora, el 24 dic. 1958? ¿Quiénes son los pajes (¿sus hermanos menores?)? ¿Hay foto con Jaime? |
-| F14 | **Dos señoras en moto Kawasaki**: maneja **una amiga** (casco blanco, camisa azul), según Sondra; atrás va otra señora de vestido estampado y casco azul | ❓ Solo se usa si Dora es la de atrás | Cap. 6 (las amigas, la vida en Palmira) | ¿Es Dora la pasajera? ¿Cómo se llama la amiga? ¿Qué casa es la del fondo? ¿Año? |
+| F14 | **Dora en moto Kawasaki**: va atrás, de vestido estampado y casco azul; maneja su amiga **Yasmina** (casco blanco, camisa azul). **Al fondo, la casa de la esquina**, que hoy ya no existe | ⭐ **Es la única foto que tenemos de la casa de la esquina** | Prólogo o cap. 6 (La casa de la esquina) | ¿Apellido de Yasmina? ¿Año aproximado? ¿Hay más fotos de la fachada? |
 | F1 | **La guaquera**: Dora en el hueco levantando una vasija de barro; Blanca Nelly; cañaduzal con mucha gente excavando | ⭐ | Cap. 8b | La multitud en el cañaduzal coincide con la fiebre de Malagana (1992). ¿Quién es el señor de camisa a rayas? |
 | F2 | Señora de vestido marrón con un niño de corbatín en brazos, junto a un señor negro sonriente de guayabera blanca | ⭐ si es la pareja | Cap. 3 o 12 | ¿Son Dora y el profesor Jaime? ¿Quién es el niño (¿Jaimito?)? ¿Año? |
 | F3 | Joven de pelo largo rizado y vestido a rayas verdes con un recién nacido; tocadiscos detrás | ❓ | Cap. 3 o 12 | ¿Quién es ella y quién el bebé? Si es Jaimito recién nacido (1980), sería muy valiosa |
@@ -71,9 +71,9 @@ Hay **muchas fotos del mismo lugar**. Para el libro bastan **3 o 4**, que cuente
 
 ## Resumen
 
-- **Imprescindibles (⭐):** F22, F29, F19, F6, F4, F15, F1, F2, F13, F27 (y F7 y F5 si se confirma que son obra suya).
+- **Imprescindibles (⭐):** F22, F29, F19, F6, F4, F15, F14, F1, F2, F13, F27 (y F7 y F5 si se confirma que son obra suya).
 - **Usar (✅):** F21, F8, F34, F33, F25, F11, F9, F32, F26, F16.
-- **Dependen de tu respuesta (❓):** F14, F3, F18, F24, F7, F5.
+- **Dependen de tu respuesta (❓):** F3, F18, F24, F7, F5.
 - **Descartar (❌):** F10, F30, F23, F12, F28, F17, F31 y F20 (duplicadas de otras).
 
 ## Fotos que todavía faltan
