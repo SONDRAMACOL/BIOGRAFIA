@@ -21,6 +21,8 @@
 
 ## Borrador
 
+La familia llegó a Palmira detrás de la abuela Doralice. Maestra del magisterio, la trasladaban cada dos años; cuando la mandaron a Palmira, decidió quedarse. Uno a uno fueron llegando sus hijos, y los primeros fueron Dora y Jaime, que venían de Cartagena con los ocho niños. Se instalaron en el mismo barrio de la abuela y, con un crédito del magisterio, compraron una casa.
+
 En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
 
 Así que la casa creció. Le subieron un tercer piso y la llenaron de habitaciones, para que cupieran todos los hijos, aunque siempre compartiendo cuarto. En la esquina, para aprovechar la ubicación, construyeron un local comercial. Y aun así, en la casa de la esquina nunca sobró espacio, porque siempre llegaba alguien más.

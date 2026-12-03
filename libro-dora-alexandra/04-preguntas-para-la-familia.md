@@ -9,7 +9,8 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 ## 🔴 Prioridad alta: sin esto no se puede escribir la biografía
 
 - [x] **Año de nacimiento:** 1943. Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
-- [ ] **Infancia en la costa.** ¿Cuándo y por qué se fue la familia de Rovira al mar? ¿Huían de la Violencia? ¿Cartagena? Su poema *Recuerdos* describe una niñez de playa y pescadores.
+- [x] **Los traslados:** ✅ Doralice era docente del magisterio y la trasladaban cada dos años. Los ocho hijos de Dora nacen en Bogotá; después viven unos años en Cartagena; Doralice es trasladada a Palmira y se queda, y Dora y Jaime son los primeros hijos en seguirla.
+  - [ ] **Queda una duda:** el poema *Recuerdos* habla de una **infancia** junto al mar y los pescadores. ¿Alguno de los traslados de Doralice, cuando Dora era niña, fue a la costa? ¿O el mar del poema es el de Cartagena, ya de adulta?
 - [x] **Orden de nacimiento de los 8 hijos** (resuelto en el borrador del 3 dic.), con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [ ] **Jaime Izquierdo:** ¿dónde y cómo se conocieron? ¿Qué materias enseñaba y dónde? ¿De qué murió? ¿Dónde está sepultado?
 - [ ] **Los duelos y el renacer (1995 a 2003).** Tras César se apartó de la vida pública (1995 a 2001); empezaba a brillar de nuevo cuando murió "su viejo", en 2002, y en 2003 volvió. ¿Cómo vivió esos años? ¿Qué o quién la animó a volver a los escenarios en 2003? ¿Escribió algo para alguno de los dos?
@@ -58,7 +59,7 @@ Tú dijiste que lo gestionas:
 
 ## 🟢 Vida en Palmira (tú lo averiguas)
 
-- [ ] ¿En qué año llegó a Palmira y por qué? (La prensa sugiere ~1971.)
+- [x] **¿Por qué Palmira?** ✅ Siguieron a Doralice, trasladada allí. Falta el año exacto (la prensa sugiere ~1971).
 - [ ] Acto del **7 de noviembre de 2014**, cuando la biblioteca recibió su nombre: fotos, quiénes hablaron, si ella asistió.
 - [ ] Nombres y contacto de **alumnas, alumnos o colegas** que puedan dar su testimonio.
 - [ ] ¿Hay alguna placa, retrato o exhibición suya en la biblioteca?
@@ -90,7 +91,7 @@ Tú dijiste que lo gestionas:
   - ¿Qué pasó con las figuras? ¿Las decomisó la policía o alguien las conserva? (Las piezas arqueológicas pertenecen a la Nación; conviene saberlo antes de publicar la foto.)
   - Enviar la foto como archivo.
   - ¿José Hugo Sandoval aceptaría contar su versión de la anécdota?
-- [ ] **Del Tolima a Bogotá a la costa:** en 1957 la familia estaba en Bogotá, y después Dora se fue a Cartagena con Jaime y los hijos. Entonces, ¿la infancia junto al mar de *Recuerdos* es anterior a 1957?
+- [x] **Del Tolima a Bogotá, a la costa y a Palmira:** ✅ resuelto (los traslados de Doralice). Ver la duda sobre *Recuerdos* arriba.
 - [ ] **Jaimito:** ¿hubo denuncia por su muerte? ¿Quién era su novia?
 - [ ] **Su enfermedad:** ¿qué tipo de cáncer tuvo y desde cuándo?
 - [ ] Revisar las preguntas para Dorita y Gloria en `07-relatos-editados.md`.
