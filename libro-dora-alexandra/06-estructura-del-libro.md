@@ -83,7 +83,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
 | 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
 | 14 | **La voz de sus hijos** | Los relatos de Dorita, Gloria y los demás | *Brindis al amor* |
-| 15 | **17 nietos y 2 bisnietos** | Los relatos de los nietos | *(por decidir)* |
+| 15 | **17 nietos y 2 bisnietos** | Los relatos de los nietos | ✅ *Mi hermosa Colombia* |
 | 16 | **Su obra** | Antología completa | — |
 | — | **Epílogo** | Cierre | *Mini poema* |
 | — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos | — |
