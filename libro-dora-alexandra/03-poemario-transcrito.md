@@ -859,7 +859,7 @@ de toda culpa,
 ---
 
 ### Recuerdos
-*Fuente: Word. ⭐ Autobiográfico: infancia junto al mar y maternidad temprana.*
+*Fuente: Word. ⭐ Autobiográfico: infancia junto al mar y maternidad temprana. El mar de su infancia fue el de Barranquilla, Puerto Colombia y Cartagena, adonde trasladaban a su madre, maestra del magisterio (Sondra, 3 dic. 2026).*
 
 Me remonto a mi infancia soñadora,
 a través de mis intentos de poeta.

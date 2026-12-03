@@ -10,7 +10,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 
 - [x] **Año de nacimiento:** 1943. Ya sabemos el día: 24 de julio. La prensa de 2003 sugiere 1943. *Fuente ideal: registro civil o partida de bautismo.*
 - [x] **Los traslados:** ✅ Doralice era docente del magisterio y la trasladaban cada dos años. Los ocho hijos de Dora nacen en Bogotá; después viven unos años en Cartagena; Doralice es trasladada a Palmira y se queda, y Dora y Jaime son los primeros hijos en seguirla.
-  - [ ] **Queda una duda:** el poema *Recuerdos* habla de una **infancia** junto al mar y los pescadores. ¿Alguno de los traslados de Doralice, cuando Dora era niña, fue a la costa? ¿O el mar del poema es el de Cartagena, ya de adulta?
+  - [x] ✅ **Recuerdos:** el mar del poema es el de su infancia: con los traslados de Doralice vivieron en **Barranquilla, Puerto Colombia y Cartagena**.
 - [x] **Orden de nacimiento de los 8 hijos** (resuelto en el borrador del 3 dic.), con el año aproximado de cada uno. Hoy está así: Jaime Eduardo, Dora Lice, Héctor Hernán, Magdalena, Martha, César, Gloria Consuelo, Luis Carlos.
 - [x] **Jaime Izquierdo:** ✅ era profesor del colegio que dirigía Doralice en Bogotá; allí se conocieron. 43 años casados. Murió de un infarto una mañana, en la cama, antes de levantarse.
   - [ ] ¿Qué materias enseñaba? ¿Dónde está sepultado?

@@ -48,7 +48,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | 1965 | Debuta como declamadora en **Medellín**, "con los auspicios líricos de **León de Greiff**" | B p.6 |
 | 1967 o 1971 ⚠️ | **Primer lugar**, Encuentro Nacional de Declamadores "Luis Carlos López", Cartagena. El artículo de Panamá dice 1967; su hoja de vida dice 1971 | B p.6, A p.7 |
 | 1972 | En un recital de la célebre **Berta Singerman** en Caracas, Singerman la invita a participar, le dedica su repertorio y la considera "una digna sucesora" | B p.6 |
-| Infancia y juventud | **Una familia que se mudaba cada dos años.** Doralice, la madre, era docente del magisterio y la trasladaban cada dos años; la familia la seguía. Así llegaron a Bogotá, donde Dora conoció a Jaime Izquierdo | Sondra |
+| Infancia y juventud | **Una familia que se mudaba cada dos años.** Doralice, la madre, era docente del magisterio y la trasladaban cada dos años; la familia la seguía. **En la infancia de Dora y de Blanca Nelly vivieron en la costa: Barranquilla, Puerto Colombia y Cartagena.** De ahí la niñez de playa y pescadores del poema *Recuerdos*. Después llegaron a Bogotá, donde Dora conoció a Jaime Izquierdo | Sondra |
 | Después de 1967 | **Cartagena.** Los ocho hijos nacen en Bogotá (1959 a 1967); después, Dora, Jaime y los niños son trasladados a Cartagena, donde viven unos años | Sondra |
 | ~1971 | **Palmira.** A Doralice la trasladan a Palmira y decide quedarse. Uno a uno llegan algunos de sus hijos; **Dora y Jaime son los primeros**. Se instalan en el mismo barrio y, con un crédito del magisterio, compran **la casa de la esquina**, la que vio crecer a sus hijos. En 2003 la prensa la llama "hija adoptiva de la Villa de las Palmas desde hace 32 años" | Sondra, B p.2 |
 
