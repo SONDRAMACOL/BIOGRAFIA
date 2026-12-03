@@ -59,3 +59,33 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 > - ¿"La finca" es El Refugio?
 > - ¿Quién te entregó en la iglesia el día de tu boda? ¿Fue el profesor Izquierdo?
 > - Se omitió una frase que la transcripción dejó incomprensible ("Ser humano, el hombre nombre de ellos son quien conocido en el mundo en la vida. Me dio el gusto de…"). ¿Qué querías decir ahí?
+
+---
+
+## Magdalena Izquierdo Pinto
+
+*Fuente: mensajes de WhatsApp a Sondra, 1 dic. 2026. Se corrigieron la ortografía y la puntuación, respetando su voz.*
+
+### Los pies de mamá
+Mamá empezaba a contarnos cuentos e historias para que le sobáramos los pies. Cuando queríamos renunciar, nos pagaba, y cada vez que intentábamos irnos nos subía el pago. Al final nos ganábamos un pellizco, y ella terminaba enojada porque ya no queríamos seguir.
+
+### "Váyase, pero deje la comida ahí"
+Cuando estaba enojada con papá, él le llevaba la comida: "Tome, mija". Ella lo insultaba, y cuando él se retiraba, le decía: "¡Sí, váyase! Pero deje la comida ahí".
+
+### El día del cheque
+Cuando trabajaba en el Conservatorio [¿cuál? ¿en Cali?], el pago era mensual. Al final de cada mes nos turnaba para que uno la acompañara a reclamar el cheque. Lo cambiaba en el almacén La 14, comprando el mercado y algún juguete o gustico para el que la había acompañado. De vuelta a la casa, en el terminal, nos metíamos a un asadero de pollo, y ella se comía su pollo asado mientras nosotros la mirábamos [¿"nos respiraba comiendo su pollo": nosotros solo olíamos?].
+
+### La tienda escolar
+Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: "Voy a darle otra oportunidad…".
+
+### La Fiscalía
+Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: "Mejor me hubieran matado a mí". Luego me dijo que ellos habían reconocido que habían sido ellos.
+
+> **Preguntas para Magdalena:**
+> - ¿En qué conservatorio trabajaba tu mamá, y en qué ciudad? ¿Qué enseñaba? ¿En qué años?
+> - "Nos respiraba comiendo su pollo": ¿ella comía y ustedes solo miraban y olían? (Así se lee, y es muy gracioso; quiero estar segura.)
+> - ¿Qué abuelita le entregó la tienda escolar: Doralice o Petronila? ¿Dónde quedaba el colegio República de Venezuela? ¿Fue en Bogotá?
+> - **La Fiscalía:** Dorita lo recuerda **dos años** después de la muerte de César (~1997), y tú **al mes**. ¿Pudo haber dos episodios? ¿O cuál fecha es la correcta?
+> - ¿Quiénes "reconocieron que habían sido ellos"? ¿Fue algo que oíste tú o solo lo que tu mamá te contó?
+
+> **⚠️ Cuidado antes de publicar:** la frase "reconocieron que habían sido ellos" es una acusación grave. En el libro debe aparecer como **lo que Dora dijo y creyó**, sin afirmarlo como hecho y sin nombrar a personas ni entidades que no hayan sido condenadas. Conviene que lo revise un abogado.
