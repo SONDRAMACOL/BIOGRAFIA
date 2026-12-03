@@ -65,6 +65,7 @@ Tú dijiste que lo gestionas:
 
 ## ⚪ Datos por confirmar
 
+- [ ] **Narval:** ¿quién era el autor de «Puño libertario», el poema dedicado a Dora? (Sondra lo averigua.)
 - [ ] **"Yajaira":** ¿era su seudónimo? ¿Por qué ese nombre?
 - [ ] **"Alexandra":** ¿de dónde sale el nombre artístico? ¿Desde cuándo lo usaba?
 - [ ] Primer premio "Luis Carlos López", Cartagena: ¿1967 o 1971?

@@ -75,6 +75,11 @@
 
 ---
 
+## Cuándo se los pedían
+Según Sondra (3 dic. 2026), estos poemas se los pedían **en todas partes**: en los recitales, en las reuniones familiares, en las tertulias; se los pedían los amigos, los colegas poetas y los familiares. Eran su repertorio de siempre, el que la gente esperaba oír en su voz.
+
+> **Para la introducción del capítulo 16b (borrador):** *No los escribió ella, pero eran suyos de otra manera. Bastaba que alguien dijera "Dora, ¡el de la viuda!" o "¡el Guaja!", en un recital, en una tertulia o en la sobremesa de un domingo, para que se pusiera de pie y el poema cambiara de dueño por unos minutos. Los pedían los amigos, los colegas poetas, los hijos y los sobrinos. Aquí están, con el nombre de quien los escribió y el recuerdo de quien les dio voz.*
+
 ## Para completar cada ficha (preguntar a la familia)
 - ¿Dónde y cuándo lo declamaba? ¿Era el que le pedían siempre?
 - ¿Algún gesto, tono o detalle de su interpretación (como las carcajadas de «Despecho»)?
