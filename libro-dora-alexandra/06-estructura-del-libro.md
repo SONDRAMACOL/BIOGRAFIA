@@ -81,7 +81,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 8 | **Sus manos: la empresaria** | Los vestidos que cosía; la loma parcelada y repartida entre los hijos; El Refugio y la loma de Los Ceibos (El Cerrito), aplanada con el buldócer que ella manejaba; Jaime, que "le auspiciaba cuanto embeleco se le ocurría"; la empresa de cerámicas; la de muebles (comprada a Alfonso Yusti); la aventura pionera de las orellanas | *El dulce milagro*, de Juana de Ibarbourou ⚠️ (ver derechos) |
 | 8b | **Dora, la guaquera** | El entierro de la cultura Bolo, la noche en "el hueco" con Blanca Nelly y la broma de José Hugo | ✅ *Chisss… Pummm…* |
 | 9 | **La mesa de noche** | Cesitar, septiembre de 1995. Su grito en la Fiscalía | *Quién* |
-| 10 | **Las ventanas cerradas** | Siete años de silencio; la partida de "su viejo" en 2002 | *Poema de ausencia* |
+| 10 | **Las ventanas cerradas** | Siete años de silencio; el viaje a EE. UU. en 2000 para cuidar a su hermana María Teresa, enferma de cáncer, con Blanca Nelly, y las fotos de época de las tres hermanas; la partida de "su viejo" en 2002 | *Poema de ausencia* |
 | 11 | **Volver a nacer** | 2003 y 2004: Chinú, Pérez Esquivel, Palmira la exalta | *Mujer* ("Yo te absuelvo…") |
 | 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
 | 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
