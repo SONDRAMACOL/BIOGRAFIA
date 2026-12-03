@@ -68,7 +68,7 @@ El 18 de abril de 2002, una mañana, antes de levantarse de la cama, Jaime Izqui
 
 Se habían conocido en Bogotá, en el colegio que dirigía la mamá de Dora: él era profesor y ella una alumna de trece años. Se casaron cuando ella tenía quince. Vivieron cuarenta y tres años juntos, criaron ocho hijos que sumaron nueve, llenaron una casa en una esquina de Palmira y enterraron a un hijo. Ella le decía **"mi viejo"**.
 
-Lo velaron en la casa de la esquina, como siete años antes a Cesitar. Está sepultado en Palmira.
+Lo velaron en la casa de la esquina, como siete años antes a Cesitar. Sus cenizas fueron a la tierra de El Refugio, el barranco que ella había comprado para pasar allí sus últimos años, junto a las de su hijo.
 
 [¿Cómo fue esa mañana para Dora? ¿Estaba a su lado? ¿Quién lo encontró? ¿Qué dijo ella?]
 
@@ -91,4 +91,4 @@ Pero esta vez el silencio duró menos. Un año y medio después, en septiembre d
 5. **La mañana del 18 de abril de 2002:** ¿quién lo encontró? ¿Qué hizo y qué dijo tu tía?
 6. **El velorio de Jaime:** ¿quiénes llegaron? ¿Hubo algo que la gente recuerde, como alguien que declamó o algo que cantaron?
 7. **¿Escribió algo para "su viejo"?**
-8. **Jaime:** ¿qué materias enseñaba? ¿En qué cementerio está?
+8. **Jaime:** ¿qué materias enseñaba?

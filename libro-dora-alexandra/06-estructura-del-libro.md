@@ -93,7 +93,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 15 | **17 nietos y 2 bisnietos** | Los relatos de los nietos | ✅ *Mi hermosa Colombia* |
 | 16 | **Su obra** | Antología completa | — |
 | 16b | ✅ **Su voz: los poemas que la gente asociaba con ella** | Los 7 poemas de otros autores que declamaba y que el público identificaba con ella: «Guaja», «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Relato de Sergio Stepansky», «Píntame angelitos negros». Para cada uno: fragmento, **crédito completo del autor**, una breve reseña y el recuerdo de cómo lo declamaba Dora (sus gestos, sus carcajadas en «Despecho», dónde lo dijo). Fichas en `10-repertorio-declamado.md` | — (cada ficha abre con su propio fragmento) |
-| — | **Epílogo** | Cierre | *Mini poema* |
+| — | **Epílogo** | Cierre: **la palma.** En El Refugio están enterradas las cenizas de Cesitar, de Jaime y de Dora. Ella quería volver a la vida como un árbol o un rosal; hoy es una palma, en la tierra de la "Villa de las Palmas" que la adoptó. La foto de su bisnieta Alaia, que no la conoció, regando la palma | *Mini poema* |
 | — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos | — |
 
 > **Nota sobre *Heme aquí*:** ✅ resuelto. Es el título del libro, y el poema abre el capítulo de la mujer apasionada.

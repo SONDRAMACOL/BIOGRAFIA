@@ -62,7 +62,7 @@ En la Palmira de esos años se hablaba en voz baja del **F2**. La gente decía q
 
 ### El velorio
 
-A Cesitar lo velaron en la casa de la esquina, la misma que tantas veces había sido de rumba.
+A Cesitar lo velaron en la casa de la esquina, la misma que tantas veces había sido de rumba. Cuando le entregaron sus cenizas, Dora las llevó a la finca y las enterró en la tierra de El Refugio.
 
 Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo. Bajo el mismo techo había un recién nacido y un hijo muerto. [¿Quieres contar algo más de esa noche, desde tu recuerdo?]
 
