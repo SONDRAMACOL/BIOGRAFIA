@@ -67,7 +67,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 
 | # | Capítulo | Contenido | Poema de apertura |
 |---|---|---|---|
-| — | **Prólogo: Donde los conocí** *(título provisional)* | La voz de Sondra: llegar de niña a la casa, la puerta que se abre | *(por decidir)* |
+| — | **Prólogo: Donde los conocí** *(título provisional)* | La voz de Sondra: llegar de niña a la casa, la puerta que se abre | ✅ *Inventario* |
 | 1 | **Mi raza** | Rovira, Tolima, 1943; la Violencia; la familia Pinto Ramírez | ✅ *Mi raza* |
 | 2 | **De niña a esposa** | Bogotá, 1957: la alumna de 13 años y su maestro. La boda del 24 de dic. de 1958 | ✅ *Barquitos de papel* |
 | 3 | **Madre de ocho, que sumaban nueve** | Ocho hijos en ocho años (1959 a 1967), y Gloria, "la Chiqui" | *Recuerdos* ("…acumularon mis brazos la inocencia") |

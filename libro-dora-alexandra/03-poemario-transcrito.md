@@ -525,7 +525,7 @@ y mudo el tic-tac de nuestro canto.
 ---
 
 ### Epitafio
-*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". ⚠️ La página termina sin cierre: probablemente falta una segunda hoja.*
+*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". No es el mismo poema que *Nostalgia* (ver la nota allí). ⚠️ La página termina sin cierre: probablemente falta una segunda hoja.*
 
 Cuando yo me muera,
 en el sitio donde coloquen
@@ -947,6 +947,8 @@ mi tallo morirá sin verde atuendo;
 con un epitafio de recuerdos!
 
 > Nota: "estos" no tiene referente claro; quizá falta un verso inicial. Cotejar.
+
+> **Comparación con *Epitafio* (3 dic. 2026):** son **dos poemas distintos**, aunque hermanos en el tema de la muerte. *Nostalgia* habla de la propia vida que se apaga y termina con la palabra "epitafio" ("con un epitafio de recuerdos"), quizá por eso parecen el mismo. Pero *Epitafio* es un romance de versos de ocho sílabas con rima en é-a (osamenta, negras, reza, respuesta, tristeza, bestias, aceras) y es un poema de denuncia social; *Nostalgia* tiene versos largos, con rima consonante (rincón/ilusión, reposen/rocen), y es íntimo. *Nostalgia* **no puede ser** la hoja que le falta a *Epitafio*: esa hoja debe seguir con versos de ocho sílabas terminados en é-a.
 
 ---
 
