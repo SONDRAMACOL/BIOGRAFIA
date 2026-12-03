@@ -2,7 +2,7 @@
 
 **Fuente:** investigación que Sondra envió el 3 dic. 2026, con autor, fragmento, reseña, circulación documentada y crédito sugerido para cada poema. Los enlaces se copian tal como llegaron; conviene comprobarlos antes de imprimir.
 
-**Uso en el libro:** una ficha por poema en el capítulo 4 (El despertar de una artista) o en un anexo, "Su repertorio". **Ninguno de estos siete está en dominio público en Colombia** (80 años después de la muerte del autor, Ley 23 de 1982). Se cita **solo el fragmento de identificación**, con el crédito, salvo que se obtenga permiso de los herederos o de la editorial.
+**Uso en el libro (decidido por Sondra, 3 dic. 2026):** ✅ van en el libro, en un capítulo propio, **16b. Su voz: los poemas que la gente asociaba con ella**, con una ficha por poema y **el crédito completo de su autor**. Ella no los escribió, pero el público los identificaba con ella. **Ninguno de estos siete está en dominio público en Colombia** (80 años después de la muerte del autor, Ley 23 de 1982). Se cita **solo el fragmento de identificación**, con el crédito, salvo que se obtenga permiso de los herederos o de la editorial.
 
 | # | Poema | Autor (muerte) | Libre en Colombia desde | Uso recomendado |
 |---|---|---|---|---|
@@ -74,6 +74,11 @@
 **Consulta:** [Ciudad Seva](https://ciudadseva.com/texto/pintame-angelitos-negros/) · [Mincultura Venezuela](https://www.mincultura.gob.ve/eventos/6-de-agosto-de-1896-nacimiento-de-andres-eloy-blanco/) · [Library of Congress (Dorn)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1A535A969DF55E4E6BA845B5BB87C33/S0023879100032015a.pdf/luso-hispanic-recordings-at-the-library-of-congress.pdf) · [Universidad de Barcelona](https://www.ub.edu/geocrit/b3w-550.htm)
 
 ---
+
+## Para completar cada ficha (preguntar a la familia)
+- ¿Dónde y cuándo lo declamaba? ¿Era el que le pedían siempre?
+- ¿Algún gesto, tono o detalle de su interpretación (como las carcajadas de «Despecho»)?
+- ¿Hay video o audio de ella diciéndolo? Serviría para un código QR junto a la ficha.
 
 ## Pendiente
 - ¿Hay más poemas en su repertorio? Los videos de los recitales pueden ayudar a completarlo.
