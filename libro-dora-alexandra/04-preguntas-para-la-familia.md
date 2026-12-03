@@ -52,7 +52,7 @@ Tú dijiste que lo gestionas:
 - [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
 - [ ] **Videos de sus recitales:** ✅ existen y ✅ irán con códigos QR en el libro. Organizarlos y llenar la ficha por video (fecha, lugar, poema, autor, duración, quién aparece), que está en `06-estructura-del-libro.md`. Si están en VHS o casete, digitalizarlos.
 - [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
-- [ ] **Foto del vestido de época junto al piano:** enviarla como **archivo**, porque pegada en el chat no se guarda.
+- [x] **Foto del vestido de época junto al piano:** ✅ recibida y guardada (3 dic. 2026). Si se usa en la contracarátula completa, escanear el original a 600 ppp.
 - [ ] **Originales de las fotos** que están en mala resolución, como la de ella declamando con micrófono. Escanear a 600 ppp si es posible.
 - [ ] **Fotos familiares:** boda, hijos pequeños, nietos, celebraciones.
 

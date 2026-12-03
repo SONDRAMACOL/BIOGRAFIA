@@ -15,7 +15,7 @@
 | F20 / F29 | Perfil mirando hacia arriba, collar de perlas de cuatro vueltas, mano alzada (dos tomas: horizontal y vertical) | ⭐ Carátula, candidata n.º 2. Usar **solo una** (la vertical, F29, encaja mejor en una portada) | Carátula o cap. 5 | ¿Año? ¿Fotógrafo? Es la misma foto del recorte de prensa de Panamá (scan A, p. 3) |
 | F21 | Blanco y negro, vestido de lentejuelas, mirada hacia abajo, mano en el pecho | ✅ Muy dramática | Cap. 10 o 12 (el dolor) | ¿Año? ¿Es un retrato de escena? |
 | F8 | Recorte de periódico: joven, flor en el pelo, aretes largos, uñas largas | ✅ Interior (no sirve para carátula: es una trama de periódico) | Cap. 4 | ¿De qué periódico? ¿Existe el original en papel fotográfico? |
-| F19 | **Vestido de época junto al piano**, sombrero de plumas, sepia | ⭐ Contracarátula (como estaba previsto) | Contracarátula o cap. 7 (la actriz) | ¿Era una obra de teatro o una foto de estudio? ¿Dónde y cuándo? |
+| F19 | **Vestido de época junto al piano**, sombrero de plumas, sepia | ⭐ Contracarátula (como estaba previsto). ✅ **Archivo guardado:** `fotos/F19_dora-vestido-de-epoca-piano.webp` (1024 × 1536 px: sirve para media página interior; para la contracarátula completa hace falta un escaneo del original a 600 ppp) | Contracarátula o cap. 7 (la actriz) | ¿Era una obra de teatro o una foto de estudio? ¿Dónde y cuándo? |
 | F34 | A color, vaso en la mano, mirando al cielo, vestido negro con dorado | ✅ Esta versión es mejor que la que teníamos (`fotos/dora-copa-en-mano.jpg`, con reflejo). Reemplazarla | Cap. 14 (*Brindis al amor*) | ¿Estaba declamando? ¿Qué año? |
 
 ## 2. Dora en escena
