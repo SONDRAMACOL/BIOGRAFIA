@@ -37,6 +37,18 @@ Esta vez el amor no vino de lejos. **Adriana Palacio** era pupila de la abuela D
 
 Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili, con esa inocencia suya que no conocía el rencor, siguió viviendo unos años más en la casa de la esquina, hasta que su familia decidió llevarla de vuelta a Panamá.
 
+> ### 📜 Recuadro: la abuela Doralice
+>
+> **Doralice Ramírez** [¿de Bernal?] fue la madre de la poetisa y le dio su nombre: Dora Lice. Fue educadora del magisterio, y en 1957 era rectora de un colegio en Bogotá. Allí estudiaban sus hijas Dora y Blanca Nelly, y allí enseñaba un joven profesor, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó con la aprobación de sus padres.
+>
+> Tuvo con Carlos Julio Pinto a Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso; y después, a Carmen Elena y Richard Ernesto.
+>
+> En Palmira vivió a mitad de cuadra de la casa de la esquina. Todas las noches reunía en su casa a un grupo de oración, al que llegaban vecinos y pupilas; una de ellas, Adriana Palacio, terminaría casada con su nieto Nancho. Sus nietos la recuerdan como "una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás" (Gloria, "la Chiqui").
+>
+> Si Dora Alexandra fue la voz de la familia, Doralice fue su oración.
+>
+> *[Faltan: fechas y lugar de nacimiento y muerte, una foto, un recuerdo de algún nieto.]*
+
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 
 Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su esposo, José, y su hijo, Andrés Felipe, a ocupar su espacio en la casa.
@@ -74,6 +86,13 @@ Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó l
 1c. **La foto F3** (una joven con un recién nacido y un tocadiscos detrás): ¿es Alba con el bebé Jaimito, en 1980?
 2. **El esposo de Magdalena** se llama Luis Carlos, igual que el hermano menor, Carlitos. ¿Cuál es su apellido, para no confundir al lector?
 3. **¿En qué año** construyeron el tercer piso y el local?
+3b. **Recuadro de la abuela Doralice:**
+   - ¿Fechas y lugar de nacimiento y de muerte? ¿Murió en Palmira?
+   - ¿"De Bernal": se volvió a casar con un señor Bernal, el padre de Carmen Elena y Richard Ernesto?
+   - ¿Cuándo llegó a Palmira? ¿Siguió a Dora o llegó antes?
+   - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
+   - Una foto suya, si es posible con Dora.
+   - Un recuerdo tuyo de ella, en una o dos frases, para cerrar el recuadro.
 4. **Lili Turner:** ¿en qué año llegó? ¿Cuándo se casó con Nanchito y cuándo volvió a Panamá?
 5. **¿En qué año** volvió Dorita de Barranquilla?
 6. **¿Tenían nombre los perros del tío Jaime?**
