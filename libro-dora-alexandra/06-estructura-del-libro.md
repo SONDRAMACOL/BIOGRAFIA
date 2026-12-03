@@ -20,7 +20,9 @@
 └─────────────────────────────┘
 ```
 
-**Fotos candidatas para la carátula** (en los escaneos; hace falta el original en alta resolución):
+**✅ Foto de la carátula, elegida por Sondra (3 dic. 2026):** el retrato en blanco y negro con el vestido de lentejuelas, la mirada hacia abajo y la mano en el pecho (`fotos/F21_dora-retrato-lentejuelas_portada.webp`). Para imprimir hace falta escanear el original a 600 ppp.
+
+**Otras candidatas que se consideraron** (en los escaneos; hace falta el original en alta resolución):
 - Retrato de los recortes de Panamá: Dora con la mano en el mentón (scan A, p. 1).
 - Perfil con collar de perlas, mirando hacia lo alto (scan A, p. 3).
 - Retrato de escenario con la mano en el rostro (scan A, p. 13).
