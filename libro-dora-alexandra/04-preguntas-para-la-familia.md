@@ -76,7 +76,12 @@ Tú dijiste que lo gestionas:
 - [ ] **Edad de César:** si nació el 12 dic. 1962, en septiembre de 1995 tenía **32 años**, no 30. ¿Cuál es el dato correcto?
 - [ ] **Tu abuela:** ¿Doralice Ramírez se volvió a casar con un señor **Bernal**? Gloria la llama "Dora Pinto de Bernal".
 - [ ] **"17 nietos y 2 bisnietos… hoy son 6":** ¿hoy son 6 bisnietos?
-- [ ] **El Refugio y las orellanas:** ¿en qué año compró el terreno? ¿Dónde queda? ¿Cómo terminó el negocio? En el borrador hay una frase que no se entiende: "pero debes posicionar religiosos, sin Dios ni ley para notar cuando se come duro". ¿Qué querías decir?
+- [ ] **La empresaria:** para cada negocio, ¿en qué años fue y cómo terminó?
+  - **El barranco y la loma:** ¿dónde quedan? ¿En qué año los compró? ¿En cuántos lotes la parceló? ¿Quiénes viven allí hoy?
+  - **Cerámicas:** ¿cómo se llamaba la empresa? ¿Qué hacía (vajillas, adornos, murales)? ¿Dónde vendía? ¿Quedan piezas?
+  - **Muebles:** ¿en qué año se la compró a Alfonso Yusti? ¿Qué tipo de muebles hacía? ¿Tenía taller o empleados?
+  - **Orellanas:** ¿en qué años? ¿Qué producción llegó a tener? ¿Qué intentó procesar (conservas, secas)? ¿Por qué no prosperó? En el borrador hay una frase que no se entiende: "pero debes posicionar religiosos, sin Dios ni ley para notar cuando se come duro". ¿Qué querías decir?
+  - ¿Hay fotos de El Refugio, del cultivo, de los muebles o de las cerámicas?
 - [ ] **Del Tolima a Bogotá a la costa:** en 1957 la familia estaba en Bogotá, y después Dora se fue a Cartagena con Jaime y los hijos. Entonces, ¿la infancia junto al mar de *Recuerdos* es anterior a 1957?
 - [ ] **Jaimito:** ¿hubo denuncia por su muerte? ¿Quién era su novia?
 - [ ] **Su enfermedad:** ¿qué tipo de cáncer tuvo y desde cuándo?

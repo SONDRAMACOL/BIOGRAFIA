@@ -95,7 +95,12 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Año | Hecho | Fuente |
 |---|---|---|
 | 7 nov. 2014 | La **biblioteca del Centro Cultural Guillermo Barney Materón** de Palmira recibe su nombre, bajo la administración del alcalde José Ritter López Peña | B p.5 |
-| — | Construye con sus propias manos **El Refugio** ("el barranco"), un terreno por el que "nadie daba un peso": muros, puentes, una piscina, la casa. Es el lugar de encuentro de la familia los fines de semana. Allí emprende un cultivo de **orellanas** ⚠️ (falta la fecha) | Borrador de Sondra |
+| ⚠️ Fechas pendientes | **Dora, la empresaria:** | Sondra |
+| | • **Negocios de tierras:** compra "el barranco", un terreno por el que "nadie daba un peso", y después el resto de la loma. La parcela, **le da un lote a cada hijo** y vende barato a familiares y amigos que quieren comprarle | Sondra |
+| | • **El Refugio:** en el barranco construye con sus propias manos, junto a unos obreros, muros, puentes, una piscina y la casa. Es el lugar de encuentro de la familia los fines de semana | Borrador de Sondra |
+| | • **Empresa de cerámicas:** piezas que ella misma hacía | Sondra |
+| | • **Empresa de muebles:** se la compra a **Alfonso Yusti**, amigo de la familia, y ella misma elabora los muebles | Sondra |
+| | • **Orellanas:** es una de las pioneras del cultivo de orellanas en el Valle del Cauca, durante el auge de ese hongo. Intenta procesarlas y comercializarlas en El Refugio; soñaba con que fuera el negocio familiar que "le resolvería la vida a todos" | Sondra |
 | **12 ene. 2015** | **Fallece en Palmira**, de cáncer, a los 71 años | B p.4, Sondra |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
 | 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años | Sondra |

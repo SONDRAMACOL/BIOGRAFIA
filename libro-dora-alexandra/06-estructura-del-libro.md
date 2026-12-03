@@ -75,7 +75,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 5 | **La mujer apasionada** | El amor, el deseo, la mujer libre | ✅ *Heme aquí* |
 | 6 | **La casa de la esquina** | Palmira, la Casa de la Cultura, las tertulias, la mesa de 8 puestos donde comían 15 | *Amigo mío* |
 | 7 | **La maestra y la poeta rebelde** | El teatro, los alumnos, los poemas de denuncia | *No importa que tus ojos estén ciegos* |
-| 8 | **Sus manos** | Los vestidos que cosía, la pintura, la cerámica, El Refugio, las orellanas: la empresaria | *El dulce milagro*, de Juana de Ibarbourou ⚠️ (ver derechos) |
+| 8 | **Sus manos: la empresaria** | Los vestidos que cosía; la loma parcelada y repartida entre los hijos; El Refugio levantado con sus manos; la empresa de cerámicas; la de muebles (comprada a Alfonso Yusti); la aventura pionera de las orellanas | *El dulce milagro*, de Juana de Ibarbourou ⚠️ (ver derechos) |
 | 9 | **La mesa de noche** | Cesitar, septiembre de 1995. Su grito en la Fiscalía | *Quién* |
 | 10 | **Las ventanas cerradas** | Siete años de silencio; la partida de "su viejo" en 2002 | *Poema de ausencia* |
 | 11 | **Volver a nacer** | 2003 y 2004: Chinú, Pérez Esquivel, Palmira la exalta | *Yo te absuelvo* |
