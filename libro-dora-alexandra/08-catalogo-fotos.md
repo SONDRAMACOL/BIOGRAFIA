@@ -1,0 +1,87 @@
+# Catálogo de fotos: qué usar, qué preguntar, qué descartar
+
+**Recibidas:** 34 imágenes, pegadas en el chat el 3 dic. 2026.
+**⚠️ Importante:** las imágenes pegadas en el chat **no se guardan**. Las que queden en el libro hay que enviarlas **como archivo adjunto** (o por Drive), en la mayor resolución posible. Las fotos de papel, escaneadas a 600 ppp.
+
+**Leyenda:** ⭐ imprescindible · ✅ usar · ❓ depende de la respuesta · ❌ descartar (no tiene enganche o está repetida)
+
+---
+
+## 1. Retratos de Dora: candidatas a carátula
+
+| # | Foto | Veredicto | Capítulo | Preguntas |
+|---|---|---|---|---|
+| F22 | Joven, en una azotea de tejas coloniales, **brazos abiertos al cielo**, conjunto claro de pantalón ancho | ⭐ **Carátula, candidata n.º 1.** El gesto *es* "Heme aquí" | Carátula o cap. 4 | ¿Es Cartagena? ¿Qué año? ¿Quién la tomó? ¿Era para una revista o un recital? |
+| F20 / F29 | Perfil mirando hacia arriba, collar de perlas de cuatro vueltas, mano alzada (dos tomas: horizontal y vertical) | ⭐ Carátula, candidata n.º 2. Usar **solo una** (la vertical, F29, encaja mejor en una portada) | Carátula o cap. 5 | ¿Año? ¿Fotógrafo? Es la misma foto del recorte de prensa de Panamá (scan A, p. 3) |
+| F21 | Blanco y negro, vestido de lentejuelas, mirada hacia abajo, mano en el pecho | ✅ Muy dramática | Cap. 10 o 12 (el dolor) | ¿Año? ¿Es un retrato de escena? |
+| F8 | Recorte de periódico: joven, flor en el pelo, aretes largos, uñas largas | ✅ Interior (no sirve para carátula: es una trama de periódico) | Cap. 4 | ¿De qué periódico? ¿Existe el original en papel fotográfico? |
+| F19 | **Vestido de época junto al piano**, sombrero de plumas, sepia | ⭐ Contracarátula (como estaba previsto) | Contracarátula o cap. 7 (la actriz) | ¿Era una obra de teatro o una foto de estudio? ¿Dónde y cuándo? |
+| F34 | A color, vaso en la mano, mirando al cielo, vestido negro con dorado | ✅ Esta versión es mejor que la que teníamos (`fotos/dora-copa-en-mano.jpg`, con reflejo). Reemplazarla | Cap. 14 (*Brindis al amor*) | ¿Estaba declamando? ¿Qué año? |
+
+## 2. Dora en escena
+
+| # | Foto | Veredicto | Capítulo | Preguntas |
+|---|---|---|---|---|
+| F33 | Blanco y negro, declamando ante un micrófono de pie, abrigo brillante | ✅ Mejor resolución que la que teníamos | Cap. 4 | ¿Dónde fue? ¿Es el recital de la Universidad de Panamá (1973)? |
+| F6 | Declamando con micrófono en un salón colonial: piano de cola, sillas talladas, retratos, piso ajedrezado; público de pie | ⭐ | Cap. 11 (Volver a nacer) | ¿Dónde es? ¿Qué año (¿2001 a 2004?)? ¿Quiénes son la señora de lila, la de amarillo y el señor de traje? |
+| F25 | Dora de rosado, riendo, abrazada a un señor de traje frente a un escudo y una bandera | ✅ Mucha alegría | Cap. 11 | ¿Quién es él (¿un alcalde?)? ¿Qué escudo es? ¿Fue un homenaje? ¿Año? |
+| F4 | Baúl antiguo con la carátula del LP **"Lloras, Panamá querida"**, radio, lámpara, balanza | ⭐ | Cap. 4, junto al código QR del audio | ¿Dónde se tomó? ¿Es una exposición, un museo, El Refugio? ¿Quién tiene hoy el disco? |
+
+## 3. Documentos
+
+| # | Documento | Veredicto | Capítulo | Notas |
+|---|---|---|---|---|
+| F11 | **Mención de la Fundación Casa del Poeta y del Artista**, VII Encuentro Departamental de Poesía, **Guadalajara de Buga, 23 de marzo de 2001** | ✅ | Cap. 11 o anexo de reconocimientos | 🆕 **Dato nuevo:** en marzo de 2001 ya participaba en encuentros de poesía. Adelanta el regreso que teníamos en nov. 2001 |
+| F9 | Tarjeta del **primer aniversario de su muerte**: martes 12 de enero de 2016, 6:30 p. m., Carrera 31 n.º 45-07, barrio Estonia. Foto en sepia con la mano alzada y versos de *Amigo mío* | ✅ | Cap. 13 o epílogo | ¿Esa dirección es **la casa de la esquina**? ¿Quién organizó el acto? ¿Existe la foto sin el texto encima? (Es una foto excelente) |
+
+## 4. Familia
+
+| # | Foto | Veredicto | Capítulo | Preguntas |
+|---|---|---|---|---|
+| F15 | **Novia muy joven con cuatro pajecitos** (dos niñas, dos niños), velo y tiara, muro de ladrillo | ⭐ Si es su boda, es LA foto del cap. 2 | Cap. 2 | ¿Es la boda de Dora, el 24 dic. 1958? ¿Quiénes son los pajes (¿sus hermanos menores?)? ¿Hay foto con Jaime? |
+| F14 | **Dos señoras en moto Kawasaki**: la que maneja, de casco blanco y camisa azul; atrás, otra de vestido estampado y casco azul | ⭐ Retrata su carácter (la del buldócer) | Cap. 8 o 6 | ¿Quién maneja? ¿Es Dora? ¿Quién va atrás? ¿Qué casa es la del fondo? ¿Año? |
+| F1 | **La guaquera**: Dora en el hueco levantando una vasija de barro; Blanca Nelly; cañaduzal con mucha gente excavando | ⭐ | Cap. 8b | La multitud en el cañaduzal coincide con la fiebre de Malagana (1992). ¿Quién es el señor de camisa a rayas? |
+| F2 | Señora de vestido marrón con un niño de corbatín en brazos, junto a un señor negro sonriente de guayabera blanca | ⭐ si es la pareja | Cap. 3 o 12 | ¿Son Dora y el profesor Jaime? ¿Quién es el niño (¿Jaimito?)? ¿Año? |
+| F3 | Joven de pelo largo rizado y vestido a rayas verdes con un recién nacido; tocadiscos detrás | ❓ | Cap. 3 o 12 | ¿Quién es ella y quién el bebé? Si es Jaimito recién nacido (1980), sería muy valiosa |
+| F18 | Dos señoras en mecedoras, mantel navideño: una mayor con bata floreada y la pierna vendada; otra de blusa coral | ❓ | Cap. 15 o 13 | ¿Quiénes son? ¿Es Dora la de coral? ¿La otra es la abuela Doralice? ¿Año? |
+| F24 | Grupo de mujeres alrededor de una señora mayor en silla de ruedas, con cervezas, en un local | ❓ Muy informal | Cap. 15, si es significativa | ¿Quién es la señora? ¿Está Dora? ¿Qué se celebraba? Si Dora no aparece, ❌ |
+| F13 | **Árbol genealógico pintado en la pared** con ~20 fotos; en el centro, Dora y Jaime en marco dorado | ⭐ Idea gráfica perfecta | Cap. 15 o anexo del árbol familiar | ¿Dónde está ese mural? ¿Quién lo pintó? Pedir **la foto central** (Dora y Jaime) por separado: es candidata para el cap. 10 |
+
+## 5. El Refugio y las obras de sus manos
+
+Hay **muchas fotos del mismo lugar**. Para el libro bastan **3 o 4**, que cuenten la historia: ella aplanó la loma, levantó los muros de piedra de río, hizo el puente, la mesa y los bancos.
+
+| # | Foto | Veredicto | Notas |
+|---|---|---|---|
+| F27 | La casa en lo alto de la loma, terrazas de piedra, piscina abajo | ⭐ La foto general de El Refugio | Cap. 8 |
+| F32 | Muro de piedra de río junto a la escalera | ✅ Muestra el trabajo de la loma | ¿Lo construyó ella? |
+| F26 | Mesa de baldosa con **bancos en forma de hongo** | ✅ ¿Hongos, como las orellanas? | ¿Los hizo ella? ¿Tienen que ver con las orellanas? |
+| F16 / F31 | Puente blanco de balaustres sobre la quebrada | ✅ Usar **una** (F16, que muestra la casa detrás) | ¿Lo diseñó ella? |
+| F7 | Fuente con cascada en relieve, figura de mujer y cuadros de campesinas | ❓ | ¿Es obra suya (cerámica)? Si sí ⭐; si no ❌. ¿Está en El Refugio o en la casa de la esquina? |
+| F5 | Obra en construcción, 7 personas, una con sombrero y camisa roja agachada | ❓ | ¿Es Dora construyendo El Refugio? ¿Qué año? Si sí ⭐ |
+| F17 | Corredor con mecedoras y cuadritos de frases | ❌ Decoración actual | Salvo que las mecedoras fueran de ella |
+| F28 | Corredor con balaustrada y vista | ❌ Repite F27 | |
+| F12 | Jardín de matas frente a la casa | ❌ Moderna; además se ve la placa de un carro | |
+| F10 / F30 | Piscina (dos tomas) | ❌ Repetidas, sin personas | F27 ya la muestra |
+| F23 | Círculo de piedras en el jardín | ❌ Poco enganche | |
+
+**Nota:** las fotos de El Refugio son actuales. Si existen fotos **de la época**, con Dora, la familia o las fiestas allí, valen mucho más que estas.
+
+---
+
+## Resumen
+
+- **Imprescindibles (⭐):** F22, F29, F19, F6, F4, F15, F14, F1, F2, F13, F27 (y F7 y F5 si se confirma que son obra suya).
+- **Usar (✅):** F21, F8, F34, F33, F25, F11, F9, F32, F26, F16.
+- **Dependen de tu respuesta (❓):** F3, F18, F24, F7, F5.
+- **Descartar (❌):** F10, F30, F23, F12, F28, F17, F31 y F20 (duplicadas de otras).
+
+## Fotos que todavía faltan
+
+- Dora con Jaime (además de la del árbol), en cualquier época.
+- Dora con sus 8 hijos pequeños, y con Gloria, "la Chiqui".
+- César, "Cesitar", y Jaimito (solo si la familia lo desea).
+- **La casa de la esquina**: fachada antigua y actual.
+- Las cerámicas, las pinturas, los muebles, el cultivo de orellanas.
+- El acto de la biblioteca (7 nov. 2014).
+- Fotos de El Refugio **de la época**.
