@@ -18,6 +18,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `08-catalogo-fotos.md` | **Catálogo de fotos**: cuáles usar, cuáles descartar y qué preguntar de cada una |
 | `09-capitulo-casa-de-la-esquina.md` | **Borrador del capítulo 6**, La casa de la esquina |
 | `10-repertorio-declamado.md` | **Poemas de otros autores que declamaba**: fichas, créditos y derechos de autor |
+| `11-capitulo-9-la-mesa-de-noche.md` | **Borrador del capítulo 9**, La mesa de noche (César, 1995) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
