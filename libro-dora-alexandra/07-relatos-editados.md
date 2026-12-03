@@ -70,6 +70,7 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 Mamá empezaba a contarnos cuentos e historias para que le sobáramos los pies. Cuando queríamos renunciar, nos pagaba, y cada vez que intentábamos irnos nos subía el pago. Al final nos ganábamos un pellizco, y ella terminaba enojada porque ya no queríamos seguir.
 
 ### "Váyase, pero deje la comida ahí"
+*→ Va en el capítulo 5, La mujer apasionada.*
 Cuando estaba enojada con papá, él le llevaba la comida: "Tome, mija". Ella lo insultaba, y cuando él se retiraba, le decía: "¡Sí, váyase! Pero deje la comida ahí".
 
 ### El día del cheque
