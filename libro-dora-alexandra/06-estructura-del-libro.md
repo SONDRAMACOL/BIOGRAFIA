@@ -50,7 +50,8 @@ En Colombia, una obra entra al dominio público **80 años después de la muerte
 | "La canción desesperada" | Pablo Neruda (1973) | ❌ Protegido |
 | "No sé por qué piensas tú" | Nicolás Guillén (1989) | ❌ Protegido |
 | "Angelitos negros" | Andrés Eloy Blanco (1955) | ❌ Protegido en Colombia hasta 2035 |
-| "Penas y alegrías del amor" | Rafael de León (1982) | ❌ Protegido |
+| *Pena y alegría del amor* (libro, 1941) | Rafael de León (1982) | ❌ Protegido hasta 2062 |
+| «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Guaja» | Varios | ❌ Protegidos: ver `10-repertorio-declamado.md` |
 | Poemas de *Lloras Panamá querida* | Julio Yao | ❌ Protegido |
 | "Puño libertario" (dedicado a Dora) | Narval | ❌ Hace falta su autorización |
 | "El dulce milagro" | Juana de Ibarbourou (1979) | ❌ Protegido en Colombia hasta 2059. Opciones: pedir permiso a sus herederos, o usar solo la primera estrofa como epígrafe |
