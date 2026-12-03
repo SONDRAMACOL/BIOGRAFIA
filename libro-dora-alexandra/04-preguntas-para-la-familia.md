@@ -50,7 +50,7 @@ Tú dijiste que lo gestionas:
 - [ ] Poemario **"Desde mi propio corazón"** (Cali): ídem.
 - [ ] **Segunda hoja de "Epitafio"**, con el final del poema.
 - [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
-- [ ] **Videos de sus recitales:** ✅ existen. Falta enviarme una lista de lo que hay: fecha, lugar y poemas. Se pueden digitalizar y usar en el lanzamiento o con un código QR en el libro.
+- [ ] **Videos de sus recitales:** ✅ existen y ✅ irán con códigos QR en el libro. Organizarlos y llenar la ficha por video (fecha, lugar, poema, autor, duración, quién aparece), que está en `06-estructura-del-libro.md`. Si están en VHS o casete, digitalizarlos.
 - [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
 - [ ] **Foto del vestido de época junto al piano:** enviarla como **archivo**, porque pegada en el chat no se guarda.
 - [ ] **Originales de las fotos** que están en mala resolución, como la de ella declamando con micrófono. Escanear a 600 ppp si es posible.

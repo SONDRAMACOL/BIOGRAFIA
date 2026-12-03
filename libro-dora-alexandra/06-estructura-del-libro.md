@@ -93,3 +93,27 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 > **Nota sobre *Heme aquí*:** ✅ resuelto. Es el título del libro, y el poema abre el capítulo de la mujer apasionada.
 
 > **Una conexión posible (interpretación, para comentar con la familia):** el poema *No empañes* habla de "mezclar tu raza con mi raza". Si se escribió pensando en su historia con el profesor Izquierdo, un hombre negro, podría acompañar el capítulo 2.
+
+---
+
+## Videos y códigos QR (decidido por Sondra, 3 dic. 2026)
+
+Junto a algunos poemas y capítulos irá un **código QR** para ver a Dora declamando.
+
+**Cómo hacerlo para que los QR no se rompan con los años:**
+1. **Un solo lugar para todos los videos.** Lo más sencillo es un canal de YouTube de la familia ("Dora Alexandra"), con los videos como **"no listados"** (solo los ve quien tiene el enlace) o públicos, según se decida.
+2. **Que el QR no apunte directo al video**, sino a una página propia del libro (por ejemplo, una página "HEME AQUÍ: videos") con un enlace por video. Si un día YouTube cambia o un video se cae, se arregla la página y **los QR impresos siguen funcionando**.
+3. Generar los QR al final, cuando la maqueta esté lista, y probarlos todos con varios teléfonos antes de imprimir.
+
+**Ficha por video** (la llena Sondra al organizarlos):
+
+| Archivo | Fecha | Lugar / evento | Poema(s) | Autor del poema | Duración | Quién más aparece | Capítulo |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+**Derechos:**
+- Videos de **sus propios poemas**: basta la autorización de los hijos.
+- Videos de **poemas de otros autores** (el Guaja, Despecho, Stepansky…): publicarlos en internet es difundir una obra protegida. Lo más seguro es pedir permiso a los herederos o a la editorial, o dejar **solo el audio o un fragmento** de esos videos. Conviene consultarlo con el abogado que revise el libro.
+- **Personas que aparecen** en los videos (público, familiares): si se ven de cerca, pedirles su autorización.
+
+**Primeros candidatos:** el Guaja ("¡nos tocó regaño!"), *Heme aquí*, *Mi raza*, y el audio del LP *Lloras, Panamá querida*.
