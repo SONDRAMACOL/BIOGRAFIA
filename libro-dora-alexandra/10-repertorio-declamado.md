@@ -23,7 +23,7 @@
 **Fragmento:** *Ven acá, granuja. / ¿Dónde andas, so guaja?*
 **Autor:** se le atribuye el poema, también difundido como «El guaja» o «La guaja». Su nombre aparece en un programa de recital publicado en Río de Janeiro en 1928. No se han podido establecer sus fechas ni su trayectoria.
 **Circulación:** documentada desde 1928, cuando se anunció en un recital de Áurea Narval (*A Esquerda*, 24 jul. 1928, p. 6).
-**Cómo lo declamaba Dora:** era su número más pedido. La gente se lo anunciaba así: *"Dora, el Guaja, ¡nos tocó regaño!"*. Es un poema de la tradición negra, y ella, histriónica, con su voz recia y fuerte, se convertía en una madre negra regañando a su hijo. "Era impresionante" (Sondra). Era poesía en la voz de la mujer que se casó con un hombre negro y crió a sus hijos en esa raza.
+**Cómo lo declamaba Dora:** era su número más pedido. La gente se lo anunciaba así: *"Dora, el Guaja, ¡nos tocó regaño!"*. Es un poema de la tradición negra, y ella, histriónica, con su voz recia y fuerte, se convertía en una madre negra regañando a su hijo. "Era impresionante" (Sondra). Y no era un disfraz: lo decía la mujer que se casó con un hombre negro y fue madre de sus ocho hijos.
 **Crédito sugerido:** Vicente Neira, «Guaja» [«El guaja»], s. f.; documentado desde 1928.
 **Consulta:** [Biblioteca Virtual Antorcha](https://www.antorcha.net/biblioteca_virtual/literatura/poesias_recuerdo/poesias_recuerdo.html) · [A Esquerda, 1928](https://hemeroteca-pdf.bn.gov.br/297984/per297984_1928_00330.pdf#page=6)
 
