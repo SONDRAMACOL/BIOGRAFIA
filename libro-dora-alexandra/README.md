@@ -12,6 +12,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `02-cronologia.md` | Línea de tiempo de su vida, con la fuente de cada dato |
 | `03-poemario-transcrito.md` | 30 poemas y textos transcritos con notas de edición |
 | `04-preguntas-para-la-familia.md` | **Lista de tareas de Sondra**: datos y material por conseguir |
+| `05-guia-preguntas-familia.md` | Invitación, preguntas por tipo de familiar, instrucciones y autorización |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
@@ -36,7 +37,7 @@ Proyecto coordinado por su sobrina, Sondra.
 - [x] Material recibido, inventariado y transcrito (29 nov. 2026)
 - [x] Cronología documental
 - [ ] Resolver las preguntas con la familia
-- [ ] Carta de invitación y guía de preguntas para los relatos
+- [x] Carta de invitación y guía de preguntas para los relatos
 - [ ] Recibir los relatos de hijos, nietos y sobrinos
 - [ ] Fotos en alta resolución (originales) y fotos de pinturas y cerámicas
 - [ ] Redacción de la biografía
