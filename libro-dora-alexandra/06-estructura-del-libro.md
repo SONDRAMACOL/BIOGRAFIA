@@ -20,6 +20,8 @@
 └─────────────────────────────┘
 ```
 
+> **Estado (3 dic. 2026): MAQUETA, no es la versión definitiva.** Sondra aprobó la carátula roja v2 y la contracarátula roja (`fotos/maquetas/caratula-y-contracaratula-roja.jpg`) como maqueta de referencia. La decisión final se toma más adelante, cuando el libro esté más avanzado.
+
 **✅ Foto de la carátula, elegida por Sondra (3 dic. 2026):** el retrato en blanco y negro con el vestido de lentejuelas, la mirada hacia abajo y la mano en el pecho (`fotos/F21_dora-retrato-lentejuelas_portada.webp`). Para imprimir hace falta escanear el original a 600 ppp.
 
 **Otras candidatas que se consideraron** (en los escaneos; hace falta el original en alta resolución):
