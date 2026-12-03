@@ -16,6 +16,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `06-estructura-del-libro.md` | **Carátula, capítulos y poema de apertura de cada uno**, derechos de autor |
 | `07-relatos-editados.md` | Relatos de la familia editados (Dorita, Gloria), pendientes de aprobación |
 | `08-catalogo-fotos.md` | **Catálogo de fotos**: cuáles usar, cuáles descartar y qué preguntar de cada una |
+| `09-capitulo-casa-de-la-esquina.md` | **Borrador del capítulo 6**, La casa de la esquina |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

@@ -1,0 +1,78 @@
+# Capítulo 6: La casa de la esquina (borrador 1)
+
+**Fuente:** relato de Sondra, 3 dic. 2026, y la foto F14 (Dora y su amiga Yasmina en la moto, frente a la casa).
+**Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+
+---
+
+## Poema de apertura
+
+> *Amigo mío, recibe este puñado*
+> *de vida que te traigo.*
+> […]
+> *Esfuérzate un poco en recibirme*
+> *este puñado de vida que te traigo*
+> *y vamos juntos a iniciar, mañana,*
+> *un largo viaje por la vida.*
+>
+> **Dora Alexandra**, *Amigo mío*
+
+---
+
+## Borrador
+
+En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
+
+Así que la casa creció. Le subieron un tercer piso y la llenaron de habitaciones, para que cupieran todos los hijos, aunque siempre compartiendo cuarto. En la esquina, para aprovechar la ubicación, construyeron un local comercial. Y aun así, en la casa de la esquina nunca sobró espacio, porque siempre llegaba alguien más.
+
+### Los que llegaron y se quedaron
+
+Llegó **Gloria, "la Chiqui"**, con unos cinco años, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
+
+Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños, pelirroja, hermosa, de grandes ojos verdes. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez. Con el tiempo, aquel idilio se fue apagando, *como cirio en portal de cementerio*, hasta que Adriana Palacio le flechó el corazón a Nanchito. Con ella formó un hogar y tuvo dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili lo tomó con tranquilidad y siguió viviendo unos años más en la casa de la esquina, hasta que su familia decidió llevarla de vuelta a Panamá.
+
+Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. [¿Jaime Eduardo se fue muy temprano de la casa?]
+
+Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su esposo, José, y su hijo, Andrés Felipe, a ocupar su espacio en la casa.
+
+En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió a vivir en Colombia; solo regresaba de vacaciones.
+
+Y yo, Sondra, pasé allí la dieta de mi primer hijo, en 1995.
+
+### La casa que nunca se llenaba
+
+**Magdalena** se casó el 6 de enero de 1993 con Luis Carlos [¿apellido?] y consiguió casa cerca. Pronto llegó María Catalina. Pero el negocio lo montaron en la esquina, en el local que Dora y Jaime habían construido: allí vendían los pollos que ellos mismos criaban en un galpón.
+
+Y así era todo. Los hijos, sus parejas y los nietos giraban alrededor de Dora y de Jaime, en la casa de la esquina. Siempre llegaba gente que encontraba un rincón para quedarse un par de días. A los amigos, los sobrinos y los nietos que llegaban de visita, el tío Jaime les tenía un nombre: **"los peludos"**.
+
+Y estaban los perros del tío Jaime, libres como el viento, que entraban y salían a su antojo. No tenían pedigrí ni vacunas, pero sí muchas pulgas y, sobre todo, mucho amor.
+
+### La rumba de los sábados
+
+Cada fin de semana había rumba en la casa de la esquina. Con los Izquierdo ya había quórum. Dora y Jaime preferían armar la fiesta en su propia casa, para tener cerca a sus hijos y a los amigos de sus hijos, y así cuidarlos de cualquier peligro. Esa era su forma de protegerlos: abrir la puerta en vez de cerrarla.
+
+### [Por escribir] Los días oscuros
+En esta casa velaron a César, en 1995, y a Jaime, en 2002. *(Se escribe con el material de los capítulos 9 y 10.)*
+
+### [Por escribir] El final de la casa
+Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó la casa. Tras la muerte de Dora se vendió en la sucesión. Hoy hay allí un edificio de cuatro pisos con apartamentos, y un restaurante en el primer piso.
+
+> **Imagen de cierre posible:** quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la mesa de ocho puestos en la que comían quince.
+
+---
+
+## Preguntas para Sondra
+
+1. **"Jaimito se fue muy temprano":** entiendo que es **Jaime Eduardo**, el hijo mayor (también le decían Jaimito), y que Alba fue su primera esposa. ¿"Se fue" quiere decir que se separó y se fue de la casa? El nieto Jaimito, el que murió en 2005, es uno de esos tres hijos, ¿verdad?
+2. **El esposo de Magdalena** se llama Luis Carlos, igual que el hermano menor, Carlitos. ¿Cuál es su apellido, para no confundir al lector?
+3. **¿En qué año** construyeron el tercer piso y el local?
+4. **Lili Turner:** ¿en qué año llegó? ¿Cuándo se casó con Nanchito y cuándo volvió a Panamá?
+5. **¿En qué año** volvió Dorita de Barranquilla?
+6. **¿Tenían nombre los perros del tío Jaime?**
+7. **La rumba:** ¿qué música sonaba? ¿Dora declamaba en esas fiestas? ¿Jaime bailaba?
+
+## ⚠️ Cuidado antes de publicar
+
+- **Lili Turner** está viva [¿?] y se menciona su salud mental. En el borrador lo omití. Si se quiere mencionar, propongo algo suave ("de una ingenuidad conmovedora") y pedirle permiso a ella o a su familia.
+- **La separación de Nanchito y Lili** y la nueva relación con Adriana: conviene que Nanchito y Adriana lean el texto y lo aprueben.
+- **Alba y sus hijos:** también deben aprobar lo que se cuente.
