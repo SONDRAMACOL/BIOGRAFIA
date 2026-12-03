@@ -110,7 +110,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Después de 2015 | **La casa de la esquina se vende** en la sucesión. Hoy hay allí un edificio de 4 pisos con apartamentos, y un restaurante en el primer piso | Sondra |
 | 12 ene. 2016 | Primer aniversario: acto de recuerdo, "Recordando a la gran mujer que sembró a su paso vida y amor", en la Carrera 31 n.º 45-07, barrio Estonia (¿la casa de la esquina?). La tarjeta lleva versos de *Amigo mío* | Foto F9 (catálogo de fotos) |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
-| 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años, en su lote de la loma, donde vivió sus últimos años | Sondra |
+| 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años, en su lote de la loma, donde vivió sus últimos años con Doris y su hijo menor, Oscar Eduardo. Era bohemio y DJ de discos LP: ponía la música en las rumbas de la casa de la esquina. Se fue de la casa un tiempo (¿Pereira? ¿Bogotá?) y Alba, su primera esposa, se quedó allí con sus tres hijos. Años después volvió con Doris, y Dora les dio el terreno en la loma. Doris sigue viviendo allí | Sondra |
 
 **Descendencia:** 8 hijos más Gloria, 17 nietos y 2 bisnietos que alcanzó a conocer.
 
