@@ -22,6 +22,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `12-capitulo-10-las-ventanas-cerradas.md` | **Borrador del capítulo 10**, Las ventanas cerradas (1995 a 2003) |
 | `13-capitulo-11-volver-a-nacer.md` | **Borrador del capítulo 11**, Volver a nacer (2003 y 2004) |
 | `14-capitulo-12-el-tercer-golpe.md` | **Borrador del capítulo 12**, El tercer golpe (Jaimito, 2005; la enfermedad) |
+| `15-capitulo-13-su-nombre-en-la-biblioteca.md` | **Borrador del capítulo 13**, Su nombre en la biblioteca (2014 a 2016) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
