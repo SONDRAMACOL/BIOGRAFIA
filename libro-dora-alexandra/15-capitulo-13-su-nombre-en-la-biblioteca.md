@@ -1,0 +1,118 @@
+# Capítulo 13: Su nombre en la biblioteca (borrador 1)
+
+**Fuentes:** resolución de la Alcaldía de Palmira del 14 ene. 2015 (scan B, p. 5); Resolución 131 del Concejo Municipal, 14 ene. 2015 (scan B, p. 4); relato de Adriana Alexandra; tarjeta del primer aniversario (foto F9); relato de Sondra sobre las cenizas.
+**Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+**Período:** de noviembre de 2014 a enero de 2016.
+
+**Fotos candidatas:** el acto de la biblioteca (7 nov. 2014), que todavía no tenemos; la placa o la fachada de la biblioteca hoy; la tarjeta del aniversario (F9).
+
+---
+
+## Poema de apertura
+
+> *Cuando yo me muera,*
+> *en el sitio donde coloquen*
+> *mi maltratada osamenta,*
+> *que no olviden escribir,*
+> *sobre la fría losa,*
+> *muy claro y en letras negras,*
+> *a manera de epitafio,*
+> *este mensaje que reza:*
+>
+> *"Yacen aquí los restos*
+> *de quien en vida estuviera*
+> *esperando eternamente*
+> *a su pregunta respuesta".*
+>
+> […]
+>
+> **Dora Alexandra**, *Epitafio*
+
+> ⚠️ Falta la segunda hoja del poema. Cuando aparezca, se decide si va completo o solo este fragmento.
+
+---
+
+## Borrador
+
+### El 7 de noviembre de 2014
+
+En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el alcalde José Ritter López Peña, decidió que la biblioteca del **Centro Cultural Guillermo Barney Materón** llevaría su nombre. Así lo dejó escrito la Alcaldía: fue *"un sentido y merecido reconocimiento"*, para *"rendir tributo a su trayectoria, aporte cultural y amor por la ciudad de Palmira"*.
+
+La niña de Rovira, la que creció entre los traslados de su madre por las playas del Caribe, la que llegó a Palmira detrás de la abuela Doralice con ocho hijos y un marido, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
+
+Lo vio en vida. Faltaban dos meses para su muerte.
+
+[¿Asistió al acto? ¿Pudo hablar o declamar? ¿Quiénes la acompañaron? ¿Qué dijo? ¿Hay fotos o video?]
+
+### La última palabra
+
+Ya estaba enferma, en su habitación [¿en la casa de quién? ¿en Palmira?]. Unos días antes de morir estaban con ella su hijo Nancho y la nieta Adriana Alexandra. La niña le rogaba a su papá que la dejara estudiar teatro: ya tenía la academia y le hacía mucha ilusión. Él le daba mil vueltas y excusas para decirle que no. Ella, con lágrimas en los ojos, se quedó callada.
+
+Y la abuela, con la poca fuerza que le quedaba, dijo:
+
+*"Deje que la niña estudie lo que quiere."*
+
+Nancho la miró y asintió con la cabeza.
+
+Fue la última vez que Adriana Alexandra cruzó palabras con su abuela. Hoy es la única de sus hijos y nietos que estudió actuación profesionalmente. [¿Dónde estudió? ¿Qué hace hoy?]
+
+La mujer que había dicho que no tantas veces, para ser fiel a sus sueños, usó una de sus últimas frases para defender el sueño de otra.
+
+### El 12 de enero de 2015
+
+Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer. Tenía setenta y un años. [¿Dónde murió? ¿Quiénes estaban con ella? ¿Dijo algo al final?]
+
+### Lo que escribió la ciudad
+
+Dos días después, la ciudad escribió sobre ella.
+
+El **Concejo Municipal** expidió la Resolución 131, *"por la cual se lamenta un sensible fallecimiento"*. Dijo que había aportado *"su capacidad intelectual, cultural y comunitaria a todas aquellas personas que lo requirieron, dejando un gran legado en el ámbito social, cívico y comunitario"*, y la llamó **"la mejor declamadora de América"**. Agregó que fue *"modelo de virtudes familiares, sociales y cristianas"*, y que dejó *"una huella imborrable en la sociedad"*.
+
+La **Alcaldía** expidió su propia resolución, que reconocía su vida dedicada *"a servir y orientar a la comunidad"*, *"inculcando principios de filantropía, amor al arte y a la educación"*. Y enviaba su condolencia *"a su esposo, el licenciado Jaime Izquierdo, sus hijos y toda una familia"*.
+
+El profesor Izquierdo llevaba casi trece años muerto. La resolución se equivocaba, y aun así decía algo cierto: en la memoria de Palmira, Dora y Jaime seguían siendo una pareja.
+
+### Las exequias
+
+Las exequias fueron el miércoles **14 de enero de 2015**, en la **iglesia de Jardines del Palmar**. El concejal del arte y la cultura, Aldemar Ramírez Cuartas, entregó a la familia la resolución del Concejo. [¿Quiénes hablaron? ¿Alguien declamó? ¿Qué música hubo?]
+
+Sus cenizas fueron a El Refugio, a la tierra del barranco que nadie quería y que ella convirtió en su lugar, junto a las de Cesitar y las de su viejo. *(Esa historia cierra el libro, en el epílogo.)*
+
+### Un año después
+
+El 12 de enero de 2016, al cumplirse un año de su muerte, la familia y los amigos se reunieron en Palmira [¿quién lo organizó? ¿dónde?]. La tarjeta de invitación llevaba una foto suya en sepia, con la mano en alto, en pleno gesto de declamar, y sus propios versos:
+
+> *Amigo mío, recibe este puñado*
+> *de vida que te traigo…*
+> *y vamos juntos a iniciar, mañana,*
+> *un largo viaje por la vida.*
+
+Abajo decía: *"Recordando a la gran Mujer que sembró a su paso vida y amor"*.
+
+### El epitafio
+
+Ella misma había pedido, en un poema, que sobre su tumba escribieran que esperó eternamente la respuesta a su pregunta. Y ya sabía cuál sería:
+
+> *Habrá, quizá,*
+> *alguien que te interrogue:*
+> *"¿Y qué pregunta fue esa?…".*
+>
+> *Y habréis de responder:*
+> *"La que la mató de tristeza,*
+> *ya que nunca comprendió*
+> *por qué en el mundo se enfrentan*
+> *los hombres contra los hombres…"*
+
+No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
+
+---
+
+## Preguntas para Sondra y la familia
+
+1. **El 7 de noviembre de 2014:** ¿asistió al acto? ¿Habló o declamó? ¿Hay fotos o video? ¿Hay una placa en la biblioteca?
+2. **Sus últimos días:** ¿dónde estaba? ¿En la casa de quién? ¿Quiénes la cuidaron?
+3. **El 12 de enero:** ¿dónde murió? ¿Quién estaba con ella? ¿Dijo algo al final?
+4. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?
+5. **El aniversario de 2016:** ¿quién lo organizó y dónde fue?
+6. **Adriana Alexandra:** ¿dónde estudió actuación? ¿Qué hace hoy?
+7. **La segunda hoja de *Epitafio*.**

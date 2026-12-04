@@ -1,0 +1,108 @@
+# Capítulo 9: La mesa de noche (borrador 1)
+
+**Fuentes:** relato de Sondra (29 nov. 2026); testimonios de Dorita y de Magdalena (`07-relatos-editados.md`); cronología.
+**Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+**⚠️ Capítulo sensible:** se escribió con cuidado. Lo que la familia cree sobre los responsables se presenta como **creencia de la familia y de Dora**, no como hecho probado. Antes de publicar, debe leerlo cada uno de los hermanos, y conviene que lo revise un abogado.
+
+---
+
+## Poema de apertura
+
+> *¿Quién quiere extinguir este siglo abominable*
+> *y el ruido ensordecedor de estas metrallas?…*
+> *¿Quién saciará a la muerte en su avaricia?*
+> *¿Quién desciende a la entraña de la tierra*
+> *para engendrar la paz y la justicia?*
+> *¿En qué garganta se estará gestando…*
+> *el patético no de nuestro hartazgo?*
+> *¿Quién devuelve la irrigación a los cerebros?*
+> *¿Dónde encontrar el reposo a este cansancio?…*
+> *¿Quién acciona este eje enmohecido?…*
+>
+> *¿Quién habrá de componer las manecillas*
+> *de este reloj de esperanzas averiado*
+> *que se ha detenido en mitad de nuestra angustia*
+> *a la hora exacta de un grito amordazado?*
+> *Tiene rota la cuerda de los sueños…*
+> *y mudo el tic-tac de nuestro canto.*
+>
+> **Dora Alexandra**, *Quién*
+
+---
+
+## Borrador
+
+### Cesitar
+
+De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **César Augusto**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en el centro de Palmira [¿dirección exacta?]. En la casa todos le decían **Cesitar**.
+
+[Aquí, un recuerdo de César: qué cantaba, cómo era con sus hermanos, una anécdota. ¿Quién de los hermanos quiere escribirlo?]
+
+### La billetera
+
+Era septiembre de 1995, un miércoles [¿fecha exacta?], noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
+
+Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde estaba todos los miércoles. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
+
+Parecía exagerado. No lo era.
+
+### El centro de noche
+
+El centro de Palmira era muy concurrido de día, pero de noche, como se decía entonces, "asustaban", y esa zona no era muy santa que digamos. A esa hora, más o menos, Cesitar salía del ensayo.
+
+Según los testigos, lo interceptaron unos hombres en una moto. Lo llamaban por otro nombre. Él repetía que no, que ese no era él. Se oyó una detonación, y después un silencio profundo.
+
+Ese silencio dura ya treinta y un años. **Nunca se supo qué pasó.** Nadie fue llamado a responder.
+
+### Lo que creía la familia
+
+En la Palmira de esos años se hablaba en voz baja del **F2**. La gente decía que eran policías convertidos en "justicieros", dedicados a la llamada "limpieza social": acelerar, por su cuenta, una pena de muerte que la ley no contempla. La familia siempre creyó que lo confundieron con otra persona, y que esa noche no pudo demostrar quién era porque sus papeles se habían quedado en la mesa de noche.
+
+**Dora murió responsabilizándolos.** Nadie lo probó nunca, y nadie lo desmintió.
+
+### El velorio
+
+A Cesitar lo velaron en la casa de la esquina, la misma que tantas veces había sido de rumba. Cuando le entregaron sus cenizas, Dora las llevó a la finca y las enterró en la tierra de El Refugio.
+
+Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo, "Yon Yayo". Había seguido los pasos de las madres tempranas de la familia, y esa noche viví en carne propia el dolor de una madre que siente que le han arrancado a su hijo de este mundo. Bajo el mismo techo había un recién nacido y un hijo muerto. [¿Quieres contar algo más de esa noche, desde tu recuerdo?]
+
+### El grito
+
+Pasó el tiempo y la Fiscalía no daba respuesta. Un día, sin decirle a nadie, Dora se fue sola a preguntar por el caso de su hijo.
+
+Desde la Fiscalía llamaron a la casa para que alguien fuera por ella. Al teléfono le dijeron a Magdalena que fuera por "una señora que estaba como loca"; al fondo se la oía gritando "¡asesinos!". Cuando Magdalena llegó, su mamá había desbaratado una oficina y le había arañado la cara a un funcionario. Les había dicho: *"Mejor me hubieran matado a mí"*.
+
+Dorita lo recuerda como una de las escenas más dolorosas de su vida: su madre gritando, pidiendo justicia, en un lugar donde, por fortuna, la conocían.
+
+Al salir, Dora le dijo a Magdalena que allí le habían reconocido que habían sido ellos. Es lo que ella contó y lo que creyó hasta el final.
+
+> ⚠️ **Fecha en duda:** Magdalena recuerda que fue al mes de la muerte de César; Dorita, que fue dos años después. ¿Fueron dos visitas? Mientras se aclara, el texto no da la fecha.
+
+### El reloj detenido
+
+Después de esa noche, Dora dejó de escribir y dejó de presentarse. El primer año fue de silencio total. La voz que había llenado teatros en Medellín, en Cartagena y en Panamá se quedó callada.
+
+Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era un miércoles de septiembre, a eso de las ocho de la noche.
+
+[¿Qué pasó con la billetera? ¿Alguien la conserva?]
+
+---
+
+## Preguntas para Sondra y la familia
+
+1. **Fecha exacta** de la muerte de César (¿un miércoles de septiembre de 1995?). Con la fecha se puede confirmar el día de la semana.
+2. **¿Dónde quedaba** la Casa de la Cultura donde ensayaba?
+3. **El mariachi:** ¿cómo se llamaba? ¿Qué canciones cantaba César? ¿Hay grabaciones o fotos de él cantando?
+4. **Un retrato de César:** ¿quién de los hermanos quiere escribir unas líneas sobre él?
+5. **La billetera:** ¿qué pasó con ella? ¿Alguien la conserva?
+6. **El velorio:** ¿quieres agregar tu recuerdo de esa noche?
+7. **La Fiscalía:** ¿al mes o a los dos años? ¿Hubo un proceso? ¿Existe algún documento?
+8. **El poema *Quién*:** ¿sabes cuándo lo escribió? Si fue después de 1995, la lectura de este capítulo se confirma; si fue antes, se ajusta el último párrafo.
+9. ¿Escribió algo más sobre César, aunque fuera en un cuaderno?
+
+## Cuidados antes de publicar
+
+- **El F2:** se menciona como lo que se decía en Palmira y lo que creía la familia. No se acusa a personas con nombre propio.
+- **"Reconocieron que habían sido ellos":** se cuenta como lo que Dora dijo y creyó, no como un hecho.
+- **Los hermanos de César** deben leer y aprobar el capítulo.
+- **Revisión legal** de este capítulo antes de imprimir.
