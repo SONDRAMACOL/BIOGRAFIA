@@ -82,7 +82,7 @@ Tú dijiste que lo gestionas:
 
 ## 📝 Nuevas dudas tras el borrador del 3 dic.
 
-- [ ] **Edad de César:** si nació el 12 dic. 1962, en septiembre de 1995 tenía **32 años**, no 30. ¿Cuál es el dato correcto?
+- [x] **Edad de César:** ✅ tenía **32 años** (confirmado por Sondra).
 - [ ] **Tu abuela:** ¿Doralice Ramírez se volvió a casar con un señor **Bernal**? Gloria la llama "Dora Pinto de Bernal".
 - [ ] **"17 nietos y 2 bisnietos… hoy son 6":** ¿hoy son 6 bisnietos?
 - [x] **La empresaria:** ✅ cerámicas, luego muebles (a la par con El Refugio), luego la loma y las orellanas. El Refugio y la loma están en Los Ceibos (El Cerrito). Las orellanas fracasaron por falta de apoyo del gobierno.
@@ -107,5 +107,5 @@ Tú dijiste que lo gestionas:
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez. **Hermanos:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso. **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Matrimonio:** con Jaime Izquierdo, profesor erudito, desde el 24 dic. 1958 (ella tenía 15 años) hasta la muerte de él, el **18 de abril de 2002**: 43 años de casados. (La resolución de la Alcaldía de 2015 lo nombra por error como vivo.)
 - **Sondra es hija de Blanca Nelly**, hermana de Dora.
-- **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 30 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, ~64 años).
+- **Hijos fallecidos:** César, "Cesitar" (asesinado en sept. de 1995, a los 32 años; cantante y guitarrista de mariachi; el crimen nunca se esclareció) y Jaime Eduardo (infarto, 2024, ~64 años).
 - **Heme aquí:** una búsqueda web no encontró registro de otro autor, y el encabezado del original la nombra como autora. Se considera suyo.
