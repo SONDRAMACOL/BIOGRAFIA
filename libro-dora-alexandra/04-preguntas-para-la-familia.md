@@ -27,6 +27,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Fotos de la casa**: fachada, sala, patio, el cuarto de Dora, su taller de pintura y cerámica. Antiguas y actuales.
 - [ ] **Recuerdos de la casa**: cómo era por dentro, qué se oía, las tertulias, los ensayos, las plantas que ella sembraba, quién vivía en cada cuarto. Tu propio recuerdo de niña allí puede abrir el libro.
 - [ ] ¿Velaron también a Dora en la casa, o solo hubo exequias en la iglesia de Jardines del Palmar? (✅ Sus cenizas están en El Refugio, y hoy son una palma.)
+- [ ] **Doña Petronila:** ¿en qué año murió? ¿Vivía con la familia en la casa de la esquina? ¿Una foto suya?
 - [ ] **Foto de la palma regada por Alaia:** enviarla como archivo. Es candidata para el epílogo.
 
 ## 🕯️ César ("Cesitar")

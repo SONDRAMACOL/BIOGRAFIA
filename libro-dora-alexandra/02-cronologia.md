@@ -22,6 +22,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 ## Familia de origen [Sondra]
 
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez (en el borrador de Sondra: "Dora Lice Ramírez"), **educadora del magisterio**. En 1957 era rectora de un colegio en Bogotá. ⚠️ Gloria la llama "Dora Pinto de Bernal": ¿se volvió a casar con un señor Bernal? Eso explicaría a los medios hermanos.
+- **La familia de Jaime:** su madre, **doña Petronila**, una señora abnegada, callada y sumisa, siempre pendiente de sus nietos. Sus restos también descansan en El Refugio [Sondra].
 - **Hermanos de padre y madre:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso.
 - **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Blanca Nelly** es la mamá de Sondra.
@@ -113,9 +114,9 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | **12 ene. 2015** | **Fallece en Palmira**, de cáncer, a los 71 años ⚠️ (si vivía en Cali, ¿volvió a Palmira al final?) | B p.4, Sondra |
 | Después de 2015 | **La casa de la esquina se vende** en la sucesión. Hoy hay allí un edificio de 4 pisos con apartamentos, y un restaurante en el primer piso | Sondra |
 | 12 ene. 2016 | Primer aniversario: acto de recuerdo, "Recordando a la gran mujer que sembró a su paso vida y amor", en la Carrera 31 n.º 45-07, barrio Estonia (¿la casa de la esquina?). La tarjeta lleva versos de *Amigo mío* | Foto F9 (catálogo de fotos) |
-| 2015 | **Sus cenizas se entierran en El Refugio**, junto a las de Cesitar y las de Jaime. Ella quería resurgir a la vida como un árbol o un rosal; **hoy es una palma**. Años después, su bisnieta **Alaia** (hija de Luisa, hija de Carlitos), que no llegó a conocerla, riega la palma | Sondra |
+| 2015 | **Sus cenizas se entierran en El Refugio**, junto a las de Cesitar y las de Jaime. Hoy descansan en la finca **cinco miembros de la familia**: Cesitar (1995), Jaime Izquierdo (2002), Dora Alexandra (2015), Jaime Eduardo (2024) y doña Petronila, la madre de Jaime [¿año?]. Ella quería resurgir a la vida como un árbol o un rosal; **hoy es una palma**. Años después, su bisnieta **Alaia** (hija de Luisa, hija de Carlitos), que no llegó a conocerla, riega la palma | Sondra |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
-| 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años, en su lote de la loma, donde vivió sus últimos años con Doris y su hijo menor, Oscar Eduardo. Era bohemio y DJ de discos LP: ponía la música en las rumbas de la casa de la esquina. Se fue de la casa un tiempo (¿Pereira? ¿Bogotá?) y Alba, su primera esposa, se quedó allí con sus tres hijos. Años después volvió con Doris, y Dora les dio el terreno en la loma. Doris sigue viviendo allí | Sondra |
+| 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años, en su lote de la loma, donde vivió sus últimos años con Doris y su hijo menor, Oscar Eduardo. Era bohemio y DJ de discos LP: ponía la música en las rumbas de la casa de la esquina. Se fue de la casa un tiempo (¿Pereira? ¿Bogotá?) y Alba, su primera esposa, se quedó allí con sus tres hijos. Años después volvió con Doris, y Dora les dio el terreno en la loma. Doris sigue viviendo allí **Sus restos también están en la finca.** | Sondra |
 
 **Descendencia:** 8 hijos más Gloria, 17 nietos y 2 bisnietos que alcanzó a conocer.
 
