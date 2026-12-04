@@ -40,7 +40,7 @@ De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **César Aug
 
 ### La billetera
 
-Era septiembre de 1995, un miércoles [¿fecha exacta?], noche de ensayo. A eso de las ocho, en la casa de la esquina, Dora empezó a preguntar por Cesitar.
+Era septiembre de 1995, un miércoles [¿fecha exacta?], noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
 
 Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde estaba todos los miércoles. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
 
@@ -64,7 +64,7 @@ En la Palmira de esos años se hablaba en voz baja del **F2**. La gente decía q
 
 A Cesitar lo velaron en la casa de la esquina, la misma que tantas veces había sido de rumba. Cuando le entregaron sus cenizas, Dora las llevó a la finca y las enterró en la tierra de El Refugio.
 
-Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo. Bajo el mismo techo había un recién nacido y un hijo muerto. [¿Quieres contar algo más de esa noche, desde tu recuerdo?]
+Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo, "Yon Yayo". Había seguido los pasos de las madres tempranas de la familia, y esa noche viví en carne propia el dolor de una madre que siente que le han arrancado a su hijo de este mundo. Bajo el mismo techo había un recién nacido y un hijo muerto. [¿Quieres contar algo más de esa noche, desde tu recuerdo?]
 
 ### El grito
 

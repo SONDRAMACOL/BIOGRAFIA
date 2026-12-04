@@ -21,6 +21,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `11-capitulo-9-la-mesa-de-noche.md` | **Borrador del capítulo 9**, La mesa de noche (César, 1995) |
 | `12-capitulo-10-las-ventanas-cerradas.md` | **Borrador del capítulo 10**, Las ventanas cerradas (1995 a 2003) |
 | `13-capitulo-11-volver-a-nacer.md` | **Borrador del capítulo 11**, Volver a nacer (2003 y 2004) |
+| `14-capitulo-12-el-tercer-golpe.md` | **Borrador del capítulo 12**, El tercer golpe (Jaimito, 2005; la enfermedad) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
