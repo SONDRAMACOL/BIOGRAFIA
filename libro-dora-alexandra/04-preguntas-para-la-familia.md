@@ -27,8 +27,8 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Fotos de la casa**: fachada, sala, patio, el cuarto de Dora, su taller de pintura y cerámica. Antiguas y actuales.
 - [ ] **Recuerdos de la casa**: cómo era por dentro, qué se oía, las tertulias, los ensayos, las plantas que ella sembraba, quién vivía en cada cuarto. Tu propio recuerdo de niña allí puede abrir el libro.
 - [ ] ¿Velaron también a Dora en la casa, o solo hubo exequias en la iglesia de Jardines del Palmar? (✅ Sus cenizas están en El Refugio, y hoy son una palma.)
-- [ ] **Doña Petronila:** ¿en qué año murió? ¿Vivía con la familia en la casa de la esquina? ¿Una foto suya?
-- [ ] **Foto de la palma regada por Alaia:** enviarla como archivo. Es candidata para el epílogo.
+- [ ] **Doña Petronila:** ¿en qué año murió? (Sondra consigue el dato.) Vivía entre las casas de sus hijos, una de ellas la de Jaime. No hay fotos suyas.
+- [x] **Foto de la palma regada por Alaia:** ✅ recibida (`fotos/epilogo_alaia-regando-la-palma.webp`, 841 × 1870 px). Para imprimir a página completa conviene el archivo original del teléfono.
 
 ## 🕯️ César ("Cesitar")
 
@@ -70,7 +70,7 @@ Tú dijiste que lo gestionas:
 
 ## ⚪ Datos por confirmar
 
-- [ ] **Narval:** ¿quién era el autor de «Puño libertario», el poema dedicado a Dora? (Sondra lo averigua.)
+- [ ] **Narval:** ¿quién era el autor de «Puño libertario»? Pista: se lo dedicó a Dora en el homenaje de la Villa de las Palmas en **Comfaunión, Palmira, el 20 de mayo de 2004** (scan B, p. 15). Probablemente era un poeta de Palmira.
 - [ ] **"Yajaira":** ¿era su seudónimo? ¿Por qué ese nombre?
 - [ ] **"Alexandra":** ¿de dónde sale el nombre artístico? ¿Desde cuándo lo usaba?
 - [ ] Primer premio "Luis Carlos López", Cartagena: ¿1967 o 1971?

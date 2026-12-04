@@ -22,7 +22,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 ## Familia de origen [Sondra]
 
 - **Padres:** Carlos Julio Pinto y Doralice Ramírez (en el borrador de Sondra: "Dora Lice Ramírez"), **educadora del magisterio**. En 1957 era rectora de un colegio en Bogotá. ⚠️ Gloria la llama "Dora Pinto de Bernal": ¿se volvió a casar con un señor Bernal? Eso explicaría a los medios hermanos.
-- **La familia de Jaime:** su madre, **doña Petronila**, una señora abnegada, callada y sumisa, siempre pendiente de sus nietos. Sus restos también descansan en El Refugio [Sondra].
+- **La familia de Jaime:** su madre, **doña Petronila**, una señora abnegada, callada y sumisa, siempre pendiente de sus nietos. Vivía entre las casas de sus hijos, una de ellas la de Jaime. Sus restos también descansan en El Refugio [Sondra].
 - **Hermanos de padre y madre:** Carlos, María Teresa, Blanca Nelly y Humberto Alonso.
 - **Medios hermanos por parte de madre:** Carmen Elena y Richard Ernesto.
 - **Blanca Nelly** es la mamá de Sondra.
