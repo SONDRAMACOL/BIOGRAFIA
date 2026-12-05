@@ -41,6 +41,7 @@
 | **10**, Las ventanas cerradas | F19, vestido de época | Completa | Con su historia (Miami, María Teresa). También va en la contracarátula |
 |  | Foto central del mural (Dora y Jaime) | Media | ❓ Si se consigue por separado: la pareja, antes de 2002 |
 | **11**, Volver a nacer | F6, declamando en el salón colonial | Completa | El regreso a los escenarios |
+|  | ❓ **Dora con Adolfo Pérez Esquivel**, Premio Nobel de la Paz (Universidad de Panamá, 2004) | Completa o media | ✅ La foto existe (Sondra, 5 dic. 2026). Pendiente de recibir |
 |  | F25, riendo con un señor de traje | Media | La alegría del reconocimiento |
 |  | F11, mención de Buga (2001) | Media | El primer documento del regreso |
 | **12**, El tercer golpe | ❓ Foto de Jaimito con su abuela | Media | Solo si la familia lo desea |
