@@ -32,6 +32,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `22-prologo-donde-los-conoci.md` | **Borrador del prólogo**, Donde los conocí (voz de Sondra) |
 | `23-capitulo-1-mi-raza.md` | **Borrador del capítulo 1**, Mi raza (1943 a 1957) |
 | `24-capitulo-2-de-nina-a-esposa.md` | **Borrador del capítulo 2**, De niña a esposa (1957 a 1959) |
+| `25-capitulo-3-madre-de-ocho.md` | **Borrador del capítulo 3**, Madre de ocho, que sumaban nueve (1959 a ~1973) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
