@@ -16,8 +16,9 @@
 | 5 | Martha Cecilia, "Martica" (1964) | ❌ Falta |
 | 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
 | 7 | Gloria Consuelo, "Chelito" (1966) | ❌ Falta |
-| 8 | Luis Carlos, "Carlitos" (1967) | ❌ Falta |
+| 8 | Luis Carlos, "Carlitos" (1967) | ✅ Lo tenemos (por confirmar que es suyo) |
 | 9 | Gloria Daniela, "la Chiqui" (1967) | ✅ Lo tenemos |
+| — | Karena Ugas, esposa de Carlitos | ✅ Lo tenemos |
 
 **Fotos candidatas:** Dora con los ocho hijos pequeños; una foto de cada hijo con ella; el comedor de la casa de la esquina.
 
@@ -134,9 +135,35 @@ Hoy le diría que tenía mucha razón en valorar a los amigos, los que están co
 ---
 
 ### Luis Carlos, "Carlitos"
-*22 de agosto de 1967. El menor de los ocho. Abuelo de Alaia, la bisnieta que hoy riega la palma.*
+*22 de agosto de 1967. El menor de los ocho. Esposo de Karena, venezolana; padre de Ana Karina, Luisa, Laura y Migue; abuelo de Alaia, la bisnieta que hoy riega la palma.*
 
-[❌ Falta su relato.]
+> ⚠️ **¿De quién es este texto?** Llegó en los mensajes que Karena Ugas, la esposa de Carlitos, le envió a Sondra el 5 dic. 2026. Por el recuerdo de Isla Margarita, parece ser de **Carlitos**. Sondra lo confirma.
+
+**Un recuerdo.** Su emoción, su alegría, su orgullo y lo que disfrutó con papá en Isla Margarita. [¿Cuándo fue ese viaje? ¿Qué hacían allí?]
+
+**Lo que me enseñó.** La perseverancia.
+
+**Lo que le diría hoy.** Lo mucho que la amo y la admiro por su templanza y su liderazgo. Y le daría las gracias, infinitas gracias, por haber sido mi madre y por protegerme y ayudarme incondicionalmente a salir adelante, aun sin tener suficiente para ella misma.
+
+**La famosa "gallina ciega".** Una vez me dijo que me traía unos lindos zapatos de charol y de colores… y el problema fue que venía un solo zapato. ¡Jaja!
+
+**La otra maleta.** Cuando volvía de viaje nos traía algún regalo, y ese mismo regalo se lo daba al primero que pasara a saludarla. Y a nosotros nos decía: *"Tranquilo, mijo, que en la otra maleta, que viene en camino, le tengo un detallito"*.
+
+**La cartera.** Y ni hablar del pollo o la carne que guardaba en la cartera y sacaba por ahí después de una semana.
+
+---
+
+### Karena Ugas, la venezolana
+*Esposa de Carlitos. Venezolana, como sus hijas. No es hija de Dora, pero ella le dijo que era como su madre.*
+
+La señora Dora tenía muchos poemas que para ella significaban mucho. Pero yo, por ser venezolana, y con sus nietas venezolanas, veía que disfrutaba mucho cuando los declamaba, y terminaba siempre diciéndome: *"Karena, de tu tierra"*.
+
+También recuerdo una vez, un diciembre, que yo estaba llorando, recordando a mi familia. Fue un momento muy especial: me abrazó y me dijo: *"No estés triste, que nos tienes a nosotros, y a mí, que soy como tu madre"*. Y yo le dije: "Gracias, señora Dora".
+
+Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 dic. 2026. Solo se ajustó la puntuación.
+> 💡 **"De tu tierra":** probablemente eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (capítulo 16b). Dora enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo. ¿Karena recuerda cuáles eran?
 
 ---
 
@@ -166,6 +193,14 @@ Solo tengo palabras de agradecimiento para cada una de las personas que forman l
 Salí de ahí hecha una mujer, y lo que soy ahora lo soy por esa gran familia. Esa soy yo: Gloria Daniela González Silva, una hija más, la hija número nueve de la familia Izquierdo.
 
 Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más puedo decir?
+
+**Lo que mamá decía.** *"La novia del estudiante nunca será su esposa."*
+
+**Lo que me enseñó.** A ser una mujer independiente.
+
+**Lo que le diría hoy.** Mami, gracias por ser mi madre. Te amo.
+
+> 📝 **Fuente:** respuestas de la Chiqui a las tres preguntas, llegadas el 5 dic. 2026 junto con los mensajes de Karena (Sondra confirmó que son de la Chiqui).
 
 > 📝 **Nota editorial:** se quitó la frase dedicada a Sondra ("A mi prima Sondra le tengo toda la admiración…") porque Sondra es la autora del libro. Si la Chiqui la quiere conservar, se puede poner en los agradecimientos o dejarla aquí, como Sondra decida.
 

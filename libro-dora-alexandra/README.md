@@ -31,6 +31,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `21-epilogo-la-palma.md` | **Borrador del epílogo**, La palma |
 | `22-prologo-donde-los-conoci.md` | **Borrador del prólogo**, Donde los conocí (voz de Sondra) |
 | `23-capitulo-1-mi-raza.md` | **Borrador del capítulo 1**, Mi raza (1943 a 1957) |
+| `24-capitulo-2-de-nina-a-esposa.md` | **Borrador del capítulo 2**, De niña a esposa (1957 a 1959) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

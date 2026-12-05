@@ -165,3 +165,41 @@ Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía
 > - ¿Conservas el poema "Una rosa de invierno", o la libreta?
 > - ¿En qué año y en qué colegio fue el concurso?
 > - ¿Quieres agregar más recuerdos? ("Acá te voy a contar algunas cosas…")
+
+---
+
+## Mensajes de Karena Ugas (esposa de Carlitos), 5 dic. 2026
+
+*Llegaron cuatro bloques. Uso en el libro: capítulo 14 (Karena, la Chiqui y, provisionalmente, Carlitos) y capítulo 2 (la frase "la novia del estudiante").*
+
+### 1. Recuerdos de Karena
+
+La señora Dora tenía muchos poemas que para ella significaban mucho. Pero yo, por ser venezolana, y con sus nietas venezolanas, veía que disfrutaba mucho cuando los declamaba, y terminaba siempre diciéndome: *"Karena, de tu tierra"*.
+
+También recuerdo una vez, un diciembre, que yo estaba llorando, recordando a mi familia. Fue un momento muy especial: me abrazó y me dijo: *"No estés triste, que nos tienes a nosotros, y a mí, que soy como tu madre"*. Y yo le dije: "Gracias, señora Dora".
+
+Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 dic. 2026. Solo se ajustó la puntuación.
+> 💡 **"De tu tierra":** probablemente eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (capítulo 16b). Dora enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo. ¿Karena recuerda cuáles eran?
+
+
+### 2. Respuestas de Gloria, "la Chiqui" ✅ (confirmado por Sondra)
+1. **Un recuerdo:** mamá decía: *"La novia del estudiante nunca será su esposa"*.
+2. **Lo que me enseñó:** a ser una mujer independiente.
+3. **Lo que le diría hoy:** Mami, gracias por ser mi madre. Te amo ❤️.
+
+> ❓ Llegó precedido de "Barquitos de papel": ¿es el poema que la Chiqui eligió para ella?
+
+### 3. Texto que parece de Carlitos
+**Un recuerdo.** Su emoción, su alegría, su orgullo y lo que disfrutó con papá en Isla Margarita. [¿Cuándo fue ese viaje? ¿Qué hacían allí?]
+
+**Lo que me enseñó.** La perseverancia.
+
+**Lo que le diría hoy.** Lo mucho que la amo y la admiro por su templanza y su liderazgo. Y le daría las gracias, infinitas gracias, por haber sido mi madre y por protegerme y ayudarme incondicionalmente a salir adelante, aun sin tener suficiente para ella misma.
+
+**La famosa "gallina ciega".** Una vez me dijo que me traía unos lindos zapatos de charol y de colores… y el problema fue que venía un solo zapato. ¡Jaja!
+
+**La otra maleta.** Cuando volvía de viaje nos traía algún regalo, y ese mismo regalo se lo daba al primero que pasara a saludarla. Y a nosotros nos decía: *"Tranquilo, mijo, que en la otra maleta, que viene en camino, le tengo un detallito"*.
+
+**La cartera.** Y ni hablar del pollo o la carne que guardaba en la cartera y sacaba por ahí después de una semana.
