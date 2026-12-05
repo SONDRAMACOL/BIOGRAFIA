@@ -26,6 +26,8 @@ Proyecto coordinado por su sobrina, Sondra.
 | `16-capitulo-14-la-voz-de-sus-hijos.md` | **Borrador del capítulo 14**, La voz de sus hijos (relatos de los nueve hijos) |
 | `17-capitulo-15-diecisiete-nietos.md` | **Borrador del capítulo 15**, Mi yaya (los 19 nietos y 5 bisnietos) |
 | `18-capitulo-16-su-obra.md` | **Capítulo 16**, Su obra: orden propuesto de la antología y criterios de edición |
+| `19-capitulo-16b-su-voz.md` | **Borrador del capítulo 16b**, Su voz: los 7 poemas de otros autores que declamaba |
+| `20-plan-de-fotos.md` | **Plan de fotos**: qué foto va en cada capítulo y de qué tamaño |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

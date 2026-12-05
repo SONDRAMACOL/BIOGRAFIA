@@ -45,14 +45,14 @@
 |---|---|
 | Jaime Eduardo y Alba Córdoba | 1. **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), 2. **Javier Alejandro**, 3. **Moniquita** |
 | Jaime Eduardo y Doris | 4. **Oscar Eduardo** |
-| Dorita y José | 5. **Pipe** [¿Andrés Felipe?], 6. **Camilo José** |
+| Dorita y José | 5. **Andrés Felipe, "Pipe"**, 6. **Camilo José** |
 | Magdalena | 7. **María Catalina**, 8. **José Luis** |
 | Martica | 9. **Juan Carlos**, 10. **Víctor Hugo**, 11. **Dianita** |
 | Nancho y Adriana Palacio | 12. **Adriana Alexandra** ("Adrianita"), 13. **Marthica** (Martha Cecilia) |
-| Carlitos | 14. **Ana Karina**, 15. **Luisa**, 16. **Laura**, 17. **Migue**, hijo de crianza de Carlitos, hijo de su esposa Karena [¿nombre correcto?] |
+| Carlitos | 14. **Ana Karina**, 15. **Luisa**, 16. **Laura**, 17. **Migue**, hijo de crianza de Carlitos, hijo de su esposa, Karena |
 | Gloria, "la Chiqui" | 18. **Miguel Ángel**, 19. **Juan Pablo** |
 
-Gloria Consuelo no tuvo hijos [¿es así?].
+Gloria Consuelo y Cesitar no tuvieron hijos.
 
 ---|---|
 | Jaime Eduardo y Alba Córdoba | **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), **Javier**, **Moniquita** |
@@ -118,7 +118,7 @@ Cambiaron la casa, la ciudad y los niños. Los pies cansados de Dora Alexandra e
 
 ### Los bisnietos
 
-Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: la hija de Moniquita, [¿el hijo o la hija?] de Pipe y la hija de Luisa. Hoy son cinco.
+Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: la hija de Moniquita, [¿el hijo o la hija?] de Andrés Felipe y la hija de Luisa. Hoy son cinco.
 
 Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma.
 
@@ -133,13 +133,12 @@ Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. N
 - ✅ **Le decían** "Mi yaya".
 - ✅ **Relatos:** Sondra les avisa a los nietos y agrega los que escriban.
 
+- ✅ **Pipe** es Andrés Felipe; la esposa de Carlitos (Luis Carlos Izquierdo Pinto) es **Karena**; Gloria Consuelo y Cesitar no tuvieron hijos (5 dic. 2026).
+
 ## Preguntas pendientes
 
 1. **El título:** ¿*Mi yaya*, con el subtítulo *19 nietos y 5 bisnietos*?
-2. **Pipe** ¿es Andrés Felipe, el hijo de Dorita que llegó con ella a la casa de la esquina?
-3. **Migue:** ¿la esposa de Carlitos se llama Karena?
-4. **Gloria Consuelo** ¿no tuvo hijos?
-5. **Los bisnietos nuevos:** ¿cómo se llaman la hija de Moniquita y el de Pipe? (Alaia es la de Luisa.)
-6. **Jaimito:** ¿quién escribe sobre él, vivo?
-7. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
-8. **Años de nacimiento** de los nietos, para ordenarlos.
+2. **Los bisnietos nuevos:** ¿cómo se llaman la hija de Moniquita y el de Andrés Felipe? (Alaia es la de Luisa.)
+3. **Jaimito:** ¿quién escribe sobre él, vivo?
+4. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
+5. **Años de nacimiento** de los nietos, para ordenarlos.

@@ -3,6 +3,8 @@
 **Recibidas:** 34 imágenes, pegadas en el chat el 3 dic. 2026.
 **⚠️ Importante:** las imágenes pegadas en el chat **no se guardan**. Las que queden en el libro hay que enviarlas **como archivo adjunto** (o por Drive), en la mayor resolución posible. Las fotos de papel, escaneadas a 600 ppp.
 
+**Ubicación final de cada foto en el libro:** ver `20-plan-de-fotos.md` (5 dic. 2026). F34 pasa al cap. 5 y F29 al cap. 16b.
+
 **Leyenda:** ⭐ imprescindible · ✅ usar · ❓ depende de la respuesta · ❌ descartar (no tiene enganche o está repetida)
 
 ---

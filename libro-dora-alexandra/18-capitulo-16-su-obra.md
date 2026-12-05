@@ -122,9 +122,8 @@ Propongo agrupar los poemas en cinco partes, cada una con un título tomado de s
 - [ ] **Cuadernos:** ¿algún hijo tiene cuadernos o libretas con poemas a mano?
 - [ ] **Autorización escrita de los hijos** para publicar la obra.
 
-## Preguntas para Sondra
+## Decisiones de Sondra (5 dic. 2026)
 
-1. ¿Te gusta el **orden por temas**, o prefieres otro?
-2. ¿Incluimos **todos** los poemas completos, aunque ya hayan abierto un capítulo?
-3. ¿Los **títulos de las partes** te gustan (Raíces y mar; Brindemos por la vida; Un grito liberado; Inventario de un corazón; Heme aquí)?
-4. ¿Quieres **facsímiles** de algunas hojas originales?
+- ✅ **Orden por temas**, con las cinco partes y *Mini poema* al cierre.
+- ✅ **Todos los poemas completos**, aunque ya hayan abierto un capítulo.
+- ✅ **Fotos y facsímiles:** se incluyen a media página o a página completa, según el criterio editorial. Ver `20-plan-de-fotos.md`.
