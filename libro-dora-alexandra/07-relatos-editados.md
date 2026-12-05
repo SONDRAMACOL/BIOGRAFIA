@@ -96,7 +96,18 @@ Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del cole
 ### La Fiscalía
 Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: "Mejor me hubieran matado a mí". Luego me dijo que ellos habían reconocido que habían sido ellos.
 
+### Respuesta a las tres preguntas (WhatsApp, 5 dic. 2026)
+
+**Un paseo a Ecuador.** Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
+
+**Lo que me enseñó.** Resulta complejo decir una sola cosa, porque si hay algo que deja una madre son enseñanzas. Sin embargo, me marcó entender que para ser feliz y realizarte como ser no puedes ser borrego: solo deja huella y trasciende aquel que se atreve a ser diferente.
+
+**Lo que le diría hoy.** Madre, vámonos para España a desafiar a las mejores poetas que haya dado ese país que tanto quieres conocer y que es cuna de tus autores favoritos.
+
+*(Su mayor deseo era declamar en España.)*
+
 > **Preguntas para Magdalena:**
+> - ¿En qué año fue el viaje a Pasto (cuando estabas en once)?
 > - ¿En qué conservatorio trabajaba tu mamá, y en qué ciudad? ¿Qué enseñaba? ¿En qué años?
 > - "Nos respiraba comiendo su pollo": ¿ella comía y ustedes solo miraban y olían? (Así se lee, y es muy gracioso; quiero estar segura.)
 > - ¿Qué abuelita le entregó la tienda escolar: Doralice o Petronila? ¿Dónde quedaba el colegio República de Venezuela? ¿Fue en Bogotá?

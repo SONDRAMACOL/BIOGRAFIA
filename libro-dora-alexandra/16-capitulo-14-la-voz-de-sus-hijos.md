@@ -110,6 +110,16 @@ Hoy le diría que tenía mucha razón en valorar a los amigos, los que están co
 
 **La tienda escolar.** Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: *"Voy a darle otra oportunidad…"*.
 
+**Un paseo a Ecuador.** Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
+
+**Lo que me enseñó.** Resulta complejo decir una sola cosa, porque si hay algo que deja una madre son enseñanzas. Sin embargo, me marcó entender que para ser feliz y realizarte como ser no puedes ser borrego: solo deja huella y trasciende aquel que se atreve a ser diferente.
+
+**Lo que le diría hoy.** Madre, vámonos para España a desafiar a las mejores poetas que haya dado ese país que tanto quieres conocer y que es cuna de tus autores favoritos.
+
+*(Su mayor deseo era declamar en España.)*
+
+> 📝 **Fuente:** mensajes de WhatsApp de Magdalena a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la ortografía y la puntuación.
+
 > 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" va en el capítulo 5, y la Fiscalía, en el capítulo 9. Aquí no se repiten.
 
 > 💡 **Un hilo que se repite:** Magdalena le sobaba los pies a su mamá a cambio de cuentos y de plata; décadas después, Adriana Alexandra le hacía masajes en los pies en la finca. Se puede señalar en el capítulo 15.

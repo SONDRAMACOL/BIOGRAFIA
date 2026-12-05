@@ -29,6 +29,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `19-capitulo-16b-su-voz.md` | **Borrador del capítulo 16b**, Su voz: los 7 poemas de otros autores que declamaba |
 | `20-plan-de-fotos.md` | **Plan de fotos**: qué foto va en cada capítulo y de qué tamaño |
 | `21-epilogo-la-palma.md` | **Borrador del epílogo**, La palma |
+| `22-prologo-donde-los-conoci.md` | **Borrador del prólogo**, Donde los conocí (voz de Sondra) |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
