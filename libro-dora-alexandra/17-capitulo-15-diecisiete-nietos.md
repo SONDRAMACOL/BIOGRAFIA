@@ -1,9 +1,11 @@
-# Capítulo 15: 17 nietos y 2 bisnietos (borrador 1)
+# Capítulo 15: Mi yaya (borrador 2)
+
+> 💡 **Título propuesto:** *Mi yaya*, como le decían los nietos. Subtítulo posible: *19 nietos y 5 bisnietos*. El título anterior era "17 nietos y 2 bisnietos".
 
 **Fuentes:** relato de Adriana Alexandra (`07-relatos-editados.md`); relato de Magdalena; capítulo 6, La casa de la esquina; cronología; foto de Alaia (`fotos/epilogo_alaia-regando-la-palma.webp`).
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Formato:** el mismo del capítulo 14. Una voz por nieto que quiera escribir, en primera persona, con una entrada breve en cursiva. Antes van una introducción y la lista de los nietos.
-**⚠️ Antes de publicar:** cada nieto debe aprobar su texto. Si algún nieto es menor de edad, hay que pedirles permiso a sus padres para su nombre y su foto.
+**⚠️ Antes de publicar:** cada nieto debe aprobar su texto. ✅ Todos los nietos son mayores de edad. Los bisnietos son niños: para sus nombres y fotos hay que pedir permiso a sus padres.
 
 **Fotos candidatas:** Dora con los nietos en la finca; Pepa, la guacamaya; un recital con nietos en el público; Dora con los dos bisnietos que conoció.
 
@@ -29,16 +31,30 @@
 
 ### Entrada
 
-*Le decían abuela y le decían "la Alexandra". Tuvo diecisiete nietos* [¿son 17?] *y alcanzó a conocer a dos bisnietos. Para ellos no era la declamadora de los teatros ni la mujer de las resoluciones del Concejo. Era la que esperaba con el desayuno en la finca, la del regaño fijo del día, la que ponía apodos y la que daba la bendición en el portón.*
+*Sus nietos le decían* **"Mi yaya"**. *Fueron diecinueve: diecisiete de sus ocho hijos, contando a Migue, el hijo de crianza de Carlitos, y dos de la Chiqui. Alcanzó a conocer a dos bisnietos.*
 
-*Algunos crecieron en la casa de la esquina, entre "los peludos" del tío Jaime. Otros llegaban de vacaciones. A uno lo crió como a un hijo.*
+*Para ellos no era la declamadora de los teatros ni la mujer de las resoluciones del Concejo. Era la que esperaba con el desayuno en la finca, la del regaño fijo del día, la que ponía apodos y la que daba la bendición en el portón.*
+
+*Algunos crecieron en la casa de la esquina, entre "los peludos" del abuelo Jaime. Otros llegaban de vacaciones. A uno lo crió como a un hijo.*
 
 ### Los nietos
 
-[⚠️ La lista está incompleta. Sondra, ayúdame a completarla con los 17 y el orden de nacimiento.]
+✅ Lista dada por Sondra (5 dic. 2026). Falta el año de nacimiento de cada uno.
 
 | Padres | Nietos |
 |---|---|
+| Jaime Eduardo y Alba Córdoba | 1. **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), 2. **Javier Alejandro**, 3. **Moniquita** |
+| Jaime Eduardo y Doris | 4. **Oscar Eduardo** |
+| Dorita y José | 5. **Pipe** [¿Andrés Felipe?], 6. **Camilo José** |
+| Magdalena | 7. **María Catalina**, 8. **José Luis** |
+| Martica | 9. **Juan Carlos**, 10. **Víctor Hugo**, 11. **Dianita** |
+| Nancho y Adriana Palacio | 12. **Adriana Alexandra** ("Adrianita"), 13. **Marthica** (Martha Cecilia) |
+| Carlitos | 14. **Ana Karina**, 15. **Luisa**, 16. **Laura**, 17. **Migue**, hijo de crianza de Carlitos, hijo de su esposa Karena [¿nombre correcto?] |
+| Gloria, "la Chiqui" | 18. **Miguel Ángel**, 19. **Juan Pablo** |
+
+Gloria Consuelo no tuvo hijos [¿es así?].
+
+---|---|
 | Jaime Eduardo y Alba Córdoba | **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), **Javier**, **Moniquita** |
 | Jaime Eduardo y Doris | **Oscar Eduardo** |
 | Dorita y José | **Andrés Felipe** [¿y otros?] |
@@ -102,7 +118,7 @@ Cambiaron la casa, la ciudad y los niños. Los pies cansados de Dora Alexandra e
 
 ### Los bisnietos
 
-Alcanzó a conocer a dos bisnietos [¿quiénes?]. Hoy son seis [¿?].
+Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: la hija de Moniquita, [¿el hijo o la hija?] de Pipe y la hija de Luisa. Hoy son cinco.
 
 Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma.
 
@@ -110,12 +126,20 @@ Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. N
 
 ---
 
-## Preguntas para Sondra y la familia
+## Respuestas de Sondra (5 dic. 2026)
 
-1. **La lista completa de los 17 nietos**, con sus padres y, si es posible, el año de nacimiento. ¿Los hijos de la Chiqui cuentan entre los 17?
-2. **Los bisnietos:** ¿cuáles dos alcanzó a conocer? ¿Hoy son seis? ¿Cómo se llaman y de quién son?
-3. **¿Qué nietos van a escribir?** Además de Adriana Alexandra, ¿alguien de los que crecieron en la casa de la esquina, como Javier, Moniquita o Andrés Felipe?
-4. **Jaimito:** ¿quién escribe sobre él, vivo?
-5. **¿Cómo le decían los nietos?** ¿Abuela, abuelita, "la Alexandra", otro apodo?
-6. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
-7. **¿Hay algún nieto menor de edad** que vaya a aparecer con nombre o foto?
+- ✅ **Los nietos:** 19 (lista arriba). Todos son mayores de edad.
+- ✅ **Bisnietos:** conoció a Nicolle y Alejandro (hijos de Javier Alejandro). Hoy son 5.
+- ✅ **Le decían** "Mi yaya".
+- ✅ **Relatos:** Sondra les avisa a los nietos y agrega los que escriban.
+
+## Preguntas pendientes
+
+1. **El título:** ¿*Mi yaya*, con el subtítulo *19 nietos y 5 bisnietos*?
+2. **Pipe** ¿es Andrés Felipe, el hijo de Dorita que llegó con ella a la casa de la esquina?
+3. **Migue:** ¿la esposa de Carlitos se llama Karena?
+4. **Gloria Consuelo** ¿no tuvo hijos?
+5. **Los bisnietos nuevos:** ¿cómo se llaman la hija de Moniquita y el de Pipe? (Alaia es la de Luisa.)
+6. **Jaimito:** ¿quién escribe sobre él, vivo?
+7. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
+8. **Años de nacimiento** de los nietos, para ordenarlos.

@@ -18,7 +18,21 @@ Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano.
 
 Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no tenía ninguna claridad sobre los asesinos. Sin que nos diéramos cuenta, se fue a la Fiscalía a preguntar por el caso, y al no recibir respuesta se fue encendiendo [¿"e iba incendiando la Fiscalía"?]. Por fortuna, como allí la conocían, nos llamaron a la casa para que fuéramos por ella. Fue doloroso ver esa escena: cómo gritaba pidiendo justicia.
 
+### Respuesta a las tres preguntas (WhatsApp, 5 dic. 2026)
+
+**El secreto de la casa de Estonia.** Indudablemente, yo creo que soy la que más recuerdos tiene de ella que nadie más sabe, por todo el tiempo que compartimos.
+
+Se llevó con ella secretos que eran solamente de ella y míos, y que todavía hoy lo siguen siendo. Pero hay uno que hoy se puede contar: hipotecó la casa de Estonia para prestarle el dinero a Isabel [¿quién era Isabel?], que estaba pasando por un apuro económico. Isabel, por supuesto, le cumplió en el momento en que le dijo. Pero ni mi papá se dio cuenta [¿nunca lo supo?]. Nadie más lo sabía. Lo supieron todos cuando Isabel, el último diciembre antes de la partida de mi mamá [¿diciembre de 2014?], lo contó delante de todos: que lo que hizo mi mamá nunca en la vida lo había recibido de nadie, y que nunca lo iba a olvidar.
+
+Precisamente con ese secreto me enseñó el valor de la amistad. Y eso fue lo que les demostró a cada uno de sus amigos.
+
+Hoy le diría que tenía mucha razón en valorar a los amigos, los que están contigo en las buenas y en las malas. Muchos de sus amigos, que hoy son mis amigos, lo confirman.
+
 > **Preguntas para Dorita:**
+> - ¿Quién era Isabel? ¿Una amiga de tu mamá? ¿Se puede poner su nombre completo, o se deja solo "Isabel"?
+> - ¿En qué año fue la hipoteca?
+> - "El último diciembre antes de la partida": ¿diciembre de 2014, antes de que muriera tu mamá?
+> - ¿Tu papá nunca lo supo?
 > - ¿En qué programa o grabación trabajaba tu mamá en Bogotá?
 > - ¿Quiénes eran Pedro Ángel y Marichal? ¿Dónde quedaba el estudio?
 > - ¿Cuáles son los poemas de esos siete años? Si existen, serían un tesoro para el libro.

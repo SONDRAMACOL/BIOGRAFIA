@@ -90,7 +90,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
 | 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
 | 14 | **La voz de sus hijos** | Los relatos de Dorita, Gloria y los demás | *Brindis al amor* |
-| 15 | **17 nietos y 2 bisnietos** | Los relatos de los nietos | ✅ *Mi hermosa Colombia* |
+| 15 | **Mi yaya** *(propuesto; antes "17 nietos y 2 bisnietos")* | Los relatos de los 19 nietos; los 5 bisnietos | ✅ *Mi hermosa Colombia* |
 | 16 | **Su obra** | Antología completa | — |
 | 16b | ✅ **Su voz: los poemas que la gente asociaba con ella** | Los 7 poemas de otros autores que declamaba y que el público identificaba con ella: «Guaja», «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Relato de Sergio Stepansky», «Píntame angelitos negros». Para cada uno: fragmento, **crédito completo del autor**, una breve reseña y el recuerdo de cómo lo declamaba Dora (sus gestos, sus carcajadas en «Despecho», dónde lo dijo). Fichas en `10-repertorio-declamado.md` | — (cada ficha abre con su propio fragmento) |
 | — | **Epílogo** | Cierre: **la palma.** En El Refugio descansan Cesitar, el profesor Izquierdo, Dora, Jaime Eduardo y doña Petronila. Ella quería volver a la vida como un árbol o un rosal; hoy es una palma, en la tierra de la "Villa de las Palmas" que la adoptó. La foto de su bisnieta Alaia, que no la conoció, regando la palma | *Mini poema* |

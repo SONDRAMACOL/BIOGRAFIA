@@ -68,7 +68,15 @@ Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano.
 
 > 📝 **Nota editorial:** el relato de Dorita sobre la Fiscalía ya se cuenta en el capítulo 9. Aquí se omite para no repetirlo. Si Dorita prefiere que su texto vaya completo, se reincorpora.
 
-[Dorita, ¿quieres agregar algo más? Un recuerdo feliz con tu mamá, algo que ella te enseñó, cómo era como abuela de tus hijos.]
+**El secreto de la casa de Estonia.** Indudablemente, yo creo que soy la que más recuerdos tiene de ella que nadie más sabe, por todo el tiempo que compartimos.
+
+Se llevó con ella secretos que eran solamente de ella y míos, y que todavía hoy lo siguen siendo. Pero hay uno que hoy se puede contar: hipotecó la casa de Estonia para prestarle el dinero a Isabel [¿quién era Isabel?], que estaba pasando por un apuro económico. Isabel, por supuesto, le cumplió en el momento en que le dijo. Pero ni mi papá se dio cuenta [¿nunca lo supo?]. Nadie más lo sabía. Lo supieron todos cuando Isabel, el último diciembre antes de la partida de mi mamá [¿diciembre de 2014?], lo contó delante de todos: que lo que hizo mi mamá nunca en la vida lo había recibido de nadie, y que nunca lo iba a olvidar.
+
+Precisamente con ese secreto me enseñó el valor de la amistad. Y eso fue lo que les demostró a cada uno de sus amigos.
+
+Hoy le diría que tenía mucha razón en valorar a los amigos, los que están contigo en las buenas y en las malas. Muchos de sus amigos, que hoy son mis amigos, lo confirman.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Dorita a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la puntuación y algunas palabras de la transcripción ("lo supieron en centro In okay" se leyó como "lo supieron todos cuando"). Dorita debe confirmar esa frase.
 
 ---
 

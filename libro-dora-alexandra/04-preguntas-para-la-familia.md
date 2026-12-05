@@ -20,7 +20,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 ## 🏠 La casa de la esquina (posible eje del libro)
 
 - [x] **¿Sigue en pie?** No. Después de la muerte de Jaime vivieron allí unos años más; luego se fueron a Cali y la arrendaron. En la sucesión, tras la muerte de Dora, se vendió. Hoy hay un edificio de 4 pisos con apartamentos y un restaurante en el primer piso.
-- [ ] **Dirección exacta** y barrio. ¿Es la Carrera 31 n.º 45-07, barrio Estonia, la de la tarjeta del aniversario de 2016?
+- [ ] **Dirección exacta** y barrio. ✅ Dorita la llama "la casa de Estonia": está en el **barrio Estonia**. ¿Es la Carrera 31 n.º 45-07, la de la tarjeta del aniversario de 2016?
 - [ ] **¿Desde qué año** vivió allí la familia? ¿En qué año se fueron a Cali?
 - [ ] Si se fueron a Cali, ¿por qué murió en Palmira? ¿Volvió al final?
 - [ ] **La foto de la moto** (Dora con su amiga Yasmina) es la única que tenemos de la casa. ¿Hay más fotos de la fachada o del interior?
@@ -84,7 +84,7 @@ Tú dijiste que lo gestionas:
 
 - [x] **Edad de César:** ✅ tenía **32 años** (confirmado por Sondra).
 - [ ] **Tu abuela:** ¿Doralice Ramírez se volvió a casar con un señor **Bernal**? Gloria la llama "Dora Pinto de Bernal".
-- [ ] **"17 nietos y 2 bisnietos… hoy son 6":** ¿hoy son 6 bisnietos?
+- [x] **Nietos y bisnietos:** ✅ 19 nietos (17 de los ocho hijos, con Migue, y 2 de la Chiqui) y 5 bisnietos hoy; conoció a 2 (Nicolle y Alejandro). Le decían "Mi yaya". Lista en el capítulo 15.
 - [x] **La empresaria:** ✅ cerámicas, luego muebles (a la par con El Refugio), luego la loma y las orellanas. El Refugio y la loma están en Los Ceibos (El Cerrito). Las orellanas fracasaron por falta de apoyo del gobierno.
   - [ ] Fotos de El Refugio, del cultivo de orellanas, de los muebles, de las cerámicas y del buldócer.
   - [ ] Años aproximados de cada negocio, si alguno de los hijos los recuerda.
