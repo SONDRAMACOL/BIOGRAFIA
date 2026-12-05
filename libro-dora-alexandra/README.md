@@ -34,6 +34,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `24-capitulo-2-de-nina-a-esposa.md` | **Borrador del capítulo 2**, De niña a esposa (1957 a 1959) |
 | `25-capitulo-3-madre-de-ocho.md` | **Borrador del capítulo 3**, Madre de ocho, que sumaban nueve (1959 a ~1973) |
 | `26-capitulo-4-el-despertar-de-una-artista.md` | **Borrador del capítulo 4**, El despertar de una artista (años 60 a 1983) |
+| `27-capitulo-5-la-mujer-apasionada.md` | **Borrador del capítulo 5**, La mujer apasionada |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
