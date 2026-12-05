@@ -36,6 +36,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `26-capitulo-4-el-despertar-de-una-artista.md` | **Borrador del capítulo 4**, El despertar de una artista (años 60 a 1983) |
 | `27-capitulo-5-la-mujer-apasionada.md` | **Borrador del capítulo 5**, La mujer apasionada |
 | `28-capitulo-7-la-maestra-y-la-poeta-rebelde.md` | **Borrador del capítulo 7**, La maestra y la poeta rebelde |
+| `29-capitulo-8-sus-manos-la-empresaria.md` | **Borrador del capítulo 8**, Sus manos: la empresaria |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
