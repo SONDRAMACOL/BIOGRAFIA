@@ -1,5 +1,7 @@
 # Tareas de Sondra: datos y material por conseguir
 
+> ⭐ **Desde el 5 dic. 2026, la lista de trabajo es `31-pendientes-por-persona.md`**, ordenada por persona. Este archivo queda como registro de lo resuelto.
+
 Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla, o simplemente envíame la respuesta y yo la actualizo.
 
 **Última actualización:** 29 nov. 2026
