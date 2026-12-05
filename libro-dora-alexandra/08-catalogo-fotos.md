@@ -27,7 +27,7 @@
 | F33 | Blanco y negro, declamando ante un micrófono de pie, abrigo brillante | ✅ Mejor resolución que la que teníamos | Cap. 4 | ¿Dónde fue? ¿Es el recital de la Universidad de Panamá (1973)? |
 | F6 | Declamando con micrófono en un salón colonial: piano de cola, sillas talladas, retratos, piso ajedrezado; público de pie | ⭐ | Cap. 11 (Volver a nacer) | ¿Dónde es? ¿Qué año (¿2001 a 2004?)? ¿Quiénes son la señora de lila, la de amarillo y el señor de traje? |
 | F25 | Dora de rosado, riendo, abrazada a un señor de traje frente a un escudo y una bandera | ✅ Mucha alegría | Cap. 11 | ¿Quién es él (¿un alcalde?)? ¿Qué escudo es? ¿Fue un homenaje? ¿Año? |
-| F4 | Baúl antiguo con la carátula del LP **"Lloras, Panamá querida"**, radio, lámpara, balanza | ⭐ | Cap. 4, junto al código QR del audio | ¿Dónde se tomó? ¿Es una exposición, un museo, El Refugio? ¿Quién tiene hoy el disco? |
+| F4 | Baúl antiguo con la carátula del LP **"Lloras, Panamá querida"**, radio, lámpara, balanza | ⭐ ✅ Archivo guardado: `fotos/F4_baul-con-lp-lloras-panama-querida.webp` (1448 × 1086 px). Está en **El Refugio**. Es la **carátula** (no la contracarátula): título en rojo, Dora de cuerpo entero en el centro y un collage de fotos de multitudes y soldados. No trae la lista de poemas | Cap. 4, junto al código QR del audio | ¿Qué muestran las fotos del collage? ¿Los sucesos del 9 de enero de 1964 en la Zona del Canal? Falta foto de cerca de la **contracarátula** (los 10 poemas) y de la **placa** que está dentro del baúl |
 
 ## 3. Documentos
 
