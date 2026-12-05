@@ -37,6 +37,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `27-capitulo-5-la-mujer-apasionada.md` | **Borrador del capítulo 5**, La mujer apasionada |
 | `28-capitulo-7-la-maestra-y-la-poeta-rebelde.md` | **Borrador del capítulo 7**, La maestra y la poeta rebelde |
 | `29-capitulo-8-sus-manos-la-empresaria.md` | **Borrador del capítulo 8**, Sus manos: la empresaria |
+| `30-capitulo-8b-dora-la-guaquera.md` | **Borrador del capítulo 8b**, Dora, la guaquera |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
