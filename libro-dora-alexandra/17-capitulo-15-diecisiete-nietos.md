@@ -2,7 +2,7 @@
 
 > 💡 **Título propuesto:** *Mi yaya*, como le decían los nietos. Subtítulo posible: *19 nietos y 5 bisnietos*. El título anterior era "17 nietos y 2 bisnietos".
 
-**Fuentes:** relato de Adriana Alexandra (`07-relatos-editados.md`); relato de Magdalena; capítulo 6, La casa de la esquina; cronología; foto de Alaia (`fotos/epilogo_alaia-regando-la-palma.webp`).
+**Fuentes:** relatos de Adriana Alexandra y de María Catalina (`07-relatos-editados.md`); relato de Magdalena; capítulo 6, La casa de la esquina; cronología; foto de Alaia (`fotos/epilogo_alaia-regando-la-palma.webp`).
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Formato:** el mismo del capítulo 14. Una voz por nieto que quiera escribir, en primera persona, con una entrada breve en cursiva. Antes van una introducción y la lista de los nietos.
 **⚠️ Antes de publicar:** cada nieto debe aprobar su texto. ✅ Todos los nietos son mayores de edad. Los bisnietos son niños: para sus nombres y fotos hay que pedir permiso a sus padres.
@@ -98,6 +98,19 @@ Recuerdo que, días antes de morir, estábamos en su habitación con mi papá. Y
 Fue la última vez que pude cruzar palabras con mi abuelita.
 
 > 📝 **Nota editorial:** algunos fragmentos de este relato aparecen también en los capítulos 7, 12 y 13, contados por la narradora. Aquí va completo, en su voz. En la edición final se decide si en los otros capítulos se deja solo una frase y una remisión aquí.
+
+---
+
+### María Catalina
+*Hija de Magdalena. Su abuela le regaló una libreta para escribir poemas, y le enseñó a declamar.*
+
+Hablar de mi abuela no es fácil para mí, porque siento que es una sombra que se proyecta desde un objeto que ya no existe. Como el fresco que viene de un enorme parasol: cuando alzas la mirada, ya no hay nada allá arriba de tu cabeza. Acá te voy a contar algunas cosas.
+
+Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años, y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria, y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "Una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella, y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Ante su incrédula aprobación, me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación, y me gané el segundo puesto, con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
+
+> 📝 **Fuente:** texto enviado a Sondra el 5 dic. 2026. Solo se ajustó la puntuación. Empieza con "Acá te voy a contar algunas cosas": si manda más recuerdos, se agregan aquí.
+
+> 💡 **Un hilo:** Adriana Alexandra y María Catalina, dos nietas, aprendieron a declamar con ella. A una le dijo "tome aire, respire y VOCALICE"; a la otra le dudó toda una tarde que hubiera escrito el poema sola.
 
 ---
 

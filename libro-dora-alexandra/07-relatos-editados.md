@@ -139,3 +139,18 @@ Fue la última vez que pude cruzar palabras con mi abuelita.
 > - ¿Con quién jugaba ajedrez?
 > - ¿Dónde estudiaste actuación y en qué año empezaste? (Es el cierre perfecto de esa última escena.)
 > - ¿Quieres agregar algo sobre lo que significó para ti llevar el nombre "Alexandra"?
+
+---
+
+## María Catalina, nieta (hija de Magdalena)
+
+*Texto enviado a Sondra el 5 dic. 2026. Solo se ajustó la puntuación. Uso en el libro: capítulo 15.*
+
+Hablar de mi abuela no es fácil para mí, porque siento que es una sombra que se proyecta desde un objeto que ya no existe. Como el fresco que viene de un enorme parasol: cuando alzas la mirada, ya no hay nada allá arriba de tu cabeza. Acá te voy a contar algunas cosas.
+
+Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años, y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria, y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "Una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella, y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Ante su incrédula aprobación, me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación, y me gané el segundo puesto, con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
+
+> **Preguntas para María Catalina:**
+> - ¿Conservas el poema "Una rosa de invierno", o la libreta?
+> - ¿En qué año y en qué colegio fue el concurso?
+> - ¿Quieres agregar más recuerdos? ("Acá te voy a contar algunas cosas…")
