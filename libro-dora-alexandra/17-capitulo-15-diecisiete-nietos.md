@@ -1,0 +1,121 @@
+# Capítulo 15: 17 nietos y 2 bisnietos (borrador 1)
+
+**Fuentes:** relato de Adriana Alexandra (`07-relatos-editados.md`); relato de Magdalena; capítulo 6, La casa de la esquina; cronología; foto de Alaia (`fotos/epilogo_alaia-regando-la-palma.webp`).
+**Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+**Formato:** el mismo del capítulo 14. Una voz por nieto que quiera escribir, en primera persona, con una entrada breve en cursiva. Antes van una introducción y la lista de los nietos.
+**⚠️ Antes de publicar:** cada nieto debe aprobar su texto. Si algún nieto es menor de edad, hay que pedirles permiso a sus padres para su nombre y su foto.
+
+**Fotos candidatas:** Dora con los nietos en la finca; Pepa, la guacamaya; un recital con nietos en el público; Dora con los dos bisnietos que conoció.
+
+---
+
+## Poema de apertura
+
+> *En mi hermosa Colombia de extensas dimensiones*
+> *siempre habrá un lugar para el viajero errante,*
+> *[…]*
+> *Y si no quieres mirar tanta injusticia,*
+> *ve y dona tu pupila en cualquier banco;*
+> *así harás que una parte de tu cuerpo*
+> *logre sobrevivir por muchos años.*
+>
+> **Dora Alexandra** (firmado "Yajaira"), *Mi hermosa Colombia*
+
+> 📝 **Por qué este poema aquí:** no es un poema tierno. Es una sátira dura del país que ella veía. Abre el capítulo de los nietos porque es la herencia que les dejó: no mirar para otro lado. Si Sondra prefiere otro fragmento del poema, se cambia.
+
+---
+
+## Borrador
+
+### Entrada
+
+*Le decían abuela y le decían "la Alexandra". Tuvo diecisiete nietos* [¿son 17?] *y alcanzó a conocer a dos bisnietos. Para ellos no era la declamadora de los teatros ni la mujer de las resoluciones del Concejo. Era la que esperaba con el desayuno en la finca, la del regaño fijo del día, la que ponía apodos y la que daba la bendición en el portón.*
+
+*Algunos crecieron en la casa de la esquina, entre "los peludos" del tío Jaime. Otros llegaban de vacaciones. A uno lo crió como a un hijo.*
+
+### Los nietos
+
+[⚠️ La lista está incompleta. Sondra, ayúdame a completarla con los 17 y el orden de nacimiento.]
+
+| Padres | Nietos |
+|---|---|
+| Jaime Eduardo y Alba Córdoba | **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), **Javier**, **Moniquita** |
+| Jaime Eduardo y Doris | **Oscar Eduardo** |
+| Dorita y José | **Andrés Felipe** [¿y otros?] |
+| Nancho y Adriana Palacio | **Adriana Alexandra**, **Martha Cecilia** |
+| Martica | [¿?] |
+| Magdalena | [¿?] |
+| Gloria Consuelo | [¿?] |
+| Carlitos | **Luisa** [¿y otros?] |
+| Gloria, "la Chiqui" | [¿Sus hijos cuentan entre los 17?] |
+
+---
+
+### Jaimito, el primero
+*30 de mayo de 1980 a 24 de junio de 2005. El primer nieto. Lo criaron Dora y Jaime como a un hijo menor; fue su conductor, su compañía y su alcahuete. Su historia está en el capítulo 12.*
+
+[✍️ Un recuerdo de él, escrito por Javier o Moniquita, sus hermanos, o por otro primo. Aquí va el Jaimito vivo, no su muerte.]
+
+---
+
+### Adriana Alexandra
+*Hija de Nancho y de Adriana Palacio. Lleva el nombre artístico de su abuela, y es la única de la familia que estudió actuación.*
+
+Mi abuela fue en mi vida una experiencia completa. Una abuela poco convencional, siempre tan especial, única, fuerte, auténtica y sincera. Nunca le tembló la voz para decir NO, para ser fiel a sus convicciones y a sus sueños. Me enorgullece llevar su nombre y sentir que un poco de su esencia habita en mí.
+
+Tenía muchos *hobbies* y oficios: pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser, diseñar, el ajedrez, la agricultura, negociar, los cambalaches con mi papá… Pero su prioridad siempre fue amar a sus hijos y a sus nietos.
+
+Recuerdo la felicidad y la ilusión con que nos recibía a toda la familia en la finca: nos esperaba en la mañana con el desayuno, y en la noche salía al portón a darnos la bendición antes de irnos. Recuerdo lo feliz que era al despertarse, bien temprano. Lo primero que hacía era beberse su café, darle la ronda a la finca y saludar a Pepa, su guacamaya, que la acompañó tantos años, y ponerse a conversar con ella mientras estaba listo el desayuno. Era su ritual. No podía quedarse quieta: se ponía sus botas negras y a trabajar, a subir y bajar montañas.
+
+Pasar vacaciones con mi abuela era tener menos energía que ella: pelar maíz, desgranar arvejas, limpiar, hacerle masajes en los pies, el regaño fijo del día, no poder dormir bien… Y era saber que, sucediera lo que sucediera, ella siempre nos iba a cuidar. Ella era el lugar seguro.
+
+Cuando iba tarde a un recital, se enojaba con todos. Le irritaba que le dirigiéramos la palabra cuando estaba a punto de ganar o de perder una partida de ajedrez. Para todos había amor y apodos; a mí, por ejemplo, me decía "cuatro mechas", "pie de lancha", que parecía un gallo cantando, entre otros.
+
+Pero también crecí admirándola, viéndola brillar en cada escenario, entre luces, vestidos y su cabello negro siempre libre. Ir a sus recitales era el mejor plan. Cuando la escuchaba declamar, solo sentía lo fuerte, pura y sincera que era su interpretación; sentía su dolor y su fuerza, esa que les daba sentido a todos los versos, cargados de interrogantes y de respuestas que mostraban su caminar por la vida.
+
+Desde muy pequeña me interesé por el arte. Recuerdo mi primer recital, en primaria: ella me ayudó a practicar y me regañaba por no vocalizar. Me decía: *"Mija, tome aire, respire y VOCALICE"*. La que terminaba respirando profundo era ella.
+
+Veía a mi abuela invencible, como un roble, como si nada la pudiera doblegar. Tanto, que cuando me dieron la noticia de que estaba enferma, en mi cabeza solo pensaba: "Mi abuela saldrá bien, no hay de qué preocuparse".
+
+Recuerdo que, días antes de morir, estábamos en su habitación con mi papá. Yo le pedía a él que me dejara estudiar teatro: ya tenía la academia y eso me hacía mucha ilusión. Él me daba mil vueltas y excusas para decirme que no. Con lágrimas en los ojos, me quedé callada. Y mi abuelita, con la poca fuerza que tenía en ese momento, solo le dijo: *"Deje que la niña estudie lo que quiere"*. Mi papá la miró y asintió con la cabeza.
+
+Fue la última vez que pude cruzar palabras con mi abuelita.
+
+> 📝 **Nota editorial:** algunos fragmentos de este relato aparecen también en los capítulos 7, 12 y 13, contados por la narradora. Aquí va completo, en su voz. En la edición final se decide si en los otros capítulos se deja solo una frase y una remisión aquí.
+
+---
+
+### [Otros nietos]
+
+[✍️ Los relatos de los demás nietos que quieran escribir. Sugerencia: las mismas tres preguntas que a los hijos, adaptadas:
+- un recuerdo de tu abuela que nadie más tiene;
+- algo que te enseñó o que heredaste de ella;
+- lo que le dirías hoy.]
+
+---
+
+### Los pies de la abuela
+
+Hay cosas que pasan de una generación a otra sin que nadie las enseñe. Cuando eran niños, Magdalena y sus hermanos le sobaban los pies a su mamá a cambio de cuentos, y cuando querían renunciar ella les subía el pago. Décadas después, en la finca, sus nietos le hacían masajes en los pies, entre pelar maíz y desgranar arvejas.
+
+Cambiaron la casa, la ciudad y los niños. Los pies cansados de Dora Alexandra eran los mismos.
+
+### Los bisnietos
+
+Alcanzó a conocer a dos bisnietos [¿quiénes?]. Hoy son seis [¿?].
+
+Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma.
+
+*(Esa historia cierra el libro, en el epílogo.)*
+
+---
+
+## Preguntas para Sondra y la familia
+
+1. **La lista completa de los 17 nietos**, con sus padres y, si es posible, el año de nacimiento. ¿Los hijos de la Chiqui cuentan entre los 17?
+2. **Los bisnietos:** ¿cuáles dos alcanzó a conocer? ¿Hoy son seis? ¿Cómo se llaman y de quién son?
+3. **¿Qué nietos van a escribir?** Además de Adriana Alexandra, ¿alguien de los que crecieron en la casa de la esquina, como Javier, Moniquita o Andrés Felipe?
+4. **Jaimito:** ¿quién escribe sobre él, vivo?
+5. **¿Cómo le decían los nietos?** ¿Abuela, abuelita, "la Alexandra", otro apodo?
+6. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
+7. **¿Hay algún nieto menor de edad** que vaya a aparecer con nombre o foto?

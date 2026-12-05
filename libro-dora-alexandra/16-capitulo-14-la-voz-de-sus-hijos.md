@@ -2,7 +2,7 @@
 
 **Fuentes:** relatos de Dorita, Magdalena y Gloria "la Chiqui" (`07-relatos-editados.md`); cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
-**Formato propuesto:** en este capítulo la narradora se hace a un lado. Cada hijo habla con su propia voz y va en primera persona, con una entrada breve en cursiva que lo presenta. El orden es el de nacimiento, y la Chiqui va al final, como "la hija número nueve".
+**Formato:** ✅ aprobado por Sondra (5 dic. 2026). En este capítulo la narradora se hace a un lado. Cada hijo habla con su propia voz y va en primera persona, con una entrada breve en cursiva que lo presenta. El orden es el de nacimiento, y la Chiqui va al final, como "la hija número nueve".
 **⚠️ Antes de publicar:** cada hijo debe leer y aprobar su texto. Los relatos que ya tenemos son transcripciones editadas de notas de voz y mensajes.
 
 **Estado de los relatos:**
@@ -109,7 +109,7 @@ Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano.
 ---
 
 ### Gloria Consuelo, "Chelito"
-*26 de septiembre de 1966. La séptima. Vive en Panamá desde el año 2000, el país al que su madre le dedicó un disco, *Lloras Panamá querida* (1973).*
+*26 de septiembre de 1966. La séptima. Vive en Panamá desde el año 2000. Quería irse lejos de Palmira, y Panamá era el lugar más fácil para llegar: allí había amigos de su mamá, el país al que ella le había dedicado un disco,* Lloras Panamá querida *(1973).*
 
 [❌ Falta su relato.]
 
@@ -161,14 +161,15 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 ---
 
-## Preguntas para Sondra y la familia
+## Decisiones de Sondra (5 dic. 2026)
 
-1. **¿Te gusta el formato** de una voz por hijo, en primera persona y en orden de nacimiento, con la Chiqui al final?
-2. **Faltan cinco relatos:** Nancho, Martica, Gloria Consuelo y Carlitos, más los dos *in memoriam* (Jaime Eduardo y César). ¿A quién se le pide cada uno? Te propongo mandarles a todos tres preguntas iguales:
-   - un recuerdo de tu mamá que nadie más tiene;
-   - algo que te enseñó;
-   - lo que le dirías hoy.
-3. **Extensión:** ¿un tope de una a dos páginas por hijo, para que el capítulo quede equilibrado?
-4. **Las omisiones:** quité de aquí la Fiscalía (Dorita y Magdalena), la comida (Magdalena) y la frase a Sondra (la Chiqui). ¿Estás de acuerdo?
-5. **Gloria Consuelo y Panamá:** ¿se fue a Panamá por algo relacionado con su mamá, o fue coincidencia?
-6. **Las preguntas pendientes** de Dorita, Magdalena y la Chiqui siguen en `07-relatos-editados.md`.
+- ✅ **Formato:** una voz por hijo.
+- ✅ **Relatos que faltan:** Sondra ya se los pidió a los hermanos.
+- ✅ **Extensión:** sin tope; se ajusta en la edición.
+- ✅ **Gloria Consuelo y Panamá:** quería irse lejos de Palmira, y a Panamá era más fácil llegar porque allí había amigos de su mamá.
+
+## Preguntas pendientes
+
+1. **Las omisiones:** quité de aquí la Fiscalía (Dorita y Magdalena), la comida (Magdalena) y la frase a Sondra (la Chiqui). ¿Estás de acuerdo?
+2. **Los dos *in memoriam*:** ¿quién escribe sobre Jaime Eduardo y quién sobre César?
+3. **Las preguntas pendientes** de Dorita, Magdalena y la Chiqui siguen en `07-relatos-editados.md`.

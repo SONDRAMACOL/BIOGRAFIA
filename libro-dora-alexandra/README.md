@@ -24,6 +24,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `14-capitulo-12-el-tercer-golpe.md` | **Borrador del capítulo 12**, El tercer golpe (Jaimito, 2005; la enfermedad) |
 | `15-capitulo-13-su-nombre-en-la-biblioteca.md` | **Borrador del capítulo 13**, Su nombre en la biblioteca (2014 a 2016) |
 | `16-capitulo-14-la-voz-de-sus-hijos.md` | **Borrador del capítulo 14**, La voz de sus hijos (relatos de los nueve hijos) |
+| `17-capitulo-15-diecisiete-nietos.md` | **Borrador del capítulo 15**, 17 nietos y 2 bisnietos |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 
