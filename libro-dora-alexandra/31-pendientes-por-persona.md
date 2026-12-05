@@ -184,6 +184,16 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Archivos originales en alta resolución** de las fotos del libro. Las prioritarias están en `20-plan-de-fotos.md`.
 - [ ] **Fotos que faltan:** con los ocho hijos, con Jaime, de Cesitar cantando, de Jaimito con ella, del acto de la biblioteca, con los nietos en la finca, de las cerámicas, los muebles y el buldócer, de Doralice y de Dora niña.
 
+## 19b. Julio Yao (poeta panameño, amigo de Dora)
+
+- [ ] **Sondra:** ¿de dónde salió su texto sobre el *Canto a Camilo Torres*? (Enlace, fecha, publicación.)
+- [ ] **¿La familia tiene contacto con él?** Pedirle:
+  - permiso para publicar los poemas del disco, completos o en fragmentos;
+  - la lista de los diez poemas del LP y sus textos;
+  - un testimonio sobre Dora: Panamá en 1972, el disco, el concurso de 1975, el homenaje de 2014 y sus últimos días.
+- [ ] **Confirmar con otra fuente** lo del concurso de 1975 (el empate, el estadio, el jurado).
+- [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali, y que el homenaje fue el 8 de noviembre. Los documentos oficiales dicen 12 de enero, en Palmira, y 7 de noviembre. ¿Dónde murió?
+
 ## 20. Permisos y revisiones antes de imprimir
 
 - [ ] **Autorización escrita de los hijos** para publicar la obra de Dora.

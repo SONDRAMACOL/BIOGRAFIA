@@ -58,7 +58,7 @@ En Colombia, una obra entra al dominio público **80 años después de la muerte
 | "Angelitos negros" | Andrés Eloy Blanco (1955) | ❌ Protegido en Colombia hasta 2035 |
 | *Pena y alegría del amor* (libro, 1941) | Rafael de León (1982) | ❌ Protegido hasta 2062 |
 | «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Guaja» | Varios | ❌ Protegidos: ver `10-repertorio-declamado.md` |
-| Poemas de *Lloras Panamá querida* | Julio Yao | ❌ Protegido |
+| Poemas de *Lloras Panamá querida*, incluido el *Canto a Camilo Torres* | Julio Yao (vivo; escribía en 2022) | ❌ Protegido. Como está vivo y era amigo de Dora, **hay que pedirle permiso directamente**; también podría escribir un testimonio |
 | "Puño libertario" (dedicado a Dora) | Narval | ❌ Hace falta su autorización |
 | "El dulce milagro" | Juana de Ibarbourou (1979) | ❌ Protegido en Colombia hasta 2059. Opciones: pedir permiso a sus herederos, o usar solo la primera estrofa como epígrafe |
 

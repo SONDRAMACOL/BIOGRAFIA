@@ -1,6 +1,6 @@
 # Capítulo 4: El despertar de una artista (borrador 1)
 
-**Fuentes:** hoja de vida y recortes de prensa (scan A, pp. 1 a 9 y 17); artículos y resoluciones (scan B, pp. 2, 6, 8 y 9); relato de Dorita; foto F4 (el baúl con el LP); relatos de Sondra; cronología.
+**Fuentes:** texto de Julio Yao sobre el *Canto a Camilo Torres* (hacia 2022; `material-original/texto-Julio-Yao_Canto-a-Camilo-Torres.md`); hoja de vida y recortes de prensa (scan A, pp. 1 a 9 y 17); artículos y resoluciones (scan B, pp. 2, 6, 8 y 9); relato de Dorita; foto F4 (el baúl con el LP); relatos de Sondra; cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Período:** de los años sesenta, en Bogotá, a 1983 (Quito). Su obra escrita y su trabajo de maestra van en el capítulo 7.
 **Fotos:** F8 (recorte con la flor en el pelo), F33 (ante el micrófono) y F4 (el baúl con el LP, junto al código QR del disco), las tres a media página.
@@ -51,11 +51,17 @@ Y allí, según Dorita, *"nació como declamadora"*: en el estudio de **Pedro Á
 
 En Cartagena ganó el **primer lugar del Encuentro Nacional de Declamadores "Luis Carlos López"** [⚠️ ¿1967 o 1971? Las fuentes no coinciden]. Era el premio del poeta de la ciudad, el de los *"zapatos viejos"*.
 
-### Caracas, 1972: Berta Singerman
+### Caracas: Berta Singerman
 
-En 1972, en Caracas, fue a oír a **Berta Singerman**, la argentina, la declamadora más famosa de su tiempo. Según la prensa, en pleno recital Singerman la invitó a subir, le dedicó su repertorio y la consideró *"una digna sucesora"*. [¿Cómo supo Singerman que estaba allí? ¿Qué declamó Dora?]
+En Caracas [⚠️ ¿1971 o 1972? La prensa dice 1972; Julio Yao, 1971, en el hotel Caracas Hilton] compartió escenario con **Berta Singerman**, la argentina, la declamadora más famosa de su tiempo. Según la prensa, Singerman le dedicó su repertorio y la consideró *"una digna sucesora"*. Julio Yao, que conoció a Dora meses después, cuenta que Singerman la escuchó con lágrimas en los ojos y exclamó: *"Ya puedo morir en paz"*. [¿Qué declamó Dora?]
 
 Para una mujer de veintinueve años con ocho hijos, que había aprendido en los sets y en las tertulias, era la consagración.
+
+### Panamá, septiembre de 1972
+
+En septiembre de 1972 llegó a Panamá. Llevaba una recomendación de **Jorge Artel**, el gran poeta negro de Cartagena, para un poeta panameño joven: **Julio Yao**.
+
+Yao lo contó cincuenta años después. Dora le pidió ver sus poemas, y entre ellos encontró uno corto, una sola décima que él había escrito en 1966, a la muerte del sacerdote guerrillero **Camilo Torres**: el *Epitafio a Camilo Torres*. Le impactó tanto que le preguntó si podía completarlo. Él escribió cuarenta versos más, y el epitafio se volvió el **Canto a Camilo Torres**.
 
 ### 1973
 
@@ -68,7 +74,7 @@ El año siguiente fue el más grande de su carrera:
 
 El **9 de enero de 1964**, unos estudiantes panameños intentaron izar su bandera en un colegio de la Zona del Canal, entonces bajo control de Estados Unidos. Los enfrentamientos de esos días dejaron una veintena de panameños muertos. Panamá los llama desde entonces los mártires de enero.
 
-Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. En 1973 grabó **Lloras, Panamá querida**, un LP con diez poemas del panameño **Julio Yao**, cinco por cada lado, con la guitarra del maestro colombiano **Gentil Montaña**. En la carátula, en rojo, el título; en el centro, ella de cuerpo entero; alrededor, un collage de fotos de los hechos de enero: multitudes, soldados.
+Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. En 1973 grabó, en Medellín, **Lloras, Panamá querida**, un LP con diez poemas del panameño **Julio Yao**, cinco por cada lado, con la guitarra del maestro colombiano **Gentil Montaña**: las décimas de Yao al 9 de enero de 1964 y, entre ellas, el *Canto a Camilo Torres*. En la carátula, en rojo, el título; en el centro, ella de cuerpo entero; alrededor, un collage de fotos de los hechos de enero: multitudes, soldados.
 
 Ese disco todavía existe. Se conserva en un baúl en El Refugio, junto a un radio antiguo, una lámpara de petróleo y una placa de la Alcaldía Mayor de Bogotá.
 
@@ -82,10 +88,23 @@ Panamá no la olvidó. Volvería muchas veces: al homenaje a Rogelio Sinán, a l
 
 En los años siguientes se presentó en Venezuela, Ecuador, Perú, Chile, Cuba, El Salvador, Costa Rica, Estados Unidos y México. [¿Quién la acompañaba? ¿Quién cuidaba a los niños? ¿El profesor Izquierdo?]
 
-- **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá. [¿Es la placa del baúl?]
+- **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá. Ver «El estadio» más abajo.
+
 - **1983:** primer puesto en el Encuentro de Declamadores Internacionales, en el Museo Guayasamín de Quito.
 
 En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
+
+### El estadio
+
+En 1975, la Alcaldía Mayor de Bogotá organizó un **Concurso Internacional de Declamación** para todo el mundo de habla hispana. Duró meses, con decenas de declamadores. Según cuenta Julio Yao, a la final llegaron empatadas dos mujeres: una mexicana y Dora Alexandra.
+
+Para desempatar, Dora tenía guardado un poema: el *Canto a Camilo Torres*. Lo declamó en un estadio lleno. El público, dice Yao, la aclamó como ganadora. Pero el jurado, que representaba al gobierno, no podía premiar un poema sobre un cura guerrillero, y le dio el segundo puesto. *"El Estadio explotó"*, escribió Yao, *"porque la politiquería había privado sobre la poesía"*.
+
+Esa placa del segundo puesto [⚠️ ¿es la del baúl?] es, en realidad, la prueba de un primer puesto que no le quisieron dar.
+
+[¿La familia recuerda ese concurso? ¿Alguien estuvo en el estadio? ¿Dónde fue la final?]
+
+> ⚠️ **Fuente única:** esta historia la cuenta Julio Yao. Hay que buscar otra fuente (prensa de 1975, recuerdo familiar) antes de darla por hecha; mientras tanto, el texto dice siempre "según Julio Yao".
 
 ### Una voz recia
 
@@ -106,5 +125,6 @@ En 2003 se lo dijo a un periodista de Palmira en una frase: *"Ser poeta es lo qu
 5. **Caracas, 1972:** ¿cómo fue lo de Berta Singerman?
 6. **El disco:** la lista de los diez poemas, y la transcripción de YouTube.
 7. **Los viajes:** ¿quién cuidaba a los niños? ¿Viajaba sola?
-8. **La placa de la Alcaldía Mayor de Bogotá:** ¿es la del concurso de 1975?
+8. **La placa de la Alcaldía Mayor de Bogotá:** ¿es la del concurso de 1975? ¿Alguien recuerda la final en el estadio?
+10. **Julio Yao:** ¿de dónde sacaste su texto (enlace, fecha)? ¿La familia tiene contacto con él? Está vivo y estuvo con ella al final: podría escribir un testimonio para el libro, y hay que pedirle permiso para sus poemas.
 9. **"Luis Carlos López":** ¿1967 o 1971?

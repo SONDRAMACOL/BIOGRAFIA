@@ -42,7 +42,9 @@ La niña de Rovira, la que creció entre los traslados de su madre por las playa
 
 Lo vio en vida. Faltaban dos meses para su muerte.
 
-[¿Asistió al acto? ¿Pudo hablar o declamar? ¿Quiénes la acompañaron? ¿Qué dijo? ¿Hay fotos o video?]
+Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá: **Julio Yao**, el poeta de *Lloras, Panamá querida*. Cuarenta y dos años después de conocerse, él la acompañó en el homenaje y en sus últimos días. Lo escribió así: *"un homenaje grandioso que su país le hizo en vida, como debe ser todo homenaje"*.
+
+[⚠️ Yao fecha el homenaje el 8 de noviembre; la resolución de la Alcaldía, el 7. ¿Asistió ella al acto? ¿Pudo hablar o declamar? ¿Hay fotos o video?]
 
 ### La última palabra
 

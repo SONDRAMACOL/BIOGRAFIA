@@ -4,7 +4,7 @@
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Período:** de los años setenta a los noventa, con Palmira como centro.
 **Foto:** facsímil de una página del poemario impreso, a media página. ❓ Una foto suya dando clase o dirigiendo un ensayo sería ideal.
-**Nota:** este capítulo no le atribuye ninguna militancia política. Sus poemas de denuncia se presentan como lo que son: poesía social, como la que escribían muchos poetas latinoamericanos de esos años.
+**Nota (actualizada el 5 dic. 2026):** el texto de Julio Yao muestra que declamaba el *Canto a Camilo Torres* (ver cap. 4), un poema abiertamente a favor del cura guerrillero. Aun así, el capítulo no le atribuye militancia: declamar un poema no es pertenecer a un grupo. La familia decide cuánto se dice. Sus poemas de denuncia se presentan como lo que son: poesía social, como la que escribían muchos poetas latinoamericanos de esos años.
 
 ---
 
