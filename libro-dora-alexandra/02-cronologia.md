@@ -58,7 +58,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Año | Hecho | Fuente |
 |---|---|---|
 | 1973 | **Primer lugar**, Declamadores Nacionales, Universidad de los Andes, Bogotá | A p.7 |
-| 1973 | Graba el disco **"Lloras Panamá querida"**, con poemas del panameño Julio Yao y la guitarra del maestro Gentil Montaña | A p.7, A p.9 |
+| 1973 | Graba el disco **"Lloras Panamá querida"**, con poemas del panameño Julio Yao y la guitarra del maestro Gentil Montaña. **Es el duelo por los mártires del 9 de enero de 1964** en la Zona del Canal: la carátula lleva un collage de fotos de esos hechos (Sondra, 5 dic. 2026). Diez poemas, cinco por lado. La carátula se conserva en un baúl en El Refugio (F4) | A p.7, A p.9 |
 | 17 sep. 1973 | **Recital poético en la Universidad de Panamá** (Paraninfo, Departamento de Expresiones Artísticas, DEXA). Programa con García Lorca, Silva, Neruda, Storni y otros | A p.6 |
 | Nov. 1975 | **Segundo puesto**, Concurso Internacional de Declamadores, Alcaldía Mayor de Bogotá | A p.7 |
 | Mar. 1978 | Miembro de la **Junta Fundadora de la Casa de la Cultura de Palmira** | A p.9, B p.2 |
@@ -117,6 +117,8 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | 2015 | **Sus cenizas se entierran en El Refugio**, junto a las de Cesitar y las de Jaime. Hoy descansan en la finca **cinco miembros de la familia**: Cesitar (1995), Jaime Izquierdo (2002), Dora Alexandra (2015), Jaime Eduardo (2024) y doña Petronila, la madre de Jaime [¿año?]. Ella quería resurgir a la vida como un árbol o un rosal; **hoy es una palma**. Años después, su bisnieta **Alaia** (hija de Luisa, hija de Carlitos), que no llegó a conocerla, riega la palma | Sondra |
 | 14 ene. 2015 | Exequias en la Iglesia de Jardines del Palmar. **Resolución 131 del Concejo Municipal**: "la mejor declamadora de América", "modelo de virtudes familiares, sociales y cristianas". Resolución de condolencia del alcalde, dirigida "a su esposo el licenciado **Jaime Izquierdo**, sus hijos y toda una familia". (Jaime había muerto en 2002: la mención en la resolución es un error de redacción de la Alcaldía.) | B p.4, B p.5 |
 | 2024 | Fallece su hijo mayor, **Jaime Eduardo**, de un infarto, a los ~64 años, en su lote de la loma, donde vivió sus últimos años con Doris y su hijo menor, Oscar Eduardo. Era bohemio y DJ de discos LP: ponía la música en las rumbas de la casa de la esquina. Se fue de la casa un tiempo (¿Pereira? ¿Bogotá?) y Alba, su primera esposa, se quedó allí con sus tres hijos. Años después volvió con Doris, y Dora les dio el terreno en la loma. Doris sigue viviendo allí **Sus restos también están en la finca.** | Sondra |
+
+**Reconocimiento sin fecha:** placa de la **Alcaldía Mayor de Bogotá**, que se conserva en el baúl de El Refugio (F4). [¿Año y motivo? Sondra intenta conseguir la foto.]
 
 **Descendencia:** 8 hijos más Gloria, "la Chiqui"; 19 nietos (17 de sus ocho hijos, contando a Migue, hijo de crianza de Carlitos, y 2 de la Chiqui), que le decían "Mi yaya"; 5 bisnietos a dic. 2026, de los cuales alcanzó a conocer a 2: Nicolle y Alejandro, hijos de Javier Alejandro.
 

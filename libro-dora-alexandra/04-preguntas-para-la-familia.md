@@ -58,6 +58,9 @@ Tú dijiste que lo gestionas:
   - ✅ **Decisión de Sondra (5 dic. 2026):** se incluyen en el libro **todos los poemas del disco**, transcritos, y habrá un **código QR propio** para *Lloras, Panamá querida*.
   - ✅ El audio está en YouTube: `https://www.youtube.com/watch?v=o-arUraOENE`. Desde este entorno no se puede abrir YouTube; Sondra envía la transcripción automática de YouTube, la lista de poemas (contracarátula del LP) o el audio como archivo.
   - [ ] **Permiso de Julio Yao** (autor de los poemas) para publicarlos completos. Si no se consigue, solo van fragmentos con su crédito.
+  - ✅ El disco es el duelo por el **9 de enero de 1964** en la Zona del Canal.
+  - [ ] Foto de cerca de la **contracarátula** o de las etiquetas del disco (títulos de los 10 poemas).
+  - [ ] Foto de cerca de la **placa de la Alcaldía Mayor de Bogotá** que está en el baúl (año y motivo).
   - [ ] ¿Quién subió el video? ¿Es de la familia? (Para saber si el enlace del QR va a seguir funcionando.)
 - [ ] **Videos de sus recitales:** ✅ existen y ✅ irán con códigos QR en el libro. Organizarlos y llenar la ficha por video (fecha, lugar, poema, autor, duración, quién aparece), que está en `06-estructura-del-libro.md`. Si están en VHS o casete, digitalizarlos.
 - [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
