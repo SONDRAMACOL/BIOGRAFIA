@@ -55,6 +55,10 @@ Tú dijiste que lo gestionas:
 - [ ] Poemario **"Desde mi propio corazón"** (Cali): ídem.
 - [ ] **Segunda hoja de "Epitafio"**, con el final del poema.
 - [ ] **LP "Lloras Panamá querida" (1973):** ✅ existe. Falta fotografiar la carátula, la contracarátula y el disco, y si es posible **digitalizar el audio**.
+  - ✅ **Decisión de Sondra (5 dic. 2026):** se incluyen en el libro **todos los poemas del disco**, transcritos, y habrá un **código QR propio** para *Lloras, Panamá querida*.
+  - ✅ El audio está en YouTube: `https://www.youtube.com/watch?v=o-arUraOENE`. Desde este entorno no se puede abrir YouTube; Sondra envía la transcripción automática de YouTube, la lista de poemas (contracarátula del LP) o el audio como archivo.
+  - [ ] **Permiso de Julio Yao** (autor de los poemas) para publicarlos completos. Si no se consigue, solo van fragmentos con su crédito.
+  - [ ] ¿Quién subió el video? ¿Es de la familia? (Para saber si el enlace del QR va a seguir funcionando.)
 - [ ] **Videos de sus recitales:** ✅ existen y ✅ irán con códigos QR en el libro. Organizarlos y llenar la ficha por video (fecha, lugar, poema, autor, duración, quién aparece), que está en `06-estructura-del-libro.md`. Si están en VHS o casete, digitalizarlos.
 - [ ] **Pinturas y cerámicas:** ✅ las tienen los hijos. Falta fotografiar cada obra con buena luz, de frente y sin reflejos, anotando quién la conserva.
 - [x] **Foto del vestido de época junto al piano:** ✅ recibida y guardada (3 dic. 2026). Si se usa en la contracarátula completa, escanear el original a 600 ppp.
