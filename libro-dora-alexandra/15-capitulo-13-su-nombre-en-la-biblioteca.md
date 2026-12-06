@@ -46,6 +46,12 @@ Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá
 
 [⚠️ Yao fecha el homenaje el 8 de noviembre; la resolución de la Alcaldía, el 7. ¿Asistió ella al acto? ¿Pudo hablar o declamar? ¿Hay fotos o video?]
 
+### "¡Vive Dora, Vive!"
+
+Desde septiembre de 2014 ya se sabía que estaba enferma. El 18 de ese mes, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)*
+
+[¿Cuándo le diagnosticaron la enfermedad? ¿Cómo la tomó?]
+
 ### La última palabra
 
 Ya estaba enferma, en su habitación [¿en la casa de quién? ¿en Palmira?]. Unos días antes de morir estaban con ella su hijo Nancho y la nieta Adriana Alexandra. La niña le rogaba a su papá que la dejara estudiar teatro: ya tenía la academia y le hacía mucha ilusión. Él le daba mil vueltas y excusas para decirle que no. Ella, con lágrimas en los ojos, se quedó callada.

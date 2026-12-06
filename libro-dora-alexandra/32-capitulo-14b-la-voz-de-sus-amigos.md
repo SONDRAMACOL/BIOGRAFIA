@@ -1,26 +1,35 @@
-# Capítulo 14b: La voz de un amigo. Julio Yao (borrador 1)
+# Capítulo 14b: La voz de sus amigos (borrador 2)
 
-**Fuentes:** dos textos que Julio Yao Villalaz le envió a la familia (Sondra los compartió el 5 dic. 2026). Originales en `material-original/carta-Julio-Yao_las-garzas.md` y `material-original/texto-Julio-Yao_Canto-a-Camilo-Torres.md`.
-**Regla editorial (Sondra, 5 dic. 2026):** Julio Yao está vivo y vive en Panamá. **Sus palabras van exactas**, sin corregir nada: ni ortografía, ni puntuación, ni fechas. Las aclaraciones van en notas del editor, al final, fuera de su texto.
+> 💡 **Antes:** "La voz de un amigo: Julio Yao". Con la carta de Yazmina Jiménez, el capítulo recoge a los amigos que le escribieron. Si llegan más cartas, van aquí, en orden de fecha.
+
+**Fuentes:** la carta de Yazmina Jiménez (Cali, 18 sep. 2014; `material-original/carta-Yazmina-Jimenez_2014.md`), compartida por Sondra el 6 dic. 2026, con la instrucción de incluirla literalmente; y dos textos que Julio Yao Villalaz le envió a la familia (Sondra los compartió el 5 dic. 2026). Originales en `material-original/carta-Julio-Yao_las-garzas.md` y `material-original/texto-Julio-Yao_Canto-a-Camilo-Torres.md`.
+**Regla editorial (Sondra, 5 y 6 dic. 2026):** las cartas de los amigos van **exactas**. Julio Yao está vivo y vive en Panamá; la carta de Yazmina va literal, con su voseo, sus espacios y su puntuación. **Sus palabras van exactas**, sin corregir nada: ni ortografía, ni puntuación, ni fechas. Las aclaraciones van en notas del editor, al final, fuera de su texto.
 **Ubicación propuesta:** después del capítulo 14 (la voz de sus hijos) y antes del 15 (los nietos). También podría ir como anexo, o partido: "Las garzas" aquí y el texto de Camilo Torres al final del capítulo 4. Lo decide Sondra.
 **⚠️ Antes de publicar:**
+- Yazmina Jiménez (o su familia, si ya no vive) debe dar su **permiso** para publicar la carta. [¿Vive? ¿La familia tiene contacto con ella?]
 - Julio Yao debe dar su **permiso por escrito** para publicar los dos textos y los poemas suyos que contienen (las cinco décimas del *Canto a Camilo Torres*).
 - Los dos poemas de Ricardo Miró que cita (*Garzas cautivas* y *La última gaviota*) son de **dominio público**: Miró murió en 1940.
 - El texto de Camilo Torres habla del ELN y de "la revolución colombiana". Va porque son sus palabras y su testimonio, no la posición de la familia. Ver la nota del capítulo 7.
 
-**Foto candidata:** Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
+**Fotos candidatas:** F14, Dora en la moto con su amiga Yasmina [⚠️ ¿es la misma Yazmina Jiménez?]; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
 
 ---
 
 ## Entrada
 
-*Julio Yao Villalaz, poeta panameño, conoció a Dora Alexandra en septiembre de 1972, cuando ella llegó a Panamá con una carta de Jorge Artel. De esa amistad salieron el* Canto a Camilo Torres *y el disco* Lloras, Panamá querida. *Fue su amigo durante cuarenta y dos años, y estuvo con ella en el homenaje de la biblioteca y en sus últimos días. Estas son sus palabras, tal como las escribió.*
+*Dos amigos de fuera le escribieron. Uno desde Panamá, donde ella llevó el duelo de enero en un disco; otra desde Maracaibo, donde enseñó teatro. Aquí van sus cartas, tal como las escribieron.*
 
-[✍️ Esta entrada es de la narradora. Se puede ajustar o quitar; los dos textos que siguen no se tocan.]
+[✍️ Esta entrada es de la narradora. Se puede ajustar o quitar; las cartas no se tocan.]
 
 ---
 
-## I. Las garzas
+## I. Julio Yao Villalaz
+
+*Poeta panameño. Conoció a Dora Alexandra en septiembre de 1972, cuando ella llegó a Panamá con una carta de Jorge Artel. De esa amistad salieron el* Canto a Camilo Torres *y el disco* Lloras, Panamá querida. *Fue su amigo durante cuarenta y dos años, y estuvo con ella en el homenaje de la biblioteca y en sus últimos días.*
+
+---
+
+### Las garzas
 
 *Carta a Dora Alexandra y a sus hijos.* [¿Fecha? Probablemente de 2012.]
 
@@ -138,7 +147,7 @@ Besos para ustedes, y mi mayor respeto a la memoria de  don Jaime y Julio César
 
 ---
 
-## II. Canto a Camilo Torres
+### Canto a Camilo Torres
 
 *Texto escrito por Julio Yao hacia febrero de 2022.*
 
@@ -176,6 +185,37 @@ Panamá, febrero 1966 y septiembre de 1972.
 
 ---
 
+## II. Yazmina Jiménez
+
+*Amiga de Dora, de Maracaibo (Venezuela). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
+
+Cali , Colombia , 18 de Septiembre de 2014.
+
+CARTA A MI HERMANA COLOMBIANA.
+
+Amaneció con una llovizna tenue . Hace un buen clima .
+
+Oré y le di todas las fuerzas de mi corazón a mi hermana Dora, que es mi hermana del alma, venidas, ambas de las estrellas  que al formarse la tierra los átomos se dispersaron y a través del tiempo nos formamos las especies en diferentes espacios.
+
+Estoy segura que esa hermandad es la certeza que los seres humanos perdimos la capacidad de entender que realmente somos polvo cósmico “Somos Estrellas “.
+
+Dora  lucha , se defiende de un percance de salud , ella tiene mucha fortaleza . 
+
+Te visualizo sana , caminando por tu finca El Refugio , la que vos con tus manos  le   colocasteis piedra por piedra , le abristeis caminos nuevos al riachuelo .- construisteis la casa para todos los que amáis-  Sembráis  rosas rojas y habláis con tu guacamaya Pepa que vuela de un lado a otro cuando tenéis  tiempo sin verla .
+
+Te puedo visualizar en el escenario declamando el poema Romance de la Viuda Enamorada que eleva y dignifica la vida y el amor de una mujer, La Profecía  y así a grandes poetas universales porque vos  Dora tenéis “ la memoria de los antepasados  oralistas “ . Recitáis  cien poemas , mil poemas , de todos los tiempos .
+
+Vos sois  una mamá que tiene muchos vástagos –Tus hijos , nietos , biznietos-  Sin envejecer . Porque los humanos como vos   tienen la edad de los tiempos  .
+
+¡Vive Dora , Vive! Te espera la brizna de la mañana , los sonidos de rio tumultuoso sobre las piedras y vos lavando tus pies en él . Te veo correr por el campo y abrir tus brazos en lo más alto de la montaña, llena de amor para que todos nosotros cantemos.
+
+YAZMINA JIMÉNEZ
+
+Maracaibo -Venezuela
+
+
+---
+
 ## Notas del editor
 
 *(Van al final del capítulo, o como notas al pie. No modifican el texto de Julio Yao.)*
@@ -187,10 +227,15 @@ Panamá, febrero 1966 y septiembre de 1972.
 5. **El concurso de 1975:** la final en el estadio y el segundo puesto los cuenta Julio Yao; todavía no hay otra fuente. Ver el capítulo 4.
 6. **Berta Singerman:** Julio Yao lo sitúa en 1971, en el Caracas Hilton; la prensa de la época lo sitúa en 1972.
 7. **Ricardo Miró** (Panamá, 1883 a 1940), el poeta nacional de Panamá. *Garzas cautivas* y *La última gaviota* se reproducen como Julio Yao los citó.
+8. **Carta de Yazmina Jiménez:** el «Romance de la viuda enamorada» es de Rafael de León, y «La Profecía» («Profecía»), de Rafael de León y Antonio Quintero. Los dos están en el capítulo 16b.
+9. **"Biznietos":** en septiembre de 2014, Dora tenía dos bisnietos, Nicolle y Alejandro.
+10. **La carta está fechada en Cali**, aunque la firma dice "Maracaibo, Venezuela". [¿Yazmina vivía en Cali en 2014, o estaba de visita para acompañarla?]
 
 ---
 
 ## Preguntas
+
+0. **Sobre Yazmina Jiménez:** ¿es la misma Yasmina de la foto de la moto (F14), frente a la casa de la esquina? ¿Cómo y cuándo se conocieron, en Maracaibo? ¿Vive? ¿Hay contacto con ella para pedirle permiso? ¿Cómo llegó la carta a la familia?
 
 1. **Para Julio Yao:** ¿autoriza publicar los dos textos completos, y las décimas del *Canto a Camilo Torres*? ¿Tiene los textos completos de los diez poemas del disco, y el orden en que van? ¿Tiene fotos con Dora?
 2. **Para Julio Yao:** ¿en qué fecha escribió "Las garzas"? ¿Dónde se publicó el texto de Camilo Torres?

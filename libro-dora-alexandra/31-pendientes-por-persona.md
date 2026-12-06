@@ -199,6 +199,16 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali, y que el homenaje fue el 8 de noviembre. Los documentos oficiales dicen 12 de enero, en Palmira, y 7 de noviembre. ¿Dónde murió?
 - [ ] **Para la familia:** en su carta, Yao llama "Julio César" a Cesitar. ¿Él lo llamaba así? ¿Dora pasaba temporadas en Panamá?
 
+## 19c. Yazmina Jiménez (amiga de Dora, de Maracaibo)
+
+✅ Su "Carta a mi hermana colombiana" (Cali, 18 sep. 2014) va literal en el **capítulo 14b**.
+
+- [ ] **¿Es la misma Yasmina** de la foto de la moto (F14), frente a la casa de la esquina?
+- [ ] **¿Cómo y cuándo se conocieron?** ¿En Maracaibo, cuando Dora enseñaba teatro allá?
+- [ ] **¿Vive?** ¿Hay contacto con ella? Hace falta su permiso, o el de su familia, para publicar la carta.
+- [ ] **¿Por qué la carta está fechada en Cali?** ¿Vivía allá, o vino a acompañar a Dora?
+- [ ] **¿Tiene fotos con Dora,** o algún recuerdo más que quiera contar?
+
 ## 20. Permisos y revisiones antes de imprimir
 
 - [ ] **Autorización escrita de los hijos** para publicar la obra de Dora.
@@ -206,5 +216,6 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Adriana Alexandra y María Catalina:** aprobar los cambios mínimos anotados en su texto (cap. 15). Adriana: ¿"acertó con la cabeza" quiere decir "asintió"?
 - [ ] **Que los hijos lean** *Heme aquí* y *Tatuaje* antes de que vayan completos. (caps. 5 y 16)
 - [ ] **Permiso de Julio Yao**, o de sus herederos, para publicar completos los poemas del disco.
+- [ ] **Permiso de Yazmina Jiménez**, o de su familia, para publicar su carta (cap. 14b).
 - [ ] **Revisión legal** de los capítulos 9 (César y el F2), 12 (Jaimito) y 8b (la guaquería), y de las citas de autores protegidos (16b y apertura del 8).
 - [ ] **La familia de Lili Turner** (cap. 6).

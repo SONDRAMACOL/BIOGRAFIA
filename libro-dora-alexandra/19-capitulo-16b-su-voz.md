@@ -132,7 +132,7 @@ En el recital de la Universidad de Panamá, en 1973, y en otros escenarios, Dora
 
 ## Preguntas para Sondra y la familia
 
-1. **Los recuerdos que faltan:** «Romance de la viuda enamorada», «El duelo del mayoral» y «Profecía» no tienen todavía un "cómo lo decía Dora". ¿Quién los recuerda? Una frase basta: un gesto, el tono, dónde lo decía.
+1. **Los recuerdos que faltan:** «Romance de la viuda enamorada», «El duelo del mayoral» y «Profecía» no tienen todavía un "cómo lo decía Dora". ✅ *Parcial:* su amiga Yazmina Jiménez, en su carta de 2014 (cap. 14b), la recuerda *"declamando el poema Romance de la Viuda Enamorada que eleva y dignifica la vida y el amor de una mujer, La Profecía"*. Se puede citar en las fichas 3 y 5. ¿Quién los recuerda? Una frase basta: un gesto, el tono, dónde lo decía.
 2. **Videos:** ¿hay alguno de ella declamando uno de estos siete? Ese sería el código QR de la ficha.
 3. **León de Greiff, 1965:** ¿hay algún recuerdo familiar de ese día?
 4. **¿Hay más poemas** en su repertorio que la gente le pidiera siempre?

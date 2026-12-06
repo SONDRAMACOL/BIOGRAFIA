@@ -133,3 +133,6 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 2. **Primer premio en Cartagena:** ¿1967 o 1971?
 3. **Nacimiento:** ✅ 24 de julio, en Rovira, Tolima. Falta el año. ¿Cómo llegó a la costa?
 4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".
+
+### Agregado el 6 dic. 2026
+- **18 sep. 2014, Cali:** su amiga Yazmina Jiménez, de Maracaibo, le escribe "Carta a mi hermana colombiana". Dice que Dora "lucha, se defiende de un percance de salud". Es la primera fecha que tenemos de la enfermedad (cap. 14b).
