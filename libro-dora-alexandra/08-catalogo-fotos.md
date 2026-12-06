@@ -134,6 +134,7 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 |---|---|---|---|
 | F82 | **Pepa, la guacamaya**, en la rama de un árbol de mango en El Refugio: roja, con alas azules, verdes y amarillas. Foto nítida, de buena calidad | ⭐ | 8 (La guacamaya) o 13 (la despedida) |
 | F83 | **En la loma, antes de lotearla.** Dora, de negro, con una taza; a su lado un hombre de barba; un hombre de sombrero sentado en una piedra con un machete; niños; el valle al fondo (Sondra, 6 dic. 2026). ❓ ¿Quiénes son y de qué año es? | ⭐ | 8 (La loma de doña Dora) |
+| F84 | **Encuentro de hermanos en Cartagena** (la envió la Chiqui). Ocho personas, sonrientes; atrás, cinco de pie; adelante, tres agachados; dos con tapabocas negros, lo que sugiere 2020 a 2022. ❓ ¿Quiénes son, de izquierda a derecha, y en qué año fue? | ✅ | 14 (la Chiqui) o cierre del 14 |
 
 ⚠️ **F82:** Sondra la mandó en el chat el 7 dic. 2026, pero el archivo no quedó guardado. Hay que enviarla por correo o subirla como archivo.
 

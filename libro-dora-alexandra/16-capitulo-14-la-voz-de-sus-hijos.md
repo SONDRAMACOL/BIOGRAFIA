@@ -12,7 +12,7 @@
 | 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
 | 2 | Dora Lice, "Dorita" (1960) | ✅ Lo tenemos |
 | 3 | Héctor Hernán, "Nancho" (1961) | ❌ Falta |
-| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
+| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: textos de Gloria Consuelo y de la Chiqui (6 dic. 2026) |
 | 5 | Martha Cecilia, "Martica" (1964) | ✅ Lo tenemos, palabras exactas (7 dic. 2026) |
 | 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
 | 7 | Gloria Consuelo, "Chelito" (1966) | ✅ Lo tenemos (6 dic. 2026) |
@@ -126,6 +126,12 @@ Hoy te digo, hermano: gracias por haber estado con nosotros. Eras un ser humano 
 Gracias, hermano, por enseñarme tu bondad y tu amor por la familia. Te extraño.
 
 > 📝 **Fuente:** documento Word de Gloria Consuelo, 6 dic. 2026. Solo se corrigieron tildes, ortografía y puntuación.
+
+*Le escribe su hermana Gloria, la Chiqui:*
+
+Guardo los mejores recuerdos del mundo: un hombre muy divertido, que a todo le sacaba pega. Los recuerdos más bonitos de un hermano. Nunca olvido el 12 de diciembre. Símbolo de sencillez, de nobleza, desprendido de todo lo material; lo único que procuraba eran sonrisas y mucho amor. Lo extraño mucho, la verdad.
+
+> 📝 **Fuente:** texto de la Chiqui transcrito por Sondra, 6 dic. 2026 (`material-original/mensajes-Chiqui_foto-y-Cesitar_6-dic-2026.md`). Era la frase que la transcripción de su audio había dejado incomprensible. Solo se corrigieron tildes y puntuación. El 12 de diciembre es el cumpleaños de César.
 
 ---
 
@@ -282,7 +288,9 @@ Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad d
 ---
 
 ### Gloria Daniela, "la Chiqui": la hija número nueve
-*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa a los cinco años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena.*
+*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa a los cinco años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
+
+*[Foto F84: el encuentro de hermanos en Cartagena, que envió la Chiqui.]*
 
 Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
 

@@ -92,7 +92,7 @@ Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito 
 
 Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir.
 
-Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar y le dieron una familia. Años después, el profesor Izquierdo la entregó en la iglesia [¿es así?].
+Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar, y con los Izquierdo hizo la primaria y el bachillerato. Le dieron una familia. El 27 de noviembre de 1999 se casó [¿la entregó el profesor Izquierdo en la iglesia?].
 
 Ella no recuerda nada de los cinco años anteriores. Dice que ese día la parió la tierra, que la parió Dora Alexandra.
 
@@ -106,6 +106,6 @@ Ocho hijos que sumaban nueve.
 2. **Cartagena:** ¿en qué año se fueron y por qué? ¿Cuánto tiempo vivieron allí?
 3. **La primera comunión:** ✅ fue en Palmira. Falta el año.
 4. ✅ **Pacho:** tío de sangre de la Chiqui y amigo de Dora. ¿Su nombre completo?
-5. **La boda de la Chiqui:** ¿la entregó el profesor Izquierdo?
+5. **La boda de la Chiqui** (✅ 27 nov. 1999): ¿la entregó el profesor Izquierdo?
 6. **Una foto con los ocho hijos**, o con varios de ellos pequeños.
 7. **Jaime como padre:** ¿cómo era con los niños? Sabemos que era callado y erudito. ¿Algún recuerdo de él en casa?

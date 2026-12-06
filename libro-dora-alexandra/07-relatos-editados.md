@@ -53,7 +53,7 @@ De pronto en ese momento no lo entendía. Cuando crecí, cuando ya fui una mujer
 
 Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los cinco años anteriores no recuerdo nada.
 
-Me pusieron a estudiar; hice la primaria y el bachillerato [¿"primaria de gerato"?] con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
+Me pusieron a estudiar; hice la primaria y el bachillerato ✅ con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
 
 También quiero hablar de mi abuela Dora, Dora Pinto de Bernal [¿Doralice Ramírez de Bernal?], una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás; y de la abuelita Petronila, la mamá de mi papá, una mujer maravillosa, entregada a sus nietos, a nosotros, los hijos de su hijo Jaime. Y de la tía Carmen y la tía Nelly Pinto, con las que también he tenido momentos muy bonitos. Toda mi niñez maravillosa, todos los años felices que puedo contar, empiezan ese día. Recuerdo todas las Navidades que pasamos juntos, la finca [¿El Refugio?]…
 
@@ -72,7 +72,7 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 > - ¿Quién era tu tío, el amigo de la familia, "Pachito"?
 > - ¿"La finca" es El Refugio?
 > - ¿Quién te entregó en la iglesia el día de tu boda? ¿Fue el profesor Izquierdo?
-> - Se omitió una frase que la transcripción dejó incomprensible ("Ser humano, el hombre nombre de ellos son quien conocido en el mundo en la vida. Me dio el gusto de…"). ¿Qué querías decir ahí?
+> - ✅ Resuelto (6 dic. 2026): era su *in memoriam* para Cesitar, que ya está en el cap. 14. Se omitió una frase que la transcripción dejó incomprensible ("Ser humano, el hombre nombre de ellos son quien conocido en el mundo en la vida. Me dio el gusto de…"). ¿Qué querías decir ahí?
 
 ---
 

@@ -80,9 +80,11 @@
 - [x] ✅ **Tu tío:** Pacho, tío de sangre, amigo de Dora.
 - [ ] **Tu tío Pacho:** ¿cuál era su nombre completo? (cap. 3)
 - [ ] **La primera comunión** de Consuelito y Carlitos (✅ fue en Palmira): ¿en qué año? (cap. 3)
-- [ ] **Tu boda:** ¿te entregó el profesor Izquierdo? (cap. 3)
+- [x] ✅ **Tu boda:** 27 nov. 1999. Falta: ¿te entregó el profesor Izquierdo? (cap. 3)
+- [ ] **Juan Pablo:** ¿en qué año nació? (caps. 3 y 15)
+- [ ] **La foto del encuentro de hermanos en Cartagena (F84):** ¿quiénes son, de izquierda a derecha (los cinco de atrás y los tres de adelante), y en qué año fue? (cap. 14)
 - [ ] **"La finca"** de tus Navidades, ¿es El Refugio?
-- [ ] Hay una frase de tu audio que la transcripción dejó incomprensible ("Ser humano, el hombre nombre de ellos…"). ¿Qué querías decir?
+- [x] ✅ La frase incomprensible del audio era tu *in memoriam* para Cesitar: ya está en el cap. 14.
 - [ ] Tus respuestas llegaron precedidas de "Barquitos de papel": ¿es el poema que elegiste para ella?
 
 ## 7. Carlitos

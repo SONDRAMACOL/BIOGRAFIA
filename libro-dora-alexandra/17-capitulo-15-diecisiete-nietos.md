@@ -50,7 +50,7 @@
 | Martica | 9. **Juan Carlos**, 10. **Víctor Hugo**, 11. **Dianita** |
 | Nancho y Adriana Palacio | 12. **Adriana Alexandra** ("Adrianita"), 13. **Marthica** (Martha Cecilia) |
 | Carlitos | 14. **Ana Karina**, 15. **Luisa**, 16. **Laura**, 17. **Migue**, hijo de crianza de Carlitos, hijo de su esposa, Karena |
-| Gloria, "la Chiqui" | 18. **Miguel Ángel**, 19. **Juan Pablo** |
+| Gloria, "la Chiqui" | 18. **Juan Pablo**, el mayor, a quien alcanzó a conocer el abuelo Jaime; 19. **Miguel Ángel** (2003) |
 
 Gloria Consuelo y Cesitar no tuvieron hijos.
 
@@ -63,7 +63,7 @@ Gloria Consuelo y Cesitar no tuvieron hijos.
 | Magdalena | [¿?] |
 | Gloria Consuelo | [¿?] |
 | Carlitos | **Luisa** [¿y otros?] |
-| Gloria, "la Chiqui" | [¿Sus hijos cuentan entre los 17?] |
+| Gloria, "la Chiqui" | **Juan Pablo**, **Miguel Ángel** |
 
 ---
 
