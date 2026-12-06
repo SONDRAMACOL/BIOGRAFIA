@@ -103,7 +103,7 @@ Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó l
 3. **¿En qué año** construyeron el tercer piso y el local?
 3b. **Recuadro de la abuela Doralice:**
    - ¿Fechas y lugar de nacimiento y de muerte? ¿Murió en Palmira?
-   - ¿"De Bernal": se volvió a casar con un señor Bernal, el padre de Carmen Elena y Richard Ernesto?
+   - ✅ Se casó con Rafael Bernal (padre de Carmen Elena, 1 oct. 1964) y después estuvo con Vicente Bayona (padre de Richard Ernesto, 6 oct. 1971).
    - ¿Cuándo llegó a Palmira? ¿Siguió a Dora o llegó antes?
    - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
    - Una foto suya, si es posible con Dora.

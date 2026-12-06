@@ -51,3 +51,5 @@ Corrección de Sondra (7 dic. 2026): *"Maria Teresa Muñoz de Ramirez, era el no
 Sondra (7 dic. 2026): *"Sí, era el San Juan de Dios de Bogotá"*.
 
 Sondra (7 dic. 2026): *"Amparo Ramirez era nieta de Jaime Ramirez, hermano de mi abuela Dora Ramirez"*.
+
+Sondra (7 dic. 2026): *"Carmen Elena nació el 1 de octubre de 1964. Humberto tenia 4 años en la boda, Nació el 21 de diciembre 1954. Richard Ernesto el 6 de octubre de 1971."*
