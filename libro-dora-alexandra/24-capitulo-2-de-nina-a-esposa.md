@@ -1,11 +1,11 @@
 # Capítulo 2: De niña a esposa (borrador 1)
 
-**Fuentes:** borrador de Sondra (3 dic. 2026); poemas *Barquitos de papel*, *Recuerdos* y *No empañes*; relato de Sondra sobre Doralice; respuestas de Gloria, "la Chiqui" (5 dic. 2026); cronología.
+**Fuentes:** borrador de Sondra (3 dic. 2026); respuestas de Blanca Nelly (7 dic. 2026); poemas *Barquitos de papel*, *Recuerdos* y *No empañes*; relato de Sondra sobre Doralice; respuestas de Gloria, "la Chiqui" (5 dic. 2026); cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Período:** de 1957 (el colegio de Bogotá) a septiembre de 1959 (nace el primer hijo).
 **Foto:** F15, la novia con los cuatro pajecitos, a página completa, si se confirma que es su boda.
 
-> ⚠️ **Nota de sensibilidad:** ella tenía 13 años cuando se enamoró y 15 cuando se casó, y él unos 22. Era otra época y la familia lo aprobó, pero un lector de hoy lo va a leer con otros ojos. Propongo **no adornarlo ni justificarlo**: contar los hechos y dejar que ella lo diga con su propia voz, que no lo idealiza: *"fui mujer sin tener adolescencia"*.
+> ⚠️ **Nota de sensibilidad:** ella tenía 13 años cuando se enamoró y 15 cuando se casó, y él unos 22. Era otra época y la madre lo aprobó (el padre no: ver "Una boda sin el padre"), pero un lector de hoy lo va a leer con otros ojos. Propongo **no adornarlo ni justificarlo**: contar los hechos y dejar que ella lo diga con su propia voz, que no lo idealiza: *"fui mujer sin tener adolescencia"*.
 
 ---
 
@@ -46,9 +46,9 @@ Lo decía ella, que había sido exactamente lo contrario: la estudiante que se c
 
 ### El colegio de Doralice
 
-En 1957, Doralice Ramírez era la rectora de un colegio en Bogotá [¿cuál?]. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de ocho. Y allí enseñaba un profesor joven: **Jaime Izquierdo**.
+En 1957, Doralice Ramírez tenía un colegio en Bogotá: el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben? ¿Era la dueña o la rectora?]. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve. Y allí le dio trabajo a un profesor joven que venía de Palmira: **Jaime Izquierdo**.
 
-Había nacido en 1936 [¿dónde?]. Era un hombre negro, serio, de pocas palabras y muy culto: en la familia lo recuerdan como un erudito. [¿Qué materias enseñaba? ¿De dónde venía su familia? ¿Cómo llegó a ser profesor?]
+Había nacido en 1936. Era normalista y todavía no terminaba la licenciatura. Era un hombre negro, serio, de pocas palabras y muy culto: en la familia lo recuerdan como un erudito. Fue profesor de las dos hermanas; a Blanca Nelly le enseñaba matemáticas.
 
 Ella era una niña que rompía los cuadernos para hacer barquitos de papel. Él tenía veintiún años.
 
@@ -56,9 +56,9 @@ Ella era una niña que rompía los cuadernos para hacer barquitos de papel. Él 
 
 Así lo resumió Sondra en su primer borrador, con los signos de admiración que seguramente se oyeron en la Bogotá de 1957. Una alumna de trece años, hija de la rectora, de novia con un profesor del colegio. Y el profesor era negro, en un país donde eso todavía pesaba, y mucho.
 
-[¿Cómo empezó? ¿Quién dio el primer paso? ¿Cómo se enteró la familia? ¿Hubo oposición de alguien: el papá, los abuelos, el colegio?]
+[¿Cómo empezó? ¿Quién dio el primer paso? ¿Cómo se enteró la familia?]
 
-Doralice no cerró la puerta. Y **Carlos Julio Pinto y Doralice Ramírez** aprobaron la unión.
+Doralice no cerró la puerta. Carlos Julio Pinto, sí. No estaba de acuerdo con esa boda: su hija era una niña, y el novio era negro.
 
 ### Mezclar tu raza con mi raza
 
@@ -68,7 +68,19 @@ No sabemos cuándo lo escribió ni para quién. Pero en un libro sobre la mujer 
 
 ### El 24 de diciembre de 1958
 
-Se casaron en Nochebuena: el 24 de diciembre de 1958. Ella tenía quince años; él, veintidós. [¿Dónde fue la boda? ¿En qué iglesia? ¿Quiénes fueron los padrinos? ¿Es suya la foto de la novia con los cuatro pajecitos? ¿Quiénes eran los pajes?]
+Se casaron en Nochebuena: el 24 de diciembre de 1958. Ella tenía quince años; él, veintidós. [¿Dónde fue la boda? ¿En qué iglesia? ¿Quiénes fueron los padrinos?]
+
+### Una boda sin el padre
+
+Carlos Julio pagó todo el matrimonio. Y no fue. No estaba de acuerdo, y no asistió.
+
+Blanca Nelly tampoco fue. Querían que fuera pajecita, pero a ella no le gustaba Jaime. Rompió el vestido, y su mamá la castigó: se quedó sin boda. *"Mi papá nunca me regañó"*, recuerda todavía.
+
+Los pajecitos fueron tres: **Amparo Ramírez**, una prima; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? ¿Quién es el cuarto?]
+
+Quien sí llegó fue alguien inesperado: **la abuela Teresa**, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
+
+> 📝 **Fuente:** Blanca Nelly, por Sondra, 7 dic. 2026 (`material-original/respuestas-Blanca-Nelly_7-dic-2026.md`).
 
 Iban a estar casados cuarenta y tres años, hasta una mañana de abril de 2002 en que él no se despertó.
 
@@ -93,10 +105,10 @@ Los barquitos de papel de la niña que esperaba una respuesta se quedaron en la 
 
 ## Preguntas para Sondra y la familia
 
-1. **El colegio:** ¿cómo se llamaba y dónde quedaba?
-2. **Jaime Izquierdo:** ¿dónde nació? ¿De dónde era su familia (doña Petronila)? ¿Qué enseñaba?
-3. **El noviazgo:** ¿cómo empezó? ¿Hubo oposición de alguien? ¿Qué contaba tu mamá de esos días?
-4. **La boda:** ¿dónde fue? ¿La foto de la novia con los pajecitos (F15) es la suya? ¿Hay alguna foto con Jaime?
+1. ✅ **El colegio:** Santa Teresita, barrio El Laurel (confirmar ortografía). ¿Doralice era dueña o rectora?
+2. **Jaime Izquierdo:** ✅ venía de Palmira, normalista; enseñaba matemáticas a Blanca Nelly. ¿Qué le enseñaba a Dora?
+3. **El noviazgo:** ¿cómo empezó? ✅ El padre se opuso, pagó la boda y no fue.
+4. **La boda:** ¿dónde fue, en qué iglesia? ✅ Pajecitos: Amparo Ramírez, Diana Ferreira y Humberto. ¿La foto F15 es la suya? ¿Quién es el cuarto pajecito?
 5. ✅ **"La novia del estudiante nunca será su esposa":** es un recuerdo de la Chiqui.
 6. **No empañes:** ¿se sabe para quién lo escribió?
 7. **La nota de sensibilidad:** ¿estás de acuerdo con contar la edad tal cual, sin adornarla?
