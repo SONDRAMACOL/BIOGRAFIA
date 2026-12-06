@@ -34,11 +34,14 @@
 - [x] ✅ **Respondido:** el orden de los hermanos (Carlos, María Teresa, Dora, Blanca Nelly, Humberto Alonso); Bercelio; Carlos Julio murió joven; Rafael Bernal (Mencha) y Vicente Bayona (Richard Ernesto); Miami en 2000, el cáncer de María Teresa.
 - [x] ✅ **Carlos Julio Pinto murió** el 24 abr. 1963, de un tumor en el cerebro; Blanca Nelly tenía 15 años.
 - [ ] **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Dónde murió y dónde está enterrado? (cap. 1)
-- [ ] **Tu fecha de nacimiento**, Blanca Nelly: en 1957, en el colegio de Bogotá, ¿tenías 8 o 9 años? (cronología)
-- [ ] **Bercelio:** ¿su nombre completo? ¿Quién era su mamá? (cap. 1)
+- [x] ✅ **Respondido el 7 dic. 2026:** nació el 1 may. 1948 en Junín, Tolima; José Bercelio Pinto Varela; el teatro en casa; el Colegio Santa Teresita; Jaime, normalista de Palmira; el papá se opuso a la boda; los pajecitos; la abuela Teresa.
+- [ ] **Junín:** ¿es el municipio o un corregimiento? (Junín, como municipio, está en Cundinamarca.) (cap. 1)
+- [ ] **El teatro en casa:** ¿en qué ciudad era? ¿Qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
+- [ ] **La abuela Teresa:** ¿su apellido? ¿Dónde vivía? (cap. 1)
+- [ ] **El colegio:** ¿se escribe Santa Teresita y El Laurel? ¿Doralice era dueña o rectora? (caps. 1 y 2)
+- [ ] **La boda:** ¿en qué iglesia? ¿Quiénes fueron los padrinos? ¿Es suya la foto F15, y quién es el cuarto pajecito? ¿Tenías 10 años? (cap. 2)
 - [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ¿En qué orden vivieron en Barranquilla, Puerto Colombia y Cartagena? (cap. 1)
-- [ ] **El colegio de Bogotá:** ¿cómo se llamaba y dónde quedaba? (caps. 1 y 2)
-- [ ] **El noviazgo y la boda:** ¿cómo empezó? ¿Alguien se opuso? ¿Dónde fue la boda? ¿Es suya la foto de la novia con los cuatro pajecitos (F15)? (cap. 2)
+- [ ] **El noviazgo:** ¿cómo empezó? ¿Quién dio el primer paso? (cap. 2)
 - [ ] **La noche de la guaca:** ¿qué pasó con las figuras? ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
 - [ ] **Miami, 2000:** ¿en qué mes viajaron y cuánto tiempo se quedaron? (cap. 10)
 
