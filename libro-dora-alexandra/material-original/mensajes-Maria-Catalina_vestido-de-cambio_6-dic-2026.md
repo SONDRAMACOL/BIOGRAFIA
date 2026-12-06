@@ -11,3 +11,13 @@ Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me d
 [12/6/26, 6:12:08 PM] Catalina Roldan Roldan: Yo le mostré uno de una revista de moda y ella al fin me hizo el que ella quiso
 [12/6/26, 6:12:46 PM] Catalina Roldan Roldan: Porque dijo que el que yo quería me iba a quedar feo para mis facciones.
 ```
+
+## Segundo envío: la foto del discurso y la foto oficial
+
+Dos escaneos de WhatsApp (6 dic. 2026, 16:18 y 16:35), guardados en `material-original/escaneos-Maria-Catalina/` y como F80 (girada para verla derecha) y F81. Texto que los acompañaba, tal cual:
+
+```
+Y la foto oficial de esos 15 con el vestido inicial y el discurso de la abuela Dora. En la primera foto estan:
+
+MI abuela dando el discurso, yo soy la de naranja, mi mamá y mi papá atras de mi, al lado de mi abuela encorbatado mi tío Nanchito y su esposa Adriana y la de blanco adelante es Moniquita.
+```

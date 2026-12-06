@@ -127,7 +127,11 @@ Mis 15. Este fue el vestido de cambio de mis 15. Me lo confeccionó mi abuela la
 
 Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me dijo que su regalo para mí iba a ser el vestido de cambio con el diseño que yo eligiera. Yo le mostré uno de una revista de moda y ella al fin me hizo el que ella quiso. Porque dijo que el que yo quería me iba a quedar feo para mis facciones.
 
-*[Foto F79: María Catalina y sus amigas en la fiesta de sus 15, con el vestido de cambio.]*
+*[Foto F81, la foto oficial: María Catalina con el vestido inicial, naranja, entre su abuela Dora, de blanco, y [¿quién es la señora de la izquierda?].]*
+
+*[Foto F80: la abuela Dora, de blanco y con el micrófono, da el discurso de los 15. A su lado, María Catalina, de naranja. Detrás de ella, sus papás, Magdalena y Luis Carlos; al lado de la abuela, de corbata, el tío Nanchito con su esposa, Adriana; adelante, de blanco, Moniquita.]*
+
+*[Foto F79: María Catalina y sus amigas, con el vestido de cambio que le hizo su abuela.]*
 
 > 📝 **Texto exacto:** mensajes de WhatsApp de María Catalina, 6 dic. 2026 (`material-original/mensajes-Maria-Catalina_vestido-de-cambio_6-dic-2026.md`). Solo se unieron los mensajes en párrafos y se quitó un espacio antes de una coma. Las palabras son las suyas.
 
