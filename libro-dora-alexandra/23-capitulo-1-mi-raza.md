@@ -61,7 +61,7 @@ Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, prim
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín, Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
-Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Ramírez**, a quien la familia llamaba la abuela Teresa, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
+Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Muñoz de Ramírez**, a quien la familia llamaba la abuela Teresa, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
 
 Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa malito; Doralice lo llevó al Hospital San Juan de Dios [¿de Bogotá?], y ya no regresó. Murió el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
 

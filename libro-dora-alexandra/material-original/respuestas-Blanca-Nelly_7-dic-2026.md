@@ -45,3 +45,5 @@ El teatro en casa fue todas las casas donde vivieron, mientras vivió el abuelo
 ```
 El abuelo Carlos Pinto trabajaba con el gobierno en rentas en el Tolima y luego en otras partes. Era el que pagaba a los profesores. Mi abuelo llegó malito a la casa, a los 41 años y la abuela Dora lo llevó al Hospital San Juan de Dios y ya no regresó. Murió. La bisabuela se llamaba Maria Teresa Ramirez
 ```
+
+Corrección de Sondra (7 dic. 2026): *"Maria Teresa Muñoz de Ramirez, era el nombre correcto de mi bisabuela"*.

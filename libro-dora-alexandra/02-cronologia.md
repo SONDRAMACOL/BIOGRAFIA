@@ -26,7 +26,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 - **Hermanos de padre y madre, en orden** (Sondra, 7 dic. 2026): Carlos, María Teresa, **Dora**, Blanca Nelly y Humberto Alonso. Medio hermano por parte de padre: **José Bercelio Pinto Varela**, el mayor de Carlos Julio; su madre murió al darlo a luz y lo crió Doralice. **Carlos Julio Pinto murió el 24 de abril de 1963, de un tumor en el cerebro** (Blanca Nelly, 7 dic. 2026). Blanca Nelly tenía 15 años; Dora, 19, casada y con cuatro hijos. 
 - **Medios hermanos por parte de madre:** Carmen Elena, "Mencha" (hija de **Rafael Bernal**), y Richard Ernesto (hijo de **Vicente Bayona**).
 - **Blanca Nelly** es la mamá de Sondra. Nació el **1 de mayo de 1948 en Junín, Tolima** (7 dic. 2026).
-- **María Teresa Ramírez**, "la abuela Teresa", madre de Doralice (bisabuela de Sondra), la dejó de niña al cuidado de los abuelos. **Jaime Ramírez** era hermano de Doralice; **Amparo Ramírez**, prima.
+- **María Teresa Muñoz de Ramírez**, "la abuela Teresa", madre de Doralice (bisabuela de Sondra), la dejó de niña al cuidado de los abuelos. **Jaime Ramírez** era hermano de Doralice; **Amparo Ramírez**, prima.
 - **El teatro en casa:** Carlos Julio armaba funciones en la casa y les cobraba la entrada a sus amigos, "como un cine de verdad". Lo hizo en todas las casas donde vivieron, mientras él vivió. Dora, desde muy niña, era la estrella de la declamación (Blanca Nelly).
 - ⚠️ Falta el orden de nacimiento de los hermanos y el apellido de los medios hermanos.
 

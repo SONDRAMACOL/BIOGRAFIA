@@ -33,7 +33,7 @@
 *Lo que ella te haya contado, o lo que se le pueda preguntar.*
 - [x] ✅ **Respondido:** el orden de los hermanos (Carlos, María Teresa, Dora, Blanca Nelly, Humberto Alonso); Bercelio; Carlos Julio murió joven; Rafael Bernal (Mencha) y Vicente Bayona (Richard Ernesto); Miami en 2000, el cáncer de María Teresa.
 - [x] ✅ **Carlos Julio Pinto murió** el 24 abr. 1963, de un tumor en el cerebro; Blanca Nelly tenía 15 años.
-- [x] ✅ **Carlos Julio Pinto:** pagador de Rentas del gobierno; murió a los 41 años en el Hospital San Juan de Dios. La bisabuela: María Teresa Ramírez.
+- [x] ✅ **Carlos Julio Pinto:** pagador de Rentas del gobierno; murió a los 41 años en el Hospital San Juan de Dios. La bisabuela: María Teresa Muñoz de Ramírez.
 - [ ] **Carlos Julio:** ¿el Hospital San Juan de Dios era el de Bogotá? ¿Dónde está enterrado? ¿De dónde era? (cap. 1)
 - [x] ✅ **Respondido el 7 dic. 2026:** nació el 1 may. 1948 en Junín, Tolima; José Bercelio Pinto Varela; el teatro en casa; el Colegio Santa Teresita; Jaime, normalista de Palmira; el papá se opuso a la boda; los pajecitos; la abuela Teresa.
 - [x] ✅ **También respondido:** Junín es del Tolima; el teatro en casa fue en todas las casas mientras vivió el abuelo; la abuela Teresa Ramírez; Doralice era dueña del colegio; la boda fue en Bogotá; nadie sabe quién es el cuarto pajecito; el periódico con un hueco; la guaca (quiénes estaban, las vasijas para Aldemar Ramírez, el yogur de José Hugo).

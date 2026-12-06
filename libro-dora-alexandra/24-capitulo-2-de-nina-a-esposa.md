@@ -84,7 +84,7 @@ Blanca Nelly tampoco fue. Querían que fuera pajecita, pero a ella no le gustaba
 
 Los pajecitos fueron tres: **Amparo Ramírez**, una prima; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? Blanca Nelly no sabe quién es el cuarto.]
 
-Quien sí llegó fue alguien inesperado: **la abuela Teresa**, María Teresa Ramírez, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
+Quien sí llegó fue alguien inesperado: **la abuela Teresa**, María Teresa Muñoz de Ramírez, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
 
 > 📝 **Fuente:** Blanca Nelly, por Sondra, 7 dic. 2026 (`material-original/respuestas-Blanca-Nelly_7-dic-2026.md`).
 
