@@ -46,7 +46,7 @@ Lo decía ella, que había sido exactamente lo contrario: la estudiante que se c
 
 ### El colegio de Doralice
 
-En 1957, Doralice Ramírez tenía un colegio en Bogotá: el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben? ¿Era la dueña o la rectora?]. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve. Y allí le dio trabajo a un profesor joven que venía de Palmira: **Jaime Izquierdo**.
+En 1957, Doralice Ramírez tenía un colegio en Bogotá: el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben?], del que era la dueña. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve. Y allí le dio trabajo a un profesor joven que venía de Palmira: **Jaime Izquierdo**.
 
 Había nacido en 1936. Era normalista y todavía no terminaba la licenciatura. Era un hombre negro, serio, de pocas palabras y muy culto: en la familia lo recuerdan como un erudito. Fue profesor de las dos hermanas; a Blanca Nelly le enseñaba matemáticas.
 
@@ -58,6 +58,12 @@ Así lo resumió Sondra en su primer borrador, con los signos de admiración que
 
 [¿Cómo empezó? ¿Quién dio el primer paso? ¿Cómo se enteró la familia?]
 
+### El periódico con un hueco
+
+Las visitas de los novios eran en la casa, y vigiladas. A Blanca Nelly, la hermanita, la ponían a cuidar a sus dos hermanas mayores, María Teresa y Dora. Se sentaba en la escalera con un periódico abierto, como si leyera. Pero el periódico tenía un hueco. Y cuando Jaime le tocaba la mano a Dora, desde la escalera salía un grito: *"¡Ey!"*.
+
+> 📝 **Fuente:** Blanca Nelly, por Sondra, 7 dic. 2026.
+
 Doralice no cerró la puerta. Carlos Julio Pinto, sí. No estaba de acuerdo con esa boda: su hija era una niña, y el novio era negro.
 
 ### Mezclar tu raza con mi raza
@@ -68,7 +74,7 @@ No sabemos cuándo lo escribió ni para quién. Pero en un libro sobre la mujer 
 
 ### El 24 de diciembre de 1958
 
-Se casaron en Nochebuena: el 24 de diciembre de 1958. Ella tenía quince años; él, veintidós. [¿Dónde fue la boda? ¿En qué iglesia? ¿Quiénes fueron los padrinos?]
+Se casaron en Nochebuena: el 24 de diciembre de 1958. Ella tenía quince años; él, veintidós. Fue en Bogotá. [¿En qué iglesia? ¿Quiénes fueron los padrinos? Blanca Nelly no recuerda la iglesia.]
 
 ### Una boda sin el padre
 
@@ -76,9 +82,9 @@ Carlos Julio pagó todo el matrimonio. Y no fue. No estaba de acuerdo, y no asis
 
 Blanca Nelly tampoco fue. Querían que fuera pajecita, pero a ella no le gustaba Jaime. Rompió el vestido, y su mamá la castigó: se quedó sin boda. *"Mi papá nunca me regañó"*, recuerda todavía.
 
-Los pajecitos fueron tres: **Amparo Ramírez**, una prima; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? ¿Quién es el cuarto?]
+Los pajecitos fueron tres: **Amparo Ramírez**, una prima; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? Blanca Nelly no sabe quién es el cuarto.]
 
-Quien sí llegó fue alguien inesperado: **la abuela Teresa**, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
+Quien sí llegó fue alguien inesperado: **la abuela Teresa Ramírez**, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
 
 > 📝 **Fuente:** Blanca Nelly, por Sondra, 7 dic. 2026 (`material-original/respuestas-Blanca-Nelly_7-dic-2026.md`).
 
@@ -105,7 +111,7 @@ Los barquitos de papel de la niña que esperaba una respuesta se quedaron en la 
 
 ## Preguntas para Sondra y la familia
 
-1. ✅ **El colegio:** Santa Teresita, barrio El Laurel (confirmar ortografía). ¿Doralice era dueña o rectora?
+1. ✅ **El colegio:** Santa Teresita, barrio El Laurel (confirmar ortografía); Doralice era la dueña.
 2. **Jaime Izquierdo:** ✅ venía de Palmira, normalista; enseñaba matemáticas a Blanca Nelly. ¿Qué le enseñaba a Dora?
 3. **El noviazgo:** ¿cómo empezó? ✅ El padre se opuso, pagó la boda y no fue.
 4. **La boda:** ¿dónde fue, en qué iglesia? ✅ Pajecitos: Amparo Ramírez, Diana Ferreira y Humberto. ¿La foto F15 es la suya? ¿Quién es el cuarto pajecito?

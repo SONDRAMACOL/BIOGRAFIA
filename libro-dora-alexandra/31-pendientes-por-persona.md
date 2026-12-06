@@ -35,14 +35,14 @@
 - [x] ✅ **Carlos Julio Pinto murió** el 24 abr. 1963, de un tumor en el cerebro; Blanca Nelly tenía 15 años.
 - [ ] **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Dónde murió y dónde está enterrado? (cap. 1)
 - [x] ✅ **Respondido el 7 dic. 2026:** nació el 1 may. 1948 en Junín, Tolima; José Bercelio Pinto Varela; el teatro en casa; el Colegio Santa Teresita; Jaime, normalista de Palmira; el papá se opuso a la boda; los pajecitos; la abuela Teresa.
-- [ ] **Junín:** ¿es el municipio o un corregimiento? (Junín, como municipio, está en Cundinamarca.) (cap. 1)
-- [ ] **El teatro en casa:** ¿en qué ciudad era? ¿Qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
-- [ ] **La abuela Teresa:** ¿su apellido? ¿Dónde vivía? (cap. 1)
-- [ ] **El colegio:** ¿se escribe Santa Teresita y El Laurel? ¿Doralice era dueña o rectora? (caps. 1 y 2)
-- [ ] **La boda:** ¿en qué iglesia? ¿Quiénes fueron los padrinos? ¿Es suya la foto F15, y quién es el cuarto pajecito? ¿Tenías 10 años? (cap. 2)
+- [x] ✅ **También respondido:** Junín es del Tolima; el teatro en casa fue en todas las casas mientras vivió el abuelo; la abuela Teresa Ramírez; Doralice era dueña del colegio; la boda fue en Bogotá; nadie sabe quién es el cuarto pajecito; el periódico con un hueco; la guaca (quiénes estaban, las vasijas para Aldemar Ramírez, el yogur de José Hugo).
+- [ ] **El teatro en casa:** ¿qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
+- [ ] **El colegio:** ¿se escribe Santa Teresita y El Laurel? (caps. 1 y 2)
+- [ ] **La boda:** ¿en qué iglesia de Bogotá? ¿Quiénes fueron los padrinos? (cap. 2)
+- [ ] **La guaca:** ¿Nancho salió corriendo con José Hugo, o estaba entre los detenidos? ¿Quién más estaba? ¿Aldemar Ramírez conserva las vasijas, y está de acuerdo con que se cuente? (cap. 8b)
 - [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ¿En qué orden vivieron en Barranquilla, Puerto Colombia y Cartagena? (cap. 1)
 - [ ] **El noviazgo:** ¿cómo empezó? ¿Quién dio el primer paso? (cap. 2)
-- [ ] **La noche de la guaca:** ¿qué pasó con las figuras? ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
+- [ ] **La noche de la guaca:** ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
 - [ ] **Miami, 2000:** ¿en qué mes viajaron y cuánto tiempo se quedaron? (cap. 10)
 
 ## 4. Dorita

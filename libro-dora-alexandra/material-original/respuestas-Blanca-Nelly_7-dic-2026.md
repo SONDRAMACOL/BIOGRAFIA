@@ -23,3 +23,19 @@ Mi mamá dice lo siguiente:
 - Punto 9: si Nelly nació el 1 may. 1948, el 24 dic. 1958 tenía 10 años y medio. ¿Quiere decir "tenía unos 10 años"? ¿O la boda fue antes?
 - "Colegio Santa Teresito": ¿Santa Teresita? "Barrio Laurel": ¿El Laurel? ¿Dónde se casaron, en qué iglesia?
 - La foto F15 tiene cuatro pajecitos, pero Nelly nombra tres. ¿Quién es el cuarto? ¿Es la foto de esa boda?
+
+## Segunda tanda (Sondra y Blanca Nelly, 7 dic. 2026)
+
+Aquí se mezclan las dos voces: "mi mamá Nelly" y "recuerdo que estábamos" son de Sondra; lo del noviazgo es de Blanca Nelly.
+
+```
+La guaca. Mi mamá Nelly sacó unas vasijas y se las regaló a un amigo Aldemar Ramirez. Recuerdo que estabamos casi todos allí: Nelly Izquierdo, hermana de Jaime, Cesitar, Richard, Nanchito, Dora, Nelly.
+Jose Hugo y Nancho salieron corriendo y en la mañana nos mandó Yogur, burlandose porque nos dejaron en la estación toda la noche. Nosotros no sacamos oro, solo vasijas. Todo Palmira se enteró que estuvimos en la estación de policia.
+JUnin es en el Tolima, mi mama es de alla.
+Si mi mama era del 48.
+No sabe de quien es el cuarto.
+A mi mamá la ponian a vigilar a Teresa y a Dora en las visitas de los novios. Cuando Jaime le tocaba una mano, mi mamá desde la escalera gritaba EY, se ponia a "leer" un periodico con un hueco para vigilar.
+La abuela Dora era la dueña del colegio.
+El apellido de la abuela Teresa era Ramirez. La boda fue en Bogotá pero no recuerdo la iglesia.
+El teatro en casa fue todas las casas donde vivieron, mientras vivió el abuelo
+```

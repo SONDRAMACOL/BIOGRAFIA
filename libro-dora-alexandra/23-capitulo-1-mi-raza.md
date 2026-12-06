@@ -59,9 +59,9 @@ El zodiaco, decía, le había asignado la rebeldía. Era leo, nacida bajo el sol
 
 Su padre fue **Carlos Julio Pinto** [¿a qué se dedicaba? ¿de dónde era?]. Su madre, **Doralice Ramírez**, le dio el nombre: la niña se llamó Dora Lice, como ella.
 
-Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín, Tolima [¿municipio o corregimiento?], cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
+Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín, Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
-Doralice tampoco había tenido una madre cerca. La suya, **la abuela Teresa**, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos. [¿Teresa qué? ¿Dónde vivía?]
+Doralice tampoco había tenido una madre cerca. La suya, **la abuela Teresa Ramírez**, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
 
 Carlos Julio murió joven, el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
 
@@ -95,15 +95,15 @@ El mar le volvió muchas veces: en el *"abrazo caribe"* de *Chisss… Pummm…*,
 
 ### La niña que declamaba
 
-Su primer escenario fue la casa. Carlos Julio Pinto armaba un teatro en la sala y les cobraba la entrada a sus amigos para que fueran a ver a sus hijos, *"como un cine de verdad"*, recuerda Blanca Nelly. Allí los ponía a hacer cosas artísticas. Y la estrella de la declamación, desde muy niña, era Dora.
+Su primer escenario fue la casa. En todas las casas donde vivieron, mientras él vivió, Carlos Julio Pinto armaba un teatro en la sala y les cobraba la entrada a sus amigos para que fueran a ver a sus hijos, *"como un cine de verdad"*, recuerda Blanca Nelly. Allí los ponía a hacer cosas artísticas. Y la estrella de la declamación, desde muy niña, era Dora.
 
-[¿Qué declamaba? ¿Qué hacían los demás hermanos? ¿En qué ciudad era esa casa? ¿Cuánto cobraba?]
+[¿Qué declamaba? ¿Qué hacían los demás hermanos?]
 
 Ya entonces tenía la voz. Lo que le faltaba era el escenario, y lo iba a encontrar en Bogotá.
 
 ### Bogotá, 1957
 
-Después, el magisterio llevó a Doralice a Bogotá [¿en qué año?]. En 1957 tenía un colegio, el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben?], y allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve.
+Después, el magisterio llevó a Doralice a Bogotá [¿en qué año?]. En 1957 era la dueña de un colegio, el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben?], y allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve.
 
 Doralice le dio trabajo a un profesor joven que venía de Palmira: negro, serio y muy culto. Se llamaba Jaime Izquierdo.
 
