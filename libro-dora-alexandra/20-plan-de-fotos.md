@@ -28,6 +28,8 @@
 | **2**, De niña a esposa | F15, la novia con los cuatro pajecitos | Completa | Si se confirma que es su boda (24 dic. 1958), es LA foto del capítulo |
 | **3**, Madre de ocho, que sumaban nueve | F2, señora con niño y señor de guayabera | Media | Si son Dora y Jaime. ❓ Pendiente: una foto con los ocho hijos |
 | **4**, El despertar de una artista | F8, recorte con flor en el pelo | Media | La joven declamadora |
+|  | F50, Dora joven con los brazos abiertos (Zulia, grupo Mampara) | Media o completa | ⭐ La declamadora en pleno gesto. Del blog, 1600 px: pedir el original |
+|  | F49, en Cartagena con su maestra Judith Porto de González y Juan Marichal | Media | Las tertulias de Cartagena |
 |  | F33, ante el micrófono | Media | El escenario |
 |  | F4, baúl con el LP *Lloras Panamá querida* | Media | Con el código QR del audio |
 | **5**, La mujer apasionada | F34, copa en mano, mirando al cielo | Completa | La mujer que brinda por la vida. (Pasa del cap. 14 a este) |
@@ -41,14 +43,14 @@
 | **10**, Las ventanas cerradas | F19, vestido de época | Completa | Con su historia (Miami, María Teresa). También va en la contracarátula |
 |  | Foto central del mural (Dora y Jaime) | Media | ❓ Si se consigue por separado: la pareja, antes de 2002 |
 | **11**, Volver a nacer | F6, declamando en el salón colonial | Completa | El regreso a los escenarios |
-|  | ❓ **Dora con Adolfo Pérez Esquivel**, Premio Nobel de la Paz (Universidad de Panamá, 2004) | Completa o media | ✅ La foto existe (Sondra, 5 dic. 2026). Pendiente de recibir |
+|  | F47, **Dora con Adolfo Pérez Esquivel**, Premio Nobel de la Paz (Universidad de Panamá, 2004) | Media | ✅ Llegó del blog (1600 × 1200, de una foto de papel). Pie: *"Maestra Dora Alexandra su poesía es Paz"* |
 |  | F25, riendo con un señor de traje | Media | La alegría del reconocimiento |
 |  | F11, mención de Buga (2001) | Media | El primer documento del regreso |
 | **12**, El tercer golpe | ❓ Foto de Jaimito con su abuela | Media | Solo si la familia lo desea |
-| **13**, Su nombre en la biblioteca | ❓ El acto de la biblioteca (2014) | Completa | Pendiente de conseguir |
+| **13**, Su nombre en la biblioteca | ⭐ F55, Dora coronada de laurel junto a Julio Yao (7 nov. 2014); o F60, Dora con el letrero de la biblioteca | Completa | Pie: *"El amor de ustedes mi mejor regalo. Los quiero mucho"*. Cuadrícula aparte: F56 (con Magdalena y Aldemar), F63 (el auditorio lleno), F64 (Amafrocol) y F57 (la invitación). Son de 1600 px: sirven a media página; a página completa, pedir el original al fotógrafo del blog |
 |  | F9, tarjeta del primer aniversario | Media | Con *Amigo mío* |
 | **14**, La voz de sus hijos | ❓ Dora con sus hijos | Completa | Pendiente de conseguir. F43 (Dorita, 2014) junto a su voz, a media página |
-| **14b**, La voz de sus amigos | F35, Dora, Dorita y Yazmina en Cali (15 sep. 2014) | Media | Junto a la carta de Yazmina. Si aparece una foto con Julio Yao, otra media página |
+| **14b**, La voz de sus amigos | F35, Dora, Dorita y Yazmina en Cali (15 sep. 2014) | Media | Junto a la carta de Yazmina. Con Julio Yao: F62 (la mesa del homenaje) o F54, a media página |
 | **15**, Mi yaya | F13, el árbol genealógico pintado en la pared | Completa | Toda la familia en una pared |
 |  | ❓ Dora con nietos en la finca, o con Nicolle y Alejandro | Media | Pendiente de conseguir |
 | **16**, Su obra | Facsímil de una hoja mecanografiada firmada "Yajaira" | Media | Su máquina y su firma |
@@ -75,6 +77,6 @@ Por orden de prioridad (página completa primero):
 - Dora con Jaime (cap. 2, 3 o 10).
 - Cesitar cantando con el mariachi (cap. 9, si la familia quiere).
 - Jaimito con su abuela (cap. 12).
-- El acto de la biblioteca, 7 nov. 2014 (cap. 13).
+- ✅ El acto de la biblioteca, 7 nov. 2014 (cap. 13): llegaron del blog (F53 a F64). Falta el original en alta resolución.
 - Dora con los nietos en la finca, o con Pepa, la guacamaya (cap. 15).
 - Las cerámicas, las pinturas y los muebles (cap. 8).

@@ -11,7 +11,7 @@
 - Los dos poemas de Ricardo Miró que cita (*Garzas cautivas* y *La última gaviota*) son de **dominio público**: Miró murió en 1940.
 - El texto de Camilo Torres habla del ELN y de "la revolución colombiana". Va porque son sus palabras y su testimonio, no la posición de la familia. Ver la nota del capítulo 7.
 
-**Fotos candidatas:** ⭐ F35 (Dora, Dorita y Yazmina en Cali, 15 sep. 2014, tres días antes de la carta) o F36 (Dora y Yazmina, la misma tarde), a media página junto a la carta de Yazmina; F14, Dora en la moto con su amiga Yazmina ✅ (es la misma Yazmina Jiménez, confirmado por Sondra el 6 dic. 2026). Iría a página completa en el cap. 6, así que aquí podría ir un recorte o una remisión; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
+**Fotos candidatas:** ⭐ F35 (Dora, Dorita y Yazmina en Cali, 15 sep. 2014, tres días antes de la carta) o F36 (Dora y Yazmina, la misma tarde), a media página junto a la carta de Yazmina; F14, Dora en la moto con su amiga Yazmina ✅ (es la misma Yazmina Jiménez, confirmado por Sondra el 6 dic. 2026). Iría a página completa en el cap. 6, así que aquí podría ir un recorte o una remisión; Dora con Julio Yao: ✅ existen (F55, Dora coronada junto a Yao, 7 nov. 2014; F62, la mesa del homenaje); o la carátula de *Lloras, Panamá querida* (F4).
 
 ---
 
@@ -211,7 +211,7 @@ Panamá, febrero 1966 y septiembre de 1972.
 
 ## II. Yazmina Jiménez
 
-*Dramaturga venezolana, de Maracaibo, amiga de Dora. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
+*Dramaturga venezolana, de Maracaibo, primera actriz y fundadora del grupo Mampara y exdirectora de la Escuela Inés Laredo del Zulia, amiga de Dora. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Siete semanas después habló en el homenaje de la biblioteca, en Palmira. Cuatro meses después, Dora murió.*
 
 Cali , Colombia , 18 de Septiembre de 2014.
 
@@ -255,7 +255,7 @@ Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, un
 1. **"Julio César":** en la despedida de "Las garzas", Julio Yao se refiere a **Cesitar**, el hijo de Dora que murió a los 32 años. Los mismos hijos firman su carta de respuesta "en representación del cielo" por **"JULIO CESAR"**. [⚠️ Confirmar su nombre completo: ¿Julio César Izquierdo Pinto?]
 2. **"Don Jaime":** el profesor Jaime Izquierdo, esposo de Dora, que murió en 2002.
 3. **Fecha y lugar de la muerte:** Julio Yao escribe "el 15 de enero de 2015 en Cali". Según los documentos de la familia y las resoluciones del Concejo y de la Alcaldía, Dora Alexandra murió el **12 de enero de 2015 en Palmira**.
-4. **Fecha del homenaje:** Julio Yao escribe "el 8 de noviembre de 2014". La resolución de la Alcaldía de Palmira lo fecha el **7 de noviembre de 2014**.
+4. **Fecha del homenaje:** Julio Yao escribe "el 8 de noviembre de 2014". La resolución de la Alcaldía de Palmira y la invitación al acto lo fechan el **viernes 7 de noviembre de 2014**. ✅ Confirmado.
 5. **El concurso de 1975:** la final en el estadio y el segundo puesto los cuenta Julio Yao; todavía no hay otra fuente. Ver el capítulo 4.
 6. **Berta Singerman:** Julio Yao lo sitúa en 1971, en el Caracas Hilton; la prensa de la época lo sitúa en 1972.
 7. **Ricardo Miró** (Panamá, 1883 a 1940), el poeta nacional de Panamá. *Garzas cautivas* y *La última gaviota* se reproducen como Julio Yao los citó.

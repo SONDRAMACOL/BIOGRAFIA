@@ -49,17 +49,21 @@ Después de 1967, la familia se fue a Cartagena. Allí Dora trabajó en **Extens
 
 Y allí, según Dorita, *"nació como declamadora"*: en el estudio de los maestros cartageneros **Pedro Ángel González y Juan Marichal** (nombres según el perfil de José López Ebratt), donde se reunían una vez por semana poetas, músicos y artistas. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
 
+El blog de su biblioteca guarda una foto de esos años cartageneros (F49): Dora riendo entre el pintor **Juan Marichal** y una señora de pelo trenzado, **"su maestra Judith Porto de González"**. [⚠️ ¿Judith Porto de González es la esposa de Pedro Ángel González? ¿Fue ella quien la formó como declamadora?]
+
 En Cartagena ganó el **primer lugar del Encuentro Nacional de Declamadores "Luis Carlos López"** [⚠️ ¿1967 o 1971? Las fuentes no coinciden]. Era el premio del poeta de la ciudad, el de los *"zapatos viejos"*.
 
 ### Caracas: Berta Singerman
 
-En Caracas [⚠️ ¿1971 o 1972? La prensa dice 1972; Julio Yao, 1971, en el hotel Caracas Hilton] compartió escenario con **Berta Singerman**, la argentina, la declamadora más famosa de su tiempo. Según la prensa, Singerman le dedicó su repertorio y la consideró *"una digna sucesora"*. Julio Yao, que conoció a Dora meses después, cuenta que Singerman la escuchó con lágrimas en los ojos y exclamó: *"Ya puedo morir en paz"*. [¿Qué declamó Dora?]
+En Caracas [⚠️ ¿1971 o 1972? La prensa dice 1972; Julio Yao, 1971, en el hotel Caracas Hilton] compartió escenario con **Berta Singerman**, la argentina, la declamadora más famosa de su tiempo. Según la prensa, Singerman le dedicó su repertorio y la consideró *"una digna sucesora"*. Julio Yao, que conoció a Dora meses después, lo contó como ella se lo contó a él: Dora enseñaba en una universidad de Venezuela y fue con sus alumnas al recital de Singerman en el Caracas Hilton. De pronto, entre el público, empezó un murmullo: pedían que Dora declamara. *"Ella no quería, pero lo hizo ante tanta insistencia."* Singerman la escuchó con lágrimas en los ojos y exclamó: *"Ya puedo morir en paz"*. Le dedicó su repertorio, y Yao dice que vio esa dedicatoria con sus propios ojos. [¿Qué declamó Dora? ¿La familia conserva el libro dedicado?]
 
 Para una mujer de veintinueve años con ocho hijos, que había aprendido en los sets y en las tertulias, era la consagración.
 
 ### Panamá, septiembre de 1972
 
 En septiembre de 1972 llegó a Panamá. Llevaba una recomendación de **Jorge Artel**, el gran poeta negro de Cartagena, para un poeta panameño joven: **Julio Yao**.
+
+Yao era entonces asesor personal del canciller **Juan Antonio Tack**, que negociaba con Estados Unidos un nuevo tratado del Canal en el gobierno de Omar Torrijos. La Cancillería le organizó a Dora un recital en el **Paraninfo Universitario** [⚠️ Yao lo sitúa "entre septiembre y octubre de 1972"; la prensa tiene un recital en el paraninfo el 17 sep. 1973: ¿fueron dos?]. Esa noche declamó a los panameños Gaspar Octavio Hernández, Demetrio Herrera Sevillano, Demetrio Korsi y Rogelio Sinán; a los colombianos Jorge Artel, Porfirio Barba Jacob y José Asunción Silva; a Alfonsina Storni. Y presentó por primera vez en público, como poeta, a Julio Yao: *Lloras, Panamá querida*, *Manos que amasan el día*, *Desnudo en hambriento llano*, *¡Llegaron los carnavales!* y el *Canto a Camilo*. Según Yao, al final de la noche el canciller Tack, *"sumamente emocionado"*, le ofreció la nacionalidad panameña y le pidió que fuera embajadora cultural de Panamá dondequiera que se presentara.
 
 Yao lo contó cincuenta años después. Dora le pidió ver sus poemas, y entre ellos encontró uno corto, una sola décima que él había escrito en 1966, a la muerte del sacerdote guerrillero **Camilo Torres**: el *Epitafio a Camilo Torres*. Le impactó tanto que le preguntó si podía completarlo. Él escribió cuarenta versos más, y el epitafio se volvió el **Canto a Camilo Torres**.
 
@@ -78,7 +82,22 @@ Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. 
 
 Ese disco todavía existe. Se conserva en un baúl en El Refugio, junto a un radio antiguo, una lámpara de petróleo y una placa de la Alcaldía Mayor de Bogotá.
 
-[Aquí va la lista de los diez poemas del disco, en orden, cuando la tengamos. Los textos completos van en una sección propia (¿un anexo, o dentro del capítulo 16?).]
+Los diez poemas son décimas de Julio Yao, escritas entre 1958 y 1972, cuando él tenía entre 19 y 33 años [⚠️ orden en el disco sin confirmar; este es el orden en que Yao los envió]:
+
+1. *¡La tierra me están quitando!*: los campesinos de Pacora echados de sus ranchos.
+2. *¡Llegaron los carnavales!*
+3. *Lloras, Panamá querida*: el 9 de enero de 1964.
+4. *Manos que amasan el día*: para Ascanio Arosemena, el primer mártir de enero.
+5. *Tratado fatal*: el tratado del Canal de 1903.
+6. *Desnudo en hambriento llano*: el hambre de los niños campesinos.
+7. *¡De la zona me han sacado!*: los campesinos expulsados de la Zona del Canal en 1967.
+8. *Escucha, yanqui asesino*.
+9. *Para mitigar el llanto*: a Floyd Britton, el líder estudiantil muerto en la isla penal de Coiba.
+10. *Canto a Camilo Torres*.
+
+Uno de ellos volvería a buscarla: el 1 de mayo de 2004, Palmira homenajeó *Desnudo en hambriento llano* [⚠️ ¿Dora lo declamó ese día?].
+
+[Los textos completos, como Yao los envió, están en `material-original/poemas-Julio-Yao_disco-Lloras-Panama-querida.md`. Propuesta: un **anexo** al final del libro, "Los poemas del disco", si Yao da permiso.]
 
 [**Código QR:** *Lloras, Panamá querida*.]
 
@@ -92,7 +111,7 @@ En los años siguientes se presentó en Venezuela, Ecuador, Perú, Chile, Cuba, 
 
 - **1983:** primer puesto en el Encuentro de Declamadores Internacionales, en el Museo Guayasamín de Quito.
 
-En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
+En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. *"El Estado Zulia la acogió desde muy joven"*, dice el blog de su biblioteca: su espacio fue el grupo **Mampara** de Maracaibo, el de su amiga **Yazmina Jiménez**, primera actriz y fundadora (ver capítulo 14b). Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
 
 ### El estadio
 
@@ -122,10 +141,13 @@ En 2003 se lo dijo a un periodista de Palmira en una frase: *"Ser poeta es lo qu
 2. **El nombre "Alexandra":** ¿cuándo y por qué?
 3. **Medellín, 1965:** ¿cómo llegó allí? ¿Qué pasó con De Greiff?
 4. ✅ **Pedro Ángel González y Juan Marichal** (perfil de José López Ebratt). ¿Dónde quedaba el estudio?
-11. **El año del disco:** la ficha de Discogs dice **1974**; el libro dice 1973. ¿La carátula o la etiqueta tienen el año?
+11. **El año del disco:** la ficha de Discogs dice **1974**; el libro dice 1973. ¿La carátula o la etiqueta tienen el año? ¿Y el orden de los diez poemas por lado? (Discogs no se deja abrir desde aquí: una foto de la contracarátula lo resuelve.)
+13. **Judith Porto de González:** el blog la llama *"su maestra"*. ¿Quién era? ¿Tiene que ver con Pedro Ángel González?
+14. **Panamá, 1972:** ¿la familia sabía que el canciller Tack le ofreció la nacionalidad panameña? ¿Hubo uno o dos recitales en el paraninfo (1972 y 1973)?
+15. **El libro que le dedicó Berta Singerman:** ¿lo conserva alguien?
 12. **"Un segundo lugar en el Internacional de Declamación Bogotá siendo apenas una adolescente"**, dice el perfil de López Ebratt. En 1975 tenía 32 años. ¿Es el mismo concurso, o hubo otro antes?
 5. **Caracas, 1972:** ¿cómo fue lo de Berta Singerman?
-6. **El disco:** la lista de los diez poemas, y la transcripción de YouTube.
+6. ✅ **El disco:** Julio Yao envió los diez poemas. Falta el orden por lados y la transcripción de YouTube.
 7. **Los viajes:** ¿quién cuidaba a los niños? ¿Viajaba sola?
 8. **La placa de la Alcaldía Mayor de Bogotá:** ¿es la del concurso de 1975? ¿Alguien recuerda la final en el estadio?
 10. **Julio Yao:** ¿de dónde sacaste su texto (enlace, fecha)? ¿La familia tiene contacto con él? Está vivo y estuvo con ella al final: podría escribir un testimonio para el libro, y hay que pedirle permiso para sus poemas.

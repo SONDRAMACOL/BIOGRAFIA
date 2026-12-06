@@ -20,6 +20,8 @@
 ## 2. Sondra: tus recuerdos
 
 - [ ] **Profamilia:** ¿la fecha exacta (mes y año)? ¿Qué tipo de cáncer era? ¿Quieres que vaya lo de la carta de revolución solar? ¿Cuál de las tres formas de contar la frase de Dorita prefieres? (cap. 12)
+- [ ] **El homenaje del 7 nov. 2014:** el programa dice que cantaste en el "recorrido musical" con Nemesio, Dorita, Diva María y Javier Alejandro. ¿Qué cantaste? ¿Qué declamó tu tía esa noche? ¿Quién la coronó de laurel? ¿Quién es Diva María? (cap. 13)
+- [ ] **Discogs** sigue sin abrir: bloquea los accesos automáticos. ¿Puedes mandar una captura de la lista de temas (lado A y lado B), o una foto de la contracarátula del disco del baúl? (cap. 4)
 - [ ] **Tu primer recuerdo** de la casa de la esquina y de ella: qué edad tenías, con quién llegaste, qué viste y qué te dijo. Es lo único que le falta al prólogo.
 - [ ] **¿Cómo la llamabas?** (prólogo)
 - [ ] **La noche del velorio de Cesitar**, desde tu recuerdo, si quieres agregarla. (cap. 9)
@@ -39,6 +41,8 @@
 ## 4. Dorita
 
 - [ ] **2011 o 2012:** cuando a tu mamá le diagnosticaron el tumor, pidió que te fueras a estar con ella. ¿Te fuiste? ¿A dónde? ¿Cómo fueron esos años? ¿Apruebas que el libro cuente lo que ella dijo: "Dorita es mi compañerita"? (cap. 12)
+- [ ] **Cartagena:** ¿quién era **Judith Porto de González**, "su maestra" según el blog? ¿Era la esposa de Pedro Ángel González? (cap. 4)
+- [ ] **El 7 nov. 2014:** ¿qué cantaste en el recorrido musical? (cap. 13)
 - [ ] **Bogotá:** las grabaciones a las que los llevaba, ¿eran de radio o de televisión? ¿Qué programa? (caps. 3 y 4)
 - [ ] **Cartagena:** ¿en qué año se fueron, y por qué? ✅ Pedro Ángel González y Juan Marichal (perfil de López Ebratt). (caps. 3 y 4)
 - [ ] **El CD *Entre el corazón y la piel*:** según el perfil de López Ebratt, hiciste con tu mamá un montaje cantodeclamado de *Angelitos negros*. ¿De qué año es? ¿Tienes el CD o el audio? (caps. 4 y 16b)
@@ -194,7 +198,14 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 
 ✅ Está vivo, vive en Panamá y le escribe a la familia. Envió dos textos: la carta "Las garzas" y el texto del *Canto a Camilo Torres*. Van con sus palabras exactas en el **capítulo 14b**.
 
-- [ ] **Permiso por escrito** para publicar sus dos textos completos, con las décimas del *Canto a Camilo Torres*.
+- [x] ✅ **Envió los diez poemas del disco** (6 dic. 2026): `material-original/poemas-Julio-Yao_disco-Lloras-Panama-querida.md`.
+- [ ] **Permiso por escrito** para publicar sus dos textos completos, con las décimas del *Canto a Camilo Torres*, y los **diez poemas del disco** (propuesta: un anexo, "Los poemas del disco").
+- [ ] **El orden de los poemas en el disco**, lado A y lado B. ¿Se grabaron todos con la guitarra de Gentil Montaña? ¿En qué año: 1973 o 1974?
+- [ ] **Erratas para que él decida** (no se toca nada sin su visto bueno): "RAIGO" y "TRAIGO" en *Para mitigar el llanto*; "estremercerse"; "Sembrado n tu geografía"; "ÁL OTRO LADO"; "´pavorosa"; la llamada "(1)" sin nota en *Lloras, Panamá querida*. ¿*Para mitigar el llanto* tiene fecha?
+- [ ] **Su cargo:** en 1972 era asesor del canciller Juan Antonio Tack; el programa de 2014 lo llama "ex canciller" y el blog "ex embajador". ¿Cómo quiere que lo presentemos?
+- [ ] **Panamá, 1972 y 1973:** él recuerda el recital del paraninfo "entre septiembre y octubre de 1972"; la prensa tiene uno el 17 sep. 1973. ¿Fueron dos?
+- [ ] **El Canto:** en un texto dice "cuarenta versos adicionales" y en otro "cinco estrofas adicionales, para un total de 60 versos". El poema que envió tiene cinco décimas (50 versos). ¿Hay una versión más larga?
+- [ ] **El 1 de mayo de 2004** en Palmira, el homenaje a *Desnudo en hambriento llano*: ¿estuvo él? ¿Dora lo declamó? ¿Es la foto F45?
 - [ ] **¿En qué fecha escribió "Las garzas"?** (Parece de 2012.) **¿Dónde se publicó el texto de Camilo Torres?**
 - [ ] **¿Tiene fotos con Dora?**
 - [ ] **Pedirle también:**
@@ -202,7 +213,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
   - la lista de los diez poemas del LP y sus textos;
   - un testimonio sobre Dora: Panamá en 1972, el disco, el concurso de 1975, el homenaje de 2014 y sus últimos días.
 - [ ] **Confirmar con otra fuente** lo del concurso de 1975 (el empate, el estadio, el jurado).
-- [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali, y que el homenaje fue el 8 de noviembre. Los documentos oficiales dicen 12 de enero, en Palmira, y 7 de noviembre. ¿Dónde murió?
+- [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali. Los documentos oficiales dicen 12 de enero, en Palmira. ¿Dónde murió? (✅ El homenaje fue el **7** de noviembre: lo confirma la invitación.)
 - [ ] **Para la familia:** en su carta, Yao llama "Julio César" a Cesitar. ¿Él lo llamaba así? ¿Dora pasaba temporadas en Panamá?
 
 ## 19c. Yazmina Jiménez (amiga de Dora, de Maracaibo)
@@ -233,9 +244,11 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 
 ## 19f. Fotos y enlaces nuevos (carpeta de Gmail)
 
-- [ ] **F45:** foto de un acto oficial con tres personas frente a la bandera de Colombia y otra verde y amarilla con un escudo. ¿Quiénes son? ¿El señor de la izquierda es **Julio Yao**? ¿La señora de rosado es Dora? ¿Dónde y cuándo fue?
+- [ ] **F45:** foto de un acto oficial con tres personas frente a la bandera de Colombia y otra verde y amarilla con un escudo. ¿Quiénes son? ¿El señor de la izquierda es **Julio Yao**? ¿La señora de rosado es Dora? Pista: podría ser el homenaje de Palmira del **1 de mayo de 2004** al poema de Yao *Desnudo en hambriento llano*.
 - [ ] **F46:** Dora declamando, en blanco y negro (miniatura de un video de YouTube, baja resolución). ¿Alguien tiene la foto original?
-- [ ] **Páginas que no se pudieron abrir desde aquí:** la ficha de Discogs del LP (la lista de los 10 poemas debe estar allí), El Periódico de Panamá, Ensartaos, Centro Cultural Sol, el blog y los videos. Sondra: copia y pega el texto, o toma capturas de pantalla. Lista completa de enlaces en `material-original/indice-carpeta-gmail_PROYECTO-DORA-ALEXANDRA-POR-SIEMPRE.md`.
+- [x] ✅ **Sitios habilitados (6 dic. 2026):** se abrieron el blog de la biblioteca, El Periódico de Panamá, Ensartaos y La Estrella (`material-original/web_blog-biblioteca-y-articulos-Yao.md`).
+- [ ] **Siguen sin abrir:** Discogs (bloquea los accesos automáticos), Centro Cultural Sol (responde "prohibido"), YouTube y Facebook. El blog enlaza 8 videos de YouTube; el más importante es el del nombre de la biblioteca. Otro blog, cantodeclamado.blogspot.com, falta por revisar.
+- [ ] **Fotos del blog en alta resolución:** ¿quién las tomó? ¿José López Ebratt o "Asesor", el que publicaba en el blog? Las fotos del homenaje y las antiguas (Pérez Esquivel, Cartagena, Zulia) sirven a media página; a página completa hace falta el original.
 - [ ] **El enlace de Facebook de la "Coordinadora Victoriano Lorenzo"** no llegó en el correo de Gloria Consuelo.
 
 ## 20. Permisos y revisiones antes de imprimir

@@ -10,7 +10,7 @@
 | "links Dora Alexandra", "DORA ALEXANDRA Links / Textos" | 10 enlaces de Facebook (videos y publicaciones) | ❌ No se pudieron abrir |
 
 **Enlaces (para revisarlos desde un navegador):**
-- Blog: https://doraalexandrapintodeizquierdo.blogspot.com/
+- Blog: https://doraalexandrapintodeizquierdo.blogspot.com/ ✅ Revisado el 6 dic. 2026: 22 entradas, 70 fotos, programa del homenaje (ver `web_blog-biblioteca-y-articulos-Yao.md`)
 - YouTube: https://youtu.be/QHMLy7LFGSc · https://youtu.be/yjqQnhN6PGU · https://youtu.be/TMLO063TkYE · https://youtu.be/XmyP_tsvthg · https://youtu.be/S6ynZku4yP0 · el LP: https://www.youtube.com/watch?v=o-arUraOENE
 - Facebook (videos): https://www.facebook.com/share/v/qNRZrk2QhapTYpsf/ · https://www.facebook.com/share/v/p6psezrRxkp4sU8o/ · https://www.facebook.com/share/v/fLFEbsbyA4JhY1JS/ · https://www.facebook.com/share/v/uevuibqSV67NsKpZ/ · https://www.facebook.com/share/v/3weZoa1ZYD4jEwCV/ · https://www.facebook.com/share/v/pPHeQYqpzKGPFp4E/
 - Facebook (publicaciones): https://www.facebook.com/share/p/2izgaNEBqkLiSSdo/ · https://www.facebook.com/share/p/JhBgYgtFyXGCwjGe/ · https://www.facebook.com/share/p/bLpKo6RqrnEpYThd/ · https://www.facebook.com/share/p/Geyz13ooiqeCQSjA/
@@ -27,10 +27,10 @@
 | "Fwd: Fotos Yazmina con Dora Alexandra en Cali-Colombia" | 10 fotos enviadas por José López Ebratt el **15 sep. 2014** | ✅ Fotos F35 a F44 |
 | "Fwd: Fotos dora Leandra" | Foto de un acto oficial: tres personas ante las banderas de Colombia y de un departamento o municipio | ✅ F45. ⚠️ ¿Quiénes son? |
 | "Fwd: Fotos dora alexandra" | Dora declamando, en blanco y negro (miniatura de un video de YouTube, baja resolución) | ✅ F46. Buscar el original en alta |
-| Discogs: *Lloras, Panama Querida* (LP, 1974, ficha r14212073) | Ficha del disco | ❌ No se pudo abrir. ⚠️ Discogs dice **1974**; el libro dice 1973 |
-| El Periódico de Panamá: "Vivencia y testimonio sobre Dora Alexandra en y desde Panamá" | Artículo | ❌ No se pudo abrir |
-| Ensartaos (Venezuela): "Camilo Torres y la declamadora de Colombia, Dora Alexandra" | Artículo | ❌ No se pudo abrir |
-| Centro Cultural Sol: "Dora Alexandra" | Página | ❌ No se pudo abrir |
+| Discogs: *Lloras, Panama Querida* (LP, 1974, ficha r14212073) | Ficha del disco | ❌ Sigue sin abrir: el sitio bloquea los accesos automáticos aunque esté habilitado. ⚠️ Discogs dice **1974**; el libro dice 1973. Yao envió los 10 poemas (`poemas-Julio-Yao_disco-Lloras-Panama-querida.md`) |
+| El Periódico de Panamá: "Vivencia y testimonio sobre Dora Alexandra en y desde Panamá" | Artículo de Julio Yao, 27 jul. 2023 | ✅ Abierto el 6 dic. 2026: `web_blog-biblioteca-y-articulos-Yao.md` |
+| Ensartaos (Venezuela): "Camilo Torres y la declamadora de Colombia, Dora Alexandra" | Artículo | ✅ Es el mismo texto que Yao envió con el *Canto* |
+| Centro Cultural Sol: "Dora Alexandra" | Página | ❌ El sitio responde "prohibido" (403) |
 | "BIOGRAFÍA CORTESÍA DE LA... – Coordinadora Victoriano Lorenzo, Facebook" | Sin enlace en el correo | ❌ El enlace no llegó |
 | Búsqueda de Google del LP | Lleva al video de YouTube del LP | — |
 

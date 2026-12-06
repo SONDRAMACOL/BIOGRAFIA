@@ -46,7 +46,28 @@ Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá
 
 Según el perfil de José López Ebratt, el que lideró el reconocimiento fue el escritor y concejal **Aldemar Ramírez Cuartas**, el mismo que dos meses después entregaría a la familia la resolución de duelo del Concejo. El Barney Materón lo dirigía entonces el investigador y actor **Mauricio Capelli**.
 
-[⚠️ Yao fecha el homenaje el 8 de noviembre; la resolución de la Alcaldía, el 7. ¿Asistió ella al acto? ¿Pudo hablar o declamar? ¿Hay fotos o video?]
+### La noche del homenaje
+
+La invitación decía: *viernes, 7 de noviembre de 2014, 7 p. m., Centro Cultural Guillermo Barney Materón*. Arriba, dos frases que ella había ganado en vida. Una de Adolfo Pérez Esquivel, el premio Nobel de la Paz, en la Universidad de Panamá: *"Maestra Dora Alexandra su poesía es Paz"*. La otra, la de Berta Singerman: *"¡Ya puedo morir en paz!"*.
+
+Ella misma inauguró la biblioteca. Le pusieron en las manos el letrero verde con su nombre, *Dora Alexandra Pinto de Izquierdo*, y habló. Después, en el auditorio lleno, hubo himnos, un video sobre su vida, y hablaron:
+- el alcalde, José Ritter López;
+- **José López Ebratt**, sobre *"Dora Alexandra, tejedora de paz, cultura y educación"*;
+- el concejal **Aldemar Ramírez Cuartas**, autor del acuerdo que creó la biblioteca;
+- **Yazmina Jiménez**, que vino de Maracaibo, con *"Dora Alexandra poetizando a América"*;
+- y **Julio Yao**, que vino de Panamá.
+
+**Mauricio Palau**, ganador del Festival Mono Núñez, le cantó con su guitarra *"Para ti, Maestra"*. El escritor **Duval Flórez Muñoz** le leyó una prosa poética sobre la Dora palmirana. Las lideresas afrocolombianas **Emilia Eneyda Valencia y Nelly Murillo** le entregaron un pergamino de Amafrocol.
+
+Y la declamadora se presentó una vez más. [⚠️ ¿Qué declamó? El programa dice "Presentación de la Declamadora DORA ALEXANDRA PINTO DE IZQUIERDO".]
+
+Al final hubo un recorrido musical de la familia y los amigos: **Nemesio, Sondra, Dorita, Diva María y Javier Alejandro Izquierdo**. [Sondra: ¿qué cantaste? ¿Qué cantaron los demás?]
+
+Esa noche la coronaron de laurel. Hay fotos de ella con la corona, rodeada de los suyos: con Magdalena, con Dorita, con Yao, con Aldemar. Debajo de una de ellas, el blog de la biblioteca escribió lo que ella dijo:
+
+> *"El amor de ustedes mi mejor regalo. Los quiero mucho."*
+
+[📷 F53 a F56 y F60 a F64. Fuente: el programa del acto y el blog de la biblioteca (`material-original/web_blog-biblioteca-y-articulos-Yao.md`). La fecha del 7 de noviembre queda confirmada por la invitación: Yao, de memoria, dice el 8.]
 
 ### "¡Vive Dora, Vive!"
 
@@ -121,7 +142,7 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 
 ## Preguntas para Sondra y la familia
 
-1. **El 7 de noviembre de 2014:** ¿asistió al acto? ¿Habló o declamó? ¿Hay fotos o video? ¿Hay una placa en la biblioteca?
+1. ✅ **El 7 de noviembre de 2014:** asistió, habló y la coronaron (programa y fotos del blog). Falta saber: ¿qué declamó? ¿Qué cantó cada uno en el recorrido musical? ¿Quién la coronó? ¿Hay una placa en la biblioteca? Video: https://www.youtube.com/watch?v=3uUwfOUd9Go (no se puede abrir desde aquí).
 2. **Sus últimos días:** ¿dónde estaba? ¿En la casa de quién? ¿Quiénes la cuidaron?
 3. **El 12 de enero:** ¿dónde murió? ¿Quién estaba con ella? ¿Dijo algo al final?
 4. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?

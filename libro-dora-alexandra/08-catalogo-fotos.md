@@ -95,6 +95,33 @@ Hay **muchas fotos del mismo lugar**. Para el libro bastan **3 o 4**, que cuente
 | F45 | Acto oficial: un señor de traje y corbata azul, un hombre más joven y una señora de rosado, ante la bandera de Colombia y otra verde y amarilla con escudo | ⚠️ Desenfocada | ¿Quiénes son? ¿Es Julio Yao? ¿Es Dora? |
 | F46 | Dora declamando, blanco y negro, mano en alto | ⭐ El gesto es perfecto, pero es una miniatura de YouTube (660 × 371) | ¿Hay original en alta resolución? |
 
+## 7. Fotos del blog de la biblioteca (descargadas el 6 dic. 2026)
+
+Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de ancho: sirven a media página. Los pies exactos del blog están en `material-original/web_blog-biblioteca-y-articulos-Yao.md`. Las 57 fotos de las entradas del homenaje están completas en `fotos/blog-homenaje-7-nov-2014/`.
+
+| Foto | Descripción | ¿Sirve? | Capítulo |
+|---|---|---|---|
+| F47 | Dora con **Adolfo Pérez Esquivel**, Universidad de Panamá (2004) | ⭐ Es la foto que faltaba | 11 |
+| F48 | "Sus amigos de la cultura palmirana": Lina Chow, Aldemar Ramírez, Valentina Zafra, Sandra Sedas, Hugo Girón, y Dora | ✅ | 11 o archivo |
+| F49 | Cartagena: Dora con su maestra **Judith Porto de González** y el pintor **Juan Marichal** | ✅ | 4 |
+| F50 | Dora joven, en blanco y negro, brazos abiertos (Zulia, grupo Mampara) | ⭐ | 4 |
+| F51 | Primer plano de Dora declamando | ✅ | 11 o 16b |
+| F52 | Retrato de Dora sonriendo (pie: Chinú, "Ganador de Ganadores") | ⚠️ Baja resolución (351 × 455) | Archivo |
+| F53 | Dora coronada de laurel, con Aldemar, Yao y Dorita (7 nov. 2014) | ✅ | 13 |
+| F54 | Julio Yao y la declamadora Luz Estela Vargas | ✅ | 14b |
+| F55 | Dora coronada de laurel junto a Julio Yao | ⭐ | 13 |
+| F56 | Magdalena, Dora coronada y Aldemar Ramírez | ✅ | 13 |
+| F57 | Invitación al acto del 7 nov. 2014 | ✅ Documento | 13 |
+| F58, F59 | Programa del acto: citas, orden y semblanza | ✅ Documento (transcrito) | 13 y archivo |
+| F60 | Dora con el letrero verde "Dora Alexandra Pinto de Izquierdo" | ⭐ | 13 |
+| F61 | Dora hablando al público, con Yao al fondo | ✅ | 13 |
+| F62 | La mesa: Yao, Dora y Magdalena | ✅ | 13 o 14b |
+| F63 | El auditorio lleno | ✅ | 13 |
+| F64 | Amafrocol le entrega el pergamino | ✅ | 13 |
+| F65 | Dora cantando, chaqueta roja | ⚠️ Miniatura (muy pequeña) | ¿Hay original? |
+
+**F45, nueva pista:** podría ser del homenaje de Palmira del **1 de mayo de 2004** al poema de Yao *Desnudo en hambriento llano*. El señor de la izquierda se parece a Julio Yao, más joven; la señora de rosado podría ser Dora. Hay que confirmarlo.
+
 ## Resumen
 
 - **Imprescindibles (⭐):** F22, F29, F19, F6, F4, F15, F14, F1, F2, F13, F27 (y F7 y F5 si se confirma que son obra suya).
@@ -109,5 +136,5 @@ Hay **muchas fotos del mismo lugar**. Para el libro bastan **3 o 4**, que cuente
 - César, "Cesitar", y Jaimito (solo si la familia lo desea).
 - **La casa de la esquina**: fachada antigua y actual.
 - Las cerámicas, las pinturas, los muebles, el cultivo de orellanas.
-- El acto de la biblioteca (7 nov. 2014).
+- ✅ El acto de la biblioteca (7 nov. 2014): F53 a F64. Falta el original en alta.
 - Fotos de El Refugio **de la época**.
