@@ -103,6 +103,19 @@ Recuerdo, días antes de morir estábamos en su habitación con mi papá, yo pid
 >
 > Los números volados son solo para esta revisión; no van en el libro.
 
+**Más recuerdos** *(respuestas a Sondra, 6 dic. 2026)*
+
+**El teatro.** En estudio de actores, en calidad de en enero deel¹ 2015, hoy soy manager de un restaurante de comida mexicana.
+
+**Pepa.** Pepa, estuvo mas de 10 años con mi abuela, ella tenía un alita rota y no podía volar, vivía entre los árboles de la finca, no hablaba pero reconocía a mi abuela y a mi papá, le encantaban las tostadas. Respecto a Pepa, cuando mi abuelita recién murió casi no comía ella murió como al año después de mi abuelita.
+
+**El nombre.** Si, siento que es un nombre con mucha fuerza, siento que es algo que me conecto siempre con mi abuelita, me enorgullece llevar su nombre, por que es una de las mujeres que más admiro.
+
+**El ajedrez.** Con mi papá, mi tío Carlos y Alcinaris una de sus amigas más cercanas.
+
+> 📝 **Texto exacto** (`material-original/mensajes-Adriana-Alexandra_respuestas_6-dic-2026.md`). Solo se quitaron espacios dobles y se le puso un título a cada respuesta.
+> 1. ⚠️ **"En estudio de actores, en calidad de en enero deel 2015":** la frase llegó enredada. ¿Quiere decir "Estudié en el Estudio de Actores [¿así se llama la academia? ¿en qué ciudad?] desde enero de 2015"? Se arregla solo con lo que ella diga.
+
 > 📝 Algunos fragmentos de este relato aparecen también en los capítulos 7, 8, 12 y 13. Allí van citados con sus palabras exactas.
 
 ---

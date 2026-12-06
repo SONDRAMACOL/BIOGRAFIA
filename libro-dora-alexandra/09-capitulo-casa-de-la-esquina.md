@@ -70,7 +70,7 @@ Afuera, un antejardín grande servía para "parchar" con los amigos, para parque
 
 Después, Dora hizo reformas y la convirtió en una supercasa donde cada uno tenía su espacio. Le subió un tercer piso, y en el patio alternaba la terraza con sus emprendimientos. **El tío Jaime era el patrocinador; ella, la ejecutora.**
 
-En la esquina se hacían también las tertulias, y se jugaba ajedrez. Los mejores partidos eran entre el tío Jaime y Dora, aunque de vez en cuando Nanchito se jugaba la vida contra los dos.
+En la esquina se hacían también las tertulias, y se jugaba ajedrez. Los mejores partidos eran entre el tío Jaime y Dora [Adriana Alexandra recuerda que, años después, jugaba con Nancho, con Carlitos y con su amiga Alcinaris], aunque de vez en cuando Nanchito se jugaba la vida contra los dos.
 
 ### La casa que nunca se llenaba
 

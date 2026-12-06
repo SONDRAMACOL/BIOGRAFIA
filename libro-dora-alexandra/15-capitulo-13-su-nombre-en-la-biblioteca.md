@@ -87,7 +87,7 @@ Y la abuela, con la poca fuerza que le quedaba, dijo:
 
 *"Y mi papá solo la miró y acertó con la cabeza"*, escribió Adriana Alexandra. *"Fue la última vez que pude cruzar palabras con mi abuelita."* [⚠️ "acertó": ¿"asintió"? Se deja como ella lo escribió hasta que confirme.]
 
-Hoy es la única de sus hijos y nietos que estudió actuación profesionalmente. [¿Dónde estudió? ¿Qué hace hoy?]
+Empezó a estudiar actuación en enero de 2015, el mismo mes en que murió su abuela [¿en qué academia? Ella escribe "estudio de actores"]. Es la única de sus hijos y nietos que estudió actuación. Hoy es gerente de un restaurante de comida mexicana.
 
 La mujer que había dicho que no tantas veces, para ser fiel a sus sueños, usó una de sus últimas frases para defender el sueño de otra.
 

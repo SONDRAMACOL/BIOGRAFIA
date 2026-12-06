@@ -146,10 +146,9 @@
 
 ## 15. Adriana Alexandra
 
-- [ ] **¿Dónde estudiaste actuación**, y en qué año empezaste? ¿Qué haces hoy? (caps. 13 y 15)
-- [ ] **Pepa, la guacamaya:** ¿cuántos años vivió? ¿Qué decía? (cap. 8)
-- [ ] **El ajedrez:** ¿con quién jugaba?
-- [ ] **El nombre "Alexandra":** ¿algo que quieras agregar sobre lo que significa para ti llevarlo?
+- [x] ✅ **Respondido (6 dic. 2026):** actuación desde enero de 2015; hoy, gerente de un restaurante mexicano; Pepa; el nombre; el ajedrez (con Nancho, Carlitos y Alcinaris).
+- [ ] **La academia:** tu frase llegó así: "En estudio de actores, en calidad de en enero deel 2015". ¿Cómo se llama la academia y en qué ciudad? ¿Cómo quieres que quede la frase? (caps. 13 y 15)
+- [ ] **Alcinaris:** ¿su nombre completo? ¿De dónde era amiga de tu abuela? (cap. 6)
 
 ## 16. María Catalina
 

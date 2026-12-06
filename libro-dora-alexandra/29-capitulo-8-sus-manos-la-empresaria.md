@@ -78,7 +78,9 @@ Y negociaba. Adriana Alexandra recuerda los *"cambalaches con mi papá"*: los ca
 
 ### La guacamaya
 
-En El Refugio la acompañó durante años **Pepa**, una guacamaya. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
+En El Refugio la acompañó durante más de diez años **Pepa**, una guacamaya. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a Dora y a Nancho, y le encantaban las tostadas. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno.
+
+Cuando Dora murió, Pepa casi dejó de comer. Murió más o menos un año después que ella. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
 
 Las manos de la poeta tenían tierra.
 
@@ -94,6 +96,6 @@ Las manos de la poeta tenían tierra.
 4. **Las orellanas:** ¿en qué años? ¿Cómo lo vivió cuando fracasó?
 5. **El Refugio:** ¿en qué año compró el barranco? ¿Y la loma?
 6. **Los cambalaches con Nancho:** ¿qué cambiaban?
-7. **Pepa:** ¿cuántos años vivió? ¿Qué decía?
+7. ✅ **Pepa:** más de 10 años en la finca; ala rota; no hablaba; murió un año después que Dora (Adriana Alexandra, 6 dic. 2026).
 8. **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya?
 9. ✅ **El poema de apertura:** *El dulce milagro*, de Ibarbourou, por las manos (Sondra, 7 dic. 2026). *El iguazo* se queda citado en el capítulo 7 ("Los que nadie mira") y completo en la antología del capítulo 16.
