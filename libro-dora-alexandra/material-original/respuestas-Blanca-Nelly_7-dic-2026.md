@@ -47,3 +47,5 @@ El abuelo Carlos Pinto trabajaba con el gobierno en rentas en el Tolima y luego 
 ```
 
 Corrección de Sondra (7 dic. 2026): *"Maria Teresa Muñoz de Ramirez, era el nombre correcto de mi bisabuela"*.
+
+Sondra (7 dic. 2026): *"Sí, era el San Juan de Dios de Bogotá"*.
