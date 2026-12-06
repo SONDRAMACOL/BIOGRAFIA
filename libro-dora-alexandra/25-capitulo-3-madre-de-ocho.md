@@ -72,7 +72,13 @@ Jaime le decía **"Vieja"**, y ella le respondía igual: **"Viejo"**. Él era un
 
 *"¡No, vieja… la palabrita de más!"*
 
-*(Recuerdo de Sondra, 7 dic. 2026.)*
+La de ella era otra, y se la repetía a todos:
+
+*"El camino recto acorta distancias. Recuerden eso. Así debe andar uno por la vida, sin desvíos, el camino recto."*
+
+*(Recuerdos de Sondra, 7 dic. 2026.)*
+
+> 💡 La frase de Dora podría ir también como epígrafe del libro, o cerrar el capítulo 14, donde sus hijos cuentan lo que les enseñó. Sondra decide.
 
 ### Bogotá, Cartagena
 

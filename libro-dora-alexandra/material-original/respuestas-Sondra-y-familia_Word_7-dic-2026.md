@@ -108,3 +108,9 @@
 **Videos de sus recitales, organizados con su ficha (fecha, lugar, poema, autor), para los códigos QR.**
 
 > Esos si los tenemos y grabaciones.
+
+## Agregado por Sondra en el chat (7 dic. 2026)
+
+**La frase de su tía:**
+
+> "El camino recto acorta distancias. Recuerden eso. Así debe andar uno por la vida, sin desvios, el camino recto."

@@ -166,3 +166,4 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 - **Jaimito (nieto), 2005:** velado en una sala de velación de Palmira; sepultado en el Cementerio de Palmira.
 - **Después del diagnóstico (2012 o después):** Dora visita a Sondra en **Orlando**; Sondra le consigue recitales en **Orlando y en Miami**.
 - **Epitafio:** es una sola hoja; el poema termina allí. **Los poemarios** *Un grito liberado* y *Desde mi propio corazón*: nadie los tiene. **Videos y grabaciones de recitales:** la familia sí los tiene.
+- **Su frase:** *"El camino recto acorta distancias. Recuerden eso. Así debe andar uno por la vida, sin desvíos, el camino recto."* (Sondra). La de Jaime: *"¡No, vieja… la palabrita de más!"*
