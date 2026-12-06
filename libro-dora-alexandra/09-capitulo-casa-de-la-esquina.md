@@ -52,7 +52,9 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 >
 > Era de un carácter avasallador: *"Genio y figura hasta la sepultura"*, dice Sondra, y todos le corrían. Todo giraba a su alrededor. Nadie quería alejarse demasiado ni de la abuela Dora ni de la tía Dora, y todos vivían cerca. Cuando nació Sondra, Doralice anunció que la niña era la reencarnación de su abuelo Carlos.
 >
-> *[Faltan: fechas y lugar de nacimiento y muerte, y una foto.]*
+> Murió el 24 de octubre de 2014, menos de tres meses antes que su hija Dora.
+>
+> *[Faltan: fecha y lugar de nacimiento, lugar de la muerte y una foto.]*
 
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 

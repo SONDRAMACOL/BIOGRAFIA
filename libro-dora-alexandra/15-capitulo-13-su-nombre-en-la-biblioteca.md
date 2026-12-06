@@ -40,6 +40,8 @@ En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el
 
 La niña de Rovira, la que creció entre los traslados de su madre por las playas del Caribe, la que llegó a Palmira detrás de la abuela Doralice con ocho hijos y un marido, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
 
+La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014. Dora, ya enferma, despidió a su madre y, menos de tres meses después, la siguió. [¿Dónde murió Doralice, y de qué? ¿Cómo lo vivió Dora? ¿Pudo ir al entierro?]
+
 Lo vio en vida. Faltaban dos meses para su muerte.
 
 Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá: **Julio Yao**, el poeta de *Lloras, Panamá querida*. Cuarenta y dos años después de conocerse, él la acompañó en el homenaje y en sus últimos días. Lo escribió así: *"un homenaje grandioso que su país le hizo en vida, como debe ser todo homenaje"*.
@@ -151,9 +153,10 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 ## Preguntas para Sondra y la familia
 
 1. ✅ **El 7 de noviembre de 2014:** asistió, habló y la coronaron (programa y fotos del blog). Falta saber: ¿qué declamó? ¿Qué cantó cada uno en el recorrido musical? ¿Quién la coronó? ¿Hay una placa en la biblioteca? Video: https://www.youtube.com/watch?v=3uUwfOUd9Go (no se puede abrir desde aquí).
-2. **Sus últimos días:** ¿dónde estaba? ¿En la casa de quién? ¿Quiénes la cuidaron?
-3. **El 12 de enero:** ¿dónde murió? ¿Quién estaba con ella? ¿Dijo algo al final?
-4. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?
-5. **El aniversario de 2016:** ¿quién lo organizó y dónde fue?
-6. **Adriana Alexandra:** ¿dónde estudió actuación? ¿Qué hace hoy?
-7. ✅ ***Epitafio*** termina en esa hoja.
+2. ✅ **La muerte de Doralice:** 24 oct. 2014, dos semanas antes del homenaje (Sondra, 6 dic. 2026). ¿Dónde murió y de qué? ¿Cómo lo vivió Dora? ¿Fue al entierro?
+3. **Sus últimos días:** ¿dónde estaba? ¿En la casa de quién? ¿Quiénes la cuidaron?
+4. **El 12 de enero:** ¿dónde murió? ¿Quién estaba con ella? ¿Dijo algo al final?
+5. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?
+6. **El aniversario de 2016:** ¿quién lo organizó y dónde fue?
+7. **Adriana Alexandra:** ¿dónde estudió actuación? ¿Qué hace hoy?
+8. ✅ ***Epitafio*** termina en esa hoja.

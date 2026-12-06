@@ -199,7 +199,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 **La casa de la esquina**
 - [ ] **Dirección exacta:** ¿Carrera 31 n.º 45-07, barrio Estonia? ¿En qué año la compraron? ¿En qué año construyeron el tercer piso? ¿En qué año se fueron a Cali? (cap. 6)
 - [ ] **¿Tenían nombre los perros** del tío Jaime? ¿Qué música sonaba en las rumbas? (cap. 6)
-- [ ] **La abuela Doralice:** fechas y lugar de nacimiento y de muerte. ¿Cuándo llegó a Palmira? (caps. 1 y 6)
+- [ ] **La abuela Doralice:** ✅ murió el 24 oct. 2014. Faltan: fecha y lugar de nacimiento; dónde murió y de qué; ¿cómo lo vivió Dora, ya enferma? ¿Fue al entierro? ¿Cuándo llegó Doralice a Palmira? (caps. 1, 6 y 13)
 - [ ] **Doña Petronila:** ¿en qué año murió? (cap. 6 y epílogo)
 
 **Los años del duelo (1995 a 2014)**
