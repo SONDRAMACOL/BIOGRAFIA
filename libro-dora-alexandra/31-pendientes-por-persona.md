@@ -154,6 +154,8 @@
 
 - [ ] **¿Conservas** el poema "Una rosa de invierno" o la libreta? (cap. 15)
 - [ ] **El concurso:** ¿en qué año y en qué colegio?
+- [x] ✅ **El vestido de cambio de tus 15** (6 dic. 2026), con la foto F79.
+- [ ] **La foto de tus 15:** ¿cuál eres tú? ¿Es el vestido verde limón? ¿En qué año fue la fiesta, y dónde? (cap. 15)
 - [ ] **¿Más recuerdos?** Tu texto empezaba con "acá te voy a contar algunas cosas".
 
 ## 17. Los demás nietos

@@ -119,7 +119,17 @@ Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía
 >
 > El título de su poema queda como ella lo escribió: "una rosa de invierno". ¿Lo quiere con mayúscula inicial ("Una rosa de invierno")?
 
-> 📝 Texto enviado a Sondra el 5 dic. 2026. Si manda más recuerdos, se agregan aquí.
+> 📝 Texto enviado a Sondra el 5 dic. 2026.
+
+**El vestido de cambio.**
+
+Mis 15. Este fue el vestido de cambio de mis 15. Me lo confeccionó mi abuela la noche antes. Y en el camerino del salón de baile me terminó de poner alfileres para que no se me cayera, estaba a medio hacer cuando ya me tocaba salir a bailar.
+
+Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me dijo que su regalo para mí iba a ser el vestido de cambio con el diseño que yo eligiera. Yo le mostré uno de una revista de moda y ella al fin me hizo el que ella quiso. Porque dijo que el que yo quería me iba a quedar feo para mis facciones.
+
+*[Foto F79: María Catalina y sus amigas en la fiesta de sus 15, con el vestido de cambio.]*
+
+> 📝 **Texto exacto:** mensajes de WhatsApp de María Catalina, 6 dic. 2026 (`material-original/mensajes-Maria-Catalina_vestido-de-cambio_6-dic-2026.md`). Solo se unieron los mensajes en párrafos y se quitó un espacio antes de una coma. Las palabras son las suyas.
 
 > 💡 **Un hilo:** Adriana Alexandra y María Catalina, dos nietas, aprendieron a declamar con ella. A una le dijo "tome aire, respire y VOCALICE"; a la otra le dudó toda una tarde que hubiera escrito el poema sola.
 

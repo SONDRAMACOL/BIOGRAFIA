@@ -120,6 +120,12 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 | F64 | Amafrocol le entrega el pergamino | ✅ | 13 |
 | F65 | Dora cantando, chaqueta roja | ⚠️ Miniatura (muy pequeña) | ¿Hay original? |
 
+### Los 15 de María Catalina
+
+| # | Descripción | Estado | Capítulo |
+|---|---|---|---|
+| F79 | María Catalina y cuatro amigas en su fiesta de 15. Ella lleva el **vestido de cambio** que le hizo su abuela la noche antes (¿el verde limón, al centro?) | ✅ | 15 (y quizá 8, *Sus manos*) |
+
 ### La guaca
 
 | # | Descripción | Estado | Capítulo |
