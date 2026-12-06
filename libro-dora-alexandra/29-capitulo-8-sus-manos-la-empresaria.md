@@ -78,9 +78,11 @@ Y negociaba. Adriana Alexandra recuerda los *"cambalaches con mi papá"*: los ca
 
 ### La guacamaya
 
-En El Refugio la acompañó durante más de diez años **Pepa**, una guacamaya. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a Dora y a Nancho, y le encantaban las tostadas. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno.
+*[Foto F82: Pepa, en un árbol de El Refugio.]*
 
-Cuando Dora murió, Pepa casi dejó de comer. Murió más o menos un año después que ella. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
+En El Refugio la acompañó durante más de diez años **Pepa**, una guacamaya. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a Dora y a Nancho, y le encantaban las tostadas. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
+
+Cuando supo que no volvería a la finca, también se despidió de Pepa. Después de su muerte, Pepa casi dejó de comer, y murió más o menos un año después que ella.
 
 Las manos de la poeta tenían tierra.
 

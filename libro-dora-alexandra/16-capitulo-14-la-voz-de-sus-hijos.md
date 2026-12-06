@@ -209,9 +209,27 @@ Me dijo una frase que jamás olvidaré: *"Hija, recuerda: cuando salí de mi cas
 ### Luis Carlos, "Carlitos"
 *22 de agosto de 1967. El menor de los ocho. Esposo de Karena, venezolana; padre de Ana Karina, Luisa, Laura y Migue; abuelo de Alaia, la bisnieta que hoy riega la palma.*
 
-> ⚠️ **¿De quién es este texto?** Llegó en los mensajes que Karena Ugas, la esposa de Carlitos, le envió a Sondra el 5 dic. 2026. Por el recuerdo de Isla Margarita, parece ser de **Carlitos**. Sondra lo confirma.
+> ✅ **Es de Carlitos:** llegó por Karena el 5 dic. 2026, y el 7 dic. él mismo amplió el recuerdo de Isla Margarita.
 
-**Un recuerdo.** Su emoción, su alegría, su orgullo y lo que disfrutó con papá en Isla Margarita. [¿Cuándo fue ese viaje? ¿Qué hacían allí?]
+**Un recuerdo.** Su emoción, su alegría, su orgullo y lo que disfrutó con papá en Isla Margarita.
+
+**Isla Margarita.** En Isla Margarita, y ya con su vida y su relación bastante maduras, hubo un disfrute pleno, casi como una segunda luna de miel para papá y mamá, que combinó naturaleza, historia, diversión y mucha gastronomía.
+
+Viajaron en peñero por la laguna de La Restinga, un parque nacional que une las dos mitades de Margarita. No se camina: se navega. Su experiencia memorable fue navegar por el laberinto de manglares, por túneles verdes como el Túnel de los Enamorados, el Canal del Beso, el Paraíso del Amor y el Jardín de mis Amores. Con seguridad, allí ratificaron que eran el uno para el otro.
+
+Allí el agua quieta generaba paz, felicidad y confianza, mientras el recorrido les mostraba toda la fauna del manglar: ostras pegadas a las raíces del mangle rojo, cangrejos rojos, pelícanos, garzas, y hasta caballitos de mar y estrellas de mar, sin sacarlas del agua. Al final llegaron a la playa La Restinga, paradisíaca, blanca y extensa, donde disfrutaron de una picada de langostinos y, por supuesto, de su buen pargo frito con patacones.
+
+Otra gran aventura, de tantas que vivieron, fueron las visitas a los castillos y fortines, donde sobre todo papá se conectó con su esencia de historiador, y mi mamá, como siempre, buscaba la poesía en el momento, en la naturaleza, en las personas y en su historia: los castillos de Pampatar y de La Asunción, donde los piratas y los mártires dejaron huella y legado. También disfrutaron el Fortín de La Galera, en Juangriego, donde literalmente tuvieron que "bajarse de la mula" para dar propinas (jaja). Ese no es un castillo de cuento: es una fortaleza de guerra de verdad.
+
+Y no podía faltar la visita al mercado de Conejeros, cerca de Porlamar, para disfrutar el famoso caldo de fosforera (literal: para recargar baterías) y la empanada de cazón, en la Margarita real y muy popular. Después de que comieron, mi mamá, como buena compradora en ese mercado de pulgas, de árabes y libaneses, pues ya sabrán… quería llevarse de todo para los recuerdos.
+
+Y fue en ese mismo mercado donde tuve la dicha de regalarles el juego de ajedrez que quizás más significó para ellos, y que disfrutaron en su finca, El Refugio. Está hecho en puro mármol de Carrara (aún lo conservamos), y vaya si tiene vida, emociones, peleas y muchas, pero muchas, amanecidas de papá y mamá solitos en su Refugio. Ah, se me olvidaba decirles que mi mamá NUNCA PERDÍA: le hacía devolver las jugadas a papá hasta que ella tomara la ventaja en el juego. (¡Qué linda mi madre!)
+
+Fueron muchos los momentos y las anécdotas de ese viaje. Lo no tan chévere es que no quedó ningún registro fotográfico de ese gran paseo, porque a papá se le "velaron" todos los rollos de la cámara al pasar por unos filtros de inmigración en Caracas.
+
+Pero de lo que sí estoy totalmente seguro es de que todos y cada uno de los momentos vividos en la isla se los llevaron eternamente grabados y tatuados en sus almas sublimes, dondequiera que estén.
+
+> 📝 **Fuente:** texto de Luis Carlos, enviado por Sondra el 7 dic. 2026 (`material-original/texto-Luis-Carlos_Isla-Margarita.md`). Se corrigieron ortografía, tildes y puntuación ("langonstinos", "comieren", "esque", "haya que", "anectodas", "develaron"); "caballitos de y estrella de mar" se leyó como "caballitos de mar y estrellas de mar"; "pase" se leyó como "paseo". Él debe aprobarlo. [¿En qué año fue el viaje?]
 
 **Lo que me enseñó.** La perseverancia.
 
@@ -232,9 +250,19 @@ La señora Dora tenía muchos poemas que para ella significaban mucho. Pero yo, 
 
 También recuerdo una vez, un diciembre, que yo estaba llorando, recordando a mi familia. Fue un momento muy especial: me abrazó y me dijo: *"No estés triste, que nos tienes a nosotros, y a mí, que soy como tu madre"*. Y yo le dije: "Gracias, señora Dora".
 
-Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho.
+Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho. [⚠️ María Catalina cuenta lo mismo de *sus* quince: el vestido de cambio, a medio hacer, terminado con alfileres en el camerino (cap. 15). ¿Fue en los de Cata, o la abuela lo hizo dos veces?]
 
-> 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 dic. 2026. Solo se ajustó la puntuación.
+En los últimos años, cuando vivíamos en Manizales y yo estaba embarazada de Laura Kamila, ella estaba muy pendiente de mi embarazo. Nos veníamos cada quince días, o los fines de semana, a la finca, porque llamaba a Luis Carlos para que viniera a compartir un sancocho con ella y con los hermanos. Pero era porque ella quería atendernos.
+
+Algo súper especial para mí fue que, desde que Miguel Alejandro llegó a su vida, ella le dijo que era su abuela y que tenía una cantidad de tíos y primos. Eso, para mí, fue increíble: que lo asumiera, que lo recibiera así en su vida.
+
+Un evento especial fue el grado de abogado de su hijo Jaime [¿Jaime Eduardo?], porque significó un gran logro para ella. Siempre estaba pendiente de él, tratando de impulsarlo. Y para ella, Nancho no era técnico, sino ingeniero eléctrico.
+
+A Sondra la ponía de ejemplo ante sus nietos y nietas: *"Miren a Sondra: hizo dos carreras, sola sacó adelante a sus hijos, y no le tocó fácil para estudiar. Si ella pudo, ustedes también"*. Se lo decía a mis hijas, y a algunas nietas, delante de mí. [Sondra decide si esto queda, como hizo con la frase de la Chiqui.]
+
+Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad de despedirse de sus seres queridos. Uno o unos días antes de fallecer, pidió que pasaran todos los que estaban presentes en ese momento, para despedirse de cada uno. Y se despidió de su finca, que tanto amaba, haciendo un recorrido, cuando ella misma supo, porque así lo sentía, que no volvería allá. Miraba todos los espacios, agradeciendo y con tristeza, y luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Se despidió también de Pepa, su guacamaya. Al año murió Pepa.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 y 6 dic. 2026 (`material-original/mensajes-Karena-Ugas_6-dic-2026.md`). Solo se ajustaron la puntuación y las mayúsculas.
 > 💡 **"De tu tierra":** probablemente eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (capítulo 16b). Dora enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo. ¿Karena recuerda cuáles eran?
 
 ---

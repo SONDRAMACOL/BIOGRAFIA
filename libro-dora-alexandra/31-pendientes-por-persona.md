@@ -85,12 +85,17 @@
 
 ## 7. Carlitos
 
-- [ ] **¿Es tuyo el texto** de Isla Margarita, el zapato solo de la "gallina ciega", "la otra maleta" y el pollo en la cartera? (Llegó por Karena.) (cap. 14)
+- [x] ✅ **Isla Margarita** (7 dic. 2026): La Restinga, los castillos, Conejeros, el ajedrez de mármol de Carrara.
+- [ ] **¿Apruebas tu texto** de Isla Margarita, con la ortografía corregida? ¿En qué año fue el viaje? (cap. 14)
 - [ ] **Isla Margarita:** ¿cuándo fue ese viaje? ¿Qué hicieron? (cap. 14)
 
 ## 8. Karena Ugas
 
 - [ ] **"Karena, de tu tierra":** ¿qué poemas venezolanos le declamaba? ¿Eran de Andrés Eloy Blanco? (caps. 4, 14 y 16b)
+- [x] ✅ **Nuevos recuerdos** (6 dic. 2026): Manizales y el sancocho, Miguel Alejandro, el grado de Jaime, Nancho "ingeniero", la despedida de la finca y de Pepa.
+- [ ] **El vestido a medio hacer:** ¿fue en los 15 de Adrianita o en los de María Catalina? (cap. 14)
+- [ ] **El grado de abogado:** ¿de Jaime Eduardo? ¿En qué año y en qué universidad? (cap. 14)
+- [ ] **La despedida:** ¿en qué fecha salió de la finca por última vez? ¿Dónde pasó los últimos días, y quiénes estaban cuando se despidió de cada uno? (cap. 13)
 
 ## 9. Nancho (Héctor Hernán)
 

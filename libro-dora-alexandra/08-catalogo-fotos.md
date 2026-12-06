@@ -128,6 +128,14 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 | F80 | **Dora da el discurso** de los 15, de blanco, con el micrófono. María Catalina de naranja; detrás, Magdalena y Luis Carlos Roldán; de corbata, Nanchito, con su esposa Adriana; adelante, de blanco, Moniquita (identificación de María Catalina). Escaneo girado | ⭐ | 15 |
 | F81 | **Foto oficial de los 15:** María Catalina, de naranja (el vestido inicial), con sus dos abuelas: Martha Chica de Roldán, la mamá de su papá (izquierda), y Dora, de blanco (derecha) | ⭐ | 15 |
 
+### Pepa
+
+| # | Descripción | Estado | Capítulo |
+|---|---|---|---|
+| F82 | **Pepa, la guacamaya**, en la rama de un árbol de mango en El Refugio: roja, con alas azules, verdes y amarillas. Foto nítida, de buena calidad | ⭐ | 8 (La guacamaya) o 13 (la despedida) |
+
+⚠️ **F82:** Sondra la mandó en el chat el 7 dic. 2026, pero el archivo no quedó guardado. Hay que enviarla por correo o subirla como archivo.
+
 ### La guaca
 
 | # | Descripción | Estado | Capítulo |
