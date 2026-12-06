@@ -57,13 +57,13 @@ El zodiaco, decía, le había asignado la rebeldía. Era leo, nacida bajo el sol
 
 ### La familia Pinto Ramírez
 
-Su padre fue **Carlos Julio Pinto** [¿a qué se dedicaba? ¿de dónde era?]. Su madre, **Doralice Ramírez**, le dio el nombre: la niña se llamó Dora Lice, como ella.
+Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, primero en el Tolima y luego en otras partes: era el pagador, el que les pagaba a los profesores. [¿De dónde era?] Su madre, **Doralice Ramírez**, le dio el nombre: la niña se llamó Dora Lice, como ella.
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín, Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
-Doralice tampoco había tenido una madre cerca. La suya, **la abuela Teresa Ramírez**, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
+Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Ramírez**, a quien la familia llamaba la abuela Teresa, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
 
-Carlos Julio murió joven, el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
+Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa malito; Doralice lo llevó al Hospital San Juan de Dios [¿de Bogotá?], y ya no regresó. Murió el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
 
 
 
@@ -114,7 +114,7 @@ Doralice le dio trabajo a un profesor joven que venía de Palmira: negro, serio 
 ## Preguntas para Sondra y la familia
 
 1. **Rovira:** ¿a qué edad salió de allí? ¿Adónde fueron primero? ¿Volvió alguna vez?
-2. **Carlos Julio Pinto:** ¿a qué se dedicaba? ✅ Murió el 24 abr. 1963, de un tumor cerebral; ✅ armaba el teatro en casa (Blanca Nelly, 7 dic. 2026). [¿Dónde murió y dónde está enterrado?]
+2. ✅ **Carlos Julio Pinto:** pagador de Rentas del gobierno (Tolima y otras partes); armaba el teatro en casa; murió a los 41 años, el 24 abr. 1963, de un tumor cerebral, en el Hospital San Juan de Dios (Blanca Nelly, 7 dic. 2026). [¿El San Juan de Dios de Bogotá? ¿Dónde está enterrado? ¿De dónde era?]
 3. **Los hermanos:** ¿en qué orden nacieron? ¿Dora era la segunda, la tercera?
 4. ✅ **Los medios hermanos:** Carmen Elena (Bernal) y Richard Ernesto (Bayona). ¿Apellido completo de cada uno? ✅ Bercelio: José Bercelio Pinto Varela; su madre murió al darlo a luz y lo crió Doralice.
 5. **Los traslados:** ¿en qué orden vivieron en Barranquilla, Puerto Colombia, Cartagena? ¿Hubo otros lugares?
