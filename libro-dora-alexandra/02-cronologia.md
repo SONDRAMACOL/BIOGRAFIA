@@ -27,7 +27,7 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 - **Humberto Alonso**, el menor de padre y madre: nació el **21 dic. 1954**; tenía 4 años en la boda de Dora.
 - **Medios hermanos por parte de madre:** Carmen Elena, "Mencha" (hija de **Rafael Bernal**), nacida el **1 oct. 1964**, y Richard Ernesto (hijo de **Vicente Bayona**), nacido el **6 oct. 1971**.
 - **Blanca Nelly** es la mamá de Sondra. Nació el **1 de mayo de 1948 en Junín, Tolima** (7 dic. 2026).
-- **María Teresa Muñoz de Ramírez**, "la abuela Teresa", madre de Doralice (bisabuela de Sondra), la dejó de niña al cuidado de los abuelos. **Jaime Ramírez** era hermano de Doralice; **Amparo Ramírez**, la pajecita, era nieta de Jaime Ramírez.
+- **María Teresa Muñoz de Ramírez**, "Mamá Teresa", madre de Doralice (bisabuela de Sondra), la dejó de niña al cuidado de los abuelos. **Jaime, Enrique y Ofelia Ramírez** eran hijos "adoptados" por Mamá Teresa, según la familia, aunque nunca nadie lo confirmó. **Amparo Ramírez**, la pajecita, era hija de Enrique (Sondra, 7 dic. 2026).
 - **El teatro en casa:** Carlos Julio armaba funciones en la casa y les cobraba la entrada a sus amigos, "como un cine de verdad". Lo hizo en todas las casas donde vivieron, mientras él vivió. Dora, desde muy niña, era la estrella de la declamación (Blanca Nelly).
 - ⚠️ Falta el orden de nacimiento de los hermanos y el apellido de los medios hermanos.
 

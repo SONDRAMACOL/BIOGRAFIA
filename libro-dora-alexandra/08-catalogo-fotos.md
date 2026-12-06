@@ -40,7 +40,7 @@
 
 | # | Foto | Veredicto | Capítulo | Preguntas |
 |---|---|---|---|---|
-| F15 | **Novia muy joven con cuatro pajecitos** (dos niñas, dos niños), velo y tiara, muro de ladrillo | ⭐ Si es su boda, es LA foto del cap. 2 | Cap. 2 | ¿Es la boda de Dora, el 24 dic. 1958? Según Blanca Nelly, los pajecitos fueron Amparo Ramírez (nieta de Jaime Ramírez, hermano de Doralice), Diana Ferreira y Humberto (4 años): ¿quién es el cuarto? ¿Hay foto con Jaime? |
+| F15 | **Novia muy joven con cuatro pajecitos** (dos niñas, dos niños), velo y tiara, muro de ladrillo | ⭐ Si es su boda, es LA foto del cap. 2 | Cap. 2 | ¿Es la boda de Dora, el 24 dic. 1958? Según Blanca Nelly, los pajecitos fueron Amparo Ramírez (hija de Enrique Ramírez), Diana Ferreira y Humberto (4 años): ¿quién es el cuarto? ¿Hay foto con Jaime? |
 | F14 | **Dora en moto Kawasaki**: va atrás, de vestido estampado y casco azul; maneja su amiga **Yazmina Jiménez**, de Maracaibo (autora de la carta de 2014, cap. 14b) (casco blanco, camisa azul). **Al fondo, la casa de la esquina**, que hoy ya no existe | ⭐ **Es la única foto que tenemos de la casa de la esquina** | Prólogo o cap. 6 (La casa de la esquina) | ¿Apellido de Yasmina? ¿Año aproximado? ¿Hay más fotos de la fachada? |
 | F1 | **La guaquera**: Dora en el hueco levantando una vasija de barro; Blanca Nelly; cañaduzal con mucha gente excavando | ⭐ | Cap. 8b | La multitud en el cañaduzal coincide con la fiebre de Malagana (1992). ¿Quién es el señor de camisa a rayas? |
 | F2 | Señora de vestido marrón con un niño de corbatín en brazos, junto a un señor negro sonriente de guayabera blanca | ⭐ si es la pareja | Cap. 3 o 12 | ¿Son Dora y el profesor Jaime? ¿Quién es el niño (¿Jaimito?)? ¿Año? |
