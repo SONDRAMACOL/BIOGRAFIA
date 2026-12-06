@@ -147,7 +147,7 @@ Besos para ustedes, y mi mayor respeto a la memoria de  don Jaime y Julio César
 
 #### La respuesta de los hijos
 
-*Los ocho hijos le contestaron a Julio Yao con una carta de agradecimiento, cuando su madre todavía vivía. Va tal como la escribieron.*
+*Los hijos le contestaron a Julio Yao con una carta de agradecimiento, cuando su madre todavía vivía. Va tal como la escribieron.*
 
 Buena Tarde Señor Julio:
 

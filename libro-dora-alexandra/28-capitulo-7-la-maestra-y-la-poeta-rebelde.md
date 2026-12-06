@@ -35,7 +35,7 @@ Dirigió el **Departamento de Teatro de Extensión Cultural de Cartagena** y el 
 
 En Palmira dirigió el teatro de la **Casa de la Cultura Ricardo Nieto**, y en marzo de 1978 fue parte de su **junta fundadora**. Trabajó también en un **Conservatorio** [¿cuál? ¿en Cali?], donde le pagaban cada mes con un cheque que cobraba acompañada de uno de sus hijos.
 
-El perfil que escribió [¿?] el gestor cultural José López Ebratt nombra a algunos de sus alumnos y continuadores: Luis Mario Orejuela, Andrés Bustamante, Juan Carlos Hoyos, Teresa Escandón, Luz Estela Vargas, Guillermo Tovar, Alfa Norma Concha, Fausto Piama, Diego, Luis y Adolfo Gutiérrez, Luis Fernando Constaín, Socorro Doneys, Diego Cifuentes y Pablo Yiraguez [⚠️ verificar la ortografía de cada nombre]. Fue amiga y aliada de la maestra **Mariela del Nilo**.
+Un perfil de Dora que envió el gestor cultural José López Ebratt [¿lo escribió él?] nombra a algunos de sus alumnos y continuadores: Luis Mario Orejuela, Andrés Bustamante, Juan Carlos Hoyos, Teresa Escandón, Luz Estela Vargas, Guillermo Tovar, Alfa Norma Concha, Fausto Piama, Diego, Luis y Adolfo Gutiérrez, Luis Fernando Constaín, Socorro Doneys, Diego Cifuentes y Pablo Yiraguez [⚠️ verificar la ortografía de cada nombre]. Fue amiga y aliada de la maestra **Mariela del Nilo**.
 
 López Ebratt la recuerda como profesora *"didàctica, partidaria de las analogìas"*. Y Julio Yao: *"No fue amiga de generalizar mètodos, tècnicas, ya que cada actor maneja su propia circunstancia."*
 

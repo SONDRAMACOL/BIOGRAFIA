@@ -52,7 +52,7 @@ Según el perfil de José López Ebratt, el que lideró el reconocimiento fue el
 
 > 📷 **Foto F35 o F36:** Dora con Yazmina (y Dorita), en Cali, el 15 de septiembre de 2014.
 
-Llevaba ya dos o tres años en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y el gestor cultural José López Ebratt les tomó fotos: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
+Llevaba ya dos o tres años en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y ese mismo día el gestor cultural José López Ebratt les envió a amigos y familia las fotos del encuentro [¿quién las tomó?]: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
 
 El 13 de octubre le escribió otro amigo, Marco Fidel Orozco Casallas: *"en estos días admiro tu valentía para asumir con humildad tu destino"*. Y terminaba: *"respira con satisfacción"*. *(También en el capítulo 14b.)*
 
