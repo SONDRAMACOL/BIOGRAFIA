@@ -21,3 +21,9 @@ Y la foto oficial de esos 15 con el vestido inicial y el discurso de la abuela D
 
 MI abuela dando el discurso, yo soy la de naranja, mi mamá y mi papá atras de mi, al lado de mi abuela encorbatado mi tío Nanchito y su esposa Adriana y la de blanco adelante es Moniquita.
 ```
+
+Y sobre la foto oficial (F81), tal cual:
+
+```
+En la otra foto estoy con mis dos abuelas. La mamá de mi papá Martha Chica de Roldán y mi abuela Dora
+```

@@ -156,7 +156,7 @@
 - [ ] **El concurso:** ¿en qué año y en qué colegio?
 - [x] ✅ **El vestido de cambio de tus 15** (6 dic. 2026), con la foto F79.
 - [x] ✅ **Las fotos de tus 15:** el discurso de la abuela (F80, con todos identificados) y la foto oficial con el vestido naranja (F81).
-- [ ] **Tus 15:** ¿en qué año fue la fiesta, y dónde? En la foto de las amigas (F79), ¿eres la del vestido verde limón? En la foto oficial (F81), ¿quién es la señora de la izquierda? ¿Recuerdas algo del discurso de tu abuela? (cap. 15)
+- [ ] **Tus 15:** ¿en qué año fue la fiesta, y dónde? En la foto de las amigas (F79), ¿eres la del vestido verde limón? ¿Recuerdas algo del discurso de tu abuela? (cap. 15)
 - [ ] **¿Más recuerdos?** Tu texto empezaba con "acá te voy a contar algunas cosas".
 
 ## 17. Los demás nietos

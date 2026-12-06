@@ -126,7 +126,7 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 |---|---|---|---|
 | F79 | María Catalina y cuatro amigas en su fiesta de 15. Ella lleva el **vestido de cambio** que le hizo su abuela la noche antes (¿el verde limón, al centro?) | ✅ | 15 (y quizá 8, *Sus manos*) |
 | F80 | **Dora da el discurso** de los 15, de blanco, con el micrófono. María Catalina de naranja; detrás, Magdalena y Luis Carlos Roldán; de corbata, Nanchito, con su esposa Adriana; adelante, de blanco, Moniquita (identificación de María Catalina). Escaneo girado | ⭐ | 15 |
-| F81 | **Foto oficial de los 15:** María Catalina, de naranja (el vestido inicial), entre Dora, de blanco (derecha), y una señora de chaqueta de flores (izquierda) [¿quién es? ¿la abuela Roldán?] | ⭐ | 15 |
+| F81 | **Foto oficial de los 15:** María Catalina, de naranja (el vestido inicial), con sus dos abuelas: Martha Chica de Roldán, la mamá de su papá (izquierda), y Dora, de blanco (derecha) | ⭐ | 15 |
 
 ### La guaca
 

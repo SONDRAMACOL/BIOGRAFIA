@@ -127,7 +127,7 @@ Mis 15. Este fue el vestido de cambio de mis 15. Me lo confeccionó mi abuela la
 
 Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me dijo que su regalo para mí iba a ser el vestido de cambio con el diseño que yo eligiera. Yo le mostré uno de una revista de moda y ella al fin me hizo el que ella quiso. Porque dijo que el que yo quería me iba a quedar feo para mis facciones.
 
-*[Foto F81, la foto oficial: María Catalina con el vestido inicial, naranja, entre su abuela Dora, de blanco, y [¿quién es la señora de la izquierda?].]*
+*[Foto F81, la foto oficial: María Catalina con el vestido inicial, naranja, con sus dos abuelas: a la izquierda, Martha Chica de Roldán, la mamá de su papá; a la derecha, de blanco, su abuela Dora.]*
 
 *[Foto F80: la abuela Dora, de blanco y con el micrófono, da el discurso de los 15. A su lado, María Catalina, de naranja. Detrás de ella, sus papás, Magdalena y Luis Carlos; al lado de la abuela, de corbata, el tío Nanchito con su esposa, Adriana; adelante, de blanco, Moniquita.]*
 
