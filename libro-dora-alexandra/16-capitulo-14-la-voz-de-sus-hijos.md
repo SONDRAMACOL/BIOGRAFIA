@@ -1,0 +1,232 @@
+# Capítulo 14: La voz de sus hijos (borrador 1)
+
+**Fuentes:** relatos de Dorita, Magdalena y Gloria "la Chiqui" (`07-relatos-editados.md`); cronología.
+**Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+**Formato:** ✅ aprobado por Sondra (5 dic. 2026). En este capítulo la narradora se hace a un lado. Cada hijo habla con su propia voz y va en primera persona, con una entrada breve en cursiva que lo presenta. El orden es el de nacimiento, y la Chiqui va al final, como "la hija número nueve".
+**⚠️ Antes de publicar:** cada hijo debe leer y aprobar su texto. Los relatos que ya tenemos son transcripciones editadas de notas de voz y mensajes.
+
+**Estado de los relatos:**
+
+| # | Hijo | Relato |
+|---|---|---|
+| 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✍️ *In memoriam*: falta quién lo escriba (¿Doris, Oscar Eduardo, un hermano?) |
+| 2 | Dora Lice, "Dorita" (1960) | ✅ Lo tenemos |
+| 3 | Héctor Hernán, "Nancho" (1961) | ❌ Falta |
+| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✍️ *In memoriam*: falta quién lo escriba |
+| 5 | Martha Cecilia, "Martica" (1964) | ❌ Falta |
+| 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
+| 7 | Gloria Consuelo, "Chelito" (1966) | ❌ Falta |
+| 8 | Luis Carlos, "Carlitos" (1967) | ✅ Lo tenemos (por confirmar que es suyo) |
+| 9 | Gloria Daniela, "la Chiqui" (1967) | ✅ Lo tenemos |
+| — | Karena Ugas, esposa de Carlitos | ✅ Lo tenemos |
+
+**Fotos candidatas:** Dora con los ocho hijos pequeños; una foto de cada hijo con ella; el comedor de la casa de la esquina.
+
+---
+
+## Poema de apertura
+
+> *¡Salud, mi buen amigo!*
+> *Brindemos por la vida,*
+> *porque, pródigo, el amor*
+> *se refugie en nuestros pechos*
+> *y un sendero nos depare de alegría,*
+> *[…]*
+> *porque el día llegue en que, con voz segura,*
+> *gritemos al mundo nuestro amor inmenso*
+> *y juntos, tomados de las manos,*
+> *emprendamos un viaje de progreso.*
+>
+> **Dora Alexandra** (firmado "Yajaira"), *Brindis al amor*
+
+---
+
+## Borrador
+
+### Entrada
+
+*Dora Alexandra tuvo ocho hijos en ocho años. El primero nació cuando ella tenía dieciséis; el último, cuando tenía veinticuatro. Y después llegó una novena, que no nació de ella pero que dice que ella la parió.*
+
+*La mesa de la casa de la esquina tenía ocho puestos y siempre comían como quince. En este capítulo esa mesa se vuelve a servir. Ella ya no está en la cabecera, así que hablan ellos.*
+
+---
+
+### Jaime Eduardo, "Jaimito"
+*26 de septiembre de 1959 a 2024. El mayor. Bohemio, DJ de discos de acetato, padre de Jaimito el nieto, y de Oscar Eduardo. Sus cenizas están en El Refugio.*
+
+[✍️ Un texto sobre él, escrito por alguien que lo quiso: Doris, Oscar Eduardo, Alba o alguno de sus hermanos. Puede ser corto: cómo era, qué música ponía, cómo era con su mamá.]
+
+---
+
+### Dora Lice, "Dorita"
+*16 de octubre de 1960. La segunda, y la que lleva el nombre de la madre y de la abuela.*
+
+Un recuerdo que para mí es importante es de cuando estábamos pequeños: ella, tan joven y con tantos hijos, muchas veces en Bogotá tenía que llevarnos al set de grabación porque no tenía con quién dejarnos. Eso se repitió durante mucho tiempo, porque al llegar a Cartagena, atender a ocho muchachos y su trabajo en Extensión Cultural le exigió su mayor esfuerzo. Pero ella seguía clara en lo que quería conseguir.
+
+Como declamadora nació en el estudio de Pedro Ángel y Marichal [¿nombres completos?], donde se hacían tertulias una vez por semana. Allí la fueron conociendo, hasta que llegó la oportunidad de ir a distintos encuentros en el país. Yo estaba muy pequeña, pero sí me acuerdo de todas esas cosas.
+
+Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano. Después de eso vivió siete años en un silencio y un aislamiento que ella misma se impuso para poder renacer, y eso se deja ver en los poemas que escribió durante esa época.
+
+Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no tenía ninguna claridad sobre los asesinos. Sin que nos diéramos cuenta, se fue a la Fiscalía a preguntar por el caso, y al no recibir respuesta se fue encendiendo. Por fortuna, como allí la conocían, nos llamaron a la casa para que fuéramos por ella. Fue doloroso ver esa escena: cómo gritaba pidiendo justicia.
+
+> 📝 **La Fiscalía se queda** (Sondra, 7 dic. 2026): *"ese es un capítulo que la marcó mucho y era lo que ella pensaba"*. Va en la voz de Dorita y en la de Magdalena, aunque el capítulo 9 también lo cuente. ⚠️ Dorita lo recuerda dos años después; Magdalena, al mes. [¿Corregir "se fue encendiendo": Dorita quiso decir eso, o "iba incendiando la Fiscalía"?]
+
+**El secreto de la casa de Estonia.** Indudablemente, yo creo que soy la que más recuerdos tiene de ella que nadie más sabe, por todo el tiempo que compartimos.
+
+Se llevó con ella secretos que eran solamente de ella y míos, y que todavía hoy lo siguen siendo. Pero hay uno que hoy se puede contar: hipotecó la casa de Estonia para prestarle el dinero a Isabel [¿quién era Isabel?], que estaba pasando por un apuro económico. Isabel, por supuesto, le cumplió en el momento en que le dijo. Pero ni mi papá se dio cuenta [¿nunca lo supo?]. Nadie más lo sabía. Lo supieron todos cuando Isabel, el último diciembre antes de la partida de mi mamá [¿diciembre de 2014?], lo contó delante de todos: que lo que hizo mi mamá nunca en la vida lo había recibido de nadie, y que nunca lo iba a olvidar.
+
+Precisamente con ese secreto me enseñó el valor de la amistad. Y eso fue lo que les demostró a cada uno de sus amigos.
+
+Hoy le diría que tenía mucha razón en valorar a los amigos, los que están contigo en las buenas y en las malas. Muchos de sus amigos, que hoy son mis amigos, lo confirman.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Dorita a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la puntuación y algunas palabras de la transcripción ("lo supieron en centro In okay" se leyó como "lo supieron todos cuando"). ⚠️ **Nueva pista:** el perfil de José López Ebratt menciona la **Tertulia Centro In de la maestra Isabel Luna**. Puede que Dorita dijera "lo supieron en el Centro In", y que **Isabel** sea Isabel Luna. Preguntarle a Dorita antes de cambiar nada. Dorita debe confirmar esa frase.
+
+---
+
+### Héctor Hernán, "Nancho"
+*4 de noviembre de 1961. El tercero. Esposo de Lili Turner, con quien fue más hermano que esposo; padre de Adriana Alexandra, la nieta actriz.*
+
+[❌ Falta su relato. Una pregunta para empezar: ¿qué eran los "cambalaches" que hacía con su mamá?]
+
+---
+
+### César Augusto, "Cesitar"
+*12 de diciembre de 1962 a septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
+
+[✍️ Un texto sobre él, escrito por uno de sus hermanos. No sobre su muerte, que ya está en el capítulo 9, sino sobre su vida: qué cantaba, cómo era, un recuerdo con él.]
+
+---
+
+### Martha Cecilia, "Martica"
+*28 de marzo de 1964. La quinta.*
+
+[❌ Falta su relato.]
+
+---
+
+### Magdalena, "Lendita"
+*23 de junio de 1965. La sexta. La del negocio de pollos en la casa de la esquina.*
+
+**Los pies de mamá.** Mamá empezaba a contarnos cuentos e historias para que le sobáramos los pies. Cuando queríamos renunciar, nos pagaba, y cada vez que intentábamos irnos nos subía el pago. Al final nos ganábamos un pellizco, y ella terminaba enojada porque ya no queríamos seguir.
+
+**El día del cheque.** Cuando trabajaba en el Conservatorio [¿cuál?], el pago era mensual. Al final de cada mes nos turnaba para que uno la acompañara a reclamar el cheque. Lo cambiaba en el almacén La 14, comprando el mercado y algún juguete o gustico para el que la había acompañado. De vuelta a la casa, en el terminal, nos metíamos a un asadero de pollo, y ella se comía su pollo asado mientras nosotros la mirábamos [¿y solo olíamos?].
+
+**La tienda escolar.** Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: *"Voy a darle otra oportunidad…"*.
+
+**Un paseo a Ecuador.** Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
+
+**Lo que me enseñó.** Resulta complejo decir una sola cosa, porque si hay algo que deja una madre son enseñanzas. Sin embargo, me marcó entender que para ser feliz y realizarte como ser no puedes ser borrego: solo deja huella y trasciende aquel que se atreve a ser diferente.
+
+**Lo que le diría hoy.** Madre, vámonos para España a desafiar a las mejores poetas que haya dado ese país que tanto quieres conocer y que es cuna de tus autores favoritos.
+
+*(Su mayor deseo era declamar en España.)*
+
+> 📝 **Fuente:** mensajes de WhatsApp de Magdalena a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la ortografía y la puntuación.
+
+**La Fiscalía.** Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
+
+> 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" se queda en el capítulo 5, contado completo; aquí no se repite, para que el lector no la lea dos veces y Magdalena tenga espacio para sus otros recuerdos. (Propuesta, porque Sondra preguntó qué pensaba. Si prefiere que vaya también en la voz de Magdalena, se pone aquí.)
+
+> 💡 **Un hilo que se repite:** Magdalena le sobaba los pies a su mamá a cambio de cuentos y de plata; décadas después, Adriana Alexandra le hacía masajes en los pies en la finca. Se puede señalar en el capítulo 15.
+
+---
+
+### Gloria Consuelo, "Chelito"
+*26 de septiembre de 1966. La séptima. Vive en Panamá desde el año 2000. Quería irse lejos de Palmira, y Panamá era el lugar más fácil para llegar: allí había amigos de su mamá, el país al que ella le había dedicado un disco,* Lloras Panamá querida *(1973).*
+
+[❌ Falta su relato.]
+
+---
+
+### Luis Carlos, "Carlitos"
+*22 de agosto de 1967. El menor de los ocho. Esposo de Karena, venezolana; padre de Ana Karina, Luisa, Laura y Migue; abuelo de Alaia, la bisnieta que hoy riega la palma.*
+
+> ⚠️ **¿De quién es este texto?** Llegó en los mensajes que Karena Ugas, la esposa de Carlitos, le envió a Sondra el 5 dic. 2026. Por el recuerdo de Isla Margarita, parece ser de **Carlitos**. Sondra lo confirma.
+
+**Un recuerdo.** Su emoción, su alegría, su orgullo y lo que disfrutó con papá en Isla Margarita. [¿Cuándo fue ese viaje? ¿Qué hacían allí?]
+
+**Lo que me enseñó.** La perseverancia.
+
+**Lo que le diría hoy.** Lo mucho que la amo y la admiro por su templanza y su liderazgo. Y le daría las gracias, infinitas gracias, por haber sido mi madre y por protegerme y ayudarme incondicionalmente a salir adelante, aun sin tener suficiente para ella misma.
+
+**La famosa "gallina ciega".** Una vez me dijo que me traía unos lindos zapatos de charol y de colores… y el problema fue que venía un solo zapato. ¡Jaja!
+
+**La otra maleta.** Cuando volvía de viaje nos traía algún regalo, y ese mismo regalo se lo daba al primero que pasara a saludarla. Y a nosotros nos decía: *"Tranquilo, mijo, que en la otra maleta, que viene en camino, le tengo un detallito"*.
+
+**La cartera.** Y ni hablar del pollo o la carne que guardaba en la cartera y sacaba por ahí después de una semana.
+
+---
+
+### Karena Ugas, la venezolana
+*Esposa de Carlitos. Venezolana, como sus hijas. No es hija de Dora, pero ella le dijo que era como su madre.*
+
+La señora Dora tenía muchos poemas que para ella significaban mucho. Pero yo, por ser venezolana, y con sus nietas venezolanas, veía que disfrutaba mucho cuando los declamaba, y terminaba siempre diciéndome: *"Karena, de tu tierra"*.
+
+También recuerdo una vez, un diciembre, que yo estaba llorando, recordando a mi familia. Fue un momento muy especial: me abrazó y me dijo: *"No estés triste, que nos tienes a nosotros, y a mí, que soy como tu madre"*. Y yo le dije: "Gracias, señora Dora".
+
+Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 dic. 2026. Solo se ajustó la puntuación.
+> 💡 **"De tu tierra":** probablemente eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (capítulo 16b). Dora enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo. ¿Karena recuerda cuáles eran?
+
+---
+
+### Gloria Daniela, "la Chiqui": la hija número nueve
+*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa a los cinco años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena.*
+
+Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
+
+Siendo muy pequeña, tendría unos cinco años, me di cuenta de que no tenía mamá ni papá, de que estaba con un tío. No sabía por qué era una niña sin papá y sin mamá; con el tiempo lo entendí.
+
+Un día mi tío me llevó a una fiesta en la casa de Dora Alexandra y Jaime Izquierdo: era la primera comunión de Consuelito y de Carlitos. Ese día llegué yo a la casa. Y caí bien: me recibieron como una más. Nunca me sentí una extraña; siempre fui una más de la casa. No me acuerdo de la fecha, pero ese día llegué para quedarme, y es lo mejor y lo más maravilloso que me ha pasado en la vida.
+
+De pronto en ese momento no lo entendía. Cuando crecí, cuando ya fui una mujer, entendí que ese día ellos me abrieron las puertas de su casa para ser su hija, a pesar de que tenían ocho hijos. Eso lo valoré entonces, lo valoro ahora y lo valoraré el día que me vaya de este mundo.
+
+Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los cinco años anteriores no recuerdo nada.
+
+Me pusieron a estudiar; hice la primaria y el bachillerato con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
+
+También quiero hablar de mi abuela Dora [¿Doralice?], una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás; y de la abuelita Petronila, la mamá de mi papá, una mujer maravillosa, entregada a sus nietos, a nosotros, los hijos de su hijo Jaime. Y de la tía Carmen y la tía Nelly Pinto, con las que también he tenido momentos muy bonitos. Toda mi niñez maravillosa, todos los años felices que puedo contar, empiezan ese día. Recuerdo todas las Navidades que pasamos juntos, la finca…
+
+Fui la mujer más feliz el día que me entregaron en la iglesia. Nunca olvidaré ese día.
+
+Amo con toda mi alma a la familia Izquierdo. A mi papá, Jaime Izquierdo, lo amé y lo amo con locura. Mi madre es Dora Alexandra, y eso no me lo quita nadie; es mi madre, y él es mi padre. Nunca he podido ver a nadie más así. Sigo con mis apellidos porque ya era una niña grande cuando llegué y no vimos la necesidad de cambiarlos, pero nunca necesité su apellido para sentirme una Izquierdo Pinto.
+
+Solo tengo palabras de agradecimiento para cada una de las personas que forman la familia Izquierdo Pinto: mi mamá, mi papá, mis hermanos, mis sobrinos, mis primas y primos. Si me fuera en este momento, me iría feliz, porque mis hijos tienen una familia en la cual apoyarse.
+
+Salí de ahí hecha una mujer, y lo que soy ahora lo soy por esa gran familia. Esa soy yo: Gloria Daniela González Silva, una hija más, la hija número nueve de la familia Izquierdo.
+
+Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más puedo decir?
+
+**Lo que mamá decía.** *"La novia del estudiante nunca será su esposa."*
+
+**Lo que me enseñó.** A ser una mujer independiente.
+
+**Lo que le diría hoy.** Mami, gracias por ser mi madre. Te amo.
+
+> 📝 **Fuente:** respuestas de la Chiqui a las tres preguntas, llegadas el 5 dic. 2026 junto con los mensajes de Karena (Sondra confirmó que son de la Chiqui).
+
+> 📝 **Nota editorial:** se quitó la frase dedicada a Sondra ("A mi prima Sondra le tengo toda la admiración…"): ✅ Sondra lo confirmó (7 dic. 2026), *"porque la protagonista es mi tía"*.
+
+---
+
+### Cierre
+
+*Nueve voces, si todos escriben. Dos de ellas, la de Cesitar y la de Jaimito, tienen que hablar por boca de otros. Las demás, sin ponerse de acuerdo, cuentan a la misma mujer: la que cobraba en cuentos el masaje de los pies, la que perdonaba las cuentas descuadradas "una vez más", la que llevaba a sus hijos al set porque no tenía con quién dejarlos y la que abrió la puerta a una niña de cinco años que no tenía a nadie.*
+
+*Ella brindó una vez por el amor, "sola". Aquí brindan ellos.*
+
+---
+
+## Decisiones de Sondra (5 dic. 2026)
+
+- ✅ **Formato:** una voz por hijo.
+- ✅ **Relatos que faltan:** Sondra ya se los pidió a los hermanos.
+- ✅ **Extensión:** sin tope; se ajusta en la edición.
+- ✅ **Gloria Consuelo y Panamá:** quería irse lejos de Palmira, y a Panamá era más fácil llegar porque allí había amigos de su mamá.
+
+## Preguntas pendientes
+
+1. ✅ **Las omisiones** (Sondra, 7 dic. 2026): la Fiscalía vuelve, en la voz de Dorita y de Magdalena; la frase a Sondra se quita; la comida se queda en el capítulo 5 (propuesta, falta tu visto bueno).
+2. **Los dos *in memoriam*:** ¿quién escribe sobre Jaime Eduardo y quién sobre César?
+3. **Las preguntas pendientes** de Dorita, Magdalena y la Chiqui siguen en `07-relatos-editados.md`.
