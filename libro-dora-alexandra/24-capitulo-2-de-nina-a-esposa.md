@@ -82,7 +82,7 @@ Carlos Julio pagó todo el matrimonio. Y no fue. No estaba de acuerdo, y no asis
 
 Blanca Nelly tampoco fue. Querían que fuera pajecita, pero a ella no le gustaba Jaime. Rompió el vestido, y su mamá la castigó: se quedó sin boda. *"Mi papá nunca me regañó"*, recuerda todavía.
 
-Los pajecitos fueron tres: **Amparo Ramírez**, una prima; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? Blanca Nelly no sabe quién es el cuarto.]
+Los pajecitos fueron tres: **Amparo Ramírez**, nieta de Jaime Ramírez, el hermano de Doralice; **Diana Ferreira**; y **Humberto**, el hermano menor, que tenía dos o tres años. [La foto F15 tiene cuatro pajecitos: ¿es de esta boda? Blanca Nelly no sabe quién es el cuarto.]
 
 Quien sí llegó fue alguien inesperado: **la abuela Teresa**, María Teresa Muñoz de Ramírez, la madre de Doralice, la que la había dejado de niña al cuidado de los abuelos. Llegó a arreglar las flores de la iglesia. Venía con **Jaime Ramírez**, el hermano de Doralice, y con los hijos de él.
 
