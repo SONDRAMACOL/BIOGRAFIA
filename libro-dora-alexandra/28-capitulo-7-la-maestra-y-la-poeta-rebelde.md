@@ -47,7 +47,7 @@ Sus mejores alumnas, al final, fueron dos nietas.
 
 A Adriana Alexandra la preparó para su primer recital, en la primaria, y la regañaba por no vocalizar: *"Mija, tome aire, respire y VOCALICE"*. La que terminaba respirando profundo era ella.
 
-A María Catalina le regaló una libreta para escribir poemas. Cuando la niña le mostró el único que escribió, "Una rosa de invierno", Dora dudó toda la tarde de que lo hubiera hecho sola. Después le enseñó a declamarlo, y la niña ganó el segundo puesto en un concurso intercolegial.
+A María Catalina le regaló una libreta para escribir poemas. Cuando la niña le mostró el único que escribió, "Una rosa de invierno", Dora dudó toda la tarde de que lo hubiera hecho sola. Después le enseñó a declamarlo, y la niña, que estaba en sexto grado, ganó el segundo puesto en un concurso intercolegial. Era 2004.
 
 Era exigente, y sus elogios costaban. Por eso valían.
 

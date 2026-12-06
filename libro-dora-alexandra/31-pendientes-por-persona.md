@@ -63,6 +63,7 @@
 
 ## 5. Magdalena
 
+- [ ] **El poema de Cata, "Una rosa de invierno"** (sexto grado, 2004): ella cree que tú lo tienes guardado. ¿Lo puedes buscar, con la libreta de la flor en 3D? Sería precioso para el libro. (cap. 15)
 - [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
 - [ ] **El Conservatorio:** ¿cuál era, en qué ciudad, qué enseñaba y en qué años? (caps. 7 y 14)
 - [ ] **El pollo asado:** ¿ella comía y ustedes solo miraban y olían? (cap. 14)
@@ -152,12 +153,12 @@
 
 ## 16. María Catalina
 
-- [ ] **¿Conservas** el poema "Una rosa de invierno" o la libreta? (cap. 15)
-- [ ] **El concurso:** ¿en qué año y en qué colegio?
+- [x] ✅ **El poema y el concurso:** fue en sexto grado, en 2004. Ella ya no tiene el poema; Magdalena debe tenerlo.
+- [ ] **El colegio** del concurso: ¿cuál era? (cap. 15, opcional)
 - [x] ✅ **El vestido de cambio de tus 15** (6 dic. 2026), con la foto F79.
 - [x] ✅ **Las fotos de tus 15:** el discurso de la abuela (F80, con todos identificados) y la foto oficial con el vestido naranja (F81).
-- [ ] **Tus 15:** ¿en qué año fue la fiesta, y dónde? En la foto de las amigas (F79), ¿eres la del vestido verde limón? ¿Recuerdas algo del discurso de tu abuela? (cap. 15)
-- [ ] **¿Más recuerdos?** Tu texto empezaba con "acá te voy a contar algunas cosas".
+- [ ] **Tus 15:** ¿en qué año fue la fiesta, y dónde? En la foto de las amigas (F79), ¿eres la del vestido verde limón? (cap. 15)
+- [x] ✅ **Recuerdos:** Cata dice que hasta allí llegan sus recuerdos (7 dic. 2026).
 
 ## 17. Los demás nietos
 

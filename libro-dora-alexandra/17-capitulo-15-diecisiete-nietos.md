@@ -118,6 +118,8 @@ Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía
 > 1. "Cómo el fresco" → **Como el fresco** (aquí no es pregunta, así que va sin tilde).
 >
 > El título de su poema queda como ella lo escribió: "una rosa de invierno". ¿Lo quiere con mayúscula inicial ("Una rosa de invierno")?
+>
+> ✅ **Dato (7 dic. 2026):** el poema y el concurso fueron en **sexto grado, en 2004**. Su texto dice que la libreta se la regaló "cuando tenía tal vez 8 años": se deja como ella lo escribió. Ella ya no conserva el poema; **Magdalena** debe tenerlo guardado. Si aparece, puede ir completo aquí.
 
 > 📝 Texto enviado a Sondra el 5 dic. 2026.
 

@@ -27,3 +27,9 @@ Y sobre la foto oficial (F81), tal cual:
 ```
 En la otra foto estoy con mis dos abuelas. La mamá de mi papá Martha Chica de Roldán y mi abuela Dora
 ```
+
+## Último dato (por Sondra, 7 dic. 2026)
+
+```
+Catalina agrega, que lo del poema era cuando ella estaba en el grado sexto en el año 2004. Ya no lo tiene, pero la mamá lo debe tener en algún lado. Hasta allí los recuerdos de Cata
+```

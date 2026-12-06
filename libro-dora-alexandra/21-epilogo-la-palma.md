@@ -68,7 +68,7 @@ Los fines de semana la familia sigue subiendo a El Refugio. [¿Es así? ¿Con qu
 
 Pero cuando va a El Refugio, toma una regadera y riega la palma.
 
-Una de sus nietas, María Catalina, escribió una vez, a los ocho años, en una libreta que le regaló su abuela, un poema llamado "una rosa de invierno". Años después, hablando de ella, escribió que su abuela era *"una sombra que se proyecta desde un objeto que ya no existe. Como el fresco que viene de un enorme parasol, y que cuando alzas la mirada, no hay ya nada allá arriba de tu cabeza"*.
+Una de sus nietas, María Catalina, escribió una vez, en sexto grado, en una libreta que le regaló su abuela, un poema llamado "una rosa de invierno". Años después, hablando de ella, escribió que su abuela era *"una sombra que se proyecta desde un objeto que ya no existe. Como el fresco que viene de un enorme parasol, y que cuando alzas la mirada, no hay ya nada allá arriba de tu cabeza"*.
 
 Alaia todavía no lo sabe, pero lo que riega es ese parasol. El fresco sigue llegando.
 
