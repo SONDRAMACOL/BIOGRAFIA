@@ -22,7 +22,7 @@
 
 ## Borrador
 
-La familia llegó a Palmira detrás de la abuela Doralice. Maestra del magisterio, la trasladaban cada dos años; cuando la mandaron a Palmira, decidió quedarse. Uno a uno fueron llegando sus hijos, y los primeros fueron Dora y Jaime, que venían de Cartagena con los ocho niños. Se instalaron en el mismo barrio de la abuela y, con un crédito del magisterio, compraron una casa.
+La familia llegó a Palmira detrás de la abuela Doralice. Maestra del magisterio, la trasladaban cada dos años; cuando la mandaron a Palmira, decidió quedarse. Uno a uno fueron llegando sus hijos, y los primeros fueron Dora y Jaime, que venían de Cartagena con los ocho niños, en diciembre de 1970: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí. Se instalaron en el mismo barrio de la abuela y, con un crédito del magisterio, compraron una casa.
 
 En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
 

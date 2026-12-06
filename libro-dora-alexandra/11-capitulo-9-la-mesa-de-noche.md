@@ -36,7 +36,9 @@
 
 De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **César Augusto**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en el centro de Palmira [¿dirección exacta?]. En la casa todos le decían **Cesitar**.
 
-Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en Ginebra con *América, América*, de Nino Bravo (cap. 14).
+Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en Ginebra con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro In, por la afinidad artística.
+
+El último Día de la Madre antes de morir, César le llevó a Dora una serenata muy linda, con una canción que él mismo le había escrito. Nunca la encontraron escrita. [Dorita guarda otras canciones de César: ¿se puede incluir alguna?]
 
 Era también muy sensible, como artista que era, y no se sentía como los demás. Tuvo una adolescencia dura, que hizo sufrir mucho a la familia. *"Nunca entendí por qué él sentía que no encajaba"*, dice Magdalena, *"si era un gran orgullo para nosotros"*. [⚠️ Pasaje sensible: la familia decide cuánto se cuenta.]
 
@@ -82,9 +84,9 @@ Yo no fui capaz de quedarme al velorio en la casa. Recién parida, en plena diet
 
 Jaime, el padre, repetía: *"Este dolor me lleva a la tumba"*. Fue, dice Magdalena, el mayor dolor que vivieron como familia, y todavía duele: ninguno lo ha superado.
 
-Pasó el tiempo y la Fiscalía no daba respuesta. [Martica cree que fue bastante después de la muerte: para entonces en la Fiscalía ya sabían que habían matado al equivocado, aunque no era oficial.] Un día, sin decirle a nadie, Dora se fue sola a preguntar por el caso de su hijo.
+Pasó el tiempo y la Fiscalía no daba respuesta. Dorita lo recuerda dos años después; Martica también cree que pasó bastante tiempo: para entonces, en la Fiscalía ya sabían que habían matado al equivocado, aunque no era oficial. Un día, sin decirle a nadie, Dora se fue sola a preguntar por el caso de su hijo.
 
-Desde la Fiscalía llamaron a la casa para que alguien fuera por ella. Al teléfono le dijeron a Magdalena que fuera por "una señora que estaba como loca"; al fondo se la oía gritando "¡asesinos!". Cuando Magdalena llegó, su mamá había desbaratado una oficina y le había arañado la cara a un funcionario. Les había dicho: *"Mejor me hubieran matado a mí"*.
+Desde la Fiscalía llamaron a la casa para que alguien fuera por ella. Al teléfono le dijeron a Magdalena que fuera por "una señora que estaba como loca"; al fondo se la oía gritando "¡asesinos!". *"Iba incendiando la Fiscalía"*, dice Dorita. Un funcionario que las conocía les dijo: *"Sabemos quién es Dora Alexandra y sabemos de su dolor, pero llévensela antes de que pase algo más grave"* [la transcripción dice "no sabemos quién dura Alexandra": confirmar con Dorita]. Cuando Magdalena llegó, su mamá había desbaratado una oficina y le había arañado la cara a un funcionario. Les había dicho: *"Mejor me hubieran matado a mí"*.
 
 Dorita lo recuerda como una de las escenas más dolorosas de su vida: su madre gritando, pidiendo justicia, en un lugar donde, por fortuna, la conocían.
 

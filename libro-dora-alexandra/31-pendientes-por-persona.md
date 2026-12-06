@@ -48,18 +48,20 @@
 
 ## 4. Dorita
 
-- [ ] **2011 o 2012:** cuando a tu mamá le diagnosticaron el tumor, pidió que te fueras a estar con ella. ¿Te fuiste? ¿A dónde? ¿Cómo fueron esos años? ¿Apruebas que el libro cuente lo que ella dijo: "Dorita es mi compañerita"? (cap. 12)
-- [ ] **Cartagena:** ¿quién era **Judith Porto de González**, "su maestra" según el blog? ¿Era la esposa de Pedro Ángel González? (cap. 4)
-- [ ] **El 7 nov. 2014:** ¿qué cantaste en el recorrido musical? (cap. 13)
-- [ ] **Bogotá:** las grabaciones a las que los llevaba, ¿eran de radio o de televisión? ¿Qué programa? (caps. 3 y 4)
-- [ ] **Cartagena:** ¿en qué año se fueron, y por qué? ✅ Pedro Ángel González y Juan Marichal (perfil de López Ebratt). (caps. 3 y 4)
+- [x] ✅ **Respondido (6 dic. 2026):** el contrato de Bogotá y Nigeria Rentería; Pedro Ángel y Marichal; Judith Porto; las radionovelas; la gira con Campitos; la llegada a Palmira (dic. 1970); el nombre "Alexandra"; quién los cuidaba; la Fiscalía; César y la serenata; tu papá (Filosofía e Historia, director de núcleo de Tienda Nueva).
+- [ ] **Los últimos meses:** ¿dónde vivieron tu mamá y tú: en la finca, en Cali, en Palmira? ¿Apruebas que el libro cuente "Dorita es mi compañerita"? (cap. 12)
+- [ ] **Nigeria Rentería:** ¿le pedimos permiso para nombrarla, o lo contamos sin su nombre? (cap. 14)
+- [ ] **La frase del funcionario de la Fiscalía:** la transcripción dice "no sabemos quién dura Alexandra". ¿Era "sabemos quién es Dora Alexandra y sabemos de su dolor, pero llévensela…"? (cap. 9)
+- [ ] **El homenaje del 7 nov. 2014 (pregunta aclarada):** en el programa impreso del acto de la biblioteca hay una parte llamada "Recorrido Musical", donde aparecen Nemessio, Doralice (¿tú?), Diva María y Javier Alejandro Izquierdo, y también Sondra. ¿Cantaste esa noche? ¿Qué canciones? (cap. 13)
+- [ ] **Las radionovelas:** ¿en qué emisora? ¿Recuerdas el nombre de alguna? (caps. 3 y 4)
+- [ ] **"Hasta mi tahitica":** así llegó en la transcripción, hablando de la gira con Campitos. ¿Qué quisiste decir? (cap. 4)
+- [ ] **"Este formato de canto declamado lo creó José":** ¿José, tu esposo? (caps. 4 y 16b)
+- [ ] **Las canciones de César** que guardas: ¿podrías buscarlas? Una podría ir en el libro. (cap. 9)
+- [ ] **El poema de Roldanillo:** ¿cuál es, y en qué año fue? (cap. 16b)
 - [ ] **El CD *Entre el corazón y la piel*:** según el perfil de López Ebratt, hiciste con tu mamá un montaje cantodeclamado de *Angelitos negros*. ¿De qué año es? ¿Tienes el CD o el audio? (caps. 4 y 16b)
-- [ ] **El nombre "Alexandra":** ¿cuándo y por qué empezó a usarlo? (cap. 4)
-- [ ] **Los viajes por América:** ¿quién cuidaba a los ocho? (cap. 4)
 - [ ] **Isabel:** ¿quién era? ¿En qué año fue la hipoteca? ¿Ese "último diciembre" fue el de 2014? ¿Tu papá nunca lo supo? Y la frase "lo supieron en centro In okay", que llegó mal en la transcripción: ¿qué querías decir? ¿Era **"en el Centro In"**, la tertulia de **Isabel Luna**? ¿Esa Isabel es la de la hipoteca? (cap. 14)
-- [ ] **La Fiscalía:** tú recuerdas que fue dos años después de la muerte de César; Magdalena, que fue al mes. ¿Pudieron ser dos veces? (cap. 9)
 - [ ] **Los poemas de los siete años de silencio:** ¿dónde están? ¿*Poema de ausencia* es de esa época? (caps. 10 y 16)
-- [ ] **Algo que tu papá enseñaba:** ¿qué materias? (caps. 2 y 10)
+- [x] ✅ **Tu papá:** licenciado en Filosofía e Historia; enseñó filosofía; luego director de núcleo de Tienda Nueva.
 
 ## 5. Magdalena
 

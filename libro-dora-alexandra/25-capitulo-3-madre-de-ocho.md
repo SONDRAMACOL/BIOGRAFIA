@@ -46,7 +46,7 @@ Cuando nació Carlitos, el menor, su madre tenía veinticuatro años.
 
 Hay que hacer la cuenta para entenderlo. A los veinte años, Dora tenía cinco hijos. A los veinticuatro, ocho. Y no se quedó en la casa.
 
-Estudiaba y trabajaba. Dorita recuerda que muchas veces su mamá tenía que llevarlos al set de grabación, porque no tenía con quién dejarlos. [¿Qué grabaciones? ¿Radio, televisión?] Una mujer joven, con una fila de niños sentados en un rincón del estudio, esperando a que terminara.
+Estudiaba y trabajaba. Dorita recuerda que muchas veces su mamá tenía que llevarlos al set de grabación, porque no tenía con quién dejarlos. Eran radionovelas. Una mujer joven, con una fila de niños sentados en un rincón del estudio, esperando a que terminara.
 
 Ella misma lo escribió: *"mas la vieja manía de soñar no la he perdido"*. Tenía los brazos llenos, pero no soltó el sueño.
 
@@ -102,7 +102,7 @@ Ocho hijos que sumaban nueve.
 
 ## Preguntas para Sondra y la familia
 
-1. **Las grabaciones de Bogotá:** ¿eran de radio o de televisión? ¿Qué programa?
+1. ✅ **Las grabaciones de Bogotá:** radionovelas, con Érika Krum y Gaspar Ospina (Dorita). ¿Qué emisora?
 2. **Cartagena:** ¿en qué año se fueron y por qué? ¿Cuánto tiempo vivieron allí?
 3. **La primera comunión:** ✅ fue en Palmira. Falta el año.
 4. ✅ **Pacho:** tío de sangre de la Chiqui y amigo de Dora. ¿Su nombre completo?

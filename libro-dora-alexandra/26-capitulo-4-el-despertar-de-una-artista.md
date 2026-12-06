@@ -27,13 +27,13 @@
 
 ### Con los niños en el set
 
-La artista nació al mismo tiempo que los hijos. Mientras tenía uno por año, Dora estudió cinco años en la **Escuela Nacional de Bellas Artes** de Bogotá y empezó a actuar en teatro: en la compañía de Carlos Emilio Campos, "Campitos", y en el **Teatro Popular Ambulante** de Rosario Montaña. [¿En qué años? ¿Qué obras hizo?]
+La artista nació al mismo tiempo que los hijos. Mientras tenía uno por año, Dora estudió cinco años en la **Escuela Nacional de Bellas Artes** de Bogotá y empezó a actuar en teatro: en la **Compañía de Revistas Musicales** de Carlos Emilio Campos, "Campitos", el humorista tolimense, y en el **Teatro Popular Ambulante** de Rosario Montaña. Con Campitos hizo una **gira nacional**, en la que también trabajó su hermana Blanca Nelly, que todavía la recuerda. [¿En qué años? ¿Qué obras hicieron? ¿Qué recuerda Blanca Nelly de esa gira?]
 
-Dorita recuerda el set de grabación. Su mamá tenía que llevarlos porque no tenía con quién dejarlos, y los niños esperaban en un rincón mientras ella grababa. [¿Era radio o televisión? ¿Qué programa?]
+Dorita recuerda el set de grabación. Eran **radionovelas**. Su mamá tenía que llevarlos porque no tenía con quién dejarlos, y los niños esperaban en un rincón mientras ella grababa. Dorita no tenía ni cinco años, pero se acuerda de que trabajaba con **Érika Krum** y **Gaspar Ospina**, entre otros. [¿En qué emisora? ¿Qué radionovelas?]
 
 ### El nombre
 
-En algún momento de esos años, Dora Lice Pinto de Izquierdo se convirtió en **Dora Alexandra**. [¿Cuándo? ¿Quién se lo puso, o lo eligió ella? ¿Por qué "Alexandra"?]
+En algún momento de esos años, Dora Lice Pinto de Izquierdo se convirtió en **Dora Alexandra**. Dorita cree que fue en Cartagena, en sus primeros pasos como declamadora, y que el nombre se lo pusieron entre todos los contertulios de la época. [¿Por qué "Alexandra"?]
 
 El nombre le duró toda la vida. Lo heredó, cincuenta años después, una nieta actriz: Adriana Alexandra.
 
@@ -47,9 +47,11 @@ En 1965, con veintidós años y cinco hijos, debutó como declamadora en **Medel
 
 Después de 1967, la familia se fue a Cartagena. Allí Dora trabajó en **Extensión Cultural**, donde llegó a dirigir el Departamento de Teatro.
 
-Y allí, según Dorita, *"nació como declamadora"*: en el estudio de los maestros cartageneros **Pedro Ángel González y Juan Marichal** (nombres según el perfil de José López Ebratt), donde se reunían una vez por semana poetas, músicos y artistas. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
+La que creyó en ella desde el primer día fue **Judith Porto de González**, la directora de Extensión Cultural. Dora se volvió su mano derecha.
 
-El blog de su biblioteca guarda una foto de esos años cartageneros (F49): Dora riendo entre el pintor **Juan Marichal** y una señora de pelo trenzado, **"su maestra Judith Porto de González"**. [⚠️ ¿Judith Porto de González es la esposa de Pedro Ángel González? ¿Fue ella quien la formó como declamadora?]
+Y allí, según Dorita, *"nació como declamadora"*: en el estudio de los pintores **Pedro Ángel González y Juan Marichal**, frente a la plaza Santander, donde se reunían una vez por semana poetas, músicos y artistas. Los dos eran profesores del INEM de Cartagena, amigos desde su juventud e inseparables toda la vida; años después irían varias veces a visitarla a Palmira. Fueron ellos quienes la impulsaron a declamar. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
+
+El blog de su biblioteca guarda una foto de esos años cartageneros (F49): Dora riendo entre Juan Marichal y **Judith Porto de González**, a quien el blog llama "su maestra".
 
 En Cartagena ganó el **primer lugar del Encuentro Nacional de Declamadores "Luis Carlos López"** [⚠️ ¿1967 o 1971? Las fuentes no coinciden]. Era el premio del poeta de la ciudad, el de los *"zapatos viejos"*.
 
@@ -58,6 +60,8 @@ En Cartagena ganó el **primer lugar del Encuentro Nacional de Declamadores "Lui
 En Caracas [⚠️ ¿1971 o 1972? La prensa dice 1972; Julio Yao, 1971, en el hotel Caracas Hilton] compartió escenario con **Berta Singerman**, la argentina, la declamadora más famosa de su tiempo. Según la prensa, Singerman le dedicó su repertorio y la consideró *"una digna sucesora"*. Julio Yao, que conoció a Dora meses después, lo contó como ella se lo contó a él: Dora enseñaba en una universidad de Venezuela y fue con sus alumnas al recital de Singerman en el Caracas Hilton. De pronto, entre el público, empezó un murmullo: pedían que Dora declamara. *"Ella no quería, pero lo hizo ante tanta insistencia."* Singerman la escuchó con lágrimas en los ojos y exclamó: *"Ya puedo morir en paz"*. Le dedicó su repertorio, y Yao dice que vio esa dedicatoria con sus propios ojos. [¿Qué declamó Dora? ¿La familia conserva el libro dedicado?]
 
 Para una mujer de veintinueve años con ocho hijos, que había aprendido en los sets y en las tertulias, era la consagración.
+
+Cuando ella viajaba, los ocho quedaban al cuidado de mamita Petronila y de la abuela Dora, que siempre estaba por ahí cerca y les conseguía quien ayudara. Y Dorita, la mayor de las niñas, se mantenía pendiente, sobre todo, de los cuatro pequeños.
 
 ### 1973
 
@@ -94,18 +98,18 @@ En 2003 se lo dijo a un periodista de Palmira en una frase: *"Ser poeta es lo qu
 
 ## Preguntas para Sondra y la familia
 
-1. **Bellas Artes y el teatro:** ¿en qué años? ¿Qué obras hizo con Campitos o con el Teatro Popular Ambulante?
+1. **Bellas Artes y el teatro:** ¿en qué años? ¿Qué obras hizo con Campitos o con el Teatro Popular Ambulante? ✅ Hubo una gira nacional con Campitos, con Blanca Nelly. ✅ Las grabaciones eran radionovelas, con Érika Krum y Gaspar Ospina.
 2. **El nombre "Alexandra":** ¿cuándo y por qué?
 3. **Medellín, 1965:** ¿cómo llegó allí? ¿Qué pasó con De Greiff?
-4. ✅ **Pedro Ángel González y Juan Marichal** (perfil de José López Ebratt). ¿Dónde quedaba el estudio?
+4. ✅ **Pedro Ángel González y Juan Marichal:** pintores, profesores del INEM; el estudio quedaba frente a la plaza Santander (Dorita).
 11. **El año del disco:** la ficha de Discogs dice **1974**; el libro dice 1973. ¿La carátula o la etiqueta tienen el año? ¿Y el orden de los diez poemas por lado? (Discogs no se deja abrir desde aquí: una foto de la contracarátula lo resuelve.)
-13. **Judith Porto de González:** el blog la llama *"su maestra"*. ¿Quién era? ¿Tiene que ver con Pedro Ángel González?
+13. ✅ **Judith Porto de González:** directora de Extensión Cultural; Dora fue su mano derecha (Dorita).
 14. **Panamá, 1972:** ¿la familia sabía que el canciller Tack le ofreció la nacionalidad panameña? ¿Hubo uno o dos recitales en el paraninfo (1972 y 1973)?
 15. **El libro que le dedicó Berta Singerman:** ¿lo conserva alguien?
 12. **"Un segundo lugar en el Internacional de Declamación Bogotá siendo apenas una adolescente"**, dice el perfil de López Ebratt. En 1975 tenía 32 años. ¿Es el mismo concurso, o hubo otro antes?
 5. **Caracas, 1972:** ¿cómo fue lo de Berta Singerman?
 6. ✅ **El disco:** Julio Yao envió los diez poemas. Falta el orden por lados y la transcripción de YouTube.
-7. **Los viajes:** ¿quién cuidaba a los niños? ¿Viajaba sola?
+7. ✅ **Los viajes:** los cuidaban mamita Petronila y la abuela Dora, y Dorita, a los cuatro pequeños. ¿Viajaba sola?
 8. **La placa de la Alcaldía Mayor de Bogotá:** ¿es la del concurso de 1975? ¿Alguien recuerda la final en el estadio?
 10. **Julio Yao:** ¿de dónde sacaste su texto (enlace, fecha)? ¿La familia tiene contacto con él? Está vivo y estuvo con ella al final: podría escribir un testimonio para el libro, y hay que pedirle permiso para sus poemas.
 9. **"Luis Carlos López":** ¿1967 o 1971?

@@ -134,6 +134,10 @@ En el recital de la Universidad de Panamá, en 1973, y en otros escenarios, Dora
 
 1. **Los recuerdos que faltan:** «Romance de la viuda enamorada», «El duelo del mayoral» y «Profecía» no tienen todavía un "cómo lo decía Dora". ✅ *Parcial:* su amiga Yazmina Jiménez, en su carta de 2014 (cap. 14b), la recuerda *"declamando el poema Romance de la Viuda Enamorada que eleva y dignifica la vida y el amor de una mujer, La Profecía"*. Se puede citar en las fichas 3 y 5. ¿Quién los recuerda? Una frase basta: un gesto, el tono, dónde lo decía.
 2. **Videos:** ¿hay alguno de ella declamando uno de estos siete? Ese sería el código QR de la ficha.
+   - ✅ **Enlaces de Dorita (6 dic. 2026), para revisar:**
+     - *Angelitos negros*, cantodeclamado con Dorita, en la Biblioteca Departamental (la imagen es muy oscura): https://youtu.be/BMmUInkOEqY y https://youtu.be/NjablNeVJY4 (¿cuál es cuál?). Del CD hay unos cuatro temas en YouTube, con foto fija.
+     - Un poema especial que presentó en **Roldanillo**: https://youtu.be/48vYkp96eTg [¿qué poema? ¿en qué año?].
+   - El formato de canto declamado lo creó **José** [¿el esposo de Dorita?].
 3. **León de Greiff, 1965:** ¿hay algún recuerdo familiar de ese día?
 4. **¿Hay más poemas** en su repertorio que la gente le pidiera siempre?
 5. **«Despecho»:** ¿cómo era exactamente la risa? ¿Al principio, al final, todo el tiempo?

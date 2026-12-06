@@ -93,7 +93,7 @@ En medio de todo, su mamá le había dicho:
 
 *"Mija yo las quiero a todas... las amo profundamente pero Dorita es mi compañerita yo prefiero que ella se venga a estar conmigo"*.
 
-Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. [¿Dorita se fue a vivir con ella? ¿Dónde, en la finca o en Cali?]
+Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. Y Dorita se quedó. Cuando su mamá entró en la etapa final, rechazó un contrato en Bogotá que ya estaba listo para firmar: *"Este tiempo es de mi mamá"* (capítulo 14). [¿Dónde vivieron esos últimos meses: en la finca, en Cali, en Palmira?]
 
 > 💡 **Notas de tacto (propuesta para que Sondra decida):**
 > 1. **La frase de Dorita** va precedida de lo que Dora dijo primero: *"yo las quiero a todas... las amo profundamente"*. Así no se lee como una preferencia contra nadie, sino como lo que pide alguien enfermo: la compañía de siempre. Se corta antes de *"yo con ella siento más confianza"*, que es la parte que podría doler.

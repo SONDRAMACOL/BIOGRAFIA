@@ -71,13 +71,13 @@ Pero sí te digo, hermano: te extraño. Y recuerdo tu última llamada; siempre l
 
 Un recuerdo que para mí es importante es de cuando estábamos pequeños: ella, tan joven y con tantos hijos, muchas veces en Bogotá tenía que llevarnos al set de grabación porque no tenía con quién dejarnos. Eso se repitió durante mucho tiempo, porque al llegar a Cartagena, atender a ocho muchachos y su trabajo en Extensión Cultural le exigió su mayor esfuerzo. Pero ella seguía clara en lo que quería conseguir.
 
-Como declamadora nació en el estudio de Pedro Ángel y Marichal [¿nombres completos?], donde se hacían tertulias una vez por semana. Allí la fueron conociendo, hasta que llegó la oportunidad de ir a distintos encuentros en el país. Yo estaba muy pequeña, pero sí me acuerdo de todas esas cosas.
+Como declamadora nació en el estudio de Pedro Ángel y Marichal, donde se hacían tertulias una vez por semana. Allí la fueron conociendo, hasta que llegó la oportunidad de ir a distintos encuentros en el país. Yo estaba muy pequeña, pero sí me acuerdo de todas esas cosas.
 
 Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano. Después de eso vivió siete años en un silencio y un aislamiento que ella misma se impuso para poder renacer, y eso se deja ver en los poemas que escribió durante esa época.
 
-Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no tenía ninguna claridad sobre los asesinos. Sin que nos diéramos cuenta, se fue a la Fiscalía a preguntar por el caso, y al no recibir respuesta se fue encendiendo. Por fortuna, como allí la conocían, nos llamaron a la casa para que fuéramos por ella. Fue doloroso ver esa escena: cómo gritaba pidiendo justicia.
+Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no tenía ninguna claridad sobre los asesinos. Sin que nos diéramos cuenta, se fue a la Fiscalía a preguntar por el caso, y al no recibir respuesta iba incendiando la Fiscalía. Por fortuna, como allí la conocían, nos llamaron a la casa para que fuéramos por ella. Fue doloroso ver esa escena: cómo gritaba pidiendo justicia.
 
-> 📝 **La Fiscalía se queda** (Sondra, 7 dic. 2026): *"ese es un capítulo que la marcó mucho y era lo que ella pensaba"*. Va en la voz de Dorita y en la de Magdalena, aunque el capítulo 9 también lo cuente. ⚠️ Dorita lo recuerda dos años después; Magdalena, al mes. [¿Corregir "se fue encendiendo": Dorita quiso decir eso, o "iba incendiando la Fiscalía"?]
+> 📝 **La Fiscalía se queda** (Sondra, 7 dic. 2026): *"ese es un capítulo que la marcó mucho y era lo que ella pensaba"*. Va en la voz de Dorita y en la de Magdalena, aunque el capítulo 9 también lo cuente. ✅ Dorita confirmó (6 dic. 2026): fue a los dos años, y "iba incendiando la Fiscalía". Martica también cree que pasó más tiempo.
 
 **El secreto de la casa de Estonia.** Indudablemente, yo creo que soy la que más recuerdos tiene de ella que nadie más sabe, por todo el tiempo que compartimos.
 
@@ -86,6 +86,12 @@ Se llevó con ella secretos que eran solamente de ella y míos, y que todavía h
 Precisamente con ese secreto me enseñó el valor de la amistad. Y eso fue lo que les demostró a cada uno de sus amigos.
 
 Hoy le diría que tenía mucha razón en valorar a los amigos, los que están contigo en las buenas y en las malas. Muchos de sus amigos, que hoy son mis amigos, lo confirman.
+
+**El contrato de Bogotá.** Justo en ese momento me resultó, con Nigeria Rentería, la única mujer plenipotenciaria en Cuba para los diálogos de paz, un contrato con la Alta Consejería para la Mujer en Bogotá, donde iba a ganar muy bien. Ya había enviado toda la documentación; mi contrato estaba listo para la firma. Al saber lo de mi mamá, le dije a Nigeria: "No puedo irme. Este tiempo es de mi mamá, porque está en una etapa casi terminal y no puedo dejarla sola. ¿Cómo me voy a ir para Bogotá?". Y Nigeria se enojó muchísimo.
+
+Ya luego, cuando murió mi mamá, estuve en Quito con la organización y me encontré a Nigeria, a quien se le acababa de morir la mamá. Y me dijo: "Hasta ahora te vengo a comprender. Qué duro, porque yo, por mis cargos, he dejado mucho tiempo a mi mamá y a mi papá, y fíjate: ahora soy yo la que tengo ese dolor".
+
+> 📝 **Fuente de estas dos últimas partes:** notas de voz de Dorita, 6 dic. 2026 (`material-original/mensajes-Dorita_6-dic-2026.md`), redactadas a partir de la transcripción automática. ⚠️ **Nigeria Rentería** es una persona pública, pero la conversación es privada: conviene pedirle permiso, o contarlo sin su nombre ("una amiga, alta funcionaria"). Sondra decide.
 
 > 📝 **Fuente:** mensajes de WhatsApp de Dorita a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la puntuación y algunas palabras de la transcripción ("lo supieron en centro In okay" se leyó como "lo supieron todos cuando"). ⚠️ **Nueva pista:** el perfil de José López Ebratt menciona la **Tertulia Centro In de la maestra Isabel Luna**. Puede que Dorita dijera "lo supieron en el Centro In", y que **Isabel** sea Isabel Luna. Preguntarle a Dorita antes de cambiar nada. Dorita debe confirmar esa frase.
 
