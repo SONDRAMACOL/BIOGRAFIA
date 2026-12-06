@@ -120,6 +120,21 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 | F64 | Amafrocol le entrega el pergamino | ✅ | 13 |
 | F65 | Dora cantando, chaqueta roja | ⚠️ Miniatura (muy pequeña) | ¿Hay original? |
 
+### Fiesta de los años 60, 2011 (`fotos/fiesta-anos-60-2011/`)
+
+Correo de Gloria Consuelo, 2 ago. 2011, reenviado a Sondra el 5 dic. 2026. Una fiesta de disfraces de los años 60 y 70: pelucas afro, gafas, trajes de Elvis, una torta rosada de tres pisos. **Hay que identificar a todos**: ¿es Dora la señora de diadema rosada y gafas que corta la torta? ¿Quién es el "Elvis" de blanco? ¿Qué se celebraba?
+
+| # | Descripción | Estado | Capítulo |
+|---|---|---|---|
+| F66 | Mesa de cinco: dos con peluca afro y tres señoras ("centro in") | ❓ Identificar | 13 o 14b |
+| F67, F68 | Foto de grupo alrededor de la torta (dos tomas) | ⭐ si es Dora | 13 o 15 |
+| F69 | El "combo": todos disfrazados | ✅ | 13 o 15 |
+| F70, F71, F72 | "Elvis y la poetisa": cortando la torta (tres tomas) | ⭐ si es Dora | 13 |
+| F73 | "Elvis" abraza a una pareja; momento emotivo | ❓ | ? |
+| F74, F75 | Dos "Elvis" (blanco y rojo) y una joven | ❓ | ? |
+| F76 | Cinco disfrazados, con el "Elvis" rojo ("ibarra") | ❓ | ? |
+| F77 | Los muchachos: jóvenes con peluca afro | ❓ ¿Nietos? | 15 |
+
 **F45, nueva pista:** podría ser del homenaje de Palmira del **1 de mayo de 2004** al poema de Yao *Desnudo en hambriento llano*. El señor de la izquierda se parece a Julio Yao, más joven; la señora de rosado podría ser Dora. Hay que confirmarlo.
 
 ## Resumen

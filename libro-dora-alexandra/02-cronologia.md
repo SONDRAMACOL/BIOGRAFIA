@@ -73,6 +73,8 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 | Mar. 1990 | Medalla Grado Cultural, Cámara Júnior de Colombia, capítulo Palmaseca | A p.9 |
 | Sep. 1992 | Reconocimiento de la Fundación Maestra Lidia Aurora Zamora de Arosemena, La Chorrera, Panamá | A p.9 |
 | Oct. 1992 | Benefactora con honores, Fundación Fénix de Panamá | A p.9 |
+| **10 nov. 1992** | **La Villa de Los Santos, Panamá:** declama en la conmemoración del Primer Grito de Independencia de 1821. La reciben con pancartas de su tamaño real; el pueblo se arrodilla y grita "¡Te amamos, Dora Alexandra!". Va con ella Gloria Consuelo | Gloria Consuelo |
+| 2011 (antes del 2 ago.) | Fiesta de disfraces de los años 60 y 70, con familia y amigos [¿dónde? Una foto se llama "centro in": ¿la Tertulia Centro In?]. Dora corta la torta junto a un "Elvis". Fotos F66 a F77; Gloria Consuelo las reenvió el 2 ago. 2011 | Gloria Consuelo |
 
 **Labor docente y teatral (sin fecha exacta):** directora del Departamento de Teatro de Extensión Cultural de Cartagena; directora del grupo de teatro de la Extensión Cultural de Cartago (Valle); directora de teatro de la Casa de la Cultura Ricardo Nieto de Palmira; profesora de teatro y expresión corporal en la Casa de la Cultura Andrés Eloy Blanco (Maracaibo) y en la Escuela de Teatro de la Universidad del Zulia; Grupo Cultural Atenea de Miami [B p.6, B p.8, B p.9].
 

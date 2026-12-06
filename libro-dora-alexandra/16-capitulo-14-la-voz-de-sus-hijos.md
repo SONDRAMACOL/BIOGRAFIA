@@ -9,13 +9,13 @@
 
 | # | Hijo | Relato |
 |---|---|---|
-| 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✍️ *In memoriam*: falta quién lo escriba (¿Doris, Oscar Eduardo, un hermano?) |
+| 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
 | 2 | Dora Lice, "Dorita" (1960) | ✅ Lo tenemos |
 | 3 | Héctor Hernán, "Nancho" (1961) | ❌ Falta |
-| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✍️ *In memoriam*: falta quién lo escriba |
+| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
 | 5 | Martha Cecilia, "Martica" (1964) | ❌ Falta |
 | 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
-| 7 | Gloria Consuelo, "Chelito" (1966) | ❌ Falta |
+| 7 | Gloria Consuelo, "Chelito" (1966) | ✅ Lo tenemos (6 dic. 2026) |
 | 8 | Luis Carlos, "Carlitos" (1967) | ✅ Lo tenemos (por confirmar que es suyo) |
 | 9 | Gloria Daniela, "la Chiqui" (1967) | ✅ Lo tenemos |
 | — | Karena Ugas, esposa de Carlitos | ✅ Lo tenemos |
@@ -54,7 +54,15 @@
 ### Jaime Eduardo, "Jaimito"
 *26 de septiembre de 1959 a 2024. El mayor. Bohemio, DJ de discos de acetato, padre de Jaimito el nieto, y de Oscar Eduardo. Sus cenizas están en El Refugio.*
 
-[✍️ Un texto sobre él, escrito por alguien que lo quiso: Doris, Oscar Eduardo, Alba o alguno de sus hermanos. Puede ser corto: cómo era, qué música ponía, cómo era con su mamá.]
+*Le escribe su hermana Gloria Consuelo:*
+
+Hermano, gracias, porque tú también desarrollaste tu vena artística. Fuiste un melómano de la música, que hizo bailar a todo el barrio: Estonia, Berlín, La Benedita, Zamorano, Santa Isabel [¿nombres exactos de los barrios?]… con tu frase: *"¡Sonido bestial, tiaaal!"*
+
+Gracias a tus bailes aprendí a bailar. Gracias, hermano, porque fuiste un hermano que jamás opinó nada malo de nadie. Siempre fuiste respetuoso en tus opiniones, cosa que heredaste de nuestro padre, que en paz descanse.
+
+Pero sí te digo, hermano: te extraño. Y recuerdo tu última llamada; siempre la llevo en mi corazón. Me enseñaste a ser humilde, como siempre fuiste: un hombre que vivió humilde siempre, pero que nos enseñó que las posesiones son otras, como compartir, vivir y hacer que los demás estén cómodos, así tú no lo estuvieras. Gracias, hermano. Te extraño.
+
+> 📝 **Fuente:** documento Word de Gloria Consuelo, 6 dic. 2026 (`material-original/correos-Gloria-Consuelo_6-dic-2026.md`). Solo se corrigieron tildes, ortografía y puntuación. Si Doris, Oscar Eduardo u otro hermano quieren sumar algo, cabe aquí.
 
 ---
 
@@ -93,7 +101,17 @@ Hoy le diría que tenía mucha razón en valorar a los amigos, los que están co
 ### César Augusto, "Cesitar"
 *12 de diciembre de 1962 a septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
-[✍️ Un texto sobre él, escrito por uno de sus hermanos. No sobre su muerte, que ya está en el capítulo 9, sino sobre su vida: qué cantaba, cómo era, un recuerdo con él.]
+*Le escribe su hermana Gloria Consuelo:*
+
+A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste el concurso de la canción del Mono Núñez, en Ginebra, con la canción *América, América*, de Nino Bravo [¿en qué año? ¿Fue el Festival Mono Núñez o un concurso paralelo en Ginebra?].
+
+Siempre te recuerdo. Cuando querías hacerme feliz, me decías: *"Deja de ser amargada"*. Y si no: *"Que venga un príncipe azul, gris, morado o el que sea, pero que te lleve y seas feliz"*.
+
+Hoy te digo, hermano: gracias por haber estado con nosotros. Eras un ser humano noble, bondadoso y muy especial. Gracias por haber compartido conmigo parte de tu historia. Y para decirte que sí llegó un príncipe, pero no te voy a contar de qué color.
+
+Gracias, hermano, por enseñarme tu bondad y tu amor por la familia. Te extraño.
+
+> 📝 **Fuente:** documento Word de Gloria Consuelo, 6 dic. 2026. Solo se corrigieron tildes, ortografía y puntuación.
 
 ---
 
@@ -134,7 +152,17 @@ Hoy le diría que tenía mucha razón en valorar a los amigos, los que están co
 ### Gloria Consuelo, "Chelito"
 *26 de septiembre de 1966. La séptima. Vive en Panamá desde el año 2000. Quería irse lejos de Palmira, y Panamá era el lugar más fácil para llegar: allí había amigos de su mamá, el país al que ella le había dedicado un disco,* Lloras Panamá querida *(1973).*
 
-[❌ Falta su relato.]
+**Un recuerdo que nadie más tiene.** El 10 de noviembre de 1992, en La Villa de Los Santos, en la conmemoración del Primer Grito de Independencia de 1821, la recibieron con pancartas de su tamaño real. Y cuando entramos a la iglesia, o al recinto donde se iba a presentar, el pueblo se arrodilló y gritaba: *"¡Te amamos, Dora Alexandra!"*. Nunca lo olvidaré. Fue maravilloso.
+
+**Lo que me enseñó.** Me enseñó a luchar por mis sueños: la perseverancia, la tenacidad, aprender de los errores, la adaptabilidad y ajustarme en el camino. Y a amar a la familia por sobre todas las cosas, y a que la familia permanezca siempre unida.
+
+Me dijo una frase que jamás olvidaré: *"Hija, recuerda: cuando salí de mi casa buscando la gloria, me olvidé de la gloria que había en ella"*. La familia.
+
+**Lo que le diría hoy.** Gracias, mami, por enseñarme la constancia, el aprendizaje del error y la adaptabilidad, porque hoy me siento orgullosa de mí para enfrentar los desafíos que nos muestra la vida, sin perder nuestra esencia. Y te digo, mami: te extraño mucho. Y siempre gracias, porque a pesar de que eras una adolescente, con tus hijos creciste y aprendiste a ser una madre. Gracias, porque fuiste una madre que nos enorgullece y que está en mis genes. Doy gracias a Dios por ser tu hija.
+
+> 📝 **Fuente:** dos versiones del mismo documento Word, enviadas por Gloria Consuelo a Sondra el 6 dic. 2026; aquí se unen las dos (la segunda añade "amar a la familia"; la primera trae el final). Solo se corrigieron tildes, ortografía y puntuación. Se dejó fuera el párrafo sobre el presidente Guillermo Endara, que es contexto copiado de internet y no un recuerdo suyo.
+
+> 💡 **Una frase para el libro entero:** *"Cuando salí de mi casa buscando la gloria, me olvidé de la gloria que había en ella"* dice mucho de Dora, y se lo dijo precisamente a una hija que se llama Gloria. Podría ser epígrafe de una parte del libro, o del capítulo 9 o del epílogo. Sondra decide.
 
 ---
 

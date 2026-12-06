@@ -72,6 +72,12 @@ Esa placa del segundo puesto [⚠️ ¿es la del baúl?] es, en realidad, la pru
 
 [✍️ Cierre por escribir. Entre 1971 y 1975: Singerman en Caracas, el recital del paraninfo y la oferta de la nacionalidad panameña, el disco, el estadio de Bogotá. Fueron los años en que una mujer de treinta años, con ocho hijos, llevó su voz por toda América.]
 
+### Los Santos, 1992
+
+Panamá no la olvidó. Veinte años después del disco, el 10 de noviembre de 1992, la invitaron a La Villa de Los Santos para la conmemoración del Primer Grito de Independencia de 1821. Su hija Gloria Consuelo iba con ella. La recibieron con pancartas de su tamaño real, y cuando entraron al recinto donde iba a declamar, el pueblo se arrodilló y gritaba: *"¡Te amamos, Dora Alexandra!"*.
+
+> 📝 **Fuente:** relato de Gloria Consuelo, 6 dic. 2026 (cap. 14). [¿Era una iglesia o un recinto? ¿Qué declamó? ¿Hay fotos o recortes de prensa?] Ese mismo año recibió dos reconocimientos en Panamá (La Chorrera, sept. 1992, y Fundación Fénix, oct. 1992; ver cronología).
+
 ---
 
 ## Los poemas del disco

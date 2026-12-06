@@ -103,12 +103,19 @@
 ## 11. Gloria Consuelo
 
 - [ ] **Tu correo a tus hermanas** cuando el diagnóstico (2011 o 2012): ¿apruebas que el libro cite dos frases? (cap. 12) La parte en que pedías que no te llamaran no va.
-- [ ] **Su relato** para el capítulo 14.
-- [ ] **Panamá:** ¿quiénes eran los amigos de su mamá allá? ¿Recuerda el recital de 1973, el disco o la visita de 2004 con Pérez Esquivel? (caps. 4 y 11)
+- [x] ✅ **Su relato** para el capítulo 14 (llegó el 6 dic. 2026: Los Santos 1992, la frase de "la gloria", lo que le diría).
+- [x] ✅ **Textos *in memoriam* de César y de Jaime Eduardo** (6 dic. 2026).
+- [ ] **¿Apruebas la versión editada** de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.
+- [ ] **Los Santos, 10 nov. 1992:** ¿fue en una iglesia o en otro recinto? ¿Qué declamó? ¿Quién la invitó? ¿Hay fotos, pancartas o recortes? (cap. 4b)
+- [ ] **César y el Mono Núñez:** ¿en qué año ganó con *América, América*? ¿Era el festival o un concurso paralelo en Ginebra? (cap. 14)
+- [ ] **Jaime Eduardo y los barrios:** ¿se escriben así: Estonia, Berlín, La Benedita, Zamorano, Santa Isabel? (cap. 14)
+- [ ] **Panamá, en tus palabras:** ¿quiénes eran los amigos de tu mamá allá? Lo que mandaste viene casi todo de internet. Necesitamos tus recuerdos: ¿a quién visitaban? ¿Los Turner, los Yau, Vicente Archibold? (caps. 4b y 14b)
+- [ ] **Lili Turner:** ¿es **Lilia Rosalba Turner Yau**, hija de Jorge Turner y de Lilia Yau, y sobrina de Julio Yao? (cap. 6)
+- [ ] **Fotos de la fiesta de los años 60 (2011):** ¿quiénes salen? ¿Es tu mamá la de diadema rosada que corta la torta? ¿Quién es el "Elvis"? ¿Qué se celebraba y dónde? (F66 a F77)
 
 ## 12. Los hermanos de Cesitar (quien quiera)
 
-- [ ] **Un texto *in memoriam* sobre César**: su vida, no su muerte. Qué cantaba, cómo era, un recuerdo con él. (caps. 9 y 14)
+- [x] ✅ **Un texto *in memoriam* sobre César**: lo escribió Gloria Consuelo (6 dic. 2026). Si otro hermano quiere sumar algo, cabe.
 - [ ] **La fecha exacta** de su muerte, en septiembre de 1995. (cap. 9)
 - [ ] **El mariachi:** ¿cómo se llamaba? ¿Dónde quedaba la Casa de la Cultura donde ensayaba? ¿Hay fotos o grabaciones de él cantando? (cap. 9)
 - [ ] **La billetera:** ¿alguien la conserva? (cap. 9)
@@ -125,7 +132,7 @@
 
 ## 14. Doris y Oscar Eduardo
 
-- [ ] **Un texto *in memoriam* sobre Jaime Eduardo**: cómo era, qué música ponía, cómo era con su mamá. (cap. 14)
+- [x] ✅ **Un texto *in memoriam* sobre Jaime Eduardo**: lo escribió Gloria Consuelo (6 dic. 2026). Doris u Oscar Eduardo pueden sumar algo si quieren. (cap. 14)
 - [ ] **Los discos:** ¿se conservan sus LP o el tocadiscos? (cap. 6)
 
 ## 15. Adriana Alexandra
