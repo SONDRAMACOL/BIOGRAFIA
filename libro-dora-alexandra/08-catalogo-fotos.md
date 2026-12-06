@@ -120,6 +120,14 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 | F64 | Amafrocol le entrega el pergamino | ✅ | 13 |
 | F65 | Dora cantando, chaqueta roja | ⚠️ Miniatura (muy pequeña) | ¿Hay original? |
 
+### La guaca
+
+| # | Descripción | Estado | Capítulo |
+|---|---|---|---|
+| F78 | **Richard y Nanchito en la guaca.** Un campo arado lleno de huecos y montones de tierra; gente cavando al fondo, bicicletas. Atrás, un muchacho de camiseta rosada con la pala (por la edad, Richard, nacido en 1971); adelante, dentro del hueco, un hombre de barba y sombrero blanco con algo en las manos (Nanchito, nacido en 1961) | ⭐ Junto a F1 | 8b |
+
+⚠️ **F78:** Sondra la mandó en el chat el 7 dic. 2026, pero el archivo no quedó guardado. Hay que enviarla por correo o subirla como archivo. Confirmar quién es quién.
+
 ### Fiesta de los años 60, 2011 (`fotos/fiesta-anos-60-2011/`)
 
 Correo de Gloria Consuelo, 2 ago. 2011, reenviado a Sondra el 5 dic. 2026. Una fiesta de disfraces de los años 60 y 70: pelucas afro, gafas, trajes de Elvis, una torta rosada de tres pisos. **Hay que identificar a todos**: ¿es Dora la señora de diadema rosada y gafas que corta la torta? ¿Quién es el "Elvis" de blanco? ¿Qué se celebraba?

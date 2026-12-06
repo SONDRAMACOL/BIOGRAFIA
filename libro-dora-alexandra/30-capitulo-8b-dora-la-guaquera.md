@@ -3,7 +3,7 @@
 **Fuentes:** relato de Sondra (3 y 7 dic. 2026); Blanca Nelly (7 dic. 2026); foto F1; información pública sobre el hallazgo de Malagana (Palmira, 1992) y la cultura Bolo; cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **Período:** probablemente fines de 1992 o 1993 (por confirmar).
-**Foto:** F1, Dora en el hueco levantando una vasija de barro, con Blanca Nelly a la derecha, a página completa.
+**Fotos:** F1, Dora en el hueco levantando una vasija de barro, con Blanca Nelly a la derecha, a página completa; F78, Richard y Nanchito cavando.
 **Tono:** es el capítulo de humor del libro, un respiro entre la empresaria y la tragedia de 1995.
 
 > ⚠️ **Cuidado legal:** en Colombia las piezas arqueológicas son patrimonio de la Nación, y la guaquería está prohibida. El capítulo lo cuenta como lo que fue, una aventura que terminó en la estación de policía, sin presentarla como algo para imitar. Antes de publicar la foto F1 hay que saber qué pasó con las piezas. Blanca Nelly le regaló las suyas a un amigo, **Aldemar Ramírez** [¿él sabe que se cuenta? ¿Todavía las tiene?]. Si alguien todavía conserva alguna, conviene consultar con el Instituto Colombiano de Antropología e Historia (ICANH) cómo registrarla o entregarla.
@@ -42,7 +42,9 @@ La noticia corrió más rápido que la policía. En pocos días llegaron miles d
 
 Dora no se iba a quedar por fuera.
 
-Y no fue sola: fue casi toda la familia. Su hermana **Blanca Nelly**, la mamá de Sondra; **Nelly Izquierdo**, la hermana de Jaime; sus hijos **Cesitar** y **Nanchito**; **Richard**, el hermano menor; y Sondra, que todavía lo recuerda [¿quién más?]. La foto de ese día lo dice todo: un hueco en la tierra, un cañaduzal lleno de gente cavando y, en el fondo del hueco, Dora, levantando con las dos manos una vasija de barro como quien levanta un trofeo. A la derecha, Blanca Nelly, de pantalón rosado.
+Y no fue sola: fue casi toda la familia. Su hermana **Blanca Nelly**, la mamá de Sondra; **Nelly Izquierdo**, la hermana de Jaime; sus hijos **Cesitar** y **Nanchito**; **Richard**, el hermano menor; y Sondra, que todavía lo recuerda [¿quién más?]. Hay otra foto de ese día: Richard, un muchacho de camiseta rosada, apoyado en la pala, y Nanchito, de barba y sombrero blanco, metido en el hueco hasta la cintura, mirando algo que acaba de sacar. Alrededor, el campo es un queso gruyer de huecos.
+
+Pero la foto que lo dice todo es la de Dora: un hueco en la tierra, un cañaduzal lleno de gente cavando y, en el fondo del hueco, Dora, levantando con las dos manos una vasija de barro como quien levanta un trofeo. A la derecha, Blanca Nelly, de pantalón rosado.
 
 Los había llevado **José Hugo Sandoval**, abogado, el esposo de Marthica.
 
