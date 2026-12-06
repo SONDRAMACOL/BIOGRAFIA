@@ -9,7 +9,7 @@
 ## 1. Sondra: decisiones
 
 - [x] ✅ **Respondido el 7 dic. 2026:** prólogo firmado "Sondra Macollins Garvin" y la noche de 1995 solo en el cap. 9; las edades del cap. 2 tal cual; *El dulce milagro* abre el cap. 8; la Fiscalía vuelve al cap. 14 y la frase de la Chiqui sobre ti sale; el cap. 15 se llama *Mi yaya*; los poemas del disco van en un **capítulo aparte (4b)**; la política, "revolucionaria pero sin partido" (cap. 7).
-- [ ] **Título del prólogo:** pediste uno más poético. Propuesta: ***El inventario contrario*** (le contesta a su poema *Inventario*). Otras: *Un plato más en la mesa*, *Donde nunca faltó un plato*, *Un volcán hecho mujer*. ¿Cuál?
+- [x] ✅ **Título del prólogo:** *El inventario contrario*.
 - [ ] **Epílogo:** propuse que lo cierres tú, con unas líneas a tu tía, y que la última palabra sea suya: *Heme aquí*. ¿Te gusta? Falta tu frase: lo que le dirías hoy. (epílogo)
 - [ ] **"Váyase, pero deje la comida ahí":** propongo dejarla solo en el cap. 5, contada completa, para no repetirla en la voz de Magdalena. ¿De acuerdo? (caps. 5 y 14)
 - [ ] **"El camino recto acorta distancias":** ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?

@@ -1,6 +1,6 @@
 # Prólogo: El inventario contrario (borrador 2)
 
-> 💡 **Título (Sondra pidió uno más poético, 7 dic. 2026).** Propuesta: ***El inventario contrario***, porque el prólogo le contesta a su poema *Inventario*: ella declaró su corazón en quiebra y este libro hace la cuenta al revés. Otras opciones: *Un plato más en la mesa*, *Donde nunca faltó un plato*, *Un volcán hecho mujer*. Sondra elige.
+> ✅ **Título aprobado por Sondra (7 dic. 2026):** *El inventario contrario*. El prólogo le contesta a su poema *Inventario*: ella declaró su corazón en quiebra y este libro hace la cuenta al revés.
 
 **Voz:** Sondra, en primera persona.
 **Fuentes:** lo que Sondra ha contado durante el trabajo del libro (29 nov. a 5 dic. 2026); su borrador del 3 dic. ("un volcán hecho mujer").
@@ -82,5 +82,4 @@ Ella era, como la llamé desde el primer borrador, **un volcán hecho mujer**. E
 
 ✅ Respondido el 7 dic. 2026: primer recuerdo (los 11 años, la casa de la abuela y la esquina), "tía Dora", la noche de 1995 solo en el capítulo 9, firma "Sondra Macollins Garvin", título más poético.
 
-1. **El título:** ¿*El inventario contrario*, u otra de las opciones?
 2. **¿En qué año** volviste a Palmira, a los once años? ¿Y de dónde venían?

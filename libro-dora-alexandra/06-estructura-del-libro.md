@@ -79,7 +79,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 
 | # | Capítulo | Contenido | Poema de apertura |
 |---|---|---|---|
-| — | **Prólogo: El inventario contrario** *(título propuesto el 7 dic. 2026; antes "Donde los conocí")* | La voz de Sondra: llegar a los once años a la casa de la abuela, la esquina, las fiestas, la mesa | ✅ *Inventario* |
+| — | **Prólogo: El inventario contrario** *(✅ título aprobado el 7 dic. 2026; antes "Donde los conocí")* | La voz de Sondra: llegar a los once años a la casa de la abuela, la esquina, las fiestas, la mesa | ✅ *Inventario* |
 | 1 | **Mi raza** | Rovira, Tolima, 1943; la Violencia; la familia Pinto Ramírez | ✅ *Mi raza* |
 | 2 | **De niña a esposa** | Bogotá, 1957: la alumna de 13 años y su maestro. La boda del 24 de dic. de 1958 | ✅ *Barquitos de papel* |
 | 3 | **Madre de ocho, que sumaban nueve** | Ocho hijos en ocho años (1959 a 1967), y Gloria, "la Chiqui" | *Recuerdos* ("…acumularon mis brazos la inocencia") |
