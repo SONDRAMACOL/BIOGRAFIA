@@ -102,7 +102,9 @@
 ## 10. Martica (Martha Cecilia)
 
 - [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
-- [ ] **Su relato** para el capítulo 14.
+- [x] ✅ **Su relato** para el capítulo 14: "Una guerrera hasta el final" (7 dic. 2026), con sus palabras exactas.
+- [ ] **El nefrólogo:** ¿cómo se llamaba, y en qué clínica o ciudad fue esa última cita? ¿Cuándo le quitaron el riñón? (caps. 12 y 13)
+- [ ] **El 12 ene. 2015:** ¿dónde fue: en la casa, en una clínica? (cap. 13)
 - [x] ✅ **José Hugo Sandoval:** sí está de acuerdo en aparecer con su nombre.
 - [ ] **José Hugo Sandoval:** ¿quiere contar su versión de la guaca? (cap. 8b)
 
@@ -196,7 +198,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 
 **La despedida**
 - [ ] **7 nov. 2014, la biblioteca:** ¿asistió? ¿Habló? ¿Hay fotos o placa? (cap. 13)
-- [ ] **12 ene. 2015:** ¿dónde murió? ¿Quién estaba con ella? (cap. 13)
+- [x] ✅ **12 ene. 2015:** murió acompañada de Martha Cecilia y Gloria Consuelo (relato de Martha). Falta el lugar: se le pregunta a Martha.
 - [ ] **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó? (cap. 13)
 - [ ] **El aniversario de 2016:** ¿quién lo organizó? (cap. 13)
 - [ ] **La palma:** ¿quién la sembró, cuándo y por qué una palma? ¿A quién le dijo que quería volver como un árbol o un rosal? (epílogo)

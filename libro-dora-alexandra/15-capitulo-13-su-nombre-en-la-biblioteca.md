@@ -93,7 +93,11 @@ La mujer que había dicho que no tantas veces, para ser fiel a sus sueños, usó
 
 ### El 12 de enero de 2015
 
-Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer. Tenía setenta y un años. [¿Dónde murió? ¿Quiénes estaban con ella? ¿Dijo algo al final?]
+Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer. Tenía setenta y un años. [¿Dónde murió: en la casa, en una clínica?]
+
+La enfermedad había vuelto con fuerza: ya le habían tenido que quitar un riñón, y comprometía varios órganos. En la última cita, el médico le preguntó si sabía lo que le esperaba. *"Sí, doctor. No tengo miedo"*, le dijo. *"Lo único que me duele es dejar a mis hijos"*.
+
+Murió acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Martha lo cuenta con sus propias palabras en el capítulo 14.
 
 ### Lo que escribió la ciudad
 
