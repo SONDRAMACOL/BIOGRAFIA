@@ -15,6 +15,7 @@
 - [ ] **"El camino recto acorta distancias":** ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?
 - [ ] **Cap. 15:** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí? ¿Subtítulo *19 nietos y 5 bisnietos*?
 - [ ] **Profamilia:** ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
+- [ ] **Foto F83 (la loma antes de lotearla):** ¿quiénes están (el hombre de barba, el del sombrero y el machete, los niños) y de qué año es? (cap. 8)
 
 ## 2. Sondra: tus recuerdos
 
