@@ -33,7 +33,7 @@ Era hija de una maestra, y fue maestra a su manera: no de cuaderno y tablero, si
 
 Dirigió el **Departamento de Teatro de Extensión Cultural de Cartagena** y el grupo de teatro de la **Extensión Cultural de Cartago**. En Venezuela enseñó teatro y expresión corporal en la **Casa de la Cultura Andrés Eloy Blanco** de Maracaibo y en la **Escuela de Teatro de la Universidad del Zulia**. En Miami dio talleres para el **Instituto Atenea de la Florida**. [¿En qué años? ¿Cuánto tiempo en cada lugar?]
 
-En Palmira dirigió el teatro de la **Casa de la Cultura Ricardo Nieto**, y en marzo de 1978 fue parte de su **junta fundadora**. Trabajó también en un **Conservatorio** [¿cuál? ¿en Cali?], donde le pagaban cada mes con un cheque que cobraba acompañada de uno de sus hijos.
+En Palmira dirigió el teatro de la **Casa de la Cultura Ricardo Nieto**, y en marzo de 1978 fue parte de su **junta fundadora**. De 1977 a 1984 trabajó en la Casa de la Cultura de Palmira, y el cheque mensual lo cobraba en el **Conservatorio de Cali**, acompañada cada vez por uno de sus hijos (Magdalena, cap. 14).
 
 Un perfil de Dora que envió el gestor cultural José López Ebratt [¿lo escribió él?] nombra a algunos de sus alumnos y continuadores: Luis Mario Orejuela, Andrés Bustamante, Juan Carlos Hoyos, Teresa Escandón, Luz Estela Vargas, Guillermo Tovar, Alfa Norma Concha, Fausto Piama, Diego, Luis y Adolfo Gutiérrez, Luis Fernando Constaín, Socorro Doneys, Diego Cifuentes y Pablo Yiraguez [⚠️ verificar la ortografía de cada nombre]. Fue amiga y aliada de la maestra **Mariela del Nilo**.
 
@@ -113,7 +113,7 @@ En 2004, la Alcaldía de Palmira, en su Resolución 220, exaltó su trabajo lite
 ## Preguntas para Sondra y la familia
 
 1. **Los lugares donde enseñó:** ¿en qué años estuvo en Cartago, en Maracaibo, en Miami?
-2. **El Conservatorio:** ¿cuál era? ¿Qué enseñaba?
+2. ✅ **El Conservatorio:** trabajaba en la Casa de la Cultura de Palmira y cobraba el cheque en el Conservatorio de Cali, de 1977 a 1984 (Magdalena).
 3. **Alumnos:** ¿hay alguien que quiera dar su testimonio?
 4. **Un grito liberado (1984):** ¿alguien tiene un ejemplar completo? ¿Quién lo editó? ¿Tuvo lanzamiento?
 5. **Desde mi propio corazón:** ¿en qué año? ¿Hay ejemplares?

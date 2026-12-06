@@ -36,7 +36,11 @@
 
 De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **César Augusto**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en el centro de Palmira [¿dirección exacta?]. En la casa todos le decían **Cesitar**.
 
-[Aquí, un recuerdo de César: qué cantaba, cómo era con sus hermanos, una anécdota. ¿Quién de los hermanos quiere escribirlo?]
+Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en Ginebra con *América, América*, de Nino Bravo (cap. 14).
+
+Era también muy sensible, como artista que era, y no se sentía como los demás. Tuvo una adolescencia dura, que hizo sufrir mucho a la familia. *"Nunca entendí por qué él sentía que no encajaba"*, dice Magdalena, *"si era un gran orgullo para nosotros"*. [⚠️ Pasaje sensible: la familia decide cuánto se cuenta.]
+
+Se enamoró perdidamente de una alumna de teatro de su mamá, **Delvy** [¿apellido? ¿se le pide permiso para nombrarla?]. Al comienzo ella no le paraba muchas bolas, pero luego lo conoció y se hicieron novios. Después ella se fue a Argentina, y él sufrió por eso. Cuando la ubicó, le envió una carta.
 
 ### La billetera
 
@@ -51,6 +55,8 @@ Parecía exagerado. No lo era.
 El centro de Palmira era muy concurrido de día, pero de noche, como se decía entonces, "asustaban", y esa zona no era muy santa que digamos. A esa hora, más o menos, Cesitar salía del ensayo.
 
 Según los testigos, lo interceptaron unos hombres en una moto. Lo llamaban por otro nombre. Él repetía que no, que ese no era él. Se oyó una detonación, y después un silencio profundo.
+
+Una semana después de su muerte llegó la respuesta de Delvy, desde Argentina, a la carta que él le había mandado.
 
 Ese silencio dura ya treinta y un años. **Nunca se supo qué pasó.** Nadie fue llamado a responder.
 
@@ -74,7 +80,9 @@ Yo no fui capaz de quedarme al velorio en la casa. Recién parida, en plena diet
 
 ### El grito
 
-Pasó el tiempo y la Fiscalía no daba respuesta. Un día, sin decirle a nadie, Dora se fue sola a preguntar por el caso de su hijo.
+Jaime, el padre, repetía: *"Este dolor me lleva a la tumba"*. Fue, dice Magdalena, el mayor dolor que vivieron como familia, y todavía duele: ninguno lo ha superado.
+
+Pasó el tiempo y la Fiscalía no daba respuesta. [Martica cree que fue bastante después de la muerte: para entonces en la Fiscalía ya sabían que habían matado al equivocado, aunque no era oficial.] Un día, sin decirle a nadie, Dora se fue sola a preguntar por el caso de su hijo.
 
 Desde la Fiscalía llamaron a la casa para que alguien fuera por ella. Al teléfono le dijeron a Magdalena que fuera por "una señora que estaba como loca"; al fondo se la oía gritando "¡asesinos!". Cuando Magdalena llegó, su mamá había desbaratado una oficina y le había arañado la cara a un funcionario. Les había dicho: *"Mejor me hubieran matado a mí"*.
 
@@ -102,7 +110,7 @@ Años después escribió un poema lleno de preguntas sin respuesta. Habla de un 
 4. **Un retrato de César:** ¿quién de los hermanos quiere escribir unas líneas sobre él?
 5. **La billetera:** ¿qué pasó con ella? ¿Alguien la conserva?
 6. ✅ **El velorio:** Sondra agregó su recuerdo (la llamada de la morgue).
-7. **La Fiscalía:** ¿al mes o a los dos años? ¿Hubo un proceso? ¿Existe algún documento?
+7. **La Fiscalía:** ✅ tiempo después, no al mes (Martica, por Magdalena); ya sabían que habían matado al equivocado. ¿Hubo un proceso? ¿Existe algún documento?
 8. **El poema *Quién*:** ¿sabes cuándo lo escribió? Si fue después de 1995, la lectura de este capítulo se confirma; si fue antes, se ajusta el último párrafo.
 9. ¿Escribió algo más sobre César, aunque fuera en un cuaderno?
 

@@ -35,15 +35,17 @@ Los festejos no se hicieron esperar. Jaime Eduardo andaba por entonces buscando 
 
 Creció y se convirtió en la compañía permanente de "los viejos": el conductor, el alcahuete, el que estaba para todo. Cuando murió el abuelo, en 2002, fue Jaimito quien siguió a su lado [¿es así?].
 
-[Un recuerdo de Jaimito: ¿cómo era? ¿Qué le gustaba? ¿Qué hacía con su abuela? ¿Quién quiere escribirlo: Alba, Javier, Moniquita?]
+Dora lo amó mucho. Fue su primer nieto, y ella era muy joven. Jaimito la llevaba a todos lados, con mucha paciencia, y nunca le contradecía nada (Magdalena).
+
+[Un recuerdo más de Jaimito: ¿qué le gustaba? ¿Quién quiere escribirlo: Alba, Javier, Moniquita?]
 
 ### Un hogar bonito y tranquilo
 
-A los veinticinco años, Jaimito ya vivía con su novia en Palmira [¿nombre?], formando un hogar bonito y tranquilo.
+A los veinticinco años, Jaimito ya vivía con su novia, **Ana**, en Palmira [¿se le pide permiso para nombrarla?], formando un hogar bonito y tranquilo.
 
 El **24 de junio de 2005**, al salir de su casa, murió en un tiroteo. Las circunstancias no están claras para nadie, todavía hoy. Tenía veinticinco años.
 
-Lo velaron en una sala de velación de Palmira, y descansa en el Cementerio de Palmira. [¿Cuál sala? ¿Cuál cementerio: el Central?]
+Lo velaron en una sala de velación de Palmira. Sus cenizas están en el Cementerio Central de Palmira. [¿Cuál sala?]
 
 ### Tres veces
 
@@ -115,7 +117,7 @@ En Orlando y en Miami yo le buscaba presentaciones. Podía tener el dolor más t
 ## Preguntas para Sondra y la familia
 
 1. **Jaimito:** un retrato de él. ¿Quién de su familia quiere escribirlo?
-2. **Su novia:** ¿cómo se llamaba? ¿Hay que pedirle permiso para nombrarla?
+2. **Su novia:** ✅ Ana (Magdalena). ¿Hay que pedirle permiso para nombrarla?
 3. **El 24 de junio de 2005:** ✅ velado en Palmira, sepultado en el Cementerio de Palmira. Falta: ¿a qué hora fue?
 4. **Después de 2002:** ¿Jaimito vivía con su abuela, o la acompañaba desde su casa?
 5. **¿Cómo vivió Dora esa muerte?** ¿Dejó de presentarse otra vez? ¿Escribió algo para él?

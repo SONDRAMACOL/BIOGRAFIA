@@ -171,7 +171,9 @@ Cambiaron la casa, la ciudad y los niños. Los pies cansados de Dora Alexandra e
 
 ### Los bisnietos
 
-Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: la hija de Moniquita, [¿el hijo o la hija?] de Andrés Felipe y la hija de Luisa. Hoy son cinco.
+Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: **Paulina**, la hija de Moniquita, [¿el hijo o la hija?] de Andrés Felipe y Alaia, la hija de Luisa.
+
+A Paulina, "Pau", su tía abuela Magdalena la describe así: *"una niña brillante de una inteligencia superior, es artista y primera en su clase. Pau toca piano, canta, dibuja y es de un grado de madurez que parece vieja"*. Tiene seis años. [Hay un video de ella en la finca: pedírselo a Magdalena.] Hoy son cinco.
 
 Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma.
 
@@ -191,7 +193,7 @@ Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. N
 ## Preguntas pendientes
 
 1. **El título:** ¿*Mi yaya*, con el subtítulo *19 nietos y 5 bisnietos*?
-2. **Los bisnietos nuevos:** ¿cómo se llaman la hija de Moniquita y el de Andrés Felipe? (Alaia es la de Luisa.)
+2. **Los bisnietos nuevos:** ✅ Paulina, la hija de Moniquita. ¿Cómo se llama el de Andrés Felipe? (Alaia es la de Luisa.)
 3. **Jaimito:** ¿quién escribe sobre él, vivo?
 4. **El poema:** ¿te gusta el fragmento de *Mi hermosa Colombia* que elegí (el comienzo y el final)?
 5. **Años de nacimiento** de los nietos, para ordenarlos.

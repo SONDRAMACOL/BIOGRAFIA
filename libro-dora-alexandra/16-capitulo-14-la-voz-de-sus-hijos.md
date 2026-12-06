@@ -167,11 +167,11 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 **Los pies de mamá.** Mamá empezaba a contarnos cuentos e historias para que le sobáramos los pies. Cuando queríamos renunciar, nos pagaba, y cada vez que intentábamos irnos nos subía el pago. Al final nos ganábamos un pellizco, y ella terminaba enojada porque ya no queríamos seguir.
 
-**El día del cheque.** Cuando trabajaba en el Conservatorio [¿cuál?], el pago era mensual. Al final de cada mes nos turnaba para que uno la acompañara a reclamar el cheque. Lo cambiaba en el almacén La 14, comprando el mercado y algún juguete o gustico para el que la había acompañado. De vuelta a la casa, en el terminal, nos metíamos a un asadero de pollo, y ella se comía su pollo asado mientras nosotros la mirábamos [¿y solo olíamos?].
+**El día del cheque.** Ella trabajaba en la Casa de la Cultura de Palmira, y el cheque mensual lo cobraba en el Conservatorio de Cali. Eso fue de 1977 a 1984. Al final de cada mes nos turnaba para que uno la acompañara a reclamar el cheque. Lo cambiaba en el almacén La 14, comprando el mercado y algún juguete o gustico para el que la había acompañado. De vuelta a la casa, en el terminal, nos metíamos a un asadero de pollo, porque no había opción: de una entraba al asadero que conocía. Y claro, comíamos hasta que no podíamos más, y luego llevaba a la casa para el resto. ¡Jajaja!
 
 **La tienda escolar.** Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: *"Voy a darle otra oportunidad…"*.
 
-**Un paseo a Ecuador.** Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
+**Un paseo a Ecuador.** Fue en 1983. Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
 
 **Lo que me enseñó.** Resulta complejo decir una sola cosa, porque si hay algo que deja una madre son enseñanzas. Sin embargo, me marcó entender que para ser feliz y realizarte como ser no puedes ser borrego: solo deja huella y trasciende aquel que se atreve a ser diferente.
 
@@ -181,7 +181,7 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 > 📝 **Fuente:** mensajes de WhatsApp de Magdalena a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la ortografía y la puntuación.
 
-**La Fiscalía.** Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
+**La Fiscalía.** Un tiempo después de la muerte de César, nos llamaron de la Fiscalía. [Magdalena lo recordaba "al mes"; Martica le dijo que tuvo que pasar más tiempo, porque para entonces ellos ya sabían que habían matado al equivocado, aunque no era oficial.] Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
 
 > 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" se queda en el capítulo 5, contado completo; aquí no se repite, para que el lector no la lea dos veces y Magdalena tenga espacio para sus otros recuerdos. (Propuesta, porque Sondra preguntó qué pensaba. Si prefiere que vaya también en la voz de Magdalena, se pone aquí.)
 

@@ -65,11 +65,10 @@
 
 - [ ] **El poema de Cata, "Una rosa de invierno"** (sexto grado, 2004): ella cree que tú lo tienes guardado. ¿Lo puedes buscar, con la libreta de la flor en 3D? Sería precioso para el libro. (cap. 15)
 - [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
-- [ ] **El Conservatorio:** ¿cuál era, en qué ciudad, qué enseñaba y en qué años? (caps. 7 y 14)
-- [ ] **El pollo asado:** ¿ella comía y ustedes solo miraban y olían? (cap. 14)
+- [x] ✅ **Respondido (6 dic. 2026):** la Casa de la Cultura y el cheque del Conservatorio de Cali (1977 a 1984); el pollo; la Fiscalía (según Martica); Pasto en 1983; César y Delvy; Jaimito y Ana; el Cementerio Central; Paulina.
+- [ ] **El video de Paulina** en la finca no llegó: ¿se lo puedes mandar a Sondra? (cap. 15)
+- [ ] **Delvy:** ¿su apellido? ¿Se le puede nombrar en el libro? ¿Alguien conserva la carta que llegó de Argentina? (cap. 9)
 - [ ] **La tienda escolar:** ¿qué abuelita se la entregó? ¿Dónde quedaba el colegio República de Venezuela? (cap. 14)
-- [ ] **La Fiscalía:** ¿al mes o a los dos años? ¿Lo de "reconocieron que habían sido ellos" lo oíste tú, o te lo contó tu mamá? (cap. 9)
-- [ ] **El paseo a Pasto:** ¿en qué año? (cap. 14)
 - [x] ✅ **Tu esposo:** Luis Carlos Roldán.
 
 ## 6. Gloria, "la Chiqui"
@@ -138,10 +137,10 @@
 ## 13. Alba, Javier Alejandro y Moniquita
 
 - [ ] **Un retrato de Jaimito vivo**: cómo era, qué le gustaba, qué hacía con su abuela. (caps. 12 y 15)
-- [ ] **Su novia:** ¿cómo se llamaba? ¿Se le pide permiso para nombrarla? (cap. 12)
+- [x] ✅ **Su novia:** Ana (por Magdalena). ¿Se le pide permiso para nombrarla? (cap. 12)
 - [x] ✅ **El 24 de junio de 2005:** velado en una sala de velación de Palmira; sepultado en el Cementerio de Palmira.
-- [ ] **Jaimito:** ¿en qué sala de velación? ¿En qué cementerio (el Central)? (cap. 12)
-- [ ] **Moniquita:** ¿cómo se llama su hija? (cap. 15)
+- [x] ✅ **Las cenizas de Jaimito** están en el Cementerio Central de Palmira. Falta: ¿en qué sala de velación? (cap. 12)
+- [x] ✅ **La hija de Moniquita:** Paulina, "Pau", 6 años.
 - [ ] **Leer y aprobar** el capítulo 12 y lo que se cuenta de Alba en el capítulo 6.
 
 ## 14. Doris y Oscar Eduardo
