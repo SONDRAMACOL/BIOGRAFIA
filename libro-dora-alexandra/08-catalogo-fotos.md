@@ -133,6 +133,7 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 | # | Descripción | Estado | Capítulo |
 |---|---|---|---|
 | F82 | **Pepa, la guacamaya**, en la rama de un árbol de mango en El Refugio: roja, con alas azules, verdes y amarillas. Foto nítida, de buena calidad | ⭐ | 8 (La guacamaya) o 13 (la despedida) |
+| F83 | **En la loma, antes de lotearla.** Dora, de negro, con una taza; a su lado un hombre de barba; un hombre de sombrero sentado en una piedra con un machete; niños; el valle al fondo (Sondra, 6 dic. 2026). ❓ ¿Quiénes son y de qué año es? | ⭐ | 8 (La loma de doña Dora) |
 
 ⚠️ **F82:** Sondra la mandó en el chat el 7 dic. 2026, pero el archivo no quedó guardado. Hay que enviarla por correo o subirla como archivo.
 

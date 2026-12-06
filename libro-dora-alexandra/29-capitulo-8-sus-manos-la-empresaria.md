@@ -52,6 +52,8 @@ El río Amaime a veces crece y se lleva el puente que comunica la finca con la v
 
 Después compró la loma de al lado.
 
+*[Foto F83: Dora, de negro, con la familia y los niños en lo alto de la loma, antes de lotearla, con el valle al fondo.]*
+
 Y aquí está la imagen que la familia repite: **Dora manejando un buldócer**. Una mujer madura, poeta, declamadora, abuela, subida en una máquina, aplanando la loma ella misma. [¿Dónde aprendió? ¿El buldócer era suyo o alquilado? ¿Hay foto?]
 
 La loma aplanada la parceló: **le dio un lote a cada hijo**, y lo demás lo vendió barato a familiares y amigos. Hoy la conocen como **"la loma de doña Dora"**.
@@ -74,13 +76,15 @@ Ella soñaba y él ponía el piso. [¿Él participaba en los negocios, o solo lo
 
 ### Los cambalaches
 
-Y negociaba. Adriana Alexandra recuerda los *"cambalaches con mi papá"*: los cambios y trueques que hacía con su hijo Nancho. [¿Qué cambiaban? ¿Una anécdota?]
+Y negociaba. Adriana Alexandra recuerda los *"cambalaches con mi papá"*: los cambios y trueques que hacía con su hijo Nancho.
+
+El más recordado le salió al revés. Hacia 2001, una señora del barrio Zamorano quería comprarle a Nancho un VHS de segunda y pagarle con una guacamaya. Nancho le ofreció el pájaro a su mamá para la finca, y ella le dijo que no perdiera plata con animales. A los pocos días le pidió que la acompañara a Zamorano "a hacer una vuelta", y la vuelta era la guacamaya. Le preguntó a la señora cuánto valía: ochenta mil pesos. Nancho insistió en que no hacía falta pagar, que él entregaba el VHS; pero a la señora ya no le interesaba el cambalache, sino la plata. Dora pagó los ochenta mil, y se llevó la guacamaya para El Refugio.
 
 ### La guacamaya
 
 *[Foto F82: Pepa, en un árbol de El Refugio.]*
 
-En El Refugio la acompañó durante más de diez años **Pepa**, una guacamaya. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a Dora y a Nancho, y le encantaban las tostadas. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
+Así llegó **Pepa**, que la acompañó en El Refugio durante más de diez años. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a Dora y a Nancho, y le encantaban las tostadas. Cada mañana, después del café, Dora daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
 
 Cuando supo que no volvería a la finca, también se despidió de Pepa. Después de su muerte, Pepa casi dejó de comer, y murió más o menos un año después que ella.
 
@@ -96,8 +100,8 @@ Las manos de la poeta tenían tierra.
 2. **Los muebles:** ¿qué tipo? ¿Dónde estaba la fábrica? ¿Cuánto duró?
 3. **El buldócer:** ¿dónde aprendió a manejarlo? ¿Hay alguna foto?
 4. **Las orellanas:** ¿en qué años? ¿Cómo lo vivió cuando fracasó?
-5. **El Refugio:** ¿en qué año compró el barranco? ¿Y la loma?
-6. **Los cambalaches con Nancho:** ¿qué cambiaban?
+5. **El Refugio:** ¿en qué año compró el barranco? ¿Y la loma? ¿Quiénes están en la foto F83, en la loma antes de lotearla, y de qué año es?
+6. ✅ **Los cambalaches con Nancho:** el de la guacamaya, ~2001, en Zamorano, 80.000 pesos (Nancho, 6 dic. 2026). ¿Recuerda otros?
 7. ✅ **Pepa:** más de 10 años en la finca; ala rota; no hablaba; murió un año después que Dora (Adriana Alexandra, 6 dic. 2026).
 8. **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya?
 9. ✅ **El poema de apertura:** *El dulce milagro*, de Ibarbourou, por las manos (Sondra, 7 dic. 2026). *El iguazo* se queda citado en el capítulo 7 ("Los que nadie mira") y completo en la antología del capítulo 16.

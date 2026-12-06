@@ -100,7 +100,15 @@ Ya luego, cuando murió mi mamá, estuve en Quito con la organización y me enco
 ### Héctor Hernán, "Nancho"
 *4 de noviembre de 1961. El tercero. Esposo de Lili Turner, con quien fue más hermano que esposo; padre de Adriana Alexandra, la nieta actriz.*
 
-[❌ Falta su relato. Una pregunta para empezar: ¿qué eran los "cambalaches" que hacía con su mamá?]
+**La guacamaya**
+
+La guacamaya fue un cambalache fallido. Una señora del barrio Zamorano quería comprarme un VHS de segunda y pagarme con la guacamaya. Yo le dije a mi mamá que, si la quería, se la daba para la finca, y mi mamá me dijo que no perdiera plata con animales.
+
+A los días me pidió que la acompañara a Zamorano a hacer una vuelta, y allá me preguntó dónde era lo de la guacamaya. Le preguntó a la señora cuánto era, y la señora dijo que ochenta mil pesos. Yo le dije a mi mamá que no era necesario pagar, que yo le daba el VHS a la señora. Pero ella se "picó": ya no quiso el cambalache, sino la plata. Y le pagó los ochenta mil por la guacamaya.
+
+Fue como en el año 2001. Esa guacamaya era Pepa.
+
+> 📝 **Fuente:** mensaje de Nancho transcrito por Sondra, 6 dic. 2026 (original en `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`). Redacción pulida, en su voz. ❓ El original dice "mi tía le preguntó a la señora"; se leyó como su mamá. [❌ Falta el resto de su relato: las tres preguntas.]
 
 ---
 
