@@ -61,7 +61,7 @@ Su padre fue **Carlos Julio Pinto** [¿a qué se dedicaba? ¿de dónde era?]. Su
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **Bercelio**.
 
-Carlos Julio murió muy joven, cuando Blanca Nelly tenía unos trece años y Dora ya estaba casada. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
+Carlos Julio murió joven, el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
 
 
 
@@ -110,7 +110,7 @@ En ese mismo colegio enseñaba un profesor joven, negro, serio y muy culto. Se l
 ## Preguntas para Sondra y la familia
 
 1. **Rovira:** ¿a qué edad salió de allí? ¿Adónde fueron primero? ¿Volvió alguna vez?
-2. **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Qué pasó con él? ¿Siguió cerca de sus hijos?
+2. **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Siguió cerca de sus hijos? ✅ Murió el 24 abr. 1963, de un tumor cerebral (Blanca Nelly, 7 dic. 2026). [¿Dónde murió y dónde está enterrado?]
 3. **Los hermanos:** ¿en qué orden nacieron? ¿Dora era la segunda, la tercera?
 4. ✅ **Los medios hermanos:** Carmen Elena (Bernal) y Richard Ernesto (Bayona). ¿Apellido completo de cada uno? ¿Y Bercelio: Pinto, de qué madre?
 5. **Los traslados:** ¿en qué orden vivieron en Barranquilla, Puerto Colombia, Cartagena? ¿Hubo otros lugares?

@@ -32,7 +32,9 @@
 
 *Lo que ella te haya contado, o lo que se le pueda preguntar.*
 - [x] ✅ **Respondido:** el orden de los hermanos (Carlos, María Teresa, Dora, Blanca Nelly, Humberto Alonso); Bercelio; Carlos Julio murió joven; Rafael Bernal (Mencha) y Vicente Bayona (Richard Ernesto); Miami en 2000, el cáncer de María Teresa.
-- [ ] **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿De qué murió y en qué año? (cap. 1)
+- [x] ✅ **Carlos Julio Pinto murió** el 24 abr. 1963, de un tumor en el cerebro; Blanca Nelly tenía 15 años.
+- [ ] **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Dónde murió y dónde está enterrado? (cap. 1)
+- [ ] **Tu fecha de nacimiento**, Blanca Nelly: en 1957, en el colegio de Bogotá, ¿tenías 8 o 9 años? (cronología)
 - [ ] **Bercelio:** ¿su nombre completo? ¿Quién era su mamá? (cap. 1)
 - [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ¿En qué orden vivieron en Barranquilla, Puerto Colombia y Cartagena? (cap. 1)
 - [ ] **El colegio de Bogotá:** ¿cómo se llamaba y dónde quedaba? (caps. 1 y 2)

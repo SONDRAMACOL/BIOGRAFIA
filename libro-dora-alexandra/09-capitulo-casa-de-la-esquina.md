@@ -44,7 +44,7 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 >
 > **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Fue educadora del magisterio, y en 1957 era rectora de un colegio en Bogotá. Allí estudiaban sus hijas Dora y Blanca Nelly, y allí enseñaba un joven profesor, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó con la aprobación de sus padres.
 >
-> Tuvo con Carlos Julio Pinto cinco hijos: Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso. Carlos Julio murió muy joven, y ella quedó sola con los cinco y con Bercelio, el hijo mayor de él. Se casó después con Rafael Bernal, con quien tuvo a Carmen Elena, "Mencha"; y más tarde llegó Vicente Bayona, el padre de Richard Ernesto.
+> Tuvo con Carlos Julio Pinto cinco hijos: Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso. Carlos Julio murió joven, en 1963, de un tumor en el cerebro, y ella quedó sola con los cinco y con Bercelio, el hijo mayor de él. Se casó después con Rafael Bernal, con quien tuvo a Carmen Elena, "Mencha"; y más tarde llegó Vicente Bayona, el padre de Richard Ernesto.
 >
 > En Palmira vivió a mitad de cuadra de la casa de la esquina. Todas las noches reunía en su casa a un grupo de oración, al que llegaban vecinos y pupilas; una de ellas, Adriana Palacio, terminaría casada con su nieto Nancho. Sus nietos la recuerdan como "una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás" (Gloria, "la Chiqui").
 >
