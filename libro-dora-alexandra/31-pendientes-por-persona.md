@@ -1,6 +1,6 @@
 # Pendientes del libro, por persona
 
-**Actualizado:** 5 dic. 2026, con el primer borrador completo (prólogo, capítulos 1 a 16b y epílogo).
+**Actualizado:** 7 dic. 2026, con las respuestas del Word. Lo ya respondido está marcado ✅ y no sale en el Word; el Word tiene solo lo que falta, para las llamadas.
 **Cómo usar esta lista:** cada bloque se puede copiar y mandar por WhatsApp a la persona. Entre paréntesis va el capítulo donde se usa la respuesta. Lo que nadie sepa, se deja como está: el libro dice con honestidad lo que no se sabe.
 **Esta lista reemplaza**, para el trabajo diario, a las preguntas sueltas de cada capítulo y de `04-preguntas-para-la-familia.md`.
 
@@ -8,35 +8,36 @@
 
 ## 1. Sondra: decisiones
 
-- [ ] **Prólogo:** ¿se queda el título *Donde los conocí*? ¿Firmas "Sondra", con tu nombre completo, o "su sobrina, Sondra"? ¿La noche de 1995 va también en el prólogo, o solo en el capítulo 9?
-- [ ] **Cap. 2:** ¿contamos la edad (13 años al enamorarse, 15 al casarse) tal cual, sin adornarla?
-- [ ] **Cap. 8:** poema de apertura: ¿Ibarbourou (*El dulce milagro*) o uno suyo (*El iguazo*)?
-- [ ] **Cap. 14:** ¿estás de acuerdo con las omisiones (la Fiscalía de Dorita y Magdalena, la comida, la frase de la Chiqui sobre ti)?
-- [ ] **Cap. 15:** ¿el título es *Mi yaya*, con el subtítulo *19 nietos y 5 bisnietos*? ¿Te sirve el fragmento de *Mi hermosa Colombia* que elegí?
-- [ ] **Epílogo:** ¿cierra con "Heme aquí", o lo cierras tú con tu voz?
-- [ ] **Los poemas de *Lloras, Panamá querida*:** ¿en un anexo, o dentro de la antología del capítulo 16?
-- [ ] **Política:** ¿se menciona alguna posición política de tu tía, o se deja solo su poesía? (cap. 7)
+- [x] ✅ **Respondido el 7 dic. 2026:** prólogo firmado "Sondra Macollins Garvin" y la noche de 1995 solo en el cap. 9; las edades del cap. 2 tal cual; *El dulce milagro* abre el cap. 8; la Fiscalía vuelve al cap. 14 y la frase de la Chiqui sobre ti sale; el cap. 15 se llama *Mi yaya*; los poemas del disco van en un **capítulo aparte (4b)**; la política, "revolucionaria pero sin partido" (cap. 7).
+- [ ] **Título del prólogo:** pediste uno más poético. Propuesta: ***El inventario contrario*** (le contesta a su poema *Inventario*). Otras: *Un plato más en la mesa*, *Donde nunca faltó un plato*, *Un volcán hecho mujer*. ¿Cuál?
+- [ ] **Epílogo:** propuse que lo cierres tú, con unas líneas a tu tía, y que la última palabra sea suya: *Heme aquí*. ¿Te gusta? Falta tu frase: lo que le dirías hoy. (epílogo)
+- [ ] **"Váyase, pero deje la comida ahí":** propongo dejarla solo en el cap. 5, contada completa, para no repetirla en la voz de Magdalena. ¿De acuerdo? (caps. 5 y 14)
+- [ ] **Cap. 15:** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí? ¿Subtítulo *19 nietos y 5 bisnietos*?
+- [ ] **Profamilia:** ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
 
 ## 2. Sondra: tus recuerdos
 
-- [ ] **Profamilia:** ¿la fecha exacta (mes y año)? ¿Qué tipo de cáncer era? ¿Quieres que vaya lo de la carta de revolución solar? ¿Cuál de las tres formas de contar la frase de Dorita prefieres? (cap. 12)
+- [x] ✅ **Respondido el 7 dic. 2026:** tu primer recuerdo (los 11 años, la casa de la abuela, la esquina, las fiestas, la mesa), "tía Dora", la noche del velorio de Cesitar, la abuela Doralice, el tío Jaime ("¡No, vieja… la palabrita de más!") y la Florida. Ya están en el prólogo y en los caps. 3, 6, 9 y 12.
+- [x] ✅ **¿Te conté cómo supe que estaba enferma?** Sí: la historia de Profamilia (2011 o 2012) ya está en el cap. 12. Lo nuevo, la Florida, quedó a continuación.
+- [ ] **Profamilia:** ¿la fecha exacta (mes y año)? ¿Qué tipo de cáncer era? (cap. 12)
+- [ ] **¿En qué año volviste a Palmira**, a los 11 años, y de dónde venían? (prólogo)
+- [ ] **La Florida:** ¿en qué año te fuiste a Orlando? ¿Dónde se presentó ella, en Orlando y en Miami? ¿Hay fotos, videos o programas de esos recitales? (cap. 12)
+- [ ] **La noche de 1995:** el "Jaimito" que salió con tu mamá a buscar a Cesitar, ¿era Jaime Eduardo, el hijo? (cap. 9)
 - [ ] **El homenaje del 7 nov. 2014:** el programa dice que cantaste en el "recorrido musical" con Nemesio, Dorita, Diva María y Javier Alejandro. ¿Qué cantaste? ¿Qué declamó tu tía esa noche? ¿Quién la coronó de laurel? ¿Quién es Diva María? (cap. 13)
-- [ ] **Discogs** sigue sin abrir: bloquea los accesos automáticos. ¿Puedes mandar una captura de la lista de temas (lado A y lado B), o una foto de la contracarátula del disco del baúl? (cap. 4)
-- [ ] **Tu primer recuerdo** de la casa de la esquina y de ella: qué edad tenías, con quién llegaste, qué viste y qué te dijo. Es lo único que le falta al prólogo.
-- [ ] **¿Cómo la llamabas?** (prólogo)
-- [ ] **La noche del velorio de Cesitar**, desde tu recuerdo, si quieres agregarla. (cap. 9)
-- [ ] **El recuadro de la abuela Doralice:** un recuerdo tuyo de ella, en una o dos frases. (cap. 6)
-- [ ] **El tío Jaime como papá:** ¿cómo era con los niños? ¿Cómo le decía a tu tía? (caps. 3 y 5)
+- [ ] **Discogs** sigue sin abrir: bloquea los accesos automáticos. ¿Puedes mandar una captura de la lista de temas (lado A y lado B), o una foto de la contracarátula del disco del baúl? (cap. 4b)
+- [ ] **Los videos y grabaciones** que dices que sí tienen: ¿quién los tiene? ¿Me los pueden mandar, con fecha, lugar y poema, para los códigos QR? (caps. 4b, 16b)
 
 ## 3. Sondra: lo que dijo tu mamá (Blanca Nelly)
 
 *Lo que ella te haya contado, o lo que se le pueda preguntar.*
+- [x] ✅ **Respondido:** el orden de los hermanos (Carlos, María Teresa, Dora, Blanca Nelly, Humberto Alonso); Bercelio; Carlos Julio murió joven; Rafael Bernal (Mencha) y Vicente Bayona (Richard Ernesto); Miami en 2000, el cáncer de María Teresa.
+- [ ] **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿De qué murió y en qué año? (cap. 1)
+- [ ] **Bercelio:** ¿su nombre completo? ¿Quién era su mamá? (cap. 1)
 - [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ¿En qué orden vivieron en Barranquilla, Puerto Colombia y Cartagena? (cap. 1)
-- [ ] **Los hermanos:** ¿en qué orden nacieron? ¿Qué pasó con Carlos Julio Pinto? ¿Doralice se volvió a casar con un señor Bernal? ¿Cuál es el apellido de Carmen Elena y Richard Ernesto? (cap. 1)
 - [ ] **El colegio de Bogotá:** ¿cómo se llamaba y dónde quedaba? (caps. 1 y 2)
 - [ ] **El noviazgo y la boda:** ¿cómo empezó? ¿Alguien se opuso? ¿Dónde fue la boda? ¿Es suya la foto de la novia con los cuatro pajecitos (F15)? (cap. 2)
 - [ ] **La noche de la guaca:** ¿qué pasó con las figuras? ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
-- [ ] **Miami:** ¿en qué mes viajaron, y cuánto tiempo se quedaron? (cap. 10)
+- [ ] **Miami, 2000:** ¿en qué mes viajaron y cuánto tiempo se quedaron? (cap. 10)
 
 ## 4. Dorita
 
@@ -61,13 +62,14 @@
 - [ ] **La tienda escolar:** ¿qué abuelita se la entregó? ¿Dónde quedaba el colegio República de Venezuela? (cap. 14)
 - [ ] **La Fiscalía:** ¿al mes o a los dos años? ¿Lo de "reconocieron que habían sido ellos" lo oíste tú, o te lo contó tu mamá? (cap. 9)
 - [ ] **El paseo a Pasto:** ¿en qué año? (cap. 14)
-- [ ] **Tu esposo Luis Carlos:** ¿su apellido? (Para que el lector no lo confunda con Carlitos.) (cap. 6)
+- [x] ✅ **Tu esposo:** Luis Carlos Roldán.
 
 ## 6. Gloria, "la Chiqui"
 
-- [ ] **Tu segundo nombre:** ¿Daniela o Daciela?
-- [ ] **Tu tío:** ¿era "Pachito"? ¿Quién era? (cap. 3)
-- [ ] **La primera comunión** de Consuelito y Carlitos: ¿en qué año? ¿Fue en Palmira? (cap. 3)
+- [x] ✅ **Tu segundo nombre:** Daciela de nacimiento; ella misma se lo cambió a Daniela.
+- [x] ✅ **Tu tío:** Pacho, tío de sangre, amigo de Dora.
+- [ ] **Tu tío Pacho:** ¿cuál era su nombre completo? (cap. 3)
+- [ ] **La primera comunión** de Consuelito y Carlitos (✅ fue en Palmira): ¿en qué año? (cap. 3)
 - [ ] **Tu boda:** ¿te entregó el profesor Izquierdo? (cap. 3)
 - [ ] **"La finca"** de tus Navidades, ¿es El Refugio?
 - [ ] Hay una frase de tu audio que la transcripción dejó incomprensible ("Ser humano, el hombre nombre de ellos…"). ¿Qué querías decir?
@@ -94,7 +96,8 @@
 
 - [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
 - [ ] **Su relato** para el capítulo 14.
-- [ ] **José Hugo Sandoval:** ¿está de acuerdo con aparecer con su nombre en la anécdota de la guaca? ¿Quiere contar su versión? (cap. 8b)
+- [x] ✅ **José Hugo Sandoval:** sí está de acuerdo en aparecer con su nombre.
+- [ ] **José Hugo Sandoval:** ¿quiere contar su versión de la guaca? (cap. 8b)
 
 ## 11. Gloria Consuelo
 
@@ -114,7 +117,8 @@
 
 - [ ] **Un retrato de Jaimito vivo**: cómo era, qué le gustaba, qué hacía con su abuela. (caps. 12 y 15)
 - [ ] **Su novia:** ¿cómo se llamaba? ¿Se le pide permiso para nombrarla? (cap. 12)
-- [ ] **El 24 de junio de 2005:** ¿dónde lo velaron? ¿Dónde descansa? (cap. 12)
+- [x] ✅ **El 24 de junio de 2005:** velado en una sala de velación de Palmira; sepultado en el Cementerio de Palmira.
+- [ ] **Jaimito:** ¿en qué sala de velación? ¿En qué cementerio (el Central)? (cap. 12)
 - [ ] **Moniquita:** ¿cómo se llama su hija? (cap. 15)
 - [ ] **Leer y aprobar** el capítulo 12 y lo que se cuenta de Alba en el capítulo 6.
 
@@ -188,9 +192,11 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Transcripción de YouTube** de *Lloras, Panamá querida* y **foto de la contracarátula** o de las etiquetas del disco (los diez poemas).
 - [ ] **Foto de cerca de la placa** de la Alcaldía Mayor de Bogotá (en el baúl de El Refugio).
 - [ ] **Foto con Adolfo Pérez Esquivel**, como archivo adjunto.
-- [ ] **La segunda hoja de *Epitafio*.**
-- [ ] **Los poemarios** *Un grito liberado* (1984) y *Desde mi propio corazón*, y cualquier cuaderno con poemas.
-- [ ] **Videos de sus recitales**, organizados con su ficha (fecha, lugar, poema, autor), para los códigos QR.
+- [x] ✅ ***Epitafio*:** es una sola hoja; el poema termina allí.
+- [x] ✅ **Los poemarios:** nadie los tiene; no aparecen.
+- [ ] **Los poemarios:** ¿preguntar en la Biblioteca Dora Alexandra, en la Casa de la Cultura Ricardo Nieto o a José López Ebratt si conservan un ejemplar? (cap. 7)
+- [x] ✅ **Videos y grabaciones de recitales:** la familia sí los tiene.
+- [ ] **Videos y grabaciones:** ¿quién los tiene? Mandarlos con su ficha (fecha, lugar, poema, autor), para los códigos QR.
 - [ ] **Archivos originales en alta resolución** de las fotos del libro. Las prioritarias están en `20-plan-de-fotos.md`.
 - [ ] **Fotos que faltan:** con los ocho hijos, con Jaime, de Cesitar cantando, de Jaimito con ella, del acto de la biblioteca, con los nietos en la finca, de las cerámicas, los muebles y el buldócer, de Doralice y de Dora niña.
 
@@ -210,7 +216,6 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **¿Tiene fotos con Dora?**
 - [ ] **Pedirle también:**
   - permiso para publicar los poemas del disco, completos o en fragmentos;
-  - la lista de los diez poemas del LP y sus textos;
   - un testimonio sobre Dora: Panamá en 1972, el disco, el concurso de 1975, el homenaje de 2014 y sus últimos días.
 - [ ] **Confirmar con otra fuente** lo del concurso de 1975 (el empate, el estadio, el jurado).
 - [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali. Los documentos oficiales dicen 12 de enero, en Palmira. ¿Dónde murió? (✅ El homenaje fue el **7** de noviembre: lo confirma la invitación.)

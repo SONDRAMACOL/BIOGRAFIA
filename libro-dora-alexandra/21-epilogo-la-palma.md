@@ -78,9 +78,21 @@ Dora Alexandra quería morirse soñando con un inmenso amor, para no despertar l
 
 Este libro es la prueba de que se cumplió. Sus hijos, sus nietos y sus amigos se pusieron a recordarla, y cada uno, sin ponerse de acuerdo, terminó diciendo lo mismo con otras palabras: que fue fuerte, que fue libre, que dijo que no cuando tenía que decirlo, que su casa siempre tuvo la puerta abierta y que su voz llenaba un teatro.
 
-Si alguien pregunta por ella, en la Villa de las Palmas o en una loma de Los Ceibos, la palma puede contestar por ella, con el título de este libro:
+Si alguien pregunta por ella, en la Villa de las Palmas o en una loma de Los Ceibos, la palma puede contestar por ella, con el título de este libro.
+
+### Tía Dora
+
+*(Lo cierra Sondra, con su voz, como abrió el prólogo.)*
+
+Tía Dora: hice el inventario. Conté los platos que serviste en una mesa de ocho puestos donde comíamos quince, los poemas que dijiste con dolor y sin él, los nietos que te dicen todavía "Mi yaya", la palma que riega Alaia. No te dio quiebra.
+
+[✍️ Sondra: una o dos frases tuyas, lo que le dirías hoy.]
+
+Y si alguien vuelve a preguntar por ti, ya sé lo que contestarías:
 
 *Heme aquí.*
+
+> 💡 **Propuesta (Sondra preguntó cómo quedaría mejor, 7 dic. 2026):** las dos cosas. Unas líneas tuyas, que cierran el marco del prólogo (el "inventario contrario"), y la última palabra para ella: *Heme aquí*.
 
 ---
 
@@ -90,4 +102,4 @@ Si alguien pregunta por ella, en la Villa de las Palmas o en una loma de Los Cei
 2. **La palma:** ¿quién la sembró? ¿Cuándo? ¿Fue sobre sus cenizas? ¿Por qué una palma?
 3. **Doña Petronila:** ¿en qué año murió? ¿Sus restos llegaron a El Refugio antes o después de los de Dora?
 4. **¿La familia sigue yendo a El Refugio** los fines de semana? ¿Quién vive hoy en la loma?
-5. **El cierre:** ¿te gusta terminar con "Heme aquí"? ¿O prefieres que el epílogo lo cierres tú, con tu voz, como abre el prólogo?
+5. **El cierre:** propuesta hecha (tus líneas y, al final, *Heme aquí*). ¿Te gusta? Falta tu frase, lo que le dirías hoy.

@@ -28,7 +28,7 @@
 >
 > **Dora Alexandra**, *Epitafio*
 
-> ⚠️ Falta la segunda hoja del poema. Cuando aparezca, se decide si va completo o solo este fragmento.
+> ✅ El poema es de una sola hoja y termina allí (Sondra, 7 dic. 2026).
 
 ---
 
@@ -148,4 +148,4 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 4. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?
 5. **El aniversario de 2016:** ¿quién lo organizó y dónde fue?
 6. **Adriana Alexandra:** ¿dónde estudió actuación? ¿Qué hace hoy?
-7. **La segunda hoja de *Epitafio*.**
+7. ✅ ***Epitafio*** termina en esa hoja.

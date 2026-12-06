@@ -115,7 +115,7 @@ Propongo agrupar los poemas en cinco partes, cada una con un título tomado de s
 
 ## Lo que falta para cerrar este capítulo
 
-- [ ] **La segunda hoja de *Epitafio*.**
+- [x] ✅ *Epitafio* termina en esa hoja.
 - [ ] **Los poemarios completos:** *Un grito liberado* (1984) y *Desde mi propio corazón*. Si aparecen, puede haber muchos poemas más.
 - [ ] **Los poemas de los siete años de silencio** que menciona Dorita: "eso se deja ver en los poemas que escribió durante esa época". ¿Dónde están?
 - [ ] **Cotejo con los originales en papel** de las palabras dudosas.

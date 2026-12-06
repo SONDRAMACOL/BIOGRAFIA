@@ -42,15 +42,17 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 
 > ### 📜 Recuadro: la abuela Doralice
 >
-> **Doralice Ramírez** [¿de Bernal?] fue la madre de la poetisa y le dio su nombre: Dora Lice. Fue educadora del magisterio, y en 1957 era rectora de un colegio en Bogotá. Allí estudiaban sus hijas Dora y Blanca Nelly, y allí enseñaba un joven profesor, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó con la aprobación de sus padres.
+> **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Fue educadora del magisterio, y en 1957 era rectora de un colegio en Bogotá. Allí estudiaban sus hijas Dora y Blanca Nelly, y allí enseñaba un joven profesor, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó con la aprobación de sus padres.
 >
-> Tuvo con Carlos Julio Pinto a Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso; y después, a Carmen Elena y Richard Ernesto.
+> Tuvo con Carlos Julio Pinto cinco hijos: Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso. Carlos Julio murió muy joven, y ella quedó sola con los cinco y con Bercelio, el hijo mayor de él. Se casó después con Rafael Bernal, con quien tuvo a Carmen Elena, "Mencha"; y más tarde llegó Vicente Bayona, el padre de Richard Ernesto.
 >
 > En Palmira vivió a mitad de cuadra de la casa de la esquina. Todas las noches reunía en su casa a un grupo de oración, al que llegaban vecinos y pupilas; una de ellas, Adriana Palacio, terminaría casada con su nieto Nancho. Sus nietos la recuerdan como "una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás" (Gloria, "la Chiqui").
 >
 > Si Dora Alexandra fue la voz de la familia, Doralice fue su oración.
 >
-> *[Faltan: fechas y lugar de nacimiento y muerte, una foto, un recuerdo de algún nieto.]*
+> Era de un carácter avasallador: *"Genio y figura hasta la sepultura"*, dice Sondra, y todos le corrían. Todo giraba a su alrededor. Nadie quería alejarse demasiado ni de la abuela Dora ni de la tía Dora, y todos vivían cerca. Cuando nació Sondra, Doralice anunció que la niña era la reencarnación de su abuelo Carlos.
+>
+> *[Faltan: fechas y lugar de nacimiento y muerte, y una foto.]*
 
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 
@@ -60,9 +62,19 @@ En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió 
 
 Y yo, Sondra, pasé allí la dieta de mi primer hijo, en 1995.
 
+### Cómo era por dentro
+
+*(Desde el recuerdo de Sondra.)* Cuando tenía dos plantas, la casa se abría a una sala muy amplia con el televisor en la mitad. Al lado, el comedor de ocho puestos. A cada lado del comedor había una habitación: la de la derecha, cerca del patio, era la de Dora y Jaime; la de la izquierda, la de **doña Petronila**. Antes de subir la escalera había un baño con una ducha muy grande, y arriba, una sola habitación grande, llena de camas.
+
+Afuera, un antejardín grande servía para "parchar" con los amigos, para parquear la moto del tío Jaime o algún carro. Con los años se volvió parqueadero y entrada del local comercial.
+
+Después, Dora hizo reformas y la convirtió en una supercasa donde cada uno tenía su espacio. Le subió un tercer piso, y en el patio alternaba la terraza con sus emprendimientos. **El tío Jaime era el patrocinador; ella, la ejecutora.**
+
+En la esquina se hacían también las tertulias, y se jugaba ajedrez. Los mejores partidos eran entre el tío Jaime y Dora, aunque de vez en cuando Nanchito se jugaba la vida contra los dos.
+
 ### La casa que nunca se llenaba
 
-**Magdalena** se casó el 6 de enero de 1993 con Luis Carlos [¿apellido?] y consiguió casa cerca. Pronto llegó María Catalina. Pero el negocio lo montaron en la esquina, en el local que Dora y Jaime habían construido: allí vendían los pollos que ellos mismos criaban en un galpón.
+**Magdalena** se casó el 6 de enero de 1993 con **Luis Carlos Roldán** y consiguió casa cerca. Pronto llegó María Catalina. Pero el negocio lo montaron en la esquina, en el local que Dora y Jaime habían construido: allí vendían los pollos que ellos mismos criaban en un galpón.
 
 Y así era todo. Los hijos, sus parejas y los nietos giraban alrededor de Dora y de Jaime, en la casa de la esquina. Siempre llegaba gente que encontraba un rincón para quedarse un par de días. A los amigos, los sobrinos y los nietos que llegaban de visita, el tío Jaime les tenía un nombre: **"los peludos"**.
 
@@ -70,7 +82,7 @@ Y estaban los perros del tío Jaime, libres como el viento, que entraban y salí
 
 ### La rumba de los sábados
 
-Cada fin de semana había rumba en la casa de la esquina. Con los Izquierdo ya había quórum. La música la ponía **Jaime Eduardo**, el hijo bohemio, que era DJ de discos LP en los tiempos del tocadiscos. Dora y Jaime preferían armar la fiesta en su propia casa, para tener cerca a sus hijos y a los amigos de sus hijos, y así cuidarlos de cualquier peligro. Esa era su forma de protegerlos: abrir la puerta en vez de cerrarla.
+Cada fin de semana había rumba en la casa de la esquina. Con los Izquierdo ya había quórum. La música la ponía **Jaime Eduardo**, el hijo bohemio, que era DJ de discos LP en los tiempos del tocadiscos: Pastor López, Lisandro Meza, Los 50 de Joselito, la música de diciembre y mucha salsa, *"con un sonido bestial"* (Sondra). Dora y Jaime preferían armar la fiesta en su propia casa, para tener cerca a sus hijos y a los amigos de sus hijos, y así cuidarlos de cualquier peligro. Esa era su forma de protegerlos: abrir la puerta en vez de cerrarla.
 
 ### [Por escribir] Los días oscuros
 En esta casa velaron a César, en 1995, y a Jaime, en 2002. *(Se escribe con el material de los capítulos 9 y 10.)*
@@ -87,7 +99,7 @@ Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó l
 1. ✅ **Jaime Eduardo:** resuelto (bohemio, DJ de LP; se fue un tiempo, volvió con Doris y Oscar Eduardo, y vivió en la loma hasta su muerte). Queda una duda: el nieto Jaimito, el que murió en 2005, es hijo de Alba, ¿verdad? **Para el libro:** como padre e hijo se llamaban "Jaimito", propongo llamar siempre "Jaime Eduardo" al hijo y "Jaimito" solo al nieto.
 1b. **¿Qué discos ponía Jaime Eduardo?** ¿Salsa, boleros, música de la costa? ¿Se conservan sus LP o el tocadiscos?
 1c. **La foto F3** (una joven con un recién nacido y un tocadiscos detrás): ¿es Alba con el bebé Jaimito, en 1980?
-2. **El esposo de Magdalena** se llama Luis Carlos, igual que el hermano menor, Carlitos. ¿Cuál es su apellido, para no confundir al lector?
+2. ✅ **El esposo de Magdalena:** Luis Carlos Roldán.
 3. **¿En qué año** construyeron el tercer piso y el local?
 3b. **Recuadro de la abuela Doralice:**
    - ¿Fechas y lugar de nacimiento y de muerte? ¿Murió en Palmira?

@@ -43,7 +43,7 @@ A los veinticinco años, Jaimito ya vivía con su novia en Palmira [¿nombre?], 
 
 El **24 de junio de 2005**, al salir de su casa, murió en un tiroteo. Las circunstancias no están claras para nadie, todavía hoy. Tenía veinticinco años.
 
-[¿Dónde lo velaron? ¿Dónde descansa?]
+Lo velaron en una sala de velación de Palmira, y descansa en el Cementerio de Palmira. [¿Cuál sala? ¿Cuál cementerio: el Central?]
 
 ### Tres veces
 
@@ -102,13 +102,21 @@ Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella 
 
 *(Continúa en el capítulo 13, Su nombre en la biblioteca.)*
 
+
+### La Florida
+
+Después, cuando yo me fui a vivir a Orlando [¿en qué año?], ella empezó a visitarme. Venía a escaparse un poco de la rutina en que se le había convertido la vida: de médico en médico, de terapia en terapia.
+
+En Orlando y en Miami yo le buscaba presentaciones. Podía tener el dolor más terrible, doblarse del ardor, pero si alguien le hablaba de un recital, se le acababan los males, al menos por un par de horas. La declamación era su álter ego. En el escenario se transformaba, se le olvidaban el mundo y su sufrimiento: apasionada y maravillosa. Así compartimos muchas veces en la Florida, para tratar de apoyarla, de hacerle la vida un ratico más amable y de disfrutarla por instantes.
+
+> 📝 Relato de Sondra en el Word de preguntas (7 dic. 2026), redactado. Original exacto en `material-original/respuestas-Sondra-y-familia_Word_7-dic-2026.md`. [¿Dónde se presentó? ¿Hay fotos, videos o programas de esos recitales en la Florida? ¿Fue en el Instituto Atenea, el de los talleres del capítulo 7?]
 ---
 
 ## Preguntas para Sondra y la familia
 
 1. **Jaimito:** un retrato de él. ¿Quién de su familia quiere escribirlo?
 2. **Su novia:** ¿cómo se llamaba? ¿Hay que pedirle permiso para nombrarla?
-3. **El 24 de junio de 2005:** ¿a qué hora fue? ¿Dónde lo velaron? ¿Dónde descansa?
+3. **El 24 de junio de 2005:** ✅ velado en Palmira, sepultado en el Cementerio de Palmira. Falta: ¿a qué hora fue?
 4. **Después de 2002:** ¿Jaimito vivía con su abuela, o la acompañaba desde su casa?
 5. **¿Cómo vivió Dora esa muerte?** ¿Dejó de presentarse otra vez? ¿Escribió algo para él?
 6. **De 2005 a 2014:** ¿dónde vivía? ¿Qué hacía? ¿Siguió declamando?

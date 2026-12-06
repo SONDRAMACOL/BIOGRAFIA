@@ -14,7 +14,7 @@
 >
 > **Juana de Ibarbourou** (Uruguay, 1892 a 1979), *El dulce milagro*, en *Las lenguas de diamante* (1919).
 
-> ⚠️ Ibarbourou está protegida en Colombia hasta 2060. Dos versos con el crédito completo caben como cita. Hay que cotejarlos con una edición impresa antes de imprimir. Si se prefiere un poema de Dora, la alternativa es *El iguazo*: el hombre *"que entregó a la tierra / la potencia viril de sus dos brazos"*.
+> ⚠️ Ibarbourou está protegida en Colombia hasta 2060. Dos versos con el crédito completo caben como cita. Hay que cotejarlos con una edición impresa antes de imprimir. ✅ **Sondra eligió este poema** (7 dic. 2026), por las manos: el capítulo cuenta todo lo que ella hacía con las suyas.
 
 ---
 
@@ -96,4 +96,4 @@ Las manos de la poeta tenían tierra.
 6. **Los cambalaches con Nancho:** ¿qué cambiaban?
 7. **Pepa:** ¿cuántos años vivió? ¿Qué decía?
 8. **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya?
-9. **El poema de apertura:** ¿Ibarbourou, o un poema suyo, como *El iguazo*?
+9. ✅ **El poema de apertura:** *El dulce milagro*, de Ibarbourou, por las manos (Sondra, 7 dic. 2026). *El iguazo* se queda citado en el capítulo 7 ("Los que nadie mira") y completo en la antología del capítulo 16.

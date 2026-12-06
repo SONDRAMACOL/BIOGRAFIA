@@ -1,6 +1,6 @@
 # Capítulo 15: Mi yaya (borrador 2)
 
-> 💡 **Título propuesto:** *Mi yaya*, como le decían los nietos. Subtítulo posible: *19 nietos y 5 bisnietos*. El título anterior era "17 nietos y 2 bisnietos".
+> ✅ **Título aprobado por Sondra (7 dic. 2026):** *Mi yaya*, como le decían los nietos. Subtítulo posible: *19 nietos y 5 bisnietos*. El título anterior era "17 nietos y 2 bisnietos".
 
 **Fuentes:** relatos de Adriana Alexandra y de María Catalina (`07-relatos-editados.md`); relato de Magdalena; capítulo 6, La casa de la esquina; cronología; foto de Alaia (`fotos/epilogo_alaia-regando-la-palma.webp`).
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.

@@ -31,7 +31,7 @@
 |  | F50, Dora joven con los brazos abiertos (Zulia, grupo Mampara) | Media o completa | ⭐ La declamadora en pleno gesto. Del blog, 1600 px: pedir el original |
 |  | F49, en Cartagena con su maestra Judith Porto de González y Juan Marichal | Media | Las tertulias de Cartagena |
 |  | F33, ante el micrófono | Media | El escenario |
-|  | F4, baúl con el LP *Lloras Panamá querida* | Media | Con el código QR del audio |
+|  | F4, baúl con el LP *Lloras Panamá querida* | Completa | ➡️ Pasa al **capítulo 4b**, Lloras, Panamá querida. Con el código QR del audio |
 | **5**, La mujer apasionada | F34, copa en mano, mirando al cielo | Completa | La mujer que brinda por la vida. (Pasa del cap. 14 a este) |
 | **6**, La casa de la esquina | F14, la moto con Yazmina Jiménez y la casa detrás | Completa | ⭐ La única foto de la casa |
 | **7**, La maestra y la poeta rebelde | Facsímil de una página del poemario impreso | Media | Sus poemas de denuncia, impresos |

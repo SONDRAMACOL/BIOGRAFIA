@@ -59,9 +59,11 @@ El zodiaco, decía, le había asignado la rebeldía. Era leo, nacida bajo el sol
 
 Su padre fue **Carlos Julio Pinto** [¿a qué se dedicaba? ¿de dónde era?]. Su madre, **Doralice Ramírez**, le dio el nombre: la niña se llamó Dora Lice, como ella.
 
-Tuvo cuatro hermanos de padre y madre: **Carlos**, **María Teresa**, **Blanca Nelly** y **Humberto Alonso** [¿en qué orden?]. María Teresa era la mayor de las mujeres; Blanca Nelly, cinco años menor que Dora, la hermana con la que se acompañaría toda la vida. Más tarde llegaron dos medios hermanos por parte de madre: **Carmen Elena** y **Richard Ernesto** [¿apellido? ¿Doralice se volvió a casar con un señor Bernal?].
+Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor. Tenían además un hermano mayor por parte de padre, **Bercelio**.
 
-[¿Qué pasó entre Carlos Julio y Doralice? ¿Se separaron? Solo si la familia quiere contarlo.]
+Carlos Julio murió muy joven, cuando Blanca Nelly tenía unos trece años y Dora ya estaba casada. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha"; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, casi de la edad de Sondra.
+
+
 
 ### La maestra que cambiaba de pueblo
 
@@ -110,7 +112,7 @@ En ese mismo colegio enseñaba un profesor joven, negro, serio y muy culto. Se l
 1. **Rovira:** ¿a qué edad salió de allí? ¿Adónde fueron primero? ¿Volvió alguna vez?
 2. **Carlos Julio Pinto:** ¿a qué se dedicaba? ¿Qué pasó con él? ¿Siguió cerca de sus hijos?
 3. **Los hermanos:** ¿en qué orden nacieron? ¿Dora era la segunda, la tercera?
-4. **Los medios hermanos:** ¿de qué apellido? ¿Doralice se volvió a casar con un señor Bernal?
+4. ✅ **Los medios hermanos:** Carmen Elena (Bernal) y Richard Ernesto (Bayona). ¿Apellido completo de cada uno? ¿Y Bercelio: Pinto, de qué madre?
 5. **Los traslados:** ¿en qué orden vivieron en Barranquilla, Puerto Colombia, Cartagena? ¿Hubo otros lugares?
 6. **El colegio de Bogotá:** ¿cómo se llamaba y dónde quedaba?
 7. **La sangre pijao:** ¿había un antepasado indígena conocido, o era una forma de decir que era tolimense?

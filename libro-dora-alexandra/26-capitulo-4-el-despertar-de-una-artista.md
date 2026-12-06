@@ -59,47 +59,16 @@ En Caracas [⚠️ ¿1971 o 1972? La prensa dice 1972; Julio Yao, 1971, en el ho
 
 Para una mujer de veintinueve años con ocho hijos, que había aprendido en los sets y en las tertulias, era la consagración.
 
-### Panamá, septiembre de 1972
-
-En septiembre de 1972 llegó a Panamá. Llevaba una recomendación de **Jorge Artel**, el gran poeta negro de Cartagena, para un poeta panameño joven: **Julio Yao**.
-
-Yao era entonces asesor personal del canciller **Juan Antonio Tack**, que negociaba con Estados Unidos un nuevo tratado del Canal en el gobierno de Omar Torrijos. La Cancillería le organizó a Dora un recital en el **Paraninfo Universitario** [⚠️ Yao lo sitúa "entre septiembre y octubre de 1972"; la prensa tiene un recital en el paraninfo el 17 sep. 1973: ¿fueron dos?]. Esa noche declamó a los panameños Gaspar Octavio Hernández, Demetrio Herrera Sevillano, Demetrio Korsi y Rogelio Sinán; a los colombianos Jorge Artel, Porfirio Barba Jacob y José Asunción Silva; a Alfonsina Storni. Y presentó por primera vez en público, como poeta, a Julio Yao: *Lloras, Panamá querida*, *Manos que amasan el día*, *Desnudo en hambriento llano*, *¡Llegaron los carnavales!* y el *Canto a Camilo*. Según Yao, al final de la noche el canciller Tack, *"sumamente emocionado"*, le ofreció la nacionalidad panameña y le pidió que fuera embajadora cultural de Panamá dondequiera que se presentara.
-
-Yao lo contó cincuenta años después. Dora le pidió ver sus poemas, y entre ellos encontró uno corto, una sola décima que él había escrito en 1966, a la muerte del sacerdote guerrillero **Camilo Torres**: el *Epitafio a Camilo Torres*. Le impactó tanto que le preguntó si podía completarlo. Él escribió cuarenta versos más, y el epitafio se volvió el **Canto a Camilo Torres**.
-
 ### 1973
 
 El año siguiente fue el más grande de su carrera:
 - ganó el **primer lugar de Declamadores Nacionales** en la Universidad de los Andes, en Bogotá;
 - el **17 de septiembre**, llenó el paraninfo de la **Universidad de Panamá**, con un programa de García Lorca, José Asunción Silva, Pablo Neruda, Alfonsina Storni y otros;
-- y grabó un disco.
+- y grabó un disco (capítulo 4b).
 
 ### Lloras, Panamá querida
 
-El **9 de enero de 1964**, unos estudiantes panameños intentaron izar su bandera en un colegio de la Zona del Canal, entonces bajo control de Estados Unidos. Los enfrentamientos de esos días dejaron una veintena de panameños muertos. Panamá los llama desde entonces los mártires de enero.
-
-Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. En 1973 grabó, en Medellín, **Lloras, Panamá querida**, un LP con diez poemas del panameño **Julio Yao**, cinco por cada lado, con la guitarra del maestro colombiano **Gentil Montaña**: las décimas de Yao al 9 de enero de 1964 y, entre ellas, el *Canto a Camilo Torres*. En la carátula, en rojo, el título; en el centro, ella de cuerpo entero; alrededor, un collage de fotos de los hechos de enero: multitudes, soldados.
-
-Ese disco todavía existe. Se conserva en un baúl en El Refugio, junto a un radio antiguo, una lámpara de petróleo y una placa de la Alcaldía Mayor de Bogotá.
-
-Los diez poemas son décimas de Julio Yao, escritas entre 1958 y 1972, cuando él tenía entre 19 y 33 años [⚠️ orden en el disco sin confirmar; este es el orden en que Yao los envió]:
-
-1. *¡La tierra me están quitando!*: los campesinos de Pacora echados de sus ranchos.
-2. *¡Llegaron los carnavales!*
-3. *Lloras, Panamá querida*: el 9 de enero de 1964.
-4. *Manos que amasan el día*: para Ascanio Arosemena, el primer mártir de enero.
-5. *Tratado fatal*: el tratado del Canal de 1903.
-6. *Desnudo en hambriento llano*: el hambre de los niños campesinos.
-7. *¡De la zona me han sacado!*: los campesinos expulsados de la Zona del Canal en 1967.
-8. *Escucha, yanqui asesino*.
-9. *Para mitigar el llanto*: a Floyd Britton, el líder estudiantil muerto en la isla penal de Coiba.
-10. *Canto a Camilo Torres*.
-
-Uno de ellos volvería a buscarla: el 1 de mayo de 2004, Palmira homenajeó *Desnudo en hambriento llano* [⚠️ ¿Dora lo declamó ese día?].
-
-[Los textos completos, como Yao los envió, están en `material-original/poemas-Julio-Yao_disco-Lloras-Panama-querida.md`. Propuesta: un **anexo** al final del libro, "Los poemas del disco", si Yao da permiso.]
-
-[**Código QR:** *Lloras, Panamá querida*.]
+Y grabó un disco con los poemas de un amigo panameño. Esa historia, la de Panamá, el disco y el estadio de 1975, tiene su propio capítulo: el **4b, *Lloras, Panamá querida***.
 
 Panamá no la olvidó. Volvería muchas veces: al homenaje a Rogelio Sinán, a la Fundación Omar Torrijos, a la Mesa Redonda Panamericana, que la nombró socia honoraria en 1983. Y en 2004, invitada por un premio Nobel de la Paz, al mismo paraninfo. Años después, una de sus hijas, Gloria Consuelo, se fue a vivir a Panamá, donde estaban los amigos de su mamá.
 
@@ -107,23 +76,11 @@ Panamá no la olvidó. Volvería muchas veces: al homenaje a Rogelio Sinán, a l
 
 En los años siguientes se presentó en Venezuela, Ecuador, Perú, Chile, Cuba, El Salvador, Costa Rica, Estados Unidos y México. [¿Quién la acompañaba? ¿Quién cuidaba a los niños? ¿El profesor Izquierdo?]
 
-- **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá. Ver «El estadio» más abajo.
+- **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá (ver el capítulo 4b).
 
 - **1983:** primer puesto en el Encuentro de Declamadores Internacionales, en el Museo Guayasamín de Quito.
 
 En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. *"El Estado Zulia la acogió desde muy joven"*, dice el blog de su biblioteca: su espacio fue el grupo **Mampara** de Maracaibo, el de su amiga **Yazmina Jiménez**, primera actriz y fundadora (ver capítulo 14b). Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
-
-### El estadio
-
-En 1975, la Alcaldía Mayor de Bogotá organizó un **Concurso Internacional de Declamación** para todo el mundo de habla hispana. Duró meses, con decenas de declamadores. Según cuenta Julio Yao, a la final llegaron empatadas dos mujeres: una mexicana y Dora Alexandra.
-
-Para desempatar, Dora tenía guardado un poema: el *Canto a Camilo Torres*. Lo declamó en un estadio lleno. El público, dice Yao, la aclamó como ganadora. Pero el jurado, que representaba al gobierno, no podía premiar un poema sobre un cura guerrillero, y le dio el segundo puesto. *"El Estadio explotó"*, escribió Yao, *"porque la politiquería había privado sobre la poesía"*.
-
-Esa placa del segundo puesto [⚠️ ¿es la del baúl?] es, en realidad, la prueba de un primer puesto que no le quisieron dar.
-
-[¿La familia recuerda ese concurso? ¿Alguien estuvo en el estadio? ¿Dónde fue la final?]
-
-> ⚠️ **Fuente única:** esta historia la cuenta Julio Yao. Hay que buscar otra fuente (prensa de 1975, recuerdo familiar) antes de darla por hecha; mientras tanto, el texto dice siempre "según Julio Yao".
 
 ### Una voz recia
 

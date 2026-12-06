@@ -50,11 +50,11 @@ Y estaba Jaimito, el nieto mayor, que se había vuelto la compañía permanente 
 
 La primera vez que Dora salió del silencio no fue para subir a un escenario, sino para cuidar a una hermana.
 
-A fines de 1999 o comienzos de 2000 [¿fecha exacta?], María Teresa, la hermana mayor, estaba enferma de cáncer en Miami. Dora y Blanca Nelly viajaron para acompañarla y cuidarla. Un día salieron a pasear las tres y entraron a un estudio de fotos de época. Se vistieron de damas antiguas, con sombreros de plumas, encajes y faldas de tafetán, y cada una se hizo su retrato. Cada una guardó el suyo.
+En el año 2000 [¿qué mes?], María Teresa, la hermana mayor, estaba enferma en Miami de un cáncer de estómago muy agresivo. Dora y Blanca Nelly viajaron para acompañarla y cuidarla durante el tratamiento. *"Todas las Pinto han sido muy berraquitas"*, dice Sondra. La última vez que María Teresa salió para el hospital, con sus dos hermanas, manejó ella misma su carro, con un dolor insoportable, porque ni Dora ni Blanca Nelly sabían manejar. *"Así de dura era la tía Teresa, y así fue mi tía Dora, hasta el final: aferrada a la vida, templada, con una fuerza inagotable."* Un día salieron a pasear las tres y entraron a un estudio de fotos de época. Se vistieron de damas antiguas, con sombreros de plumas, encajes y faldas de tafetán, y cada una se hizo su retrato. Cada una guardó el suyo.
 
 En el de Dora, ella sonríe junto a un piano, con un ramito de flores en las manos. Quien no conoce la historia ve una actriz disfrazada. Quien la conoce ve a tres hermanas que se regalaron una tarde de juego mientras una de ellas se despedía.
 
-María Teresa murió a principios de 2000.
+María Teresa murió en Miami en el año 2000.
 
 ### Las ventanas se entreabren
 
@@ -87,7 +87,7 @@ Pero esta vez el silencio duró menos. Un año y medio después, en septiembre d
 1. **¿Por qué "Las ventanas cerradas"?** ¿El título viene de algo real (¿la casa con las ventanas cerradas durante el duelo?) o es una imagen? Si es real, es lo primero que hay que contar.
 2. **Los poemas del silencio:** ¿cuáles escribió entre 1995 y 2003? ¿*Poema de ausencia* es de esa época?
 3. **Un día cualquiera en esos años:** ¿qué hacía tu tía? ¿Iba a la finca? ¿Pintaba?
-4. **Miami:** ¿en qué mes viajaron? ¿Cuánto tiempo estuvieron?
+4. **Miami:** ✅ fue en 2000 (cáncer de estómago de María Teresa). Falta: ¿en qué mes? ¿Cuánto tiempo estuvieron?
 5. **La mañana del 18 de abril de 2002:** ¿quién lo encontró? ¿Qué hizo y qué dijo tu tía?
 6. **El velorio de Jaime:** ¿quiénes llegaron? ¿Hubo algo que la gente recuerde, como alguien que declamó o algo que cantaron?
 7. **¿Escribió algo para "su viejo"?**

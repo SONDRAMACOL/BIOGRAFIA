@@ -79,11 +79,12 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 
 | # | Capítulo | Contenido | Poema de apertura |
 |---|---|---|---|
-| — | **Prólogo: Donde los conocí** *(título provisional)* | La voz de Sondra: llegar de niña a la casa, la puerta que se abre | ✅ *Inventario* |
+| — | **Prólogo: El inventario contrario** *(título propuesto el 7 dic. 2026; antes "Donde los conocí")* | La voz de Sondra: llegar a los once años a la casa de la abuela, la esquina, las fiestas, la mesa | ✅ *Inventario* |
 | 1 | **Mi raza** | Rovira, Tolima, 1943; la Violencia; la familia Pinto Ramírez | ✅ *Mi raza* |
 | 2 | **De niña a esposa** | Bogotá, 1957: la alumna de 13 años y su maestro. La boda del 24 de dic. de 1958 | ✅ *Barquitos de papel* |
 | 3 | **Madre de ocho, que sumaban nueve** | Ocho hijos en ocho años (1959 a 1967), y Gloria, "la Chiqui" | *Recuerdos* ("…acumularon mis brazos la inocencia") |
-| 4 | **El despertar de una artista** | Los sets de grabación con los niños, Cartagena, las tertulias, De Greiff, Singerman, Panamá, el disco | *Tú me quieres blanca*, de Alfonsina Storni (la declamó en 1973) |
+| 4 | **El despertar de una artista** | Los sets de grabación con los niños, Cartagena, las tertulias, De Greiff, Singerman, los escenarios de América | *Tú me quieres blanca*, de Alfonsina Storni (la declamó en 1973) |
+| 4b | **Lloras, Panamá querida** *(capítulo aparte, decisión de Sondra del 7 dic. 2026: "fue una época dorada en su carrera")* | Panamá 1972 (Yao, el canciller Tack), el disco, el estadio de 1975 y, al final, los diez poemas del disco completos | *Lloras, Panamá querida*, de Julio Yao (con permiso) |
 | 5 | **La mujer apasionada** | El amor, el deseo, la mujer libre. Anécdota de Magdalena: cuando estaba brava con Jaime, él le llevaba la comida ("Tome, mija"); ella lo insultaba y, cuando él se iba: "¡Sí, váyase! Pero deje la comida ahí" | ✅ *Heme aquí* |
 | 6 | ✅ **La casa de la esquina** | El corazón del libro. Palmira; la casa siempre abierta: las tertulias, los ensayos, la mesa de 8 puestos donde comían 15, el mercado de los sábados que traía Jaime para más de 20 bocas, Gloria "la Chiqui", los sobrinos. Dora y su amiga Yasmina en la moto frente a la casa (foto F14). Allí velaron a César y a Jaime. Después de 2002: la partida a Cali, la casa arrendada, la venta en la sucesión y el edificio de 4 pisos con un restaurante que hoy ocupa su lugar | *Amigo mío* ("recibe este puñado de vida que te traigo") |
 | 7 | **La maestra y la poeta rebelde** | El teatro, los alumnos, los poemas de denuncia | *No importa que tus ojos estén ciegos* |
@@ -100,7 +101,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 16 | **Su obra** | Antología completa | — |
 | 16b | ✅ **Su voz: los poemas que la gente asociaba con ella** | Los 7 poemas de otros autores que declamaba y que el público identificaba con ella: «Guaja», «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Relato de Sergio Stepansky», «Píntame angelitos negros». Para cada uno: fragmento, **crédito completo del autor**, una breve reseña y el recuerdo de cómo lo declamaba Dora (sus gestos, sus carcajadas en «Despecho», dónde lo dijo). Fichas en `10-repertorio-declamado.md` | — (cada ficha abre con su propio fragmento) |
 | — | **Epílogo** | Cierre: **la palma.** En El Refugio descansan Cesitar, el profesor Izquierdo, Dora, Jaime Eduardo y doña Petronila. Ella quería volver a la vida como un árbol o un rosal; hoy es una palma, en la tierra de la "Villa de las Palmas" que la adoptó. La foto de su bisnieta Alaia, que no la conoció, regando la palma | *Mini poema* |
-| — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos. **Propuesta nueva: "Los poemas del disco"**, las diez décimas de Julio Yao que ella grabó en *Lloras, Panamá querida*, con sus palabras exactas (si Yao da permiso) | — |
+| — | **Anexos** | Cronología, reconocimientos, árbol familiar, créditos de fotos. (Los poemas del disco ya no van aquí: van en el capítulo 4b.) | — |
 
 > **Nota sobre *Heme aquí*:** ✅ resuelto. Es el título del libro, y el poema abre el capítulo de la mujer apasionada.
 

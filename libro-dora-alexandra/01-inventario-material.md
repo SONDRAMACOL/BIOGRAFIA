@@ -28,7 +28,7 @@ Los originales están en `material-original/`.
 ## Resumen del estado
 
 - **30 textos poéticos identificados y transcritos** (`03-poemario-transcrito.md`).
-- Los tres poemas que el Word marcaba como pendientes (**Epitafio, Barquitos de papel y Quién**) aparecieron en los escaneos. A *Epitafio* le falta el final.
+- Los tres poemas que el Word marcaba como pendientes (**Epitafio, Barquitos de papel y Quién**) aparecieron en los escaneos. *Epitafio* termina en esa hoja (Sondra, 7 dic. 2026).
 - Los fragmentos del Word bajo "ORGANIZAR TEXTO" resultaron ser parte de **Cara sucia de las nieves**.
 - La **cronología** se armó con fuentes documentales (`02-cronologia.md`).
 - Faltan: los relatos de los hijos, nietos y sobrinos; fotos familiares; fotos de sus pinturas y cerámicas; datos de nacimiento.

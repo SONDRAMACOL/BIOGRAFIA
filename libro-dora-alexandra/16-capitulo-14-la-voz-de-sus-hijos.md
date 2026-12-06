@@ -67,7 +67,9 @@ Como declamadora nació en el estudio de Pedro Ángel y Marichal [¿nombres comp
 
 Lo más duro que le pasó en la vida, sin duda, fue perder a César, mi hermano. Después de eso vivió siete años en un silencio y un aislamiento que ella misma se impuso para poder renacer, y eso se deja ver en los poemas que escribió durante esa época.
 
-> 📝 **Nota editorial:** el relato de Dorita sobre la Fiscalía ya se cuenta en el capítulo 9. Aquí se omite para no repetirlo. Si Dorita prefiere que su texto vaya completo, se reincorpora.
+Ya habían pasado dos años de la muerte de César y la Fiscalía todavía no tenía ninguna claridad sobre los asesinos. Sin que nos diéramos cuenta, se fue a la Fiscalía a preguntar por el caso, y al no recibir respuesta se fue encendiendo. Por fortuna, como allí la conocían, nos llamaron a la casa para que fuéramos por ella. Fue doloroso ver esa escena: cómo gritaba pidiendo justicia.
+
+> 📝 **La Fiscalía se queda** (Sondra, 7 dic. 2026): *"ese es un capítulo que la marcó mucho y era lo que ella pensaba"*. Va en la voz de Dorita y en la de Magdalena, aunque el capítulo 9 también lo cuente. ⚠️ Dorita lo recuerda dos años después; Magdalena, al mes. [¿Corregir "se fue encendiendo": Dorita quiso decir eso, o "iba incendiando la Fiscalía"?]
 
 **El secreto de la casa de Estonia.** Indudablemente, yo creo que soy la que más recuerdos tiene de ella que nadie más sabe, por todo el tiempo que compartimos.
 
@@ -121,7 +123,9 @@ Hoy le diría que tenía mucha razón en valorar a los amigos, los que están co
 
 > 📝 **Fuente:** mensajes de WhatsApp de Magdalena a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la ortografía y la puntuación.
 
-> 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" va en el capítulo 5, y la Fiscalía, en el capítulo 9. Aquí no se repiten.
+**La Fiscalía.** Al mes de haber muerto César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
+
+> 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" se queda en el capítulo 5, contado completo; aquí no se repite, para que el lector no la lea dos veces y Magdalena tenga espacio para sus otros recuerdos. (Propuesta, porque Sondra preguntó qué pensaba. Si prefiere que vaya también en la voz de Magdalena, se pone aquí.)
 
 > 💡 **Un hilo que se repite:** Magdalena le sobaba los pies a su mamá a cambio de cuentos y de plata; décadas después, Adriana Alexandra le hacía masajes en los pies en la finca. Se puede señalar en el capítulo 15.
 
@@ -168,7 +172,7 @@ Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de te
 ---
 
 ### Gloria Daniela, "la Chiqui": la hija número nueve
-*19 de abril de 1967. Llegó a la casa a los cinco años, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena.*
+*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa a los cinco años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena.*
 
 Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
 
@@ -202,7 +206,7 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 > 📝 **Fuente:** respuestas de la Chiqui a las tres preguntas, llegadas el 5 dic. 2026 junto con los mensajes de Karena (Sondra confirmó que son de la Chiqui).
 
-> 📝 **Nota editorial:** se quitó la frase dedicada a Sondra ("A mi prima Sondra le tengo toda la admiración…") porque Sondra es la autora del libro. Si la Chiqui la quiere conservar, se puede poner en los agradecimientos o dejarla aquí, como Sondra decida.
+> 📝 **Nota editorial:** se quitó la frase dedicada a Sondra ("A mi prima Sondra le tengo toda la admiración…"): ✅ Sondra lo confirmó (7 dic. 2026), *"porque la protagonista es mi tía"*.
 
 ---
 
@@ -223,6 +227,6 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 ## Preguntas pendientes
 
-1. **Las omisiones:** quité de aquí la Fiscalía (Dorita y Magdalena), la comida (Magdalena) y la frase a Sondra (la Chiqui). ¿Estás de acuerdo?
+1. ✅ **Las omisiones** (Sondra, 7 dic. 2026): la Fiscalía vuelve, en la voz de Dorita y de Magdalena; la frase a Sondra se quita; la comida se queda en el capítulo 5 (propuesta, falta tu visto bueno).
 2. **Los dos *in memoriam*:** ¿quién escribe sobre Jaime Eduardo y quién sobre César?
 3. **Las preguntas pendientes** de Dorita, Magdalena y la Chiqui siguen en `07-relatos-editados.md`.

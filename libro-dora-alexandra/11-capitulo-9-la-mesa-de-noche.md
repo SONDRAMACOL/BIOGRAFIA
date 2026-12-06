@@ -64,7 +64,13 @@ En la Palmira de esos años se hablaba en voz baja del **F2**. La gente decía q
 
 A Cesitar lo velaron en la casa de la esquina, la misma que tantas veces había sido de rumba. Cuando le entregaron sus cenizas, Dora las llevó a la finca y las enterró en la tierra de El Refugio.
 
-Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo, "Yon Yayo". Había seguido los pasos de las madres tempranas de la familia, y esa noche viví en carne propia el dolor de una madre que siente que le han arrancado a su hijo de este mundo. Bajo el mismo techo había un recién nacido y un hijo muerto. [¿Quieres contar algo más de esa noche, desde tu recuerdo?]
+Esa noche yo, Sondra, tenía veinte años y estaba en la casa pasando la dieta de mi primer hijo, "Yon Yayo". Había seguido los pasos de las madres tempranas de la familia, y esa noche viví en carne propia el dolor de una madre que siente que le han arrancado a su hijo de este mundo. Bajo el mismo techo había un recién nacido y un hijo muerto.
+
+Mi tía presintió lo que había pasado antes de que nadie se lo dijera. Mi mamá había salido con Jaime Eduardo a buscarlo. La llamada entró a la casa, y la contesté yo: lo habían encontrado en la morgue. No dije nada. Pero la hora de esa llamada y mi silencio bastaron. Mi tía empezó a gritar, porque su alma ya sabía que algo andaba mal, y esa llamada se lo confirmó. Pasó del grito de dolor al silencio absoluto.
+
+Yo no fui capaz de quedarme al velorio en la casa. Recién parida, en plena dieta, el dolor, la angustia y la impotencia pudieron más que mis fuerzas, y me fui a la casa de mi abuela, a mitad de cuadra. No quise ver el féretro. Mi tía estaba destruida.
+
+> 📝 Relato de Sondra en el Word de preguntas (7 dic. 2026), redactado. Original exacto en `material-original/respuestas-Sondra-y-familia_Word_7-dic-2026.md`. ⚠️ Aquí "Jaimito" es **Jaime Eduardo**, el hijo, que en 1995 vivía (el nieto Jaimito tenía unos 15 años): confirmar.
 
 ### El grito
 
@@ -95,7 +101,7 @@ Años después escribió un poema lleno de preguntas sin respuesta. Habla de un 
 3. **El mariachi:** ¿cómo se llamaba? ¿Qué canciones cantaba César? ¿Hay grabaciones o fotos de él cantando?
 4. **Un retrato de César:** ¿quién de los hermanos quiere escribir unas líneas sobre él?
 5. **La billetera:** ¿qué pasó con ella? ¿Alguien la conserva?
-6. **El velorio:** ¿quieres agregar tu recuerdo de esa noche?
+6. ✅ **El velorio:** Sondra agregó su recuerdo (la llamada de la morgue).
 7. **La Fiscalía:** ¿al mes o a los dos años? ¿Hubo un proceso? ¿Existe algún documento?
 8. **El poema *Quién*:** ¿sabes cuándo lo escribió? Si fue después de 1995, la lectura de este capítulo se confirma; si fue antes, se ajusta el último párrafo.
 9. ¿Escribió algo más sobre César, aunque fuera en un cuaderno?

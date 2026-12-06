@@ -57,6 +57,8 @@ En 1984 publicó su primer poemario. Lo llamó **Un grito liberado**.
 
 El título lo decía todo. Lo que había en esas páginas no eran poemas de amor ni de paisaje: eran gritos. Por los niños que dormían en la calle, por los campesinos sin tierra, por las madres que perdían a sus hijos, por los países bajo una dictadura. Era la *"queja de indio"* que había prometido gritar *"en las plazas de los pueblos"*.
 
+Era revolucionaria, pero no de partido. *"Nunca la vi haciendo política abiertamente"*, recuerda Sondra. Lo suyo era defender a las mujeres y a los jóvenes, y prestarles la voz a los que no la tenían.
+
 ### Los que nadie mira
 
 En *Cara sucia de las nieves*, un niño de la calle duerme en la acera, tapado con periódicos, pegado a la puerta de una iglesia para escapar de la lluvia, mientras adentro las estatuas están protegidas en sus nichos dorados. Y ella dice:
@@ -115,5 +117,5 @@ En 2004, la Alcaldía de Palmira, en su Resolución 220, exaltó su trabajo lite
 3. **Alumnos:** ¿hay alguien que quiera dar su testimonio?
 4. **Un grito liberado (1984):** ¿alguien tiene un ejemplar completo? ¿Quién lo editó? ¿Tuvo lanzamiento?
 5. **Desde mi propio corazón:** ¿en qué año? ¿Hay ejemplares?
-6. **¿Tenía alguna posición política** que la familia quiera mencionar, o se deja solo la poesía?
+6. ✅ **Política** (Sondra, 7 dic. 2026): *"Mi tía era muy revolucionaria, aunque ella no tomaba partido político. Defendía los derechos de las mujeres y de los jóvenes… nunca la vi haciendo política abiertamente."* Ya está en el texto, en «Un grito liberado».
 7. **¿Alguna reacción** a poemas como *Angustia* o *Cara sucia*, en la iglesia o en la ciudad?

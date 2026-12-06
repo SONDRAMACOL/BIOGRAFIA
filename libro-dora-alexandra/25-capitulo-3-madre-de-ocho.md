@@ -66,6 +66,14 @@ Y les enseñó cosas que no se aprenden en el colegio:
 
 *(Las historias completas, en la voz de cada uno, están en el capítulo 14.)*
 
+### "Vieja" y "Viejo"
+
+Jaime le decía **"Vieja"**, y ella le respondía igual: **"Viejo"**. Él era un hombre decente, tranquilo y diplomático, todo un caballero y un gran proveedor. Para él, ofender estaba de más. Cuando se enojaba, su frase favorita era una sola:
+
+*"¡No, vieja… la palabrita de más!"*
+
+*(Recuerdo de Sondra, 7 dic. 2026.)*
+
 ### Bogotá, Cartagena
 
 Los ocho nacieron en Bogotá. Después, la familia se fue a Cartagena, donde Dora trabajó en Extensión Cultural. [¿En qué año se fueron? ¿Por qué? ¿Trasladaron a Jaime?] Atender a ocho muchachos y al trabajo le exigió, como dice Dorita, su mayor esfuerzo. Pero seguía clara en lo que quería conseguir.
@@ -74,9 +82,9 @@ Hacia 1971 [¿?], cuando a Doralice la trasladaron a Palmira, Dora y Jaime fuero
 
 ### La novena
 
-Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos [¿en qué año? ¿1973 o 1974?]. Un amigo de la familia, Pachito [¿?], llegó con una sobrina suya, una niña de unos cinco o seis años que no tenía ni papá ni mamá.
+Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos [¿en qué año? ¿1973 o 1974?]. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos cinco o seis años que no tenía ni papá ni mamá.
 
-Se llamaba Gloria Daniela González Silva. Ese día entró en la casa y no volvió a salir.
+Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir.
 
 Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar y le dieron una familia. Años después, el profesor Izquierdo la entregó en la iglesia [¿es así?].
 
@@ -90,8 +98,8 @@ Ocho hijos que sumaban nueve.
 
 1. **Las grabaciones de Bogotá:** ¿eran de radio o de televisión? ¿Qué programa?
 2. **Cartagena:** ¿en qué año se fueron y por qué? ¿Cuánto tiempo vivieron allí?
-3. **La primera comunión:** ¿en qué año fue? ¿La Chiqui llegó en Palmira?
-4. **Pachito:** ¿quién era? ¿Era tío de la Chiqui?
+3. **La primera comunión:** ✅ fue en Palmira. Falta el año.
+4. ✅ **Pacho:** tío de sangre de la Chiqui y amigo de Dora. ¿Su nombre completo?
 5. **La boda de la Chiqui:** ¿la entregó el profesor Izquierdo?
 6. **Una foto con los ocho hijos**, o con varios de ellos pequeños.
 7. **Jaime como padre:** ¿cómo era con los niños? Sabemos que era callado y erudito. ¿Algún recuerdo de él en casa?

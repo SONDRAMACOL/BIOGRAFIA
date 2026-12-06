@@ -29,11 +29,13 @@ Proyecto coordinado por su sobrina, Sondra.
 | `19-capitulo-16b-su-voz.md` | **Borrador del capítulo 16b**, Su voz: los 7 poemas de otros autores que declamaba |
 | `20-plan-de-fotos.md` | **Plan de fotos**: qué foto va en cada capítulo y de qué tamaño |
 | `21-epilogo-la-palma.md` | **Borrador del epílogo**, La palma |
-| `22-prologo-donde-los-conoci.md` | **Borrador del prólogo**, Donde los conocí (voz de Sondra) |
+| `22-prologo-donde-los-conoci.md` | **Borrador del prólogo**, El inventario contrario (antes "Donde los conocí"; voz de Sondra) |
+| `material-original/respuestas-Sondra-y-familia_Word_7-dic-2026.md` | Las respuestas del Word de preguntas, exactas (7 dic. 2026) |
 | `23-capitulo-1-mi-raza.md` | **Borrador del capítulo 1**, Mi raza (1943 a 1957) |
 | `24-capitulo-2-de-nina-a-esposa.md` | **Borrador del capítulo 2**, De niña a esposa (1957 a 1959) |
 | `25-capitulo-3-madre-de-ocho.md` | **Borrador del capítulo 3**, Madre de ocho, que sumaban nueve (1959 a ~1973) |
 | `26-capitulo-4-el-despertar-de-una-artista.md` | **Borrador del capítulo 4**, El despertar de una artista (años 60 a 1983) |
+| `33-capitulo-4b-lloras-panama-querida.md` | **Borrador del capítulo 4b**, Lloras, Panamá querida: Panamá, el disco, el estadio y los diez poemas de Julio Yao |
 | `27-capitulo-5-la-mujer-apasionada.md` | **Borrador del capítulo 5**, La mujer apasionada |
 | `28-capitulo-7-la-maestra-y-la-poeta-rebelde.md` | **Borrador del capítulo 7**, La maestra y la poeta rebelde |
 | `29-capitulo-8-sus-manos-la-empresaria.md` | **Borrador del capítulo 8**, Sus manos: la empresaria |

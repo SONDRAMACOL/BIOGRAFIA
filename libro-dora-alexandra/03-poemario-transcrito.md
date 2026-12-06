@@ -525,7 +525,7 @@ y mudo el tic-tac de nuestro canto.
 ---
 
 ### Epitafio
-*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". No es el mismo poema que *Nostalgia* (ver la nota allí). ⚠️ La página termina sin cierre: probablemente falta una segunda hoja.*
+*Fuente: scan E, p. 10. En el Word figuraba como "EPITAFIO COMPLETO, pendiente". No es el mismo poema que *Nostalgia* (ver la nota allí). ✅ Es una sola hoja y el poema termina allí (Sondra, 7 dic. 2026).*
 
 Cuando yo me muera,
 en el sitio donde coloquen
