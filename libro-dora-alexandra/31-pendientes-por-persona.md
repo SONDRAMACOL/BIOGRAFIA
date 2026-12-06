@@ -186,18 +186,24 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 
 ## 19b. Julio Yao (poeta panameño, amigo de Dora)
 
-- [ ] **Sondra:** ¿de dónde salió su texto sobre el *Canto a Camilo Torres*? (Enlace, fecha, publicación.)
-- [ ] **¿La familia tiene contacto con él?** Pedirle:
+✅ Está vivo, vive en Panamá y le escribe a la familia. Envió dos textos: la carta "Las garzas" y el texto del *Canto a Camilo Torres*. Van con sus palabras exactas en el **capítulo 14b**.
+
+- [ ] **Permiso por escrito** para publicar sus dos textos completos, con las décimas del *Canto a Camilo Torres*.
+- [ ] **¿En qué fecha escribió "Las garzas"?** (Parece de 2012.) **¿Dónde se publicó el texto de Camilo Torres?**
+- [ ] **¿Tiene fotos con Dora?**
+- [ ] **Pedirle también:**
   - permiso para publicar los poemas del disco, completos o en fragmentos;
   - la lista de los diez poemas del LP y sus textos;
   - un testimonio sobre Dora: Panamá en 1972, el disco, el concurso de 1975, el homenaje de 2014 y sus últimos días.
 - [ ] **Confirmar con otra fuente** lo del concurso de 1975 (el empate, el estadio, el jurado).
 - [ ] **Diferencias de fechas:** Yao dice que murió el 15 de enero, en Cali, y que el homenaje fue el 8 de noviembre. Los documentos oficiales dicen 12 de enero, en Palmira, y 7 de noviembre. ¿Dónde murió?
+- [ ] **Para la familia:** en su carta, Yao llama "Julio César" a Cesitar. ¿Él lo llamaba así? ¿Dora pasaba temporadas en Panamá?
 
 ## 20. Permisos y revisiones antes de imprimir
 
 - [ ] **Autorización escrita de los hijos** para publicar la obra de Dora.
 - [ ] **Que cada persona apruebe su texto** (hijos, nietos, Karena).
+- [ ] **Adriana Alexandra y María Catalina:** aprobar los cambios mínimos anotados en su texto (cap. 15). Adriana: ¿"acertó con la cabeza" quiere decir "asintió"?
 - [ ] **Que los hijos lean** *Heme aquí* y *Tatuaje* antes de que vayan completos. (caps. 5 y 16)
 - [ ] **Permiso de Julio Yao**, o de sus herederos, para publicar completos los poemas del disco.
 - [ ] **Revisión legal** de los capítulos 9 (César y el F2), 12 (Jaimito) y 8b (la guaquería), y de las citas de autores protegidos (16b y apertura del 8).

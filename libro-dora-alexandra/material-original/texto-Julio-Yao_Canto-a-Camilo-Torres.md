@@ -1,7 +1,7 @@
-# Texto encontrado por Sondra (5 dic. 2026): "Epitafio" / "Canto a Camilo Torres"
+# Texto de Julio Yao: "Epitafio" / "Canto a Camilo Torres"
 
-**Autor probable:** Julio Yao (habla en primera persona como autor de las décimas del disco *Lloras, Panamá querida*). Escrito hacia febrero de 2022.
-**⚠️ Falta:** la fuente exacta (¿artículo de prensa, blog, red social?), con fecha y enlace.
+**Autor:** Julio Yao Villalaz. ✅ Lo envió él mismo a la familia. Está vivo y vive en Panamá (confirmado por Sondra, 5 dic. 2026). Escrito hacia febrero de 2022.
+**Regla editorial:** sus palabras van **exactas** en el libro (ver el capítulo 14b). Hace falta su permiso por escrito para publicarlas.
 **⚠️ No es el *Epitafio* de Dora** ("Cuando yo me muera…"): ese es otro poema, suyo, en otra métrica. Este es el *Epitafio a Camilo Torres* de Julio Yao, en décimas.
 
 ---

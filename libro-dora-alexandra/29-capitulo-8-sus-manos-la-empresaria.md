@@ -22,7 +22,7 @@
 
 ### No podía quedarse quieta
 
-Su nieta Adriana Alexandra hizo la lista de lo que su abuela sabía hacer con las manos: *"pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser, diseñar, el ajedrez, la agricultura, negociar, los cambalaches con mi papá…"*.
+Su nieta Adriana Alexandra hizo la lista de lo que su abuela sabía hacer con las manos: *"pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser, diseñar, el ajedrez, agricultura, negociar, cambalaches con mi papá"*.
 
 Y lo resumió en una frase: *"No podía quedarse quieta"*.
 
@@ -74,7 +74,7 @@ Ella soñaba y él ponía el piso. [¿Él participaba en los negocios, o solo lo
 
 ### Los cambalaches
 
-Y negociaba. Adriana Alexandra recuerda *"los cambalaches con mi papá"*: los cambios y trueques que hacía con su hijo Nancho. [¿Qué cambiaban? ¿Una anécdota?]
+Y negociaba. Adriana Alexandra recuerda los *"cambalaches con mi papá"*: los cambios y trueques que hacía con su hijo Nancho. [¿Qué cambiaban? ¿Una anécdota?]
 
 ### La guacamaya
 

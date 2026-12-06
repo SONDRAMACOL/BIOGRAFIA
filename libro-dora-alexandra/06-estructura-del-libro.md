@@ -36,6 +36,11 @@
 
 ---
 
+## Regla de los testimonios (Sondra, 5 dic. 2026)
+
+- **Palabras exactas:** Julio Yao, María Catalina y Adriana Alexandra ("Adrianita"). Sus textos van como los escribieron. Solo se corrigen erratas evidentes (una palabra repetida, una tilde), y cada cambio queda anotado para que la persona lo apruebe. Las aclaraciones van en notas del editor, fuera de su texto.
+- **Los demás:** se les puede ayudar a redactar "algo más bello", siempre a partir de lo que contaron y sin inventar hechos. El original queda guardado en `07-relatos-editados.md`, y cada persona aprueba su versión antes de imprimir.
+
 ## Regla de los capítulos
 
 **Cada capítulo abre con un poema**: uno de su autoría o uno que ella declamaba.
@@ -90,6 +95,7 @@ Esta versión combina el borrador de Sondra (3 dic. 2026) con la idea de la casa
 | 12 | **El tercer golpe** | Jaimito, junio de 2005. La enfermedad | *Nostalgia* ("me iré extinguiendo como cirio en portal de cementerio") |
 | 13 | **Su nombre en la biblioteca** | 2014: el homenaje. 2015: la despedida | *Epitafio* |
 | 14 | **La voz de sus hijos** | Los relatos de Dorita, Gloria y los demás | *Brindis al amor* |
+| 14b | **La voz de un amigo: Julio Yao** *(nuevo, 5 dic. 2026)* | Sus dos textos, con sus palabras exactas: la carta "Las garzas" y el *Canto a Camilo Torres*. Notas del editor al final | Los poemas que él cita: *Garzas cautivas*, de Ricardo Miró (dominio público) |
 | 15 | **Mi yaya** *(propuesto; antes "17 nietos y 2 bisnietos")* | Los relatos de los 19 nietos; los 5 bisnietos | ✅ *Mi hermosa Colombia* |
 | 16 | **Su obra** | Antología completa | — |
 | 16b | ✅ **Su voz: los poemas que la gente asociaba con ella** | Los 7 poemas de otros autores que declamaba y que el público identificaba con ella: «Guaja», «Despecho», «Romance de la viuda enamorada», «El duelo del mayoral», «Profecía», «Relato de Sergio Stepansky», «Píntame angelitos negros». Para cada uno: fragmento, **crédito completo del autor**, una breve reseña y el recuerdo de cómo lo declamaba Dora (sus gestos, sus carcajadas en «Despecho», dónde lo dijo). Fichas en `10-repertorio-declamado.md` | — (cada ficha abre con su propio fragmento) |

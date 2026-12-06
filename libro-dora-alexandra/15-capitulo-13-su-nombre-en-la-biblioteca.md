@@ -54,9 +54,9 @@ Y la abuela, con la poca fuerza que le quedaba, dijo:
 
 *"Deje que la niña estudie lo que quiere."*
 
-Nancho la miró y asintió con la cabeza.
+*"Y mi papá solo la miró y acertó con la cabeza"*, escribió Adriana Alexandra. *"Fue la última vez que pude cruzar palabras con mi abuelita."* [⚠️ "acertó": ¿"asintió"? Se deja como ella lo escribió hasta que confirme.]
 
-Fue la última vez que Adriana Alexandra cruzó palabras con su abuela. Hoy es la única de sus hijos y nietos que estudió actuación profesionalmente. [¿Dónde estudió? ¿Qué hace hoy?]
+Hoy es la única de sus hijos y nietos que estudió actuación profesionalmente. [¿Dónde estudió? ¿Qué hace hoy?]
 
 La mujer que había dicho que no tantas veces, para ser fiel a sus sueños, usó una de sus últimas frases para defender el sueño de otra.
 

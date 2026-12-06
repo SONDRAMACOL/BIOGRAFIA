@@ -59,7 +59,7 @@ Lo que siguió no fue otro silencio. O no solo eso.
 
 Sus nietos la recuerdan en esos años en la finca, en El Refugio: levantándose temprano, con su café, dando la ronda, saludando a Pepa, la guacamaya, y después con sus botas negras, subiendo y bajando montañas. Esperando a la familia con el desayuno y despidiéndola en el portón con la bendición. Jugando ajedrez sin que nadie le hablara. Enojándose con todos si iba tarde a un recital. Enseñándole a una nieta a respirar y a vocalizar.
 
-Adriana Alexandra la veía *"invencible, como un roble, como si nada la pudiera doblegar"*.
+Adriana Alexandra la veía *"invencible, como un roble, que nada la podía doblegar"*.
 
 [¿Qué hizo en esos años? ¿Volvió a presentarse después de 2005? ¿Siguió con las orellanas, con la cerámica? ¿Vivía en Cali, en la finca o en Palmira?]
 
@@ -69,7 +69,7 @@ Pero algo se había quedado adentro. La familia cree que, para entonces, su cuer
 
 [¿Qué tipo de cáncer era? ¿Cuándo se lo diagnosticaron? ¿Cómo lo enfrentó? ¿Siguió escribiendo o declamando estando enferma?]
 
-Cuando le dieron la noticia a Adriana Alexandra, la nieta solo pensó: *"Mi abuela saldrá bien, no hay de qué preocuparse"*. Así la veían todos. Así se veía ella.
+Cuando le dieron la noticia a Adriana Alexandra, en su cabeza solo pensaba: *"Mi abuela saldrá bien, no hay de qué preocuparse"*. Así la veían todos. Así se veía ella.
 
 *(Continúa en el capítulo 13, Su nombre en la biblioteca.)*
 

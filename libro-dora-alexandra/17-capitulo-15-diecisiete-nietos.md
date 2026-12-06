@@ -77,38 +77,49 @@ Gloria Consuelo y Cesitar no tuvieron hijos.
 ### Adriana Alexandra
 *Hija de Nancho y de Adriana Palacio. Lleva el nombre artístico de su abuela, y es la única de la familia que estudió actuación.*
 
-Mi abuela fue en mi vida una experiencia completa. Una abuela poco convencional, siempre tan especial, única, fuerte, auténtica y sincera. Nunca le tembló la voz para decir NO, para ser fiel a sus convicciones y a sus sueños. Me enorgullece llevar su nombre y sentir que un poco de su esencia habita en mí.
+Mi abuela en mi vida fue una experiencia completa. Una abuela poco convencional, siempre tan especial, única, fuerte, auténtica y sincera. Nunca le tembló la voz para decir NO, para ser fiel a sus convicciones y a sus sueños. Me enorgullece llevar su nombre y sentir que un poco de su esencia habita en mí.
 
-Tenía muchos *hobbies* y oficios: pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser, diseñar, el ajedrez, la agricultura, negociar, los cambalaches con mi papá… Pero su prioridad siempre fue amar a sus hijos y a sus nietos.
+Dentro de sus muchos hobbies y oficios, como pintar lienzos, fabricar porcelanas, crear arte, declamar, actuar, escribir, coser¹, diseñar, el ajedrez, agricultura, negociar, cambalaches con mi papá siempre su prioridad fue amar a sus hijos y a sus nietos.
 
-Recuerdo la felicidad y la ilusión con que nos recibía a toda la familia en la finca: nos esperaba en la mañana con el desayuno, y en la noche salía al portón a darnos la bendición antes de irnos. Recuerdo lo feliz que era al despertarse, bien temprano. Lo primero que hacía era beberse su café, darle la ronda a la finca y saludar a Pepa, su guacamaya, que la acompañó tantos años, y ponerse a conversar con ella mientras estaba listo el desayuno. Era su ritual. No podía quedarse quieta: se ponía sus botas negras y a trabajar, a subir y bajar montañas.
+Recuerdo la felicidad y la ilusión de recibirnos siempre a toda la familia en la finca esperándonos en la mañana con el desayuno y en la noche salir al portón a darnos la bendición antes de irnos. Recuerdo, lo feliz que era al despertarse en la mañana bien temprano y lo primero que hacía era beber su café, darle la ronda a la finca y saludar a Pepa, su guacamaya que la acompañó tantos años, ponerse a conversar a lo que estaba listo el desayuno, era su ritual. No podía quedarse quieta, así que se ponía sus botas negras y a trabajar, subir y bajar montañas. Pasar vacaciones con mi abuela era tener menos energía que ella, entre pelar maíz, arvejas, limpieza, hacerle masajes en los pies y el regaño fijo del día, el no poder dormir bien, era saber que sucediera lo que sucediera ella siempre nos iba a cuidar, sería el lugar seguro.
 
-Pasar vacaciones con mi abuela era tener menos energía que ella: pelar maíz, desgranar arvejas, limpiar, hacerle masajes en los pies, el regaño fijo del día, no poder dormir bien… Y era saber que, sucediera lo que sucediera, ella siempre nos iba a cuidar. Ella era el lugar seguro.
+Cuando iba tarde a un recital se enojaba con todos. Le irritaba que le dirigiéramos la palabra cuando estaba a punto de ganar o perder una partida de ajedrez. Para todos había amor y apodos, a mí² por ejemplo, 4 mechas, pie de lancha, que parecía un gallo cantando, entre otros.
 
-Cuando iba tarde a un recital, se enojaba con todos. Le irritaba que le dirigiéramos la palabra cuando estaba a punto de ganar o de perder una partida de ajedrez. Para todos había amor y apodos; a mí, por ejemplo, me decía "cuatro mechas", "pie de lancha", que parecía un gallo cantando, entre otros.
+Pero también crecí admirándola, viéndola brillar en cada escenario entre luces, vestidos y su cabello negro siempre libre. Ir a sus recitales, el mejor plan. Cuando la escuchaba declamar, solo sentía lo fuerte, pura y sincera que era su interpretación, sentir su dolor y su fuerza, esa que le daba sentido a todos los versos, cargadas de interrogantes y respuestas que mostraban su caminar de vida.
 
-Pero también crecí admirándola, viéndola brillar en cada escenario, entre luces, vestidos y su cabello negro siempre libre. Ir a sus recitales era el mejor plan. Cuando la escuchaba declamar, solo sentía lo fuerte, pura y sincera que era su interpretación; sentía su dolor y su fuerza, esa que les daba sentido a todos los versos, cargados de interrogantes y de respuestas que mostraban su caminar por la vida.
+Desde muy pequeña me interesé³ por el arte, recuerdo mi primer recital en primaria y ella me ayudó a practicar y me regañaba por no vocalizar, me decía "Mija, tome aire, respire y VOCALICE". La que terminaba respirando profundo era ella.
 
-Desde muy pequeña me interesé por el arte. Recuerdo mi primer recital, en primaria: ella me ayudó a practicar y me regañaba por no vocalizar. Me decía: *"Mija, tome aire, respire y VOCALICE"*. La que terminaba respirando profundo era ella.
+Veía a mi abuela invencible, como un roble, que nada la podía doblegar, tanto así que cuando me dan⁴ la noticia de que está enferma en mi cabeza solo pensaba "Mi abuela saldrá bien, no hay de qué preocuparse".
 
-Veía a mi abuela invencible, como un roble, como si nada la pudiera doblegar. Tanto, que cuando me dieron la noticia de que estaba enferma, en mi cabeza solo pensaba: "Mi abuela saldrá bien, no hay de qué preocuparse".
+Recuerdo, días antes de morir estábamos en su habitación con mi papá, yo pidiéndole a él que me dejara estudiar teatro, que ya tenía la academia y eso me hacía mucha ilusión y él⁵ solo me daba mil vueltas y excusas para decirme que no, ya con lágrimas en los ojos me quedé callada y mi abuelita con la poca fuerza que tenía en ese momento, solo le dijo: "deje que la niña estudie lo que quiere" y mi papá solo la miró y acertó⁶ con la cabeza. Fue la última vez que pude cruzar palabras con mi abuelita.
 
-Recuerdo que, días antes de morir, estábamos en su habitación con mi papá. Yo le pedía a él que me dejara estudiar teatro: ya tenía la academia y eso me hacía mucha ilusión. Él me daba mil vueltas y excusas para decirme que no. Con lágrimas en los ojos, me quedé callada. Y mi abuelita, con la poca fuerza que tenía en ese momento, solo le dijo: *"Deje que la niña estudie lo que quiere"*. Mi papá la miró y asintió con la cabeza.
+> 📝 **Texto exacto (regla de Sondra, 5 dic. 2026):** estas son las palabras de Adriana Alexandra tal como las escribió, con sus párrafos y su puntuación. Solo se quitaron espacios dobles y se hicieron estos cambios mínimos, que ella debe aprobar:
+> 1. "cocer" → **coser** (de costura).
+> 2. "a mi" → **a mí**.
+> 3. "me interese" → **me interesé**.
+> 4. "cuando me me dan la noticia de que esta enferma" → **cuando me dan la noticia de que está enferma** (palabra repetida y tilde); también "saldra" → **saldrá**.
+> 5. "el solo me daba" → **él**; "la miro" → **la miró**.
+> 6. ⚠️ **"acertó con la cabeza":** se deja como lo escribió. ¿Quiso decir "**asintió** con la cabeza"? Solo se cambia si ella lo dice.
+>
+> Los números volados son solo para esta revisión; no van en el libro.
 
-Fue la última vez que pude cruzar palabras con mi abuelita.
-
-> 📝 **Nota editorial:** algunos fragmentos de este relato aparecen también en los capítulos 7, 12 y 13, contados por la narradora. Aquí va completo, en su voz. En la edición final se decide si en los otros capítulos se deja solo una frase y una remisión aquí.
+> 📝 Algunos fragmentos de este relato aparecen también en los capítulos 7, 8, 12 y 13. Allí van citados con sus palabras exactas.
 
 ---
 
 ### María Catalina
 *Hija de Magdalena. Su abuela le regaló una libreta para escribir poemas, y le enseñó a declamar.*
 
-Hablar de mi abuela no es fácil para mí, porque siento que es una sombra que se proyecta desde un objeto que ya no existe. Como el fresco que viene de un enorme parasol: cuando alzas la mirada, ya no hay nada allá arriba de tu cabeza. Acá te voy a contar algunas cosas.
+Hablar de mi abuela no es fácil para mí porque siento que es una sombra que se proyecta desde un objeto que ya no existe. Como¹ el fresco que viene de un enorme parasol, y que cuando alzas la mirada, no hay ya nada allá arriba de tu cabeza. Acá te voy a contar algunas cosas:
 
-Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años, y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria, y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "Una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella, y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Ante su incrédula aprobación, me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación, y me gané el segundo puesto, con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
+Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Y ante su incrédula aprobación, yo me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación y me gané el segundo puesto con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
 
-> 📝 **Fuente:** texto enviado a Sondra el 5 dic. 2026. Solo se ajustó la puntuación. Empieza con "Acá te voy a contar algunas cosas": si manda más recuerdos, se agregan aquí.
+> 📝 **Texto exacto (regla de Sondra, 5 dic. 2026):** estas son las palabras de María Catalina tal como las escribió. Un solo cambio, que ella debe aprobar:
+> 1. "Cómo el fresco" → **Como el fresco** (aquí no es pregunta, así que va sin tilde).
+>
+> El título de su poema queda como ella lo escribió: "una rosa de invierno". ¿Lo quiere con mayúscula inicial ("Una rosa de invierno")?
+
+> 📝 Texto enviado a Sondra el 5 dic. 2026. Si manda más recuerdos, se agregan aquí.
 
 > 💡 **Un hilo:** Adriana Alexandra y María Catalina, dos nietas, aprendieron a declamar con ella. A una le dijo "tome aire, respire y VOCALICE"; a la otra le dudó toda una tarde que hubiera escrito el poema sola.
 
