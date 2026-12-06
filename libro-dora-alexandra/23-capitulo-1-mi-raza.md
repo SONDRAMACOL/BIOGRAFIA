@@ -63,7 +63,7 @@ Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora;
 
 Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Muñoz de Ramírez**, a quien la familia llamaba la abuela Teresa, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos.
 
-Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa malito; Doralice lo llevó al Hospital San Juan de Dios de Bogotá, y ya no regresó. Murió el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Al poco tiempo se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha", el 1 de octubre de 1964; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, el 6 de octubre de 1971, casi de la edad de Sondra.
+Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa malito; Doralice lo llevó al Hospital San Juan de Dios de Bogotá, y ya no regresó. Murió el 24 de abril de 1963, de un tumor en el cerebro. Blanca Nelly tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Después se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha", el 1 de octubre de 1964; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, el 6 de octubre de 1971, casi de la edad de Sondra.
 
 
 
