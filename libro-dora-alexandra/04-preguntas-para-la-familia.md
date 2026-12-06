@@ -25,7 +25,7 @@ Lista de pendientes para la biografía. Marca cada casilla `[x]` al completarla,
 - [ ] **Dirección exacta** y barrio. ✅ Dorita la llama "la casa de Estonia": está en el **barrio Estonia**. ¿Es la Carrera 31 n.º 45-07, la de la tarjeta del aniversario de 2016?
 - [ ] **¿Desde qué año** vivió allí la familia? ¿En qué año se fueron a Cali?
 - [ ] Si se fueron a Cali, ¿por qué murió en Palmira? ¿Volvió al final?
-- [ ] **La foto de la moto** (Dora con su amiga Yasmina) es la única que tenemos de la casa. ¿Hay más fotos de la fachada o del interior?
+- [ ] **La foto de la moto** (Dora con su amiga Yazmina Jiménez) es la única que tenemos de la casa. ¿Hay más fotos de la fachada o del interior?
 - [ ] **Fotos de la casa**: fachada, sala, patio, el cuarto de Dora, su taller de pintura y cerámica. Antiguas y actuales.
 - [ ] **Recuerdos de la casa**: cómo era por dentro, qué se oía, las tertulias, los ensayos, las plantas que ella sembraba, quién vivía en cada cuarto. Tu propio recuerdo de niña allí puede abrir el libro.
 - [ ] ¿Velaron también a Dora en la casa, o solo hubo exequias en la iglesia de Jardines del Palmar? (✅ Sus cenizas están en El Refugio, y hoy son una palma.)

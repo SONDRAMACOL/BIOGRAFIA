@@ -203,7 +203,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 
 ✅ Su "Carta a mi hermana colombiana" (Cali, 18 sep. 2014) va literal en el **capítulo 14b**.
 
-- [ ] **¿Es la misma Yasmina** de la foto de la moto (F14), frente a la casa de la esquina?
+- [x] ✅ **Es la misma Yasmina** de la foto de la moto (F14), frente a la casa de la esquina (confirmado por Sondra).
 - [ ] **¿Cómo y cuándo se conocieron?** ¿En Maracaibo, cuando Dora enseñaba teatro allá?
 - [ ] **¿Vive?** ¿Hay contacto con ella? Hace falta su permiso, o el de su familia, para publicar la carta.
 - [ ] **¿Por qué la carta está fechada en Cali?** ¿Vivía allá, o vino a acompañar a Dora?

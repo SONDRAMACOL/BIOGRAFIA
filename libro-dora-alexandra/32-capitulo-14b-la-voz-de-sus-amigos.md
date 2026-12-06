@@ -11,7 +11,7 @@
 - Los dos poemas de Ricardo Miró que cita (*Garzas cautivas* y *La última gaviota*) son de **dominio público**: Miró murió en 1940.
 - El texto de Camilo Torres habla del ELN y de "la revolución colombiana". Va porque son sus palabras y su testimonio, no la posición de la familia. Ver la nota del capítulo 7.
 
-**Fotos candidatas:** F14, Dora en la moto con su amiga Yasmina [⚠️ ¿es la misma Yazmina Jiménez?]; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
+**Fotos candidatas:** F14, Dora en la moto con su amiga Yazmina ✅ (es la misma Yazmina Jiménez, confirmado por Sondra el 6 dic. 2026). Iría a página completa en el cap. 6, así que aquí podría ir un recorte o una remisión; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
 
 ---
 
@@ -187,7 +187,7 @@ Panamá, febrero 1966 y septiembre de 1972.
 
 ## II. Yazmina Jiménez
 
-*Amiga de Dora, de Maracaibo (Venezuela). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
+*Amiga de Dora, de Maracaibo (Venezuela). Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
 
 Cali , Colombia , 18 de Septiembre de 2014.
 
@@ -235,7 +235,7 @@ Maracaibo -Venezuela
 
 ## Preguntas
 
-0. **Sobre Yazmina Jiménez:** ¿es la misma Yasmina de la foto de la moto (F14), frente a la casa de la esquina? ¿Cómo y cuándo se conocieron, en Maracaibo? ¿Vive? ¿Hay contacto con ella para pedirle permiso? ¿Cómo llegó la carta a la familia?
+0. **Sobre Yazmina Jiménez:** ✅ es la misma de la foto de la moto (F14). ¿Cómo y cuándo se conocieron, en Maracaibo? ¿Vive? ¿Hay contacto con ella para pedirle permiso? ¿Cómo llegó la carta a la familia?
 
 1. **Para Julio Yao:** ¿autoriza publicar los dos textos completos, y las décimas del *Canto a Camilo Torres*? ¿Tiene los textos completos de los diez poemas del disco, y el orden en que van? ¿Tiene fotos con Dora?
 2. **Para Julio Yao:** ¿en qué fecha escribió "Las garzas"? ¿Dónde se publicó el texto de Camilo Torres?

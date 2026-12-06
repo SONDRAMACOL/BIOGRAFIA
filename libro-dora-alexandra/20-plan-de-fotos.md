@@ -31,7 +31,7 @@
 |  | F33, ante el micrófono | Media | El escenario |
 |  | F4, baúl con el LP *Lloras Panamá querida* | Media | Con el código QR del audio |
 | **5**, La mujer apasionada | F34, copa en mano, mirando al cielo | Completa | La mujer que brinda por la vida. (Pasa del cap. 14 a este) |
-| **6**, La casa de la esquina | F14, la moto con Yasmina y la casa detrás | Completa | ⭐ La única foto de la casa |
+| **6**, La casa de la esquina | F14, la moto con Yazmina Jiménez y la casa detrás | Completa | ⭐ La única foto de la casa |
 | **7**, La maestra y la poeta rebelde | Facsímil de una página del poemario impreso | Media | Sus poemas de denuncia, impresos |
 | **8**, Sus manos: la empresaria | F27, El Refugio en lo alto de la loma | Completa | La obra de su vida |
 |  | F32 (muro), F26 (bancos de hongo), F16 (puente) | Cuadrícula de 3 | Lo que hicieron sus manos |

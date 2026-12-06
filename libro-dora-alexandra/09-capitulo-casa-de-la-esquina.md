@@ -1,7 +1,8 @@
 # Capítulo 6: La casa de la esquina (borrador 1)
 
-**Fuente:** relato de Sondra, 3 dic. 2026, y la foto F14 (Dora y su amiga Yasmina en la moto, frente a la casa).
+**Fuente:** relato de Sondra, 3 dic. 2026, y la foto F14 (Dora y su amiga Yazmina Jiménez en la moto, frente a la casa).
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
+**Foto F14, página completa. Pie de foto propuesto:** *Dora Alexandra, atrás, y su amiga Yazmina Jiménez, al manubrio, frente a la casa de la esquina. [¿Año?] Treinta años después, Yazmina le escribiría: "¡Vive Dora , Vive!" (capítulo 14b).*
 
 ---
 
