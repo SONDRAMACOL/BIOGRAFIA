@@ -135,4 +135,5 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 4. ✅ **Hijos fallecidos:** César (asesinado en sept. de 1995; nunca se esclareció) y Jaime Eduardo (infarto, 2024). Coincide con la prensa de 2003, que hablaba de "ocho hijos, uno ya fallecido".
 
 ### Agregado el 6 dic. 2026
-- **18 sep. 2014, Cali:** su amiga Yazmina Jiménez, de Maracaibo, le escribe "Carta a mi hermana colombiana". Dice que Dora "lucha, se defiende de un percance de salud". Es la primera fecha que tenemos de la enfermedad (cap. 14b).
+- **18 sep. 2014, Cali:** su amiga Yazmina Jiménez, de Maracaibo, le escribe "Carta a mi hermana colombiana". Dice que Dora "lucha, se defiende de un percance de salud". (cap. 14b).
+- **2011 o 2012, Cali:** **diagnóstico.** Dora vive en El Refugio, con sangrado fuerte y dolores, esperando una cita. Sondra, que viene de Panamá a hacerse sus propios exámenes, pide cita para las dos en **Profamilia**. Entra con ella a la revisión: la remiten de inmediato a oncología, tiene un tumor, hay que hacer biopsia y empezar tratamiento. Sondra llama a Martha y a Magdalena. Días después, Gloria Consuelo escribe a sus hermanas; Dora le dijo que quería que **Dorita**, "mi compañerita", se fuera a estar con ella (cap. 12). Fuente: Sondra y el correo de Gloria Consuelo

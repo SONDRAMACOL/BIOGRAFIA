@@ -48,9 +48,7 @@ Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá
 
 ### "¡Vive Dora, Vive!"
 
-Desde septiembre de 2014 ya se sabía que estaba enferma. El 18 de ese mes, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)*
-
-[¿Cuándo le diagnosticaron la enfermedad? ¿Cómo la tomó?]
+Llevaba ya dos o tres años en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)*
 
 ### La última palabra
 

@@ -19,6 +19,7 @@
 
 ## 2. Sondra: tus recuerdos
 
+- [ ] **Profamilia:** ¿la fecha exacta (mes y año)? ¿Qué tipo de cáncer era? ¿Quieres que vaya lo de la carta de revolución solar? ¿Cuál de las tres formas de contar la frase de Dorita prefieres? (cap. 12)
 - [ ] **Tu primer recuerdo** de la casa de la esquina y de ella: qué edad tenías, con quién llegaste, qué viste y qué te dijo. Es lo único que le falta al prólogo.
 - [ ] **¿Cómo la llamabas?** (prólogo)
 - [ ] **La noche del velorio de Cesitar**, desde tu recuerdo, si quieres agregarla. (cap. 9)
@@ -37,6 +38,7 @@
 
 ## 4. Dorita
 
+- [ ] **2011 o 2012:** cuando a tu mamá le diagnosticaron el tumor, pidió que te fueras a estar con ella. ¿Te fuiste? ¿A dónde? ¿Cómo fueron esos años? ¿Apruebas que el libro cuente lo que ella dijo: "Dorita es mi compañerita"? (cap. 12)
 - [ ] **Bogotá:** las grabaciones a las que los llevaba, ¿eran de radio o de televisión? ¿Qué programa? (caps. 3 y 4)
 - [ ] **Cartagena:** ¿en qué año se fueron, y por qué? ¿Quiénes eran **Pedro Ángel y Marichal**? (caps. 3 y 4)
 - [ ] **El nombre "Alexandra":** ¿cuándo y por qué empezó a usarlo? (cap. 4)
@@ -48,6 +50,7 @@
 
 ## 5. Magdalena
 
+- [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
 - [ ] **El Conservatorio:** ¿cuál era, en qué ciudad, qué enseñaba y en qué años? (caps. 7 y 14)
 - [ ] **El pollo asado:** ¿ella comía y ustedes solo miraban y olían? (cap. 14)
 - [ ] **La tienda escolar:** ¿qué abuelita se la entregó? ¿Dónde quedaba el colegio República de Venezuela? (cap. 14)
@@ -84,11 +87,13 @@
 
 ## 10. Martica (Martha Cecilia)
 
+- [ ] **El día de Profamilia** (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
 - [ ] **Su relato** para el capítulo 14.
 - [ ] **José Hugo Sandoval:** ¿está de acuerdo con aparecer con su nombre en la anécdota de la guaca? ¿Quiere contar su versión? (cap. 8b)
 
 ## 11. Gloria Consuelo
 
+- [ ] **Tu correo a tus hermanas** cuando el diagnóstico (2011 o 2012): ¿apruebas que el libro cite dos frases? (cap. 12) La parte en que pedías que no te llamaran no va.
 - [ ] **Su relato** para el capítulo 14.
 - [ ] **Panamá:** ¿quiénes eran los amigos de su mamá allá? ¿Recuerda el recital de 1973, el disco o la visita de 2004 con Pérez Esquivel? (caps. 4 y 11)
 

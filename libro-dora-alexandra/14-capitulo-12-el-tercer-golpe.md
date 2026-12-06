@@ -3,7 +3,7 @@
 **Fuentes:** borrador de Sondra (3 dic. 2026); relato de Adriana Alexandra; cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
 **⚠️ Capítulo sensible:** la muerte de Jaimito nunca se aclaró. No se señala a nadie. Antes de publicar deben leerlo **Alba, Javier y Moniquita** (su madre y sus hermanos) y su novia de entonces, si la familia lo considera.
-**Período:** de 1980 (nace Jaimito) a 2014 (la enfermedad).
+**Período:** de 1980 (nace Jaimito) a 2011 o 2012 (el diagnóstico).
 
 ---
 
@@ -67,9 +67,38 @@ Adriana Alexandra la veía *"invencible, como un roble, que nada la podía doble
 
 Pero algo se había quedado adentro. La familia cree que, para entonces, su cuerpo ya empezaba a incubar el cáncer que se la llevaría. *"Me iré extinguiendo"*, había escrito ella misma, *"como cirio en portal de cementerio"*.
 
-[¿Qué tipo de cáncer era? ¿Cuándo se lo diagnosticaron? ¿Cómo lo enfrentó? ¿Siguió escribiendo o declamando estando enferma?]
-
 Cuando le dieron la noticia a Adriana Alexandra, en su cabeza solo pensaba: *"Mi abuela saldrá bien, no hay de qué preocuparse"*. Así la veían todos. Así se veía ella.
+
+### Profamilia
+
+> 📝 **Propuesta de redacción (6 dic. 2026).** Lo cuenta Sondra, en primera persona, porque ella estuvo ahí. Original en `material-original/relato-Sondra-y-correo-Gloria-Consuelo_diagnostico.md`. Ver las notas de tacto al final de la sección.
+
+Fue entre 2011 y 2012 [¿fecha exacta?]. Yo vivía en Panamá, pero cada año me hacía mis chequeos. Esa vez me llamaron del médico: algo había salido raro y tenían que repetirme los exámenes. Llamé a mi mamá, en Cali, para aprovechar el viaje, visitarla y hacérmelos allá, en Profamilia.
+
+Fue entonces cuando mi mamá me contó que mi tía estaba en la finca con un sangrado muy fuerte y con dolores, esperando a que le dieran una cita. Le dije que eso era muy peligroso, que no podía esperar: que pidiera cita para las dos y le mandara razón para que bajara a Cali cuando yo llegara.
+
+Así lo hicimos. Llegamos juntas a Profamilia. Me hicieron mis exámenes, y después entré con ella a su revisión. De una vez la remitieron a oncología. Tenía un tumor; había que hacerle una biopsia y empezar el tratamiento de inmediato.
+
+Ese día llamé a Martha y a Magdalena para que vinieran a acompañarnos.
+
+Allí empezó su lucha por vivir.
+
+### "Mija, yo las quiero a todas"
+
+A los pocos días, Gloria Consuelo les escribió a sus hermanas: *"es el momento de poner a prueba nuestra fe, nuestra hermandad y nuestro amor por el ser que permitió su vida para que nosotros viviéramos... si ella nos ve fortalecidas vamos a superar esto"*.
+
+En medio de todo, su mamá le había dicho:
+
+*"Mija yo las quiero a todas... las amo profundamente pero Dorita es mi compañerita yo prefiero que ella se venga a estar conmigo"*.
+
+Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. [¿Dorita se fue a vivir con ella? ¿Dónde, en la finca o en Cali?]
+
+> 💡 **Notas de tacto (propuesta para que Sondra decida):**
+> 1. **La frase de Dorita** va precedida de lo que Dora dijo primero: *"yo las quiero a todas... las amo profundamente"*. Así no se lee como una preferencia contra nadie, sino como lo que pide alguien enfermo: la compañía de siempre. Se corta antes de *"yo con ella siento más confianza"*, que es la parte que podría doler.
+> 2. **Otras opciones**, de menos a más reservada: (a) contarlo sin cita: "pidió que Dorita se viniera a estar con ella"; (b) dejarlo fuera del libro y guardarlo solo en el archivo de la familia.
+> 3. **Lo que no va:** la parte del correo en que Gloria Consuelo pide que no la llamen. Es sobre cómo ella misma lo vivía, no sobre Dora, y es suya.
+> 4. **Tus exámenes:** el texto solo dice que algo salió raro y había que repetirlos. Lo de la carta de revolución solar no lo puse; si quieres que vaya, se agrega.
+> 5. **Antes de imprimir**, esta sección la leen y la aprueban Gloria Consuelo (su correo), Dorita, Martha Cecilia y Magdalena.
 
 *(Continúa en el capítulo 13, Su nombre en la biblioteca.)*
 
@@ -83,5 +112,5 @@ Cuando le dieron la noticia a Adriana Alexandra, en su cabeza solo pensaba: *"Mi
 4. **Después de 2002:** ¿Jaimito vivía con su abuela, o la acompañaba desde su casa?
 5. **¿Cómo vivió Dora esa muerte?** ¿Dejó de presentarse otra vez? ¿Escribió algo para él?
 6. **De 2005 a 2014:** ¿dónde vivía? ¿Qué hacía? ¿Siguió declamando?
-7. **La enfermedad:** ¿qué tipo de cáncer? ¿Desde cuándo? ¿Cómo la enfrentó?
+7. **La enfermedad:** ✅ diagnóstico en Profamilia, Cali, entre 2011 y 2012 (relato de Sondra). ¿Fecha exacta? ¿Qué tipo de cáncer era? ¿Qué tratamiento recibió, y dónde? ¿Dorita se fue a vivir con ella? ¿Siguió escribiendo o declamando estando enferma?
 8. **¿El nombre de Lisandro Meza** está bien escrito así? (En el borrador aparece "Lisandro Mesa".)
