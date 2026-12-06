@@ -25,3 +25,13 @@ Gracias, mamá, por tanto amor, por tus enseñanzas, por tu ejemplo y por el pri
 
 Tu presencia permanece en mi corazón, tu ejemplo ilumina mi camino y tu recuerdo será siempre motivo de infinito amor y agradecimiento.
 ```
+
+## Segundo texto: "Ella decidió morir el 12" (7 dic. 2026)
+
+Enviado por Sondra, firmado "Relato de Martha Izquierdo". Tal cual llegó:
+
+```
+Ella decidió morir el 12. Era el día  en que Cesitar nació un 12 - pero en diciembre. Ella no quiso morir en diciembre, ese u2ltimo diciembre de 2014, el 12 nos reunió a todos, como para despedirse. El 12 de enero de 2015, a las 9:20 pm partió, que creemos lo hizo como un acto de unión con nuestro hermano Cesitar que se supone que a esa hora, mas o menos - según la autopsia - murió. Relato de Martha Izquierdo
+```
+
+En el libro solo se corrigió "u2ltimo", un error de teclado, por "último", y se quitó el doble espacio. Las palabras son las mismas.

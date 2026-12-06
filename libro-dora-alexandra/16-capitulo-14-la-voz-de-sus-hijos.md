@@ -154,7 +154,11 @@ Gracias, mamá, por tanto amor, por tus enseñanzas, por tu ejemplo y por el pri
 
 Tu presencia permanece en mi corazón, tu ejemplo ilumina mi camino y tu recuerdo será siempre motivo de infinito amor y agradecimiento.
 
-> 📝 **Fuente:** texto de Martha Cecilia, enviado por Sondra el 7 dic. 2026 (`material-original/relato-Martha-Cecilia_Una-guerrera-hasta-el-final.md`). Por pedido de Sondra va **con sus palabras exactas**, sin ninguna corrección.
+**Ella decidió morir el 12**
+
+Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en diciembre. Ella no quiso morir en diciembre, ese último diciembre de 2014, el 12 nos reunió a todos, como para despedirse. El 12 de enero de 2015, a las 9:20 pm partió, que creemos lo hizo como un acto de unión con nuestro hermano Cesitar que se supone que a esa hora, mas o menos - según la autopsia - murió.
+
+> 📝 **Fuente:** textos de Martha Cecilia, enviados por Sondra el 7 dic. 2026 (`material-original/relato-Martha-Cecilia_Una-guerrera-hasta-el-final.md`). Por pedido de Sondra va **con sus palabras exactas**, sin ninguna corrección (en el segundo texto solo se arregló "u2ltimo", un error de teclado).
 
 ---
 

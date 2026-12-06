@@ -97,7 +97,9 @@ Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer. Tenía sete
 
 La enfermedad había vuelto con fuerza: ya le habían tenido que quitar un riñón, y comprometía varios órganos. En la última cita, el médico le preguntó si sabía lo que le esperaba. *"Sí, doctor. No tengo miedo"*, le dijo. *"Lo único que me duele es dejar a mis hijos"*.
 
-Murió acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Martha lo cuenta con sus propias palabras en el capítulo 14.
+El 12 de diciembre de 2014, día en que César habría cumplido cincuenta y dos años, los reunió a todos, como para despedirse. No quiso morir en diciembre.
+
+Murió un mes después, el 12 de enero de 2015, a las 9:20 de la noche, acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
 
 ### Lo que escribió la ciudad
 
