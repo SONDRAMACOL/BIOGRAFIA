@@ -47,7 +47,8 @@
 | **12**, El tercer golpe | ❓ Foto de Jaimito con su abuela | Media | Solo si la familia lo desea |
 | **13**, Su nombre en la biblioteca | ❓ El acto de la biblioteca (2014) | Completa | Pendiente de conseguir |
 |  | F9, tarjeta del primer aniversario | Media | Con *Amigo mío* |
-| **14**, La voz de sus hijos | ❓ Dora con sus hijos | Completa | Pendiente de conseguir |
+| **14**, La voz de sus hijos | ❓ Dora con sus hijos | Completa | Pendiente de conseguir. F43 (Dorita, 2014) junto a su voz, a media página |
+| **14b**, La voz de sus amigos | F35, Dora, Dorita y Yazmina en Cali (15 sep. 2014) | Media | Junto a la carta de Yazmina. Si aparece una foto con Julio Yao, otra media página |
 | **15**, Mi yaya | F13, el árbol genealógico pintado en la pared | Completa | Toda la familia en una pared |
 |  | ❓ Dora con nietos en la finca, o con Nicolle y Alejandro | Media | Pendiente de conseguir |
 | **16**, Su obra | Facsímil de una hoja mecanografiada firmada "Yajaira" | Media | Su máquina y su firma |

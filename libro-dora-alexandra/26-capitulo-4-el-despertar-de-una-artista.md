@@ -47,7 +47,7 @@ En 1965, con veintidós años y cinco hijos, debutó como declamadora en **Medel
 
 Después de 1967, la familia se fue a Cartagena. Allí Dora trabajó en **Extensión Cultural**, donde llegó a dirigir el Departamento de Teatro.
 
-Y allí, según Dorita, *"nació como declamadora"*: en el estudio de **Pedro Ángel y Marichal** [¿nombres completos?], donde se reunían una vez por semana poetas, músicos y artistas. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
+Y allí, según Dorita, *"nació como declamadora"*: en el estudio de los maestros cartageneros **Pedro Ángel González y Juan Marichal** (nombres según el perfil de José López Ebratt), donde se reunían una vez por semana poetas, músicos y artistas. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
 
 En Cartagena ganó el **primer lugar del Encuentro Nacional de Declamadores "Luis Carlos López"** [⚠️ ¿1967 o 1971? Las fuentes no coinciden]. Era el premio del poeta de la ciudad, el de los *"zapatos viejos"*.
 
@@ -121,7 +121,9 @@ En 2003 se lo dijo a un periodista de Palmira en una frase: *"Ser poeta es lo qu
 1. **Bellas Artes y el teatro:** ¿en qué años? ¿Qué obras hizo con Campitos o con el Teatro Popular Ambulante?
 2. **El nombre "Alexandra":** ¿cuándo y por qué?
 3. **Medellín, 1965:** ¿cómo llegó allí? ¿Qué pasó con De Greiff?
-4. **Pedro Ángel y Marichal:** ¿quiénes eran?
+4. ✅ **Pedro Ángel González y Juan Marichal** (perfil de José López Ebratt). ¿Dónde quedaba el estudio?
+11. **El año del disco:** la ficha de Discogs dice **1974**; el libro dice 1973. ¿La carátula o la etiqueta tienen el año?
+12. **"Un segundo lugar en el Internacional de Declamación Bogotá siendo apenas una adolescente"**, dice el perfil de López Ebratt. En 1975 tenía 32 años. ¿Es el mismo concurso, o hubo otro antes?
 5. **Caracas, 1972:** ¿cómo fue lo de Berta Singerman?
 6. **El disco:** la lista de los diez poemas, y la transcripción de YouTube.
 7. **Los viajes:** ¿quién cuidaba a los niños? ¿Viajaba sola?

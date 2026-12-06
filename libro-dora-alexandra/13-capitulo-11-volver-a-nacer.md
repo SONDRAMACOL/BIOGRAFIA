@@ -66,6 +66,8 @@ Y en su tiempo libre, contaba la periodista, se dedicaba a plantar, a pintar y a
 
 Tres meses después, en diciembre de 2003, Dora viajó a **Chinú, Córdoba**, al XI Encuentro Nacional de Declamadores y Poetas. Volvió con el **primer lugar** y con un título: **Docente Emérita del Encuentro**. [¿Qué poema declamó? ¿Quién la acompañó?]
 
+[⚠️ El perfil de José López Ebratt dice que en Chinú la premiaron **dos veces** como mejor declamadora, y que la segunda ganó el primer lugar en la categoría especial **"Ganador de Ganadores"**, frente a maestros como Uriel Salazar. ¿En qué años? Hay que confirmarlo con los diplomas.]
+
 La que había pasado años sin pisar un escenario era ahora la maestra de los demás.
 
 ### Panamá, treinta y un años después

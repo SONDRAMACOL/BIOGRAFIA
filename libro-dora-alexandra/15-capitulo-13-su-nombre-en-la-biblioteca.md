@@ -44,11 +44,17 @@ Lo vio en vida. Faltaban dos meses para su muerte.
 
 Entre los que estuvieron ese día había un viejo amigo que llegó desde Panamá: **Julio Yao**, el poeta de *Lloras, Panamá querida*. Cuarenta y dos años después de conocerse, él la acompañó en el homenaje y en sus últimos días. Lo escribió así: *"un homenaje grandioso que su país le hizo en vida, como debe ser todo homenaje"*.
 
+Según el perfil de José López Ebratt, el que lideró el reconocimiento fue el escritor y concejal **Aldemar Ramírez Cuartas**, el mismo que dos meses después entregaría a la familia la resolución de duelo del Concejo. El Barney Materón lo dirigía entonces el investigador y actor **Mauricio Capelli**.
+
 [⚠️ Yao fecha el homenaje el 8 de noviembre; la resolución de la Alcaldía, el 7. ¿Asistió ella al acto? ¿Pudo hablar o declamar? ¿Hay fotos o video?]
 
 ### "¡Vive Dora, Vive!"
 
-Llevaba ya dos o tres años en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)*
+> 📷 **Foto F35 o F36:** Dora con Yazmina (y Dorita), en Cali, el 15 de septiembre de 2014.
+
+Llevaba ya dos o tres años en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y el gestor cultural José López Ebratt les tomó fotos: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
+
+El 13 de octubre le escribió otro amigo, Marco Fidel Orozco Casallas: *"en estos días admiro tu valentía para asumir con humildad tu destino"*. Y terminaba: *"respira con satisfacción"*. *(También en el capítulo 14b.)*
 
 ### La última palabra
 

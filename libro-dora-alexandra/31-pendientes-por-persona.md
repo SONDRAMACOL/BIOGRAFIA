@@ -40,10 +40,11 @@
 
 - [ ] **2011 o 2012:** cuando a tu mamá le diagnosticaron el tumor, pidió que te fueras a estar con ella. ¿Te fuiste? ¿A dónde? ¿Cómo fueron esos años? ¿Apruebas que el libro cuente lo que ella dijo: "Dorita es mi compañerita"? (cap. 12)
 - [ ] **Bogotá:** las grabaciones a las que los llevaba, ¿eran de radio o de televisión? ¿Qué programa? (caps. 3 y 4)
-- [ ] **Cartagena:** ¿en qué año se fueron, y por qué? ¿Quiénes eran **Pedro Ángel y Marichal**? (caps. 3 y 4)
+- [ ] **Cartagena:** ¿en qué año se fueron, y por qué? ✅ Pedro Ángel González y Juan Marichal (perfil de López Ebratt). (caps. 3 y 4)
+- [ ] **El CD *Entre el corazón y la piel*:** según el perfil de López Ebratt, hiciste con tu mamá un montaje cantodeclamado de *Angelitos negros*. ¿De qué año es? ¿Tienes el CD o el audio? (caps. 4 y 16b)
 - [ ] **El nombre "Alexandra":** ¿cuándo y por qué empezó a usarlo? (cap. 4)
 - [ ] **Los viajes por América:** ¿quién cuidaba a los ocho? (cap. 4)
-- [ ] **Isabel:** ¿quién era? ¿En qué año fue la hipoteca? ¿Ese "último diciembre" fue el de 2014? ¿Tu papá nunca lo supo? Y la frase "lo supieron en centro In okay", que llegó mal en la transcripción: ¿qué querías decir? (cap. 14)
+- [ ] **Isabel:** ¿quién era? ¿En qué año fue la hipoteca? ¿Ese "último diciembre" fue el de 2014? ¿Tu papá nunca lo supo? Y la frase "lo supieron en centro In okay", que llegó mal en la transcripción: ¿qué querías decir? ¿Era **"en el Centro In"**, la tertulia de **Isabel Luna**? ¿Esa Isabel es la de la hipoteca? (cap. 14)
 - [ ] **La Fiscalía:** tú recuerdas que fue dos años después de la muerte de César; Magdalena, que fue al mes. ¿Pudieron ser dos veces? (cap. 9)
 - [ ] **Los poemas de los siete años de silencio:** ¿dónde están? ¿*Poema de ausencia* es de esa época? (caps. 10 y 16)
 - [ ] **Algo que tu papá enseñaba:** ¿qué materias? (caps. 2 y 10)
@@ -214,6 +215,29 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **¿Por qué la carta está fechada en Cali?** ¿Vivía allá, o vino a acompañar a Dora?
 - [ ] **¿Tiene fotos con Dora,** o algún recuerdo más que quiera contar?
 
+## 19d. José López Ebratt (gestor en artes y productor)
+
+✅ Le envió a Sondra en agosto de 2024 un perfil de Dora, fotos de poemas, enlaces y videos. En 2014 tomó o reenvió las fotos de Dora con Yazmina en Cali (F35 a F44).
+
+- [ ] **¿Escribió él el perfil** "Dora Alexandra Pinto de Izquierdo, por siempre la maestra de la declamación latinoamericana"? ¿Se publicó en algún lugar? ¿Se puede citar?
+- [ ] **¿Quién tomó las fotos** del 15 sep. 2014? ¿Quién es **Camilo**, el joven de la foto F41?
+- [ ] **Los videos y los audios** que consiguió: ¿puede mandar los archivos? Desde aquí no se pueden abrir YouTube ni Facebook.
+- [ ] **Su testimonio** como alumno o colega, si quiere (cap. 7).
+- [ ] **Datos del perfil para confirmar:** Chinú dos veces y "Ganador de Ganadores" frente a Uriel Salazar; un segundo lugar en Bogotá "siendo apenas una adolescente"; Víctor Lerma "Nemesio"; la Tertulia Centro In de Isabel Luna; la lista de alumnos.
+
+## 19e. Marco Fidel Orozco Casallas (amigo de Dora)
+
+✅ Su carta del 13 oct. 2014 va exacta en el cap. 14b.
+
+- [ ] **¿Quién es?** ¿Cómo conoció a Dora? ¿Vive? Hace falta su permiso para publicarla.
+
+## 19f. Fotos y enlaces nuevos (carpeta de Gmail)
+
+- [ ] **F45:** foto de un acto oficial con tres personas frente a la bandera de Colombia y otra verde y amarilla con un escudo. ¿Quiénes son? ¿El señor de la izquierda es **Julio Yao**? ¿La señora de rosado es Dora? ¿Dónde y cuándo fue?
+- [ ] **F46:** Dora declamando, en blanco y negro (miniatura de un video de YouTube, baja resolución). ¿Alguien tiene la foto original?
+- [ ] **Páginas que no se pudieron abrir desde aquí:** la ficha de Discogs del LP (la lista de los 10 poemas debe estar allí), El Periódico de Panamá, Ensartaos, Centro Cultural Sol, el blog y los videos. Sondra: copia y pega el texto, o toma capturas de pantalla. Lista completa de enlaces en `material-original/indice-carpeta-gmail_PROYECTO-DORA-ALEXANDRA-POR-SIEMPRE.md`.
+- [ ] **El enlace de Facebook de la "Coordinadora Victoriano Lorenzo"** no llegó en el correo de Gloria Consuelo.
+
 ## 20. Permisos y revisiones antes de imprimir
 
 - [ ] **Autorización escrita de los hijos** para publicar la obra de Dora.
@@ -222,5 +246,6 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Que los hijos lean** *Heme aquí* y *Tatuaje* antes de que vayan completos. (caps. 5 y 16)
 - [ ] **Permiso de Julio Yao**, o de sus herederos, para publicar completos los poemas del disco.
 - [ ] **Permiso de Yazmina Jiménez**, o de su familia, para publicar su carta (cap. 14b).
+- [ ] **Permiso de Marco Fidel Orozco Casallas** para su carta (cap. 14b), y de José López Ebratt para citar su perfil y usar sus fotos de 2014.
 - [ ] **Revisión legal** de los capítulos 9 (César y el F2), 12 (Jaimito) y 8b (la guaquería), y de las citas de autores protegidos (16b y apertura del 8).
 - [ ] **La familia de Lili Turner** (cap. 6).

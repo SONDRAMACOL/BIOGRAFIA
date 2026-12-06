@@ -1,6 +1,6 @@
 # Capítulo 14b: La voz de sus amigos (borrador 2)
 
-> 💡 **Antes:** "La voz de un amigo: Julio Yao". Con la carta de Yazmina Jiménez, el capítulo recoge a los amigos que le escribieron. Si llegan más cartas, van aquí, en orden de fecha.
+> 💡 **Antes:** "La voz de un amigo: Julio Yao". Con las cartas de Yazmina Jiménez y de Marco Fidel Orozco, el capítulo recoge a los amigos que le escribieron. Si llegan más cartas, van aquí, en orden de fecha.
 
 **Fuentes:** la carta de Yazmina Jiménez (Cali, 18 sep. 2014; `material-original/carta-Yazmina-Jimenez_2014.md`), compartida por Sondra el 6 dic. 2026, con la instrucción de incluirla literalmente; y dos textos que Julio Yao Villalaz le envió a la familia (Sondra los compartió el 5 dic. 2026). Originales en `material-original/carta-Julio-Yao_las-garzas.md` y `material-original/texto-Julio-Yao_Canto-a-Camilo-Torres.md`.
 **Regla editorial (Sondra, 5 y 6 dic. 2026):** las cartas de los amigos van **exactas**. Julio Yao está vivo y vive en Panamá; la carta de Yazmina va literal, con su voseo, sus espacios y su puntuación. **Sus palabras van exactas**, sin corregir nada: ni ortografía, ni puntuación, ni fechas. Las aclaraciones van en notas del editor, al final, fuera de su texto.
@@ -11,7 +11,7 @@
 - Los dos poemas de Ricardo Miró que cita (*Garzas cautivas* y *La última gaviota*) son de **dominio público**: Miró murió en 1940.
 - El texto de Camilo Torres habla del ELN y de "la revolución colombiana". Va porque son sus palabras y su testimonio, no la posición de la familia. Ver la nota del capítulo 7.
 
-**Fotos candidatas:** F14, Dora en la moto con su amiga Yazmina ✅ (es la misma Yazmina Jiménez, confirmado por Sondra el 6 dic. 2026). Iría a página completa en el cap. 6, así que aquí podría ir un recorte o una remisión; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
+**Fotos candidatas:** ⭐ F35 (Dora, Dorita y Yazmina en Cali, 15 sep. 2014, tres días antes de la carta) o F36 (Dora y Yazmina, la misma tarde), a media página junto a la carta de Yazmina; F14, Dora en la moto con su amiga Yazmina ✅ (es la misma Yazmina Jiménez, confirmado por Sondra el 6 dic. 2026). Iría a página completa en el cap. 6, así que aquí podría ir un recorte o una remisión; Dora con Julio Yao, si existe [¿hay alguna?]; o la carátula de *Lloras, Panamá querida* (F4).
 
 ---
 
@@ -145,11 +145,35 @@ Besos para ustedes, y mi mayor respeto a la memoria de  don Jaime y Julio César
  
 -  Julio Yao Villalaz  -
 
+#### La respuesta de los hijos
+
+*Los ocho hijos le contestaron a Julio Yao con una carta de agradecimiento, cuando su madre todavía vivía. Va tal como la escribieron.*
+
+Buena Tarde Señor Julio:
+
+En representacion de mis hermanos y de mis seres queridos en el cielo ( Papa' y Cesar) no podiamos dejar que la emocion que nos produce leer esta carta pasara sin ser manifestada....
+
+Son una cantidad de sentimientos encontrados que hacen que nuestro corazon se recoja y nuestros ojos se humedezcan ......E que un ser tan grande como usted ... con ese espiritu convativo y de hermandad ... de desprendimiento y solidadridad se inspire en nuestra madre para manifestarse.
+
+Es el reconocimiento que siempre debemos hacer de la acertada y afortunada eleccion que hicimos al escoger una madre que nos ha llenado de orgullo- aprendizaje continuo- ejemplo de tenacidad, amor incondicional, humildad, inteligencia y que hasta el momento Dios nos bendice teniendola a nuestro lado.
+
+Es el placer y la tranquilidad que nos ilumina la sonrisa cuando sentimos que todavia hay gente como ustedes siempre dispuestos a contribuir en la transformacion de este camino en la vida....
+
+y es sencillamente el mas grande sentimiento de gratitud con la vida porque esos dos seres que un dia se juntaron para permitirnos vivir en este planeta fueron la convinacion perfecta .
+
+Señor Julio gracias ........ Madre te amamos por encima de este plano terrenal - Padre te dejaste pezcar por la que era.
+
+JAIME EDUARDO- DORA LICE- HECTOR HERNAN- MARTHA CECILIA - MARIA MAGDALENA . GLORIA CONSUELO- LUIS CARLOS IZQUIERDO
+
+Y EN REPRESENTACION DEL CIELO. JULIO CESAR Y JAIME IZQUIERDO ( QEPD)
+
+> 📝 Original en `material-original/carta-de-los-hijos-a-Julio-Yao_Agradecimiento.md`. Va exacta, como un documento. Si la familia prefiere, se corrigen las tildes y la ortografía con su aprobación.
+
 ---
 
 ### Canto a Camilo Torres
 
-*Texto escrito por Julio Yao hacia febrero de 2022.*
+*Columna de Julio Yao publicada en* La Estrella de Panamá *hacia febrero de 2022, firmada "Asesor de Política Exterior y poeta".*
 
 El 3 de febrero de 2022 se cumplió otro aniversario del natalicio del sacerdote Camilo Torres. Del Ejército de Liberación Nacional (ELN), Camilo murió el 15 de febrero de 1966, tratando de tomar el arma de un soldado colombiano de la Quinta Brigada.
 
@@ -187,7 +211,7 @@ Panamá, febrero 1966 y septiembre de 1972.
 
 ## II. Yazmina Jiménez
 
-*Amiga de Dora, de Maracaibo (Venezuela). Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
+*Dramaturga venezolana, de Maracaibo, amiga de Dora. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Cuatro meses después, Dora murió.*
 
 Cali , Colombia , 18 de Septiembre de 2014.
 
@@ -216,11 +240,19 @@ Maracaibo -Venezuela
 
 ---
 
+## III. Marco Fidel Orozco Casallas
+
+*Amigo de Dora. Le escribió este correo el 13 de octubre de 2014, tres meses antes de su muerte.* [¿Quién era? ¿De dónde la conocía?]
+
+Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, una gran artista, una gran persona y una gran mujer. Sos una mama grande; abarcas la extensa historia de amor por tu familia; tu fantasía de guardar contra natura todos tus hijos en tu seno, logró que ellos te lleven en lo más profundo de sus corazones, atados por la admiración de tu tesón con tus proyectos. Eres una gran artista: Siempre me asombras con el alcance de tus manos, la plasticidad, la fuerza, la determinación para moldear tus decisiones y obras; más me maravilla el juego de tu palabra; disfrutas de llevarla a todos los rincones de la condición humana. Eres una gran persona; en estos días admiro tu valentía para asumir con humildad tu destino; he aprendido mucho de vos; nos das "sopa y seco" con tu capacidad para asumirte en comprensión y esperanza; fluyes atendiendo a la conciencia de este turbulento momento con ejemplar claridad y aceptación buscando la paz del amor por encima del dolor. Eres una mujer muy grande, no dejas de crear, de cuidar y de animar a los tuyos, a la naturaleza que te rodea, a los que llegan a tu puerta, pero sobre todo eres una gran mujer porque te mantienes hermosa, atractiva, poseedora desde tu espíritu femenino. Le diste continuidad al compromiso con tu compañero de proyecto de vida y lograste la mayor parte de las metas que se trazaron juntos, me lo imagino orgulloso de ti.. Serán eternos sus amores.. Tus logros que son voluminosos; todo ello como tus pecados, tus desaciertos o tus equivocaciones es escuela rica de aprendizajes para quienes hemos decidido aprender de ti. Te siento tranquila porque haz sembrado más de un árbol, haz entregado hijos al servicio de la obra creadora y haz escrito en abundancia para dignificar tu alma. Te amo mi gran amiga de causas nobles y soberbias convicciones, respira con satisfacción. Marco Fidel.
+
+---
+
 ## Notas del editor
 
 *(Van al final del capítulo, o como notas al pie. No modifican el texto de Julio Yao.)*
 
-1. **"Julio César":** en la despedida de "Las garzas", Julio Yao se refiere a **César Augusto**, "Cesitar", el hijo de Dora que murió a los 32 años. [⚠️ Confirmar con la familia: ¿él lo llamaba así, o era su nombre completo?]
+1. **"Julio César":** en la despedida de "Las garzas", Julio Yao se refiere a **Cesitar**, el hijo de Dora que murió a los 32 años. Los mismos hijos firman su carta de respuesta "en representación del cielo" por **"JULIO CESAR"**. [⚠️ Confirmar su nombre completo: ¿Julio César Izquierdo Pinto?]
 2. **"Don Jaime":** el profesor Jaime Izquierdo, esposo de Dora, que murió en 2002.
 3. **Fecha y lugar de la muerte:** Julio Yao escribe "el 15 de enero de 2015 en Cali". Según los documentos de la familia y las resoluciones del Concejo y de la Alcaldía, Dora Alexandra murió el **12 de enero de 2015 en Palmira**.
 4. **Fecha del homenaje:** Julio Yao escribe "el 8 de noviembre de 2014". La resolución de la Alcaldía de Palmira lo fecha el **7 de noviembre de 2014**.
@@ -235,7 +267,8 @@ Maracaibo -Venezuela
 
 ## Preguntas
 
-0. **Sobre Yazmina Jiménez:** ✅ es la misma de la foto de la moto (F14). ¿Cómo y cuándo se conocieron, en Maracaibo? ¿Vive? ¿Hay contacto con ella para pedirle permiso? ¿Cómo llegó la carta a la familia?
+0. **Sobre Yazmina Jiménez:** ✅ es la misma de la foto de la moto (F14). ✅ Estuvo con Dora en Cali el 15 de septiembre de 2014 (fotos F35 a F44, enviadas por José López Ebratt), tres días antes de escribir la carta; José la reenvió a amigos y familia. ¿Cómo y cuándo se conocieron, en Maracaibo? ¿Vive? ¿Hay contacto con ella para pedirle permiso?
+0b. **Sobre Marco Fidel Orozco Casallas:** ¿quién era? ¿Vive? Hace falta su permiso.
 
 1. **Para Julio Yao:** ¿autoriza publicar los dos textos completos, y las décimas del *Canto a Camilo Torres*? ¿Tiene los textos completos de los diez poemas del disco, y el orden en que van? ¿Tiene fotos con Dora?
 2. **Para Julio Yao:** ¿en qué fecha escribió "Las garzas"? ¿Dónde se publicó el texto de Camilo Torres?

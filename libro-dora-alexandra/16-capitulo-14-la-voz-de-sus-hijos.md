@@ -77,7 +77,7 @@ Precisamente con ese secreto me enseñó el valor de la amistad. Y eso fue lo qu
 
 Hoy le diría que tenía mucha razón en valorar a los amigos, los que están contigo en las buenas y en las malas. Muchos de sus amigos, que hoy son mis amigos, lo confirman.
 
-> 📝 **Fuente:** mensajes de WhatsApp de Dorita a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la puntuación y algunas palabras de la transcripción ("lo supieron en centro In okay" se leyó como "lo supieron todos cuando"). Dorita debe confirmar esa frase.
+> 📝 **Fuente:** mensajes de WhatsApp de Dorita a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la puntuación y algunas palabras de la transcripción ("lo supieron en centro In okay" se leyó como "lo supieron todos cuando"). ⚠️ **Nueva pista:** el perfil de José López Ebratt menciona la **Tertulia Centro In de la maestra Isabel Luna**. Puede que Dorita dijera "lo supieron en el Centro In", y que **Isabel** sea Isabel Luna. Preguntarle a Dorita antes de cambiar nada. Dorita debe confirmar esa frase.
 
 ---
 

@@ -39,7 +39,7 @@ Proyecto coordinado por su sobrina, Sondra.
 | `29-capitulo-8-sus-manos-la-empresaria.md` | **Borrador del capítulo 8**, Sus manos: la empresaria |
 | `30-capitulo-8b-dora-la-guaquera.md` | **Borrador del capítulo 8b**, Dora, la guaquera |
 | `31-pendientes-por-persona.md` | ⭐ **Lista única de pendientes, por persona**, lista para mandar por WhatsApp |
-| `32-capitulo-14b-la-voz-de-sus-amigos.md` | Capítulo 14b, borrador 2, «La voz de sus amigos»: las cartas de Julio Yao ("Las garzas" y el *Canto a Camilo Torres*) y de Yazmina Jiménez (2014), con sus palabras exactas y notas del editor |
+| `32-capitulo-14b-la-voz-de-sus-amigos.md` | Capítulo 14b, borrador 2, «La voz de sus amigos»: las cartas de Julio Yao ("Las garzas" y el *Canto a Camilo Torres*), la respuesta de los hijos, y las de Yazmina Jiménez y Marco Fidel Orozco (2014), con sus palabras exactas y notas del editor |
 | `material-original/` | Escaneos y documentos originales, sin modificar |
 | `fotos/` | Fotos sueltas |
 

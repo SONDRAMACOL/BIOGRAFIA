@@ -38,7 +38,7 @@
 
 ## Regla de los testimonios (Sondra, 5 dic. 2026)
 
-- **Palabras exactas:** Julio Yao, Yazmina Jiménez (literal), María Catalina y Adriana Alexandra ("Adrianita"). Sus textos van como los escribieron. Solo se corrigen erratas evidentes (una palabra repetida, una tilde), y cada cambio queda anotado para que la persona lo apruebe. Las aclaraciones van en notas del editor, fuera de su texto.
+- **Palabras exactas:** Julio Yao, Yazmina Jiménez (literal), Marco Fidel Orozco, la carta de los hijos a Yao, María Catalina y Adriana Alexandra ("Adrianita"). Sus textos van como los escribieron. Solo se corrigen erratas evidentes (una palabra repetida, una tilde), y cada cambio queda anotado para que la persona lo apruebe. Las aclaraciones van en notas del editor, fuera de su texto.
 - **Los demás:** se les puede ayudar a redactar "algo más bello", siempre a partir de lo que contaron y sin inventar hechos. El original queda guardado en `07-relatos-editados.md`, y cada persona aprueba su versión antes de imprimir.
 
 ## Regla de los capítulos

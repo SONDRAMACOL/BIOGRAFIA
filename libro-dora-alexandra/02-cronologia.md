@@ -137,3 +137,11 @@ Los datos marcados con ⚠️ tienen contradicciones o dudas y deben confirmarse
 ### Agregado el 6 dic. 2026
 - **18 sep. 2014, Cali:** su amiga Yazmina Jiménez, de Maracaibo, le escribe "Carta a mi hermana colombiana". Dice que Dora "lucha, se defiende de un percance de salud". (cap. 14b).
 - **2011 o 2012, Cali:** **diagnóstico.** Dora vive en El Refugio, con sangrado fuerte y dolores, esperando una cita. Sondra, que viene de Panamá a hacerse sus propios exámenes, pide cita para las dos en **Profamilia**. Entra con ella a la revisión: la remiten de inmediato a oncología, tiene un tumor, hay que hacer biopsia y empezar tratamiento. Sondra llama a Martha y a Magdalena. Días después, Gloria Consuelo escribe a sus hermanas; Dora le dijo que quería que **Dorita**, "mi compañerita", se fuera a estar con ella (cap. 12). Fuente: Sondra y el correo de Gloria Consuelo
+- **Cartagena:** el estudio de las tertulias era de los maestros **Pedro Ángel González y Juan Marichal** (perfil de José López Ebratt).
+- **Chinú:** según el mismo perfil, ganó **dos veces** como mejor declamadora en el Encuentro Nacional de Declamadores; la segunda, el primer lugar en la categoría especial **"Ganador de Ganadores"**, frente a Uriel Salazar. ⚠️ Confirmar años.
+- **Otros datos del perfil (por confirmar):** el CD *Entre el corazón y la piel*, con Dorita (*Angelitos negros*, cantodeclamado); la Tertulia Centro In de Isabel Luna, con Víctor Lerma "Nemesio"; amiga de Mariela del Nilo; su mayor influencia, Berta Singerman; la biblioteca, liderada por el concejal Aldemar Ramírez Cuartas.
+- **Año Nuevo de 2012:** Julio Yao escribe "Las garzas"; los hijos le responden con una carta de agradecimiento, firmada también "en representación del cielo" por **Julio César** y Jaime Izquierdo.
+- **15 sep. 2014, Cali:** Yazmina Jiménez, Dorita y José López Ebratt con Dora (fotos F35 a F44).
+- **13 oct. 2014:** carta de Marco Fidel Orozco Casallas, "respira con satisfacción".
+- **El LP:** Discogs lo fecha en **1974** (ficha r14212073, "Julio Yau, Dora Alexandra, Gentil Montaña"). ⚠️ El libro dice 1973.
+- **Fuente del texto de Camilo Torres:** columna de Julio Yao en *La Estrella de Panamá*, hacia feb. 2022.

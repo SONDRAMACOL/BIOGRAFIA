@@ -71,6 +71,30 @@ Hay **muchas fotos del mismo lugar**. Para el libro bastan **3 o 4**, que cuente
 
 ---
 
+## 6. Fotos nuevas de la carpeta de Gmail (6 dic. 2026)
+
+**Cali, 15 de septiembre de 2014.** José López Ebratt las envió ese día a amigos y familia, con el asunto "Fotos Yazmina con Dora Alexandra en Cali-Colombia". Tres días antes de la carta de Yazmina. Dora: blusa a rayas moradas. Yazmina: sombrero de paja y camisa a cuadros. Dorita: turbante y vestido africano (identificada por el nombre de los archivos). Las que venían de lado ya se enderezaron.
+
+| Foto | Descripción | ¿Sirve? | Capítulo |
+|---|---|---|---|
+| F35 | Dora, Dorita y Yazmina, abrazadas | ⭐ La mejor del grupo | 14b o 13 |
+| F36 | Dora y Yazmina, sentadas, mirando a la cámara | ✅ Nítida | 14b |
+| F37 | Yazmina gesticula hablando; Dora la escucha | ✅ Muy viva | 14b |
+| F38 | Yazmina, José López Ebratt y Dora | ✅ | Archivo |
+| F39 | Yazmina y Dora (movida) | ❌ Repite F36 | — |
+| F40 | Dora con una taza azul | ✅ Retrato del último año | 13 |
+| F41 | Camilo [¿quién?], Dora y Yazmina | ✅ | Archivo |
+| F42 | Dorita, Dora y Yazmina | ❌ Repite F35 | — |
+| F43 | Dorita, de cuerpo entero, con vestido africano | ✅ | 14 (voz de Dorita) |
+| F44 | Dorita y Yazmina | ✅ | Archivo |
+
+**Otras:**
+
+| Foto | Descripción | ¿Sirve? | Pregunta |
+|---|---|---|---|
+| F45 | Acto oficial: un señor de traje y corbata azul, un hombre más joven y una señora de rosado, ante la bandera de Colombia y otra verde y amarilla con escudo | ⚠️ Desenfocada | ¿Quiénes son? ¿Es Julio Yao? ¿Es Dora? |
+| F46 | Dora declamando, blanco y negro, mano en alto | ⭐ El gesto es perfecto, pero es una miniatura de YouTube (660 × 371) | ¿Hay original en alta resolución? |
+
 ## Resumen
 
 - **Imprescindibles (⭐):** F22, F29, F19, F6, F4, F15, F14, F1, F2, F13, F27 (y F7 y F5 si se confirma que son obra suya).
