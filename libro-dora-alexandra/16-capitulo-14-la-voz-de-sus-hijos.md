@@ -214,6 +214,10 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 **Un recuerdo que nadie más tiene.** El 10 de noviembre de 1992, en La Villa de Los Santos, en la conmemoración del Primer Grito de Independencia de 1821, la recibieron con pancartas de su tamaño real. Y cuando entramos a la iglesia, o al recinto donde se iba a presentar, el pueblo se arrodilló y gritaba: *"¡Te amamos, Dora Alexandra!"*. Nunca lo olvidaré. Fue maravilloso.
 
+**Mi primera comunión.** Estábamos juntos Carlitos y yo celebrando nuestra primera comunión. Fue muy importante, porque mami me hizo un súper vestido, hecho por ella, y una gran fiesta. La pasé súper. Y fue maravillosa porque allí llevaron a una niña llamada Gloria, a la que yo quise, y pedí que se quedara para que jugara conmigo. La verdad, como era más chica, la quería mandar y manejar, ¡jajaja! Le pegaba mucho. Pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana.
+
+> 📝 **Fuente:** mensajes de WhatsApp de Gloria Consuelo a Sondra, 6 dic. 2026 (`material-original/mensajes-Gloria-Consuelo_primera-comunion_6-dic-2026.md`). Se ordenaron los dos mensajes y se corrigieron tildes y puntuación. Ella cree que fue en diciembre de 1976, cuando tenía unos diez años.
+
 **Lo que me enseñó.** Me enseñó a luchar por mis sueños: la perseverancia, la tenacidad, aprender de los errores, la adaptabilidad y ajustarme en el camino. Y a amar a la familia por sobre todas las cosas, y a que la familia permanezca siempre unida.
 
 Me dijo una frase que jamás olvidaré: *"Hija, recuerda: cuando salí de mi casa buscando la gloria, me olvidé de la gloria que había en ella"*. La familia.

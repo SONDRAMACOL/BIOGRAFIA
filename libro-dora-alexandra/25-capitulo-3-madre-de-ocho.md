@@ -88,9 +88,9 @@ Hacia 1971 [¿?], cuando a Doralice la trasladaron a Palmira, Dora y Jaime fuero
 
 ### La novena
 
-Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos [¿en qué año? ¿1973 o 1974?]. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos cinco o seis años que no tenía ni papá ni mamá.
+Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. [Consuelito cree que fue en **diciembre de 1976**, cuando tenía unos diez años. ⚠️ La Chiqui recuerda que llegó con unos cinco años; en 1976 tenía nueve. ¿Cuál es el año?] **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos cinco o seis años que no tenía ni papá ni mamá.
 
-Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir.
+Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir. Consuelito, la anfitriona de la fiesta, fue la que pidió que se quedara, *"para que jugara conmigo"*: *"Como era más chica, la quería mandar y manejar… pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana"*.
 
 Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar, y con los Izquierdo hizo la primaria y el bachillerato. Le dieron una familia. El 27 de noviembre de 1999 se casó [¿la entregó el profesor Izquierdo en la iglesia?].
 
@@ -104,7 +104,7 @@ Ocho hijos que sumaban nueve.
 
 1. ✅ **Las grabaciones de Bogotá:** radionovelas, con Érika Krum y Gaspar Ospina (Dorita). ¿Qué emisora?
 2. **Cartagena:** ¿en qué año se fueron y por qué? ¿Cuánto tiempo vivieron allí?
-3. **La primera comunión:** ✅ fue en Palmira. Falta el año.
+3. **La primera comunión:** ✅ fue en Palmira; Dora hizo el vestido. Consuelito cree que fue en dic. 1976 (tenía ~10 años); la Chiqui recuerda que ella tenía ~5 (sería ~1972). ¿Cuál es el año?
 4. ✅ **Pacho:** tío de sangre de la Chiqui y amigo de Dora. ¿Su nombre completo?
 5. **La boda de la Chiqui** (✅ 27 nov. 1999): ¿la entregó el profesor Izquierdo?
 6. **Una foto con los ocho hijos**, o con varios de ellos pequeños.
