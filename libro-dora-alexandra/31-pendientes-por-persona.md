@@ -15,7 +15,7 @@
 - [ ] **"El camino recto acorta distancias":** ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?
 - [ ] **Cap. 15:** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí? ¿Subtítulo *19 nietos y 5 bisnietos*?
 - [ ] **Profamilia:** ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
-- [ ] **El mar de *Recuerdos* (cap. 1):** con el recorrido que me diste, tu tía no vivió en la costa de niña: la abuela se fue para allá después de 1963, y tu tía conoció el mar ya casada, en Cartagena. ¿Lo dejamos así ("allí volvió a ser niña"), o sí vivió en la costa de pequeña?
+- [ ] **El mar de *Recuerdos* (cap. 1):** con el recorrido que me diste, tu tía no vivió en la costa de niña: la abuela se fue para allá después de 1963, y tu tía conoció el mar ya casada, en Puerto Colombia y en Cartagena. ¿Lo dejamos así ("allí volvió a ser niña"), o sí vivió en la costa de pequeña?
 - [ ] **Foto F83 (la loma antes de lotearla):** ✅ Dora, Nancho, Máximo y sus dos hijos, Oscar Eduardo y Marthica. Falta: ¿de qué año es? ¿Qué sembraban en la loma con Máximo? (cap. 8)
 
 ## 2. Sondra: tus recuerdos
@@ -128,7 +128,7 @@
 - [x] ✅ **La llegada a Palmira** (7 dic. 2026): un cuarto en la Cuarenta y dos, después donde doña Pastora; la abuela llegó después, desde Santa Marta. Ya está en los caps. 3 y 6.
 - [x] ✅ **La casa de la esquina:** hacia 1974, con los 700 dólares de un premio de tu mamá como cuota inicial y un préstamo para docentes de tu papá.
 - [ ] **El premio de los 700 dólares:** ¿cuál fue? ¿En Panamá, en Bogotá? (cap. 6)
-- [ ] **Antes de Palmira:** además de Cartagena, ¿en qué otros lugares vivieron entre 1958 y 1970? (cap. 3)
+- [ ] **Antes de Palmira:** ✅ Puerto Colombia y Cartagena. ¿En qué años? ¿Hubo otros lugares? (cap. 3)
 - [ ] **La Cuarenta y dos:** ¿calle o carrera? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
 - [x] ✅ **Tu primera comunión** y la llegada de la Chiqui (6 dic. 2026): ya está en los caps. 3 y 14.
 - [x] ✅ **El año de la primera comunión:** hacia diciembre de 1975 (con Carlitos, 7 dic. 2026).

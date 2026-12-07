@@ -73,7 +73,7 @@ Doralice era **maestra del magisterio**, y al magisterio lo trasladaban cada dos
 
 Nació en Rovira, pero el pueblo de su infancia fue **Chicoral**, en el Tolima. Allí, en la sala de la casa, su papá les armaba el teatro. Después vino **Bogotá**: vivieron con la abuela y el abuelo en el barrio **Laureles**, y allí Dora conoció a Jaime Izquierdo. En Bogotá murió el padre.
 
-Viuda, Doralice se trasladó a la costa, entre **Santa Marta y Puerto Colombia**, con los hijos que todavía vivían con ella. Dora ya no la siguió: estaba casada y tenía su propia casa llena de niños. La costa la conocería después, con Jaime, en Cartagena. [¿Vivió Dora en la costa de niña, antes de Chicoral o entre los traslados? ¿Hubo otros pueblos?]
+Viuda, Doralice se trasladó a la costa, entre **Santa Marta y Puerto Colombia**, con los hijos que todavía vivían con ella. Dora ya no la siguió: estaba casada y tenía su propia casa llena de niños. La costa la conocería después, con Jaime y los niños, en Puerto Colombia y en Cartagena. [¿Vivió Dora en la costa de niña, antes de Chicoral o entre los traslados? ¿Hubo otros pueblos?]
 
 De esa vida itinerante le quedaron dos cosas. Una, la capacidad de llegar a un lugar nuevo y hacerlo suyo, que repetiría en Cartagena y en Palmira. La otra, el ejemplo de una madre que trabajaba, que mandaba en un colegio y que no le tenía miedo a empezar de nuevo.
 
@@ -91,7 +91,7 @@ Si Rovira fue el pueblo que no conoció, el mar fue el que nunca olvidó. Muchos
 > *mientras observa mi pupila inquieta*
 > *la inmensa red para sacar pescado;*
 
-Una niña morena, descalza, despeinada, mirando a los pescadores recoger la red. *"¡Oh, mi loca intensidad de niña…!, / haciendo siempre sobre el mar castillos"*. La prensa diría después que tenía "profundas raíces cartageneras". No era de allí. [⚠️ Revisar: según el recorrido de la familia (Sondra, 7 dic. 2026), Doralice llegó a la costa después de 1963, cuando Dora ya estaba casada, y Dora vivió en Cartagena ya adulta, con Jaime y los niños. ¿La niña del poema es un recuerdo de infancia (algún viaje, algún traslado temprano) o es la Dora de Cartagena, que volvió a ser niña frente al mar? Si es lo segundo, la frase quedaría: "No era de allí, pero allí volvió a ser niña".]
+Una niña morena, descalza, despeinada, mirando a los pescadores recoger la red. *"¡Oh, mi loca intensidad de niña…!, / haciendo siempre sobre el mar castillos"*. La prensa diría después que tenía "profundas raíces cartageneras". No era de allí. [⚠️ Revisar: según el recorrido de la familia (Sondra, 7 dic. 2026), Doralice llegó a la costa después de 1963, cuando Dora ya estaba casada, y Dora vivió en Puerto Colombia y en Cartagena ya adulta, con Jaime y los niños. ¿La niña del poema es un recuerdo de infancia (algún viaje, algún traslado temprano) o es la Dora de Cartagena, que volvió a ser niña frente al mar? Si es lo segundo, la frase quedaría: "No era de allí, pero allí volvió a ser niña".]
 
 El mar le volvió muchas veces: en el *"abrazo caribe"* de *Chisss… Pummm…*, en los barquitos de papel de otro poema. Era su paisaje de antes de todo.
 

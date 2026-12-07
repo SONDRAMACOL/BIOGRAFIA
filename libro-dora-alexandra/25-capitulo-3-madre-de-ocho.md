@@ -82,7 +82,7 @@ La de ella era otra, y se la repetía a todos:
 
 ### Bogotá, Cartagena
 
-Los ocho nacieron en Bogotá. Entre la boda, en 1958, y la llegada a Palmira, en 1970 o 1971, la familia probó suerte en varios lugares; uno de ellos fue Cartagena, donde Dora trabajó en Extensión Cultural. [¿Qué otros lugares? ¿En qué año se fueron a Cartagena?]
+Los ocho nacieron en Bogotá. Entre la boda, en 1958, y la llegada a Palmira, en 1970 o 1971, la familia probó suerte en varios lugares, entre ellos **Puerto Colombia** y **Cartagena**, donde Dora trabajó en Extensión Cultural. [¿En qué años? ¿Hubo otros lugares?]
 
 Con ocho hijos, la plata nunca alcanzaba. Y Dora, que era muy creativa y muy hábil, se le medía a lo que fuera: en el rebusque no había nada que le quedara grande. Fue entonces cuando decidió buscar trabajo afuera, como declamadora.
 
