@@ -52,7 +52,7 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 >
 > Era de un carácter avasallador: *"Genio y figura hasta la sepultura"*, dice Sondra, y todos le corrían. Todo giraba a su alrededor. Nadie quería alejarse demasiado ni de la abuela Dora ni de la tía Dora, y todos vivían cerca. Cuando nació Sondra, Doralice anunció que la niña era la reencarnación de su abuelo Carlos.
 >
-> Murió el 24 de octubre de 2014, menos de tres meses antes que su hija Dora.
+> Murió el 24 de octubre de 2014, dos meses y medio antes que su hija Dora, que ya estaba muy enferma y a la que no se lo dijeron.
 >
 > *[Faltan: fecha y lugar de nacimiento, lugar de la muerte y una foto.]*
 

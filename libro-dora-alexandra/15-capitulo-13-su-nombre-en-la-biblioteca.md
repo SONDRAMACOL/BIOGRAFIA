@@ -40,7 +40,7 @@ En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el
 
 La niña de Rovira, la que creció entre los traslados de su madre por las playas del Caribe, la que llegó a Palmira detrás de la abuela Doralice con ocho hijos y un marido, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
 
-La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014. Dora, ya enferma, despidió a su madre y, menos de tres meses después, la siguió. [¿Dónde murió Doralice, y de qué? ¿Cómo lo vivió Dora? ¿Pudo ir al entierro?]
+La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió. [¿Dónde murió Doralice, y de qué?]
 
 Lo vio en vida. Faltaban dos meses para su muerte.
 
@@ -103,7 +103,25 @@ Supo despedirse. Cuando sintió que no volvería a El Refugio, recorrió la finc
 
 El 12 de diciembre de 2014, día en que César habría cumplido cincuenta y dos años, los reunió a todos, como para despedirse. No quiso morir en diciembre.
 
-Murió un mes después, el 12 de enero de 2015, a las 9:20 de la noche, acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
+### El sueño
+
+> 📝 **Propuesta de redacción (7 dic. 2026).** Lo cuenta Sondra, en primera persona, como en el capítulo 12. Original en `material-original/relato-Sondra_la-muerte-de-la-abuela-y-el-sueno_7-dic-2026.md`.
+
+Yo no pude estar en ninguno de los dos entierros, ni en el de mi abuela ni en el de mi tía: estaba en los Estados Unidos, esperando mi residencia, y no podía salir. Pero estuve pendiente de las dos.
+
+El día en que murió mi tía me conecté por Skype. Ella ya no hablaba. Dorita le tenía tomada la mano. Y yo le conté un sueño que había tenido con ella.
+
+La soñé en un escenario, con una luz blanca, incandescente, increíble. Estaban con ella Cesitar y Jaime. Ella era la protagonista, y todos la veían actuar. Y ya no había dolor, ni angustia, ni nada.
+
+Era un mensaje para que aceptara irse, para que supiera que iba a estar mejor.
+
+Le pregunté si me había escuchado. Dorita me dijo que había movido la mano.
+
+Tres horas después, murió.
+
+### La hora
+
+Murió el 12 de enero de 2015, a las 9:20 de la noche, acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
 
 ### Lo que escribió la ciudad
 
@@ -153,7 +171,8 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 ## Preguntas para Sondra y la familia
 
 1. ✅ **El 7 de noviembre de 2014:** asistió, habló y la coronaron (programa y fotos del blog). Falta saber: ¿qué declamó? ¿Qué cantó cada uno en el recorrido musical? ¿Quién la coronó? ¿Hay una placa en la biblioteca? Video: https://www.youtube.com/watch?v=3uUwfOUd9Go (no se puede abrir desde aquí).
-2. ✅ **La muerte de Doralice:** 24 oct. 2014, dos semanas antes del homenaje (Sondra, 6 dic. 2026). ¿Dónde murió y de qué? ¿Cómo lo vivió Dora? ¿Fue al entierro?
+2. ✅ **La muerte de Doralice:** 24 oct. 2014; la cremaron el 25. A Dora no se lo dijeron, pero lo presentía (Sondra, 7 dic. 2026). Falta: ¿dónde murió y de qué?
+   - ✅ **El sueño de Sondra** (12 ene. 2015, por Skype, tres horas antes de la muerte): nueva sección, en primera persona. ¿Te gusta así? ⚠️ Sondra estaba en EE. UU. esperando la residencia: ¿cantó en el homenaje del 7 nov. 2014, o fue otra persona?
 3. **Sus últimos días:** ¿dónde estaba? ¿En la casa de quién? ¿Quiénes la cuidaron?
 4. **El 12 de enero:** ¿dónde murió? ¿Quién estaba con ella? ¿Dijo algo al final?
 5. **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó uno de sus poemas? ¿Qué música hubo?

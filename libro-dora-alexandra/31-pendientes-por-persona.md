@@ -201,7 +201,9 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 **La casa de la esquina**
 - [ ] **Dirección exacta:** ¿Carrera 31 n.º 45-07, barrio Estonia? ¿En qué año la compraron? ¿En qué año construyeron el tercer piso? ¿En qué año se fueron a Cali? (cap. 6)
 - [ ] **¿Tenían nombre los perros** del tío Jaime? ¿Qué música sonaba en las rumbas? (cap. 6)
-- [ ] **La abuela Doralice:** ✅ murió el 24 oct. 2014. Faltan: fecha y lugar de nacimiento; dónde murió y de qué; ¿cómo lo vivió Dora, ya enferma? ¿Fue al entierro? ¿Cuándo llegó Doralice a Palmira? (caps. 1, 6 y 13)
+- [ ] **La abuela Doralice:** ✅ murió el 24 oct. 2014 y la cremaron el 25; a tu tía no se lo dijeron. Faltan: fecha y lugar de nacimiento; dónde murió y de qué; ¿cuándo llegó a Palmira? (caps. 1, 6 y 13)
+- [ ] **Tu sueño (cap. 13):** lo escribí en primera persona, como lo de Profamilia en el cap. 12. ¿Te gusta así?
+- [ ] **El homenaje del 7 nov. 2014:** el programa te pone en el recorrido musical, pero estabas en EE. UU. esperando la residencia. ¿Cantaste por video, o fue otra persona? (cap. 13)
 - [ ] **Doña Petronila:** ¿en qué año murió? (cap. 6 y epílogo)
 
 **Los años del duelo (1995 a 2014)**
