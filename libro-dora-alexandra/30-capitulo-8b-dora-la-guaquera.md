@@ -36,25 +36,25 @@ En octubre de 1992, en un cañaduzal de la hacienda **Malagana**, en Palmira, al
 
 La noticia corrió más rápido que la policía. En pocos días llegaron miles de personas con palas, picas y linternas a excavar las tumbas. La llamaron la **fiebre de Malagana**. Cuando el Estado logró controlar el lugar, buena parte del tesoro ya había desaparecido en el mercado negro.
 
-[⚠️ ¿Fue Malagana, o fue otro entierro, en otro lugar de Palmira? Sondra lo confirma.]
+La familia fue en 1992 a **El Bolo**, en Palmira, la tierra de ese hallazgo.
 
 ### Las hermanas al hueco
 
 Dora no se iba a quedar por fuera.
 
-Y no fue sola: fue casi toda la familia. Su hermana **Blanca Nelly**, la mamá de Sondra; **Nelly Izquierdo**, la hermana de Jaime; sus hijos **Cesitar** y **Nanchito**; **Richard**, el hermano menor; y Sondra, que todavía lo recuerda [¿quién más?]. Hay otra foto de ese día: Richard, un muchacho de camiseta rosada, apoyado en la pala, y Nanchito, de barba y sombrero blanco, metido en el hueco hasta la cintura, mirando algo que acaba de sacar. Alrededor, el campo es un queso gruyer de huecos.
+Y no fue sola: fue casi toda la familia. Su hermana **Blanca Nelly**, la mamá de Sondra; **Nelly Izquierdo**, la hermana de Jaime; sus hijos **Cesitar** y **Nanchito**; **Richard**, el hermano menor; y Sondra, que todavía lo recuerda. Hay otra foto de ese día: Richard, un muchacho de camiseta rosada, apoyado en la pala, y Nanchito, de barba y sombrero blanco, metido en el hueco hasta la cintura, mirando algo que acaba de sacar. Alrededor, el campo es un queso gruyer de huecos.
 
-Pero la foto que lo dice todo es la de Dora: un hueco en la tierra, un cañaduzal lleno de gente cavando y, en el fondo del hueco, Dora, levantando con las dos manos una vasija de barro como quien levanta un trofeo. A la derecha, Blanca Nelly, de pantalón rosado.
+Pero la foto que lo dice todo es la de Dora: un hueco en la tierra, un cañaduzal lleno de gente cavando y, en el fondo del hueco, Dora, levantando con las dos manos una vasija de barro como quien levanta un trofeo. A la derecha, Blanca Nelly, de pantalón rosado. El de camisa a rayas es Cesitar.
 
-Los había llevado **José Hugo Sandoval**, abogado, el esposo de Marthica.
+Los había llevado **José Hugo Sandoval**, abogado, el esposo de Martica, Martha Cecilia. (Murió años después, cuando su hija Dianita tenía cuatro meses.)
 
-Sacaron vasijas de barro de la cultura Bolo. Oro, ninguno. Blanca Nelly se quedó con unas vasijas y después se las regaló a un amigo, **Aldemar Ramírez**. [¿Cuántas eran? ¿Cómo eran?]
+Sacaron vasijas de barro de la cultura Bolo. Oro, ninguno. Blanca Nelly se quedó con unas vasijas y después se las regaló a un amigo, **Aldemar Ramírez**. Nadie sabe hoy si las conserva.
 
 ### Del hueco al hueco
 
 Y entonces llegó la policía.
 
-José Hugo y Nancho salieron corriendo [¿Nancho estaba con ellos o llegó después? En la lista de los que estaban aparece "Nanchito"]. Los demás no alcanzaron a salir. Los sacaron y se los llevaron a todos para **"el hueco"**, como se le decía a la estación de policía.
+José Hugo y Nancho salieron corriendo. Los demás no alcanzaron a salir. Los sacaron y se los llevaron a todos para **"el hueco"**, como se le decía a la estación de policía.
 
 Del hueco de la guaca al hueco de la policía.
 
@@ -68,7 +68,6 @@ Su explicación: así tendrían una anécdota que contar. Y la tuvieron, porque 
 
 Treinta y tantos años después, la anécdota está en un libro.
 
-[¿Qué dijo Dora al salir? ¿Cómo se lo cobró a José Hugo? ¿Qué pensó el profesor Izquierdo?]
 
 ### Las dos hermanas
 

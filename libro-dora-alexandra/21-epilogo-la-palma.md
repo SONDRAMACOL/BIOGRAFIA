@@ -42,7 +42,7 @@ Los dos sueños se cumplieron. Más de lo que ella habría imaginado.
 
 En la tierra de El Refugio descansan hoy cinco de los suyos.
 
-Primero llegó **Cesitar**, en 1995: fue ella misma quien enterró en el barranco las cenizas de su hijo. En 2002 llegó **su viejo**, el profesor Jaime Izquierdo, que le había auspiciado cada embeleco. Allí está también **doña Petronila**, la madre de Jaime, la señora callada que vivía entre las casas de sus hijos y que por fin tuvo un solo lugar [¿en qué año?].
+Primero llegó **Cesitar**, en 1995: fue ella misma quien enterró en el barranco las cenizas de su hijo. En 2002 llegó **su viejo**, el profesor Jaime Izquierdo, que le había auspiciado cada embeleco. Allí está también **doña Petronila**, la madre de Jaime, la señora callada que vivía entre las casas de sus hijos y que por fin tuvo un solo lugar.
 
 En 2015 llegó **ella**.
 
@@ -52,17 +52,17 @@ El barranco que nadie quería se volvió el lugar donde la familia viene a encon
 
 ### Un árbol o un rosal
 
-Ella había dicho que quería volver a la vida como un árbol o como un rosal [¿a quién se lo dijo? ¿lo escribió?].
+Ella había dicho que quería resurgir de las cenizas, volver a la vida como un árbol o como un rosal. Sus hijos la entendieron, y sembraron un árbol.
 
 Es una palma.
 
-La mujer que llegó a Palmira en 1971 con ocho hijos y un marido, a vivir en un cuarto, a la que la prensa llamó "hija adoptiva de la Villa de las Palmas", terminó convertida en una palma, en una loma del Valle, a media hora de la ciudad que le puso su nombre a una biblioteca. [¿Quién sembró la palma? ¿Cuándo? ¿Se eligió a propósito?]
+La mujer que llegó a Palmira en 1971 con ocho hijos y un marido, a vivir en un cuarto, a la que la prensa llamó "hija adoptiva de la Villa de las Palmas", terminó convertida en una palma, en una loma del Valle, a media hora de la ciudad que le puso su nombre a una biblioteca. La eligieron sus hijos.
 
 No tuvo losa ni epitafio. Tuvo raíces.
 
 ### Alaia
 
-Los fines de semana la familia sigue subiendo a El Refugio. [¿Es así? ¿Con qué frecuencia?] Llegan los hijos, los nietos y los bisnietos. Algunos se acuerdan del desayuno que esperaba en la mesa y de la bendición en el portón. Otros no alcanzaron a conocerla.
+La familia sigue subiendo a El Refugio. Llegan los hijos, los nietos y los bisnietos. Algunos se acuerdan del desayuno que esperaba en la mesa y de la bendición en el portón. Otros no alcanzaron a conocerla.
 
 **Alaia** es una de ellas. Es hija de Luisa y nieta de Carlitos, el menor de los ocho. Nunca oyó su voz. No la vio declamar el Guaja ni reírse en «Despecho». No sabe cómo sonaba "¡tome aire, respire y VOCALICE!".
 
@@ -86,7 +86,7 @@ Si alguien pregunta por ella, en la Villa de las Palmas o en una loma de Los Cei
 
 Tía Dora: hice el inventario. Conté los platos que serviste en una mesa de ocho puestos donde comíamos quince, los poemas que dijiste con dolor y sin él, los nietos que te dicen todavía "Mi yaya", la palma que riega Alaia. No te dio quiebra.
 
-[✍️ Sondra: una o dos frases tuyas, lo que le dirías hoy.]
+Fuiste un volcán hecho mujer.
 
 Y si alguien vuelve a preguntar por ti, ya sé lo que contestarías:
 

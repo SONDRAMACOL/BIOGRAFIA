@@ -32,7 +32,7 @@ Jaime Izquierdo no hablaba mucho, pero era muy productivo. Así lo dice Sondra, 
 | 1 | Jaime Eduardo | Jaimito | 26 de septiembre de 1959 |
 | 2 | Dora Lice | Dorita | 16 de octubre de 1960 |
 | 3 | Héctor Hernán | Nanchito | 4 de noviembre de 1961 |
-| 4 | César Augusto | Cesitar | 12 de diciembre de 1962 |
+| 4 | Julio César | Cesitar | 12 de diciembre de 1962 |
 | 5 | Martha Cecilia | Martica | 28 de marzo de 1964 |
 | 6 | Magdalena | Lendita | 23 de junio de 1965 |
 | 7 | Gloria Consuelo | Chelito | 26 de septiembre de 1966 |
@@ -82,7 +82,7 @@ La de ella era otra, y se la repetía a todos:
 
 ### Bogotá, Cartagena
 
-Los ocho nacieron en Bogotá. Entre la boda, en 1958, y la llegada a Palmira, en 1970 o 1971, la familia probó suerte en varios lugares, entre ellos **Puerto Colombia** y **Cartagena**, donde Dora trabajó en Extensión Cultural. [¿En qué años? ¿Hubo otros lugares?]
+Los ocho nacieron en Bogotá. Entre la boda, en 1958, y la llegada a Palmira, en 1970 o 1971, la familia probó suerte en varios lugares, entre ellos **Puerto Colombia** y **Cartagena**, donde Dora trabajó en Extensión Cultural. Fue a finales de los sesenta, cuando los menores eran todavía muy chiquitos.
 
 Con ocho hijos, la plata nunca alcanzaba. Y Dora, que era muy creativa y muy hábil, se le medía a lo que fuera: en el rebusque no había nada que le quedara grande. Fue entonces cuando decidió buscar trabajo afuera, como declamadora.
 
@@ -94,9 +94,9 @@ En diciembre de 1970 o en 1971 llegaron a Palmira con los ocho: a Jaime lo habí
 
 Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. Fue hacia diciembre de 1975. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos ocho años que no tenía ni papá ni mamá. Era tan chiquita, de edad y de cuerpo, que ella misma recuerda haber llegado de cinco.
 
-Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir. Consuelito, la anfitriona de la fiesta, fue la que pidió que se quedara, *"para que jugara conmigo"*: *"Como era más chica, la quería mandar y manejar… pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana"*.
+Se llamaba Gloria Daniela González Silva. Su nombre de nacimiento era Gloria Daciela; ella misma se lo cambió a Daniela. Ese día entró en la casa y no volvió a salir. Consuelito, la anfitriona de la fiesta, fue la que pidió que se quedara, *"para que jugara conmigo"*: *"Como era más chica, la quería mandar y manejar… pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana"*.
 
-Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar, y con los Izquierdo hizo la primaria y el bachillerato. Le dieron una familia. El 27 de noviembre de 1999 se casó [¿la entregó el profesor Izquierdo en la iglesia?].
+Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar, y con los Izquierdo hizo la primaria y el bachillerato. Le dieron una familia. El 27 de noviembre de 1999 se casó, y el profesor Izquierdo la entregó en la iglesia.
 
 Ella no recuerda nada de los años anteriores. Dice que ese día la parió la tierra, que la parió Dora Alexandra.
 

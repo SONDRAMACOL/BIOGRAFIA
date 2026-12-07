@@ -44,13 +44,13 @@ En esos años, quien sostuvo la casa fue Jaime. El profesor Izquierdo, el de los
 
 Y estaba Jaimito, el nieto mayor, que se había vuelto la compañía permanente de "los viejos": el conductor, el alcahuete, el que estaba para todo.
 
-[¿Cómo era un día en la casa de la esquina en esos años? ¿Qué hacía Dora? ¿Pintaba, hacía cerámica, trabajaba en la finca?]
+Se cerró al mundo un tiempo. De ahí el nombre de este capítulo: las ventanas cerradas.
 
 ### Miami
 
 La primera vez que Dora salió del silencio no fue para subir a un escenario, sino para cuidar a una hermana.
 
-En el año 2000 [¿qué mes?], María Teresa, la hermana mayor, estaba enferma en Miami de un cáncer de estómago muy agresivo. Dora y Blanca Nelly viajaron para acompañarla y cuidarla durante el tratamiento. *"Todas las Pinto han sido muy berraquitas"*, dice Sondra. La última vez que María Teresa salió para el hospital, con sus dos hermanas, manejó ella misma su carro, con un dolor insoportable, porque ni Dora ni Blanca Nelly sabían manejar. *"Así de dura era la tía Teresa, y así fue mi tía Dora, hasta el final: aferrada a la vida, templada, con una fuerza inagotable."* Un día salieron a pasear las tres y entraron a un estudio de fotos de época. Se vistieron de damas antiguas, con sombreros de plumas, encajes y faldas de tafetán, y cada una se hizo su retrato. Cada una guardó el suyo.
+En el año 2000, María Teresa, la hermana mayor, estaba enferma en Miami de un cáncer de estómago muy agresivo. Dora y Blanca Nelly viajaron para acompañarla y cuidarla durante el tratamiento. *"Todas las Pinto han sido muy berraquitas"*, dice Sondra. La última vez que María Teresa salió para el hospital, con sus dos hermanas, manejó ella misma su carro, con un dolor insoportable, porque ni Dora ni Blanca Nelly sabían manejar. *"Así de dura era la tía Teresa, y así fue mi tía Dora, hasta el final: aferrada a la vida, templada, con una fuerza inagotable."* Un día salieron a pasear las tres y entraron a un estudio de fotos de época. Se vistieron de damas antiguas, con sombreros de plumas, encajes y faldas de tafetán, y cada una se hizo su retrato. Cada una guardó el suyo.
 
 En el de Dora, ella sonríe junto a un piano, con un ramito de flores en las manos. Quien no conoce la historia ve una actriz disfrazada. Quien la conoce ve a tres hermanas que se regalaron una tarde de juego mientras una de ellas se despedía.
 
@@ -64,13 +64,12 @@ En noviembre de ese mismo año, la Asociación de Artes Plásticas y Literatura 
 
 ### Una mañana de abril
 
-El 18 de abril de 2002, una mañana, antes de levantarse de la cama, Jaime Izquierdo sufrió un infarto. No volvió a despertar.
+El 18 de abril de 2002, una mañana, antes de levantarse de la cama, Jaime Izquierdo sufrió un infarto. Ella estaba a su lado, en la cama. Él no volvió a despertar.
 
 Se habían conocido en Bogotá, en el colegio que dirigía la mamá de Dora: él era profesor y ella una alumna de trece años. Se casaron cuando ella tenía quince. Vivieron cuarenta y tres años juntos, criaron ocho hijos que sumaron nueve, llenaron una casa en una esquina de Palmira y enterraron a un hijo. Ella le decía **"mi viejo"**.
 
 Lo velaron en la casa de la esquina, como siete años antes a Cesitar. Sus cenizas fueron a la tierra de El Refugio, el barranco que ella había comprado para pasar allí sus últimos años, junto a las de su hijo. Allí descansa también su madre, doña Petronila.
 
-[¿Cómo fue esa mañana para Dora? ¿Estaba a su lado? ¿Quién lo encontró? ¿Qué dijo ella?]
 
 ### Otra vez el silencio
 

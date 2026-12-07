@@ -195,6 +195,8 @@ Para mí, el honor más significativo de aquel certamen poético y declamatorio 
 
 Dora Alexandra, que llevó la causa panameña a la gran Patria Bolivariana, falleció el 15 de enero de 2015 en Cali, Colombia. Yo la acompañé en sus últimos días y en un homenaje grandioso que su país le hizo en vida -como debe ser todo homenaje- el 8 de noviembre de 2014, cuando, entre muchos honores, la Biblioteca de Palmira-Valle, donde Dora residió, fue bautizada con su nombre: Dora Alexandra Pinto de Izquierdo. Posteriormente, Dora y la Biblioteca que lleva su nombre, han recibido otros honores nacionales.
 
+*(Nota de la familia: Dora murió el 12 de enero de 2015, en Palmira, en la casa de su hija Dorita.)*
+
 (1) No te conocí, Camilo/ sacerdote guerrillero/ pero me lanzo al sendero/ que desbrozaba tu filo./ No fue mi sueño tranquilo/ desde que miré tu suerte,/ y al acercarme y al verte/ como a un Jesús fusilado,/ de ti me vi uniformado/ y no le temí a la muerte.
 
 (2) No fuiste en vida mi amigo,/ cura revolucionario./ De tu glorioso calvario/ el fusil llevo conmigo./ ¡Duros contra el enemigo/ emprenderemos la lucha!/ Camilo Torres, escucha/ lo que el pueblo te promete:/ que por librarnos del foete/ la sangre no será mucha.
@@ -211,7 +213,7 @@ Panamá, febrero 1966 y septiembre de 1972.
 
 ## II. Yazmina Jiménez
 
-*Dramaturga venezolana, de Maracaibo, primera actriz y fundadora del grupo Mampara y exdirectora de la Escuela Inés Laredo del Zulia, amiga de Dora. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, cuando Dora ya estaba enferma. Siete semanas después habló en el homenaje de la biblioteca, en Palmira. Cuatro meses después, Dora murió.*
+*Dramaturga venezolana, de Maracaibo, primera actriz y fundadora del grupo Mampara y exdirectora de la Escuela Inés Laredo del Zulia, amiga de Dora desde hacía muchos años. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, en Cali, adonde vino a acompañarla unos días, cuando Dora ya estaba enferma. Siete semanas después habló en el homenaje de la biblioteca, en Palmira. Cuatro meses después, Dora murió.*
 
 Cali , Colombia , 18 de Septiembre de 2014.
 
@@ -242,7 +244,7 @@ Maracaibo -Venezuela
 
 ## III. Marco Fidel Orozco Casallas
 
-*Amigo de Dora. Le escribió este correo el 13 de octubre de 2014, tres meses antes de su muerte.* [¿Quién era? ¿De dónde la conocía?]
+*Amigo de Dora y compañero de su hija Martica, después de que ella enviudó. Le escribió este correo el 13 de octubre de 2014, tres meses antes de su muerte.*
 
 Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, una gran artista, una gran persona y una gran mujer. Sos una mama grande; abarcas la extensa historia de amor por tu familia; tu fantasía de guardar contra natura todos tus hijos en tu seno, logró que ellos te lleven en lo más profundo de sus corazones, atados por la admiración de tu tesón con tus proyectos. Eres una gran artista: Siempre me asombras con el alcance de tus manos, la plasticidad, la fuerza, la determinación para moldear tus decisiones y obras; más me maravilla el juego de tu palabra; disfrutas de llevarla a todos los rincones de la condición humana. Eres una gran persona; en estos días admiro tu valentía para asumir con humildad tu destino; he aprendido mucho de vos; nos das "sopa y seco" con tu capacidad para asumirte en comprensión y esperanza; fluyes atendiendo a la conciencia de este turbulento momento con ejemplar claridad y aceptación buscando la paz del amor por encima del dolor. Eres una mujer muy grande, no dejas de crear, de cuidar y de animar a los tuyos, a la naturaleza que te rodea, a los que llegan a tu puerta, pero sobre todo eres una gran mujer porque te mantienes hermosa, atractiva, poseedora desde tu espíritu femenino. Le diste continuidad al compromiso con tu compañero de proyecto de vida y lograste la mayor parte de las metas que se trazaron juntos, me lo imagino orgulloso de ti.. Serán eternos sus amores.. Tus logros que son voluminosos; todo ello como tus pecados, tus desaciertos o tus equivocaciones es escuela rica de aprendizajes para quienes hemos decidido aprender de ti. Te siento tranquila porque haz sembrado más de un árbol, haz entregado hijos al servicio de la obra creadora y haz escrito en abundancia para dignificar tu alma. Te amo mi gran amiga de causas nobles y soberbias convicciones, respira con satisfacción. Marco Fidel.
 

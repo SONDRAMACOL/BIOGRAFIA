@@ -30,33 +30,33 @@ En 2003 le contó a un periodista que en su tiempo libre plantaba, pintaba y hac
 
 ### La aguja
 
-Cosía. Hacía vestidos, también para sus nietas. Karena, la esposa de Carlitos, todavía se ríe recordándola en los quince años de Adrianita, *"con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho"*. [¿Cosía también sus vestidos de escena? ¿Diseñaba?]
+Cosía. Hacía vestidos, también para sus nietas. Karena, la esposa de Carlitos, todavía se ríe recordándola en los quince años de María Catalina, en 2010, *"con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho"*.
 
 ### Las cerámicas de la poetisa
 
-La primera empresa que Sondra le conoció fue la de cerámicas. En Palmira la conocían como **"las cerámicas de la poetisa"**. Las piezas las hacía ella. [¿Qué hacía: vajillas, figuras, porcelanas decorativas? ¿Dónde las vendía? ¿Tenía horno propio? ¿Algún hijo conserva alguna?]
+La primera empresa que Sondra le conoció fue la de cerámicas. En Palmira la conocían como **"las cerámicas de la poetisa"**. Las piezas las hacía ella. Hoy no queda ninguna.
 
 ### La fábrica de muebles de los Izquierdo
 
-Después compró una fábrica de muebles a un amigo de la familia, **Alfonso Yusti**, y se volvió **"la fábrica de muebles de los Izquierdo"**. No la administraba desde un escritorio: ella misma elaboraba los muebles. [¿Qué tipo de muebles? ¿Dónde quedaba la fábrica? ¿Cuánto tiempo duró?]
+Después compró una fábrica de muebles a un amigo de la familia, **Alfonso Yusti**, y se volvió **"la fábrica de muebles de los Izquierdo"**. No la administraba desde un escritorio: ella misma elaboraba los muebles, y el taller funcionaba en la casa de la esquina.
 
 ### El barranco
 
-Mientras tanto empezó El Refugio.
+Mientras tanto, hacia 1992, empezó El Refugio.
 
-En Los Ceibos, un corregimiento de El Cerrito, a media hora de Palmira y cerca del **río Amaime**, había un terreno por el que nadie daba un peso: un barranco. Ella lo compró. Y allí, con sus propias manos y con unos obreros, levantó muros de piedra de río, hizo un puente blanco sobre la quebrada, una piscina, una mesa con bancos en forma de hongo [¿los hizo ella?] y, en lo alto, la casa.
+En Los Ceibos, un corregimiento de El Cerrito, a media hora de Palmira y cerca del **río Amaime**, había un terreno por el que nadie daba un peso: un barranco. Ella lo compró. Y allí, con sus propias manos y con unos obreros, levantó muros de piedra de río, hizo un puente blanco sobre la quebrada, una piscina, una mesa con bancos en forma de hongo y, en lo alto, la casa. Todo eso es obra de sus manos.
 
-El río Amaime a veces crece y se lleva el puente que comunica la finca con la vía principal. [¿Quién lo volvía a hacer? ¿Hay alguna anécdota de una creciente?]
+El río Amaime a veces crece y se lleva el puente que comunica la finca con la vía principal.
 
 ### La loma de doña Dora
 
-Después compró la loma de al lado.
+Unos años después negoció la loma de al lado.
 
 *[Foto F83: en lo alto de la loma, antes de lotearla, con el valle al fondo. Dora, de negro, al lado de su hijo Nancho; Máximo, su trabajador, con sus dos hijos; y los nietos Oscar Eduardo y Marthica.]*
 
-La loma no se aplanó sola. **Máximo**, un trabajador de Dora, la ayudaba en las labores agrícolas antes de que la parcelara. [¿Cuántos años trabajó con ella? ¿Qué sembraban en la loma?]
+La loma no se aplanó sola. **Máximo**, un trabajador de Dora, la ayudaba en las labores agrícolas antes de que la parcelara.
 
-Y aquí está la imagen que la familia repite: **Dora manejando un buldócer**. Una mujer madura, poeta, declamadora, abuela, subida en una máquina, aplanando la loma ella misma. [¿Dónde aprendió? ¿El buldócer era suyo o alquilado? ¿Hay foto?]
+Y aquí está la imagen que la familia repite: **Dora manejando un buldócer**. Una mujer madura, poeta, declamadora, abuela, subida en una máquina, aplanando la loma ella misma. Aprendió a manejarlo sola, allí mismo, en la finca.
 
 La loma aplanada la parceló: **le dio un lote a cada hijo**, y lo demás lo vendió barato a familiares y amigos. Hoy la conocen como **"la loma de doña Dora"**.
 
@@ -66,15 +66,15 @@ El barranco y la loma eran dos sueños distintos. El barranco era para ella: su 
 
 El sueño más grande, y el más amargo, fue el de las **orellanas**.
 
-Cuando ese hongo empezó a cultivarse en el Valle del Cauca, ella fue de las primeras. Quiso cultivarlas, procesarlas y venderlas desde El Refugio. Soñaba con que fuera el negocio de la familia, el que *"le resolvería la vida a todos"*.
+Cuando ese hongo empezó a cultivarse en el Valle del Cauca, ella fue de las primeras. Le dedicó varios años, entre 2005 y 2008. Quiso cultivarlas, procesarlas y venderlas desde El Refugio. Soñaba con que fuera el negocio de la familia, el que *"le resolvería la vida a todos"*.
 
-No pasó. El cultivo no tuvo apoyo del gobierno, y todos los que le apostaron terminaron fracasando. Ella también. [¿En qué años? ¿Cuánto invirtió? ¿Cómo lo tomó?]
+No pasó. El cultivo no tuvo apoyo del gobierno, y todos los que le apostaron terminaron fracasando. Ella también. Y lo tomó como tomaba todo en la vida: lo que sigue.
 
 ### El que pagaba los embelecos
 
 Detrás de cada uno de esos negocios estaba el profesor Izquierdo. Sondra lo recuerda así: *"le auspiciaba cuanto embeleco se le ocurría"*. Callado, incansable, proveedor. Cada sábado iba él mismo a la galería y traía el mercado, *"tasado al detalle"*, para las más de veinte bocas de la casa de la esquina.
 
-Ella soñaba y él ponía el piso. [¿Él participaba en los negocios, o solo los financiaba? ¿Qué opinaba?]
+Ella soñaba y él ponía el piso: él era el patrocinador; ella, la ejecutora.
 
 ### Los cambalaches
 

@@ -40,7 +40,7 @@ En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el
 
 La niña de Rovira, la que creció entre los traslados de su madre, la que llegó a Palmira con ocho hijos y un marido a vivir en un cuarto, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
 
-La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, a los noventa y tres años, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió. [¿Dónde murió Doralice, y de qué?]
+La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, a los noventa y tres años, en una clínica de Cali, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió.
 
 Lo vio en vida. Faltaban dos meses para su muerte.
 
@@ -54,7 +54,7 @@ La invitación decía: *viernes, 7 de noviembre de 2014, 7 p. m., Centro Cultura
 
 Ella misma inauguró la biblioteca. Le pusieron en las manos el letrero verde con su nombre, *Dora Alexandra Pinto de Izquierdo*, y habló. Después, en el auditorio lleno, hubo himnos, un video sobre su vida, y hablaron:
 - el alcalde, José Ritter López;
-- **José López Ebratt**, sobre *"Dora Alexandra, tejedora de paz, cultura y educación"*;
+- **José López Ebratt**, su yerno, sobre *"Dora Alexandra, tejedora de paz, cultura y educación"*;
 - el concejal **Aldemar Ramírez Cuartas**, autor del acuerdo que creó la biblioteca;
 - **Yazmina Jiménez**, que vino de Maracaibo, con *"Dora Alexandra poetizando a América"*;
 - y **Julio Yao**, que vino de Panamá.
@@ -63,7 +63,7 @@ Ella misma inauguró la biblioteca. Le pusieron en las manos el letrero verde co
 
 Y la declamadora se presentó una vez más. [⚠️ ¿Qué declamó? El programa dice "Presentación de la Declamadora DORA ALEXANDRA PINTO DE IZQUIERDO".]
 
-Al final hubo un recorrido musical de la familia y los amigos: **Nemesio, Sondra, Dorita, Diva María y Javier Alejandro Izquierdo**. [Sondra: ¿qué cantaste? ¿Qué cantaron los demás?]
+Al final hubo un recorrido musical de la familia y los amigos de la casa: **Nemesio**, la cantante **Diva María** y el nieto **Javier Alejandro Izquierdo**.
 
 Esa noche la coronaron de laurel. Hay fotos de ella con la corona, rodeada de los suyos: con Magdalena, con Dorita, con Yao, con Aldemar. Debajo de una de ellas, el blog de la biblioteca escribió lo que ella dijo:
 
@@ -81,7 +81,7 @@ El 13 de octubre le escribió otro amigo, Marco Fidel Orozco Casallas: *"en esto
 
 ### La última palabra
 
-Ya estaba enferma, en su habitación [¿en la casa de quién? ¿en Palmira?]. Unos días antes de morir estaban con ella su hijo Nancho y la nieta Adriana Alexandra. La niña le rogaba a su papá que la dejara estudiar teatro: ya tenía la academia y le hacía mucha ilusión. Él le daba mil vueltas y excusas para decirle que no. Ella, con lágrimas en los ojos, se quedó callada.
+Ya estaba enferma, en su habitación, en la casa de Dorita, en Palmira, donde pasó sus últimos meses. Unos días antes de morir estaban con ella su hijo Nancho y la nieta Adriana Alexandra. La niña le rogaba a su papá que la dejara estudiar teatro: ya tenía la academia y le hacía mucha ilusión. Él le daba mil vueltas y excusas para decirle que no. Ella, con lágrimas en los ojos, se quedó callada.
 
 Y la abuela, con la poca fuerza que le quedaba, dijo:
 
@@ -89,19 +89,19 @@ Y la abuela, con la poca fuerza que le quedaba, dijo:
 
 *"Y mi papá solo la miró y acertó con la cabeza"*, escribió Adriana Alexandra. *"Fue la última vez que pude cruzar palabras con mi abuelita."* [⚠️ "acertó": ¿"asintió"? Se deja como ella lo escribió hasta que confirme.]
 
-Empezó a estudiar actuación en enero de 2015, el mismo mes en que murió su abuela [¿en qué academia? Ella escribe "estudio de actores"]. Es la única de sus hijos y nietos que estudió actuación. Hoy es gerente de un restaurante de comida mexicana.
+Empezó a estudiar actuación en enero de 2015, en la academia Estudio de Actores, en Cali, el mismo mes en que murió su abuela. Es la única de sus hijos y nietos que estudió actuación. Hoy es gerente de un restaurante de comida mexicana.
 
 La mujer que había dicho que no tantas veces, para ser fiel a sus sueños, usó una de sus últimas frases para defender el sueño de otra.
 
 ### El 12 de enero de 2015
 
-Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer. Tenía setenta y un años. [¿Dónde murió: en la casa, en una clínica?]
+Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer, en su cama, en la casa de su hija Dorita, rodeada de sus hijos y de algunos nietos. Tenía setenta y un años.
 
 La enfermedad había vuelto con fuerza: ya le habían tenido que quitar un riñón, y comprometía varios órganos. En la última cita, el médico le preguntó si sabía lo que le esperaba. *"Sí, doctor. No tengo miedo"*, le dijo. *"Lo único que me duele es dejar a mis hijos"*.
 
-Supo despedirse. Cuando sintió que no volvería a El Refugio, recorrió la finca que tanto amaba, mirando cada espacio, agradeciendo y con tristeza, y se despidió también de Pepa, la guacamaya. Luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Uno o dos días antes de morir, pidió que pasaran todos los que estaban en la casa, uno por uno, para despedirse de cada uno (Karena Ugas, cap. 14). [¿En qué fecha dejó la finca? ¿Dónde estaba esos últimos días?]
+Supo despedirse. Cuando sintió que no volvería a El Refugio, recorrió la finca que tanto amaba, mirando cada espacio, agradeciendo y con tristeza, y se despidió también de Pepa, la guacamaya. Luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Uno o dos días antes de morir, pidió que pasaran todos los que estaban en la casa, uno por uno, para despedirse de cada uno (Karena Ugas, cap. 14). Sus últimos meses los pasó en la casa de Dorita, en Palmira.
 
-El 12 de diciembre de 2014, día en que César habría cumplido cincuenta y dos años, los reunió a todos, como para despedirse. No quiso morir en diciembre.
+El 12 de diciembre de 2014, día en que César habría cumplido cincuenta y dos años, reunió a todos sus hijos en la casa de Dorita, como para despedirse. No quiso morir en diciembre.
 
 ### El sueño
 
@@ -121,7 +121,7 @@ Tres horas después, murió.
 
 ### La hora
 
-Murió el 12 de enero de 2015, a las 9:20 de la noche, acompañada de dos de sus hijas, Martha Cecilia y Gloria Consuelo. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
+Murió el 12 de enero de 2015, a las 9:20 de la noche, junto a sus hijos; Martha Cecilia y Gloria Consuelo estaban a su lado. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
 
 ### Lo que escribió la ciudad
 

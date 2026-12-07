@@ -118,7 +118,7 @@ Uno de los grandes poetas de Colombia, de Los Panidas y Los Nuevos. Sergio Stepa
 
 Poeta, abogado y político venezolano, que conoció la cárcel y el exilio. Es un poema contra la discriminación racial: le pide al pintor de iglesias que pinte también angelitos negros. De él nació la canción *Angelitos negros*.
 
-**Cómo lo decía Dora.** Lo decía la mujer de Jaime Izquierdo, madre de ocho hijos de piel morena. [¿Lo declamaba en familia? ¿Se lo dedicaba a alguien?]
+**Cómo lo decía Dora.** Lo decía la mujer de Jaime Izquierdo, madre de ocho hijos de piel morena. Hacia 2008 lo grabó con su hija Dorita en un montaje cantodeclamado, en el CD *Entre el corazón y la piel*: Dorita cantaba y ella declamaba. El formato lo creó José López, el esposo de Dorita.
 
 ---
 
@@ -137,7 +137,7 @@ En el recital de la Universidad de Panamá, en 1973, y en otros escenarios, Dora
    - ✅ **Enlaces de Dorita (6 dic. 2026), para revisar:**
      - *Angelitos negros*, cantodeclamado con Dorita, en la Biblioteca Departamental (la imagen es muy oscura): https://youtu.be/BMmUInkOEqY y https://youtu.be/NjablNeVJY4 (¿cuál es cuál?). Del CD hay unos cuatro temas en YouTube, con foto fija.
      - Un poema especial que presentó en **Roldanillo**: https://youtu.be/48vYkp96eTg [¿qué poema? ¿en qué año?].
-   - El formato de canto declamado lo creó **José** [¿el esposo de Dorita?].
+   - ✅ El formato de canto declamado lo creó **José López**, el esposo de Dorita. Dorita tiene el CD (~2008) y lo subirá a YouTube para el código QR.
 3. **León de Greiff, 1965:** ¿hay algún recuerdo familiar de ese día?
 4. **¿Hay más poemas** en su repertorio que la gente le pidiera siempre?
 5. **«Despecho»:** ¿cómo era exactamente la risa? ¿Al principio, al final, todo el tiempo?

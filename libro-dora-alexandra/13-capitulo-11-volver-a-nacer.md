@@ -32,7 +32,7 @@
 
 ### Las invitaciones
 
-Fueron dos cartas las que la sacaron del silencio: una invitación desde Cartagena y otra desde México. Así lo contó la prensa de Palmira en septiembre de 2003. Hacía un año y medio que había muerto Jaime, y ocho que había muerto Cesitar.
+Fueron dos cartas las que la sacaron del silencio: una invitación desde Cartagena y otra desde México. Así lo contó la prensa de Palmira en septiembre de 2003. Hacía un año y medio que había muerto Jaime, y ocho que había muerto Cesitar. Las cartas llegaron, pero quien la empujó a contestarlas fue su hija Dorita.
 
 Dora tenía sesenta años. Y decidió, según escribió la periodista, "volver a hacer de la problemática del país su máxima inspiración".
 
@@ -82,7 +82,9 @@ La mujer que había escrito *Quién*, preguntando dónde se estaría gestando "e
 
 ### Palmira la exalta
 
-Al volver, su ciudad adoptiva le hizo dos homenajes en el mismo mes:
+Al volver, Palmira la recibió con tres actos en un mismo mes:
+
+- El **1 de mayo de 2004**, la ciudad homenajeó el poema de Julio Yao *Desnudo en hambriento llano*. Yao estuvo allí, y ella lo declamó.
 
 - El **14 de mayo de 2004**, la Alcaldía de Palmira expidió la **Resolución 220**, "por la cual se exalta un trabajo literario", y la puso "como ejemplo para las nuevas generaciones".
 - El **20 de mayo de 2004**, la Villa de las Palmas le rindió homenaje en Comfaunión. Allí el poeta **Narval** le dedicó un poema, *Puño libertario*.

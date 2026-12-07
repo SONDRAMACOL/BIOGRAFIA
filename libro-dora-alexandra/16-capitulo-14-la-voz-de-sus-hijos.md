@@ -12,7 +12,7 @@
 | 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
 | 2 | Dora Lice, "Dorita" (1960) | ✅ Lo tenemos |
 | 3 | Héctor Hernán, "Nancho" (1961) | ❌ Falta |
-| 4 | César Augusto, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: textos de Gloria Consuelo y de la Chiqui (6 dic. 2026) |
+| 4 | Julio César, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: textos de Gloria Consuelo y de la Chiqui (6 dic. 2026) |
 | 5 | Martha Cecilia, "Martica" (1964) | ✅ Lo tenemos, palabras exactas (7 dic. 2026) |
 | 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
 | 7 | Gloria Consuelo, "Chelito" (1966) | ✅ Lo tenemos (6 dic. 2026) |
@@ -56,7 +56,7 @@
 
 *Le escribe su hermana Gloria Consuelo:*
 
-Hermano, gracias, porque tú también desarrollaste tu vena artística. Fuiste un melómano de la música, que hizo bailar a todo el barrio: Estonia, Berlín, La Benedita, Zamorano, Santa Isabel [¿nombres exactos de los barrios?]… con tu frase: *"¡Sonido bestial, tiaaal!"*
+Hermano, gracias, porque tú también desarrollaste tu vena artística. Fuiste un melómano de la música, que hizo bailar a todo el barrio: Estonia, Berlín, La Benedicta, Zamorano, Santa Isabel… con tu frase: *"¡Sonido bestial, tiaaal!"*
 
 Gracias a tus bailes aprendí a bailar. Gracias, hermano, porque fuiste un hermano que jamás opinó nada malo de nadie. Siempre fuiste respetuoso en tus opiniones, cosa que heredaste de nuestro padre, que en paz descanse.
 
@@ -112,12 +112,12 @@ Fue como en el año 2001. Esa guacamaya era Pepa.
 
 ---
 
-### César Augusto, "Cesitar"
+### Julio César, "Cesitar"
 *12 de diciembre de 1962 a septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
 *Le escribe su hermana Gloria Consuelo:*
 
-A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste el concurso de la canción del Mono Núñez, en Ginebra, con la canción *América, América*, de Nino Bravo [¿en qué año? ¿Fue el Festival Mono Núñez o un concurso paralelo en Ginebra?].
+A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste el concurso de la canción del Mono Núñez, en Ginebra, con la canción *América, América*, de Nino Bravo, en los años ochenta.
 
 Siempre te recuerdo. Cuando querías hacerme feliz, me decías: *"Deja de ser amargada"*. Y si no: *"Que venga un príncipe azul, gris, morado o el que sea, pero que te lleve y seas feliz"*.
 
@@ -189,7 +189,7 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 **El día del cheque.** Ella trabajaba en la Casa de la Cultura de Palmira, y el cheque mensual lo cobraba en el Conservatorio de Cali. Eso fue de 1977 a 1984. Al final de cada mes nos turnaba para que uno la acompañara a reclamar el cheque. Lo cambiaba en el almacén La 14, comprando el mercado y algún juguete o gustico para el que la había acompañado. De vuelta a la casa, en el terminal, nos metíamos a un asadero de pollo, porque no había opción: de una entraba al asadero que conocía. Y claro, comíamos hasta que no podíamos más, y luego llevaba a la casa para el resto. ¡Jajaja!
 
-**La tienda escolar.** Una vez la abuelita [¿Doralice?] le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: *"Voy a darle otra oportunidad…"*.
+**La tienda escolar.** Una vez la abuelita Doralice le entregó a mamá la tienda escolar del colegio República de Venezuela. A media mañana mamá nos mandaba con empanadas, papas aborrajadas y demás, y la abuelita repartía mucho entre estudiantes y profesores. Cuando llegábamos con las cuentas descuadradísimas, mamá se enojaba y decía que no volvía a mandar nada. Y al otro día decía: *"Voy a darle otra oportunidad…"*.
 
 **Un paseo a Ecuador.** Fue en 1983. Cuando estaba en once, la plata que recogimos para la excursión no me alcanzaba para irme con mis amigas a San Andrés. Entonces ella me pintó que era mejor paseo irme con ella a Ecuador, y más barato. Y nos fuimos. Pero la plata solo nos alcanzó para pasar el puente de Rumichaca, y ella dijo que mejor nos quedáramos en Pasto, que eso era lo mismo.
 
@@ -201,7 +201,7 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 > 📝 **Fuente:** mensajes de WhatsApp de Magdalena a Sondra, 5 dic. 2026, en respuesta a las tres preguntas. Se corrigieron la ortografía y la puntuación.
 
-**La Fiscalía.** Un tiempo después de la muerte de César, nos llamaron de la Fiscalía. [Magdalena lo recordaba "al mes"; Martica le dijo que tuvo que pasar más tiempo, porque para entonces ellos ya sabían que habían matado al equivocado, aunque no era oficial.] Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
+**La Fiscalía.** Un tiempo después de la muerte de César, nos llamaron de la Fiscalía. Me dijeron que fuera por una señora que estaba como loca; al fondo del teléfono se oía cómo les gritaba "¡asesinos!". Cuando llegué a recogerla, había desbaratado una oficina y le había arañado la cara a un señor. Les dijo: *"Mejor me hubieran matado a mí"*. Luego me dijo que ellos habían reconocido que habían sido ellos.
 
 > 📝 **Nota editorial:** "Váyase, pero deje la comida ahí" se queda en el capítulo 5, contado completo; aquí no se repite, para que el lector no la lea dos veces y Magdalena tenga espacio para sus otros recuerdos. (Propuesta, porque Sondra preguntó qué pensaba. Si prefiere que vaya también en la voz de Magdalena, se pone aquí.)
 
@@ -274,20 +274,20 @@ La señora Dora tenía muchos poemas que para ella significaban mucho. Pero yo, 
 
 También recuerdo una vez, un diciembre, que yo estaba llorando, recordando a mi familia. Fue un momento muy especial: me abrazó y me dijo: *"No estés triste, que nos tienes a nosotros, y a mí, que soy como tu madre"*. Y yo le dije: "Gracias, señora Dora".
 
-Y, jajaja, en los quince años de Adrianita andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho. [⚠️ María Catalina cuenta lo mismo de *sus* quince: el vestido de cambio, a medio hacer, terminado con alfileres en el camerino (cap. 15). ¿Fue en los de Cata, o la abuela lo hizo dos veces?]
+Y, jajaja, en los quince años de María Catalina andaba con una aguja, tratando de terminar de arreglarle el vestido que ella misma le había hecho.
 
 En los últimos años, cuando vivíamos en Manizales y yo estaba embarazada de Laura Kamila, ella estaba muy pendiente de mi embarazo. Nos veníamos cada quince días, o los fines de semana, a la finca, porque llamaba a Luis Carlos para que viniera a compartir un sancocho con ella y con los hermanos. Pero era porque ella quería atendernos.
 
 Algo súper especial para mí fue que, desde que Miguel Alejandro llegó a su vida, ella le dijo que era su abuela y que tenía una cantidad de tíos y primos. Eso, para mí, fue increíble: que lo asumiera, que lo recibiera así en su vida.
 
-Un evento especial fue el grado de abogado de su hijo Jaime [¿Jaime Eduardo?], porque significó un gran logro para ella. Siempre estaba pendiente de él, tratando de impulsarlo. Y para ella, Nancho no era técnico, sino ingeniero eléctrico.
+Un evento especial fue el grado de abogado de su hijo Jaime Eduardo, en la Universidad Santiago de Cali, hacia 2008, porque significó un gran logro para ella. Siempre estaba pendiente de él, tratando de impulsarlo. Y para ella, Nancho no era técnico, sino ingeniero eléctrico.
 
-A Sondra la ponía de ejemplo ante sus nietos y nietas: *"Miren a Sondra: hizo dos carreras, sola sacó adelante a sus hijos, y no le tocó fácil para estudiar. Si ella pudo, ustedes también"*. Se lo decía a mis hijas, y a algunas nietas, delante de mí. [Sondra decide si esto queda, como hizo con la frase de la Chiqui.]
+> 📝 **Se quitó** (7 dic. 2026), con el mismo criterio de la frase de la Chiqui ("la protagonista es mi tía"): A Sondra la ponía de ejemplo ante sus nietos y nietas: *"Miren a Sondra: hizo dos carreras, sola sacó adelante a sus hijos, y no le tocó fácil para estudiar. Si ella pudo, ustedes también"*. Se lo decía a mis hijas, y a algunas nietas, delante de mí. [Sondra decide si esto queda, como hizo con la frase de la Chiqui.]
 
 Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad de despedirse de sus seres queridos. Uno o unos días antes de fallecer, pidió que pasaran todos los que estaban presentes en ese momento, para despedirse de cada uno. Y se despidió de su finca, que tanto amaba, haciendo un recorrido, cuando ella misma supo, porque así lo sentía, que no volvería allá. Miraba todos los espacios, agradeciendo y con tristeza, y luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Se despidió también de Pepa, su guacamaya. Al año murió Pepa.
 
 > 📝 **Fuente:** mensajes de WhatsApp de Karena Ugas a Sondra, 5 y 6 dic. 2026 (`material-original/mensajes-Karena-Ugas_6-dic-2026.md`). Solo se ajustaron la puntuación y las mayúsculas.
-> 💡 **"De tu tierra":** probablemente eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (capítulo 16b). Dora enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo. ¿Karena recuerda cuáles eran?
+> ✅ **"De tu tierra":** eran poemas de Andrés Eloy Blanco, el venezolano de «Píntame angelitos negros» (Sondra, 7 dic. 2026).
 
 ---
 
@@ -308,7 +308,7 @@ Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexan
 
 Me pusieron a estudiar; hice la primaria y el bachillerato con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
 
-También quiero hablar de mi abuela Dora [¿Doralice?], una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás; y de la abuelita Petronila, la mamá de mi papá, una mujer maravillosa, entregada a sus nietos, a nosotros, los hijos de su hijo Jaime. Y de la tía Carmen y la tía Nelly Pinto, con las que también he tenido momentos muy bonitos. Toda mi niñez maravillosa, todos los años felices que puedo contar, empiezan ese día. Recuerdo todas las Navidades que pasamos juntos, la finca…
+También quiero hablar de mi abuela Dora, una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás; y de la abuelita Petronila, la mamá de mi papá, una mujer maravillosa, entregada a sus nietos, a nosotros, los hijos de su hijo Jaime. Y de la tía Carmen y la tía Nelly Pinto, con las que también he tenido momentos muy bonitos. Toda mi niñez maravillosa, todos los años felices que puedo contar, empiezan ese día. Recuerdo todas las Navidades que pasamos juntos, la finca…
 
 Fui la mujer más feliz el día que me entregaron en la iglesia. Nunca olvidaré ese día.
 

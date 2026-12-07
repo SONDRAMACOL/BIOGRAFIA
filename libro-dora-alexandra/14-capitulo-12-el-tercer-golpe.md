@@ -33,19 +33,19 @@ El 30 de mayo de 1980 nació el primer nieto: **Jaime Izquierdo Córdoba**, hijo
 
 Los festejos no se hicieron esperar. Jaime Eduardo andaba por entonces buscando su lugar en el mundo, y su sitio favorito era siempre detrás de un tocadiscos, poniendo a Pastor López, a Lisandro Meza y el sonido bestial de la salsa brava. Así que a Jaimito lo criaron **Dora y Jaime**, como a un hijo menor. Ocupó todos los rincones de la casa de la esquina.
 
-Creció y se convirtió en la compañía permanente de "los viejos": el conductor, el alcahuete, el que estaba para todo. Cuando murió el abuelo, en 2002, fue Jaimito quien siguió a su lado [¿es así?].
+Creció y se convirtió en la compañía permanente de "los viejos": el conductor, el alcahuete, el que estaba para todo. Cuando murió el abuelo, en 2002, fue Jaimito quien siguió a su lado.
 
 Dora lo amó mucho. Fue su primer nieto, y ella era muy joven. Jaimito la llevaba a todos lados, con mucha paciencia, y nunca le contradecía nada (Magdalena).
 
-[Un recuerdo más de Jaimito: ¿qué le gustaba? ¿Quién quiere escribirlo: Alba, Javier, Moniquita?]
+[❌ Pendiente: un retrato de Jaimito vivo, de Alba, Javier o Moniquita.]
 
 ### Un hogar bonito y tranquilo
 
-A los veinticinco años, Jaimito ya vivía con su novia, **Ana**, en Palmira [¿se le pide permiso para nombrarla?], formando un hogar bonito y tranquilo.
+A los veinticinco años, Jaimito ya vivía con su novia, **Ana**, en Palmira, formando un hogar bonito y tranquilo.
 
 El **24 de junio de 2005**, al salir de su casa, murió en un tiroteo. Las circunstancias no están claras para nadie, todavía hoy. Tenía veinticinco años.
 
-Lo velaron en una sala de velación de Palmira. Sus cenizas están en el Cementerio Central de Palmira. [¿Cuál sala?]
+Lo velaron en una sala de velación de Palmira. Sus cenizas están en el Cementerio Central de Palmira.
 
 ### Tres veces
 
@@ -63,7 +63,7 @@ Sus nietos la recuerdan en esos años en la finca, en El Refugio: levantándose 
 
 Adriana Alexandra la veía *"invencible, como un roble, que nada la podía doblegar"*.
 
-[¿Qué hizo en esos años? ¿Volvió a presentarse después de 2005? ¿Siguió con las orellanas, con la cerámica? ¿Vivía en Cali, en la finca o en Palmira?]
+Entre 2005 y 2008 se le midió a su sueño más grande, el de las orellanas (capítulo 8). Y siguió declamando: cuando la invitaban, o cuando la familia se reunía, se ponía de pie.
 
 ### El roble
 
@@ -75,13 +75,13 @@ Cuando le dieron la noticia a Adriana Alexandra, en su cabeza solo pensaba: *"Mi
 
 > 📝 **Propuesta de redacción (6 dic. 2026).** Lo cuenta Sondra, en primera persona, porque ella estuvo ahí. Original en `material-original/relato-Sondra-y-correo-Gloria-Consuelo_diagnostico.md`. Ver las notas de tacto al final de la sección.
 
-Fue entre 2011 y 2012 [¿fecha exacta?]. Yo vivía en Panamá, pero cada año me hacía mis chequeos. Esa vez me llamaron del médico: algo había salido raro y tenían que repetirme los exámenes. Llamé a mi mamá, en Cali, para aprovechar el viaje, visitarla y hacérmelos allá, en Profamilia.
+Fue en marzo de 2011. Yo vivía en Panamá, pero cada año me hacía mis chequeos. Y en cada cumpleaños leo mi carta de revolución solar; ese año me salía un riesgo de salud relacionado con las mujeres de mi familia, y que debía cuidarme la zona reproductiva. Me hice los exámenes, y a los días me llamaron del médico: algo había salido raro y tenían que repetírmelos. Llamé a mi mamá, en Cali, para aprovechar el viaje, visitarla y hacérmelos allá, en Profamilia.
 
 Fue entonces cuando mi mamá me contó que mi tía estaba en la finca con un sangrado muy fuerte y con dolores, esperando a que le dieran una cita. Le dije que eso era muy peligroso, que no podía esperar: que pidiera cita para las dos y le mandara razón para que bajara a Cali cuando yo llegara.
 
-Así lo hicimos. Llegamos juntas a Profamilia. Me hicieron mis exámenes, y después entré con ella a su revisión. De una vez la remitieron a oncología. Tenía un tumor; había que hacerle una biopsia y empezar el tratamiento de inmediato.
+Así lo hicimos. Llegamos juntas a Profamilia. Me hicieron mis exámenes, y después entré con ella a su revisión. De una vez la remitieron a oncología. Tenía un tumor en el útero; había que hacerle una biopsia y empezar el tratamiento de inmediato.
 
-Ese día llamé a Martha y a Magdalena para que vinieran a acompañarnos.
+Ese día llamé a Martha y a Magdalena para que vinieran a acompañarnos. Para Magdalena fue *"un balde de agua fría"*. Para Martha, *"el peor día de la vida"*.
 
 Allí empezó su lucha por vivir.
 
@@ -93,13 +93,13 @@ En medio de todo, su mamá le había dicho:
 
 *"Mija yo las quiero a todas... las amo profundamente pero Dorita es mi compañerita yo prefiero que ella se venga a estar conmigo"*.
 
-Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. Y Dorita se quedó. Cuando su mamá entró en la etapa final, rechazó un contrato en Bogotá que ya estaba listo para firmar: *"Este tiempo es de mi mamá"* (capítulo 14). [¿Dónde vivieron esos últimos meses: en la finca, en Cali, en Palmira?]
+Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. Y Dorita se quedó. Cuando su mamá entró en la etapa final, rechazó un contrato en Bogotá que ya estaba listo para firmar: *"Este tiempo es de mi mamá"* (capítulo 14). Los últimos meses, Dora los pasó en la casa de Dorita, en Palmira.
 
 > 💡 **Notas de tacto (propuesta para que Sondra decida):**
 > 1. **La frase de Dorita** va precedida de lo que Dora dijo primero: *"yo las quiero a todas... las amo profundamente"*. Así no se lee como una preferencia contra nadie, sino como lo que pide alguien enfermo: la compañía de siempre. Se corta antes de *"yo con ella siento más confianza"*, que es la parte que podría doler.
 > 2. **Otras opciones**, de menos a más reservada: (a) contarlo sin cita: "pidió que Dorita se viniera a estar con ella"; (b) dejarlo fuera del libro y guardarlo solo en el archivo de la familia.
 > 3. **Lo que no va:** la parte del correo en que Gloria Consuelo pide que no la llamen. Es sobre cómo ella misma lo vivía, no sobre Dora, y es suya.
-> 4. **Tus exámenes:** el texto solo dice que algo salió raro y había que repetirlos. Lo de la carta de revolución solar no lo puse; si quieres que vaya, se agrega.
+> 4. ✅ **La carta de revolución solar** va, como lo pidió Sondra (7 dic. 2026). Se usa la opción de la cita con el "yo las quiero a todas".
 > 5. **Antes de imprimir**, esta sección la leen y la aprueban Gloria Consuelo (su correo), Dorita, Martha Cecilia y Magdalena.
 
 *(Continúa en el capítulo 13, Su nombre en la biblioteca.)*
@@ -107,9 +107,9 @@ Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella 
 
 ### La Florida
 
-Después, cuando yo me fui a vivir a Orlando [¿en qué año?], ella empezó a visitarme. Venía a escaparse un poco de la rutina en que se le había convertido la vida: de médico en médico, de terapia en terapia.
+Después, cuando yo me fui a vivir a Orlando, en julio de 2013, ella empezó a visitarme. Venía a escaparse un poco de la rutina en que se le había convertido la vida: de médico en médico, de terapia en terapia.
 
-En Orlando y en Miami yo le buscaba presentaciones. Podía tener el dolor más terrible, doblarse del ardor, pero si alguien le hablaba de un recital, se le acababan los males, al menos por un par de horas. La declamación era su álter ego. En el escenario se transformaba, se le olvidaban el mundo y su sufrimiento: apasionada y maravillosa. Así compartimos muchas veces en la Florida, para tratar de apoyarla, de hacerle la vida un ratico más amable y de disfrutarla por instantes.
+En Orlando y en Miami yo le buscaba presentaciones: la Tertulia 4 Gatos, la celebración del 20 de Julio en la municipalidad, y varios lugares de colombianos. Podía tener el dolor más terrible, doblarse del ardor, pero si alguien le hablaba de un recital, se le acababan los males, al menos por un par de horas. La declamación era su álter ego. En el escenario se transformaba, se le olvidaban el mundo y su sufrimiento: apasionada y maravillosa. Así compartimos muchas veces en la Florida, para tratar de apoyarla, de hacerle la vida un ratico más amable y de disfrutarla por instantes.
 
 > 📝 Relato de Sondra en el Word de preguntas (7 dic. 2026), redactado. Original exacto en `material-original/respuestas-Sondra-y-familia_Word_7-dic-2026.md`. [¿Dónde se presentó? ¿Hay fotos, videos o programas de esos recitales en la Florida? ¿Fue en el Instituto Atenea, el de los talleres del capítulo 7?]
 ---

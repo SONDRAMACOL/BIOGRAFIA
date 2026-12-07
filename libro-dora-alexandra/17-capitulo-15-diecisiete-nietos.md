@@ -1,4 +1,4 @@
-# Capítulo 15: Mi yaya (borrador 2)
+# Capítulo 15: Mi yaya. 19 nietos y 5 bisnietos (borrador 2)
 
 > ✅ **Título aprobado por Sondra (7 dic. 2026):** *Mi yaya*, como le decían los nietos. Subtítulo posible: *19 nietos y 5 bisnietos*. El título anterior era "17 nietos y 2 bisnietos".
 
@@ -39,7 +39,6 @@
 
 ### Los nietos
 
-✅ Lista dada por Sondra (5 dic. 2026). Falta el año de nacimiento de cada uno.
 
 | Padres | Nietos |
 |---|---|
@@ -54,16 +53,6 @@
 
 Gloria Consuelo y Cesitar no tuvieron hijos.
 
----|---|
-| Jaime Eduardo y Alba Córdoba | **Jaimito** (Jaime Izquierdo Córdoba, 1980 a 2005), **Javier**, **Moniquita** |
-| Jaime Eduardo y Doris | **Oscar Eduardo** |
-| Dorita y José | **Andrés Felipe** [¿y otros?] |
-| Nancho y Adriana Palacio | **Adriana Alexandra**, **Martha Cecilia** |
-| Martica | [¿?] |
-| Magdalena | [¿?] |
-| Gloria Consuelo | [¿?] |
-| Carlitos | **Luisa** [¿y otros?] |
-| Gloria, "la Chiqui" | **Juan Pablo**, **Miguel Ángel** |
 
 ---
 
@@ -105,7 +94,7 @@ Recuerdo, días antes de morir estábamos en su habitación con mi papá, yo pid
 
 **Más recuerdos** *(respuestas a Sondra, 6 dic. 2026)*
 
-**El teatro.** En estudio de actores, en calidad de en enero deel¹ 2015, hoy soy manager de un restaurante de comida mexicana.
+**El teatro.** Estudié en la academia Estudio de Actores, en Cali, desde enero de 2015; hoy soy manager de un restaurante de comida mexicana.
 
 **Pepa.** Pepa, estuvo mas de 10 años con mi abuela, ella tenía un alita rota y no podía volar, vivía entre los árboles de la finca, no hablaba pero reconocía a mi abuela y a mi papá, le encantaban las tostadas. Respecto a Pepa, cuando mi abuelita recién murió casi no comía ella murió como al año después de mi abuelita.
 
@@ -114,7 +103,7 @@ Recuerdo, días antes de morir estábamos en su habitación con mi papá, yo pid
 **El ajedrez.** Con mi papá, mi tío Carlos y Alcinaris una de sus amigas más cercanas.
 
 > 📝 **Texto exacto** (`material-original/mensajes-Adriana-Alexandra_respuestas_6-dic-2026.md`). Solo se quitaron espacios dobles y se le puso un título a cada respuesta.
-> 1. ⚠️ **"En estudio de actores, en calidad de en enero deel 2015":** la frase llegó enredada. ¿Quiere decir "Estudié en el Estudio de Actores [¿así se llama la academia? ¿en qué ciudad?] desde enero de 2015"? Se arregla solo con lo que ella diga.
+> 1. ✅ **"El teatro":** la frase original llegó enredada; Sondra pidió arreglarla (7 dic. 2026) con el nombre de la academia: Estudio de Actores, en Cali.
 
 > 📝 Algunos fragmentos de este relato aparecen también en los capítulos 7, 8, 12 y 13. Allí van citados con sus palabras exactas.
 
@@ -146,20 +135,11 @@ Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me d
 
 *[Foto F80: la abuela Dora, de blanco y con el micrófono, da el discurso de los 15. A su lado, María Catalina, de naranja. Detrás de ella, sus papás, Magdalena y Luis Carlos; al lado de la abuela, de corbata, el tío Nanchito con su esposa, Adriana; adelante, de blanco, Moniquita.]*
 
-*[Foto F79: María Catalina y sus amigas, con el vestido de cambio que le hizo su abuela.]*
+*[Foto F79: María Catalina, de verde limón, con sus primas, en sus quince años, en 2010.]*
 
 > 📝 **Texto exacto:** mensajes de WhatsApp de María Catalina, 6 dic. 2026 (`material-original/mensajes-Maria-Catalina_vestido-de-cambio_6-dic-2026.md`). Solo se unieron los mensajes en párrafos y se quitó un espacio antes de una coma. Las palabras son las suyas.
 
 > 💡 **Un hilo:** Adriana Alexandra y María Catalina, dos nietas, aprendieron a declamar con ella. A una le dijo "tome aire, respire y VOCALICE"; a la otra le dudó toda una tarde que hubiera escrito el poema sola.
-
----
-
-### [Otros nietos]
-
-[✍️ Los relatos de los demás nietos que quieran escribir. Sugerencia: las mismas tres preguntas que a los hijos, adaptadas:
-- un recuerdo de tu abuela que nadie más tiene;
-- algo que te enseñó o que heredaste de ella;
-- lo que le dirías hoy.]
 
 ---
 
@@ -171,9 +151,9 @@ Cambiaron la casa, la ciudad y los niños. Los pies cansados de Dora Alexandra e
 
 ### Los bisnietos
 
-Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: **Paulina**, la hija de Moniquita, [¿el hijo o la hija?] de Andrés Felipe y Alaia, la hija de Luisa.
+Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro. Después llegaron tres más: **Paulina**, la hija de Moniquita; **Juan José**, el hijo de Andrés Felipe; y **Alaia**, la hija de Luisa.
 
-A Paulina, "Pau", su tía abuela Magdalena la describe así: *"una niña brillante de una inteligencia superior, es artista y primera en su clase. Pau toca piano, canta, dibuja y es de un grado de madurez que parece vieja"*. Tiene seis años. [Hay un video de ella en la finca: pedírselo a Magdalena.] Hoy son cinco.
+A Paulina, "Pau", su tía abuela Magdalena la describe así: *"una niña brillante de una inteligencia superior, es artista y primera en su clase. Pau toca piano, canta, dibuja y es de un grado de madurez que parece vieja"*. Tiene seis años. Hoy son cinco.
 
 Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma.
 

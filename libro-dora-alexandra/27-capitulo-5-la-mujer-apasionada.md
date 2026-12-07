@@ -33,7 +33,7 @@
 
 En la hoja mecanografiada de *Heme aquí* hay dos firmas. Arriba dice: *"Autora: Dora Alexandra de Izquierdo"*. Abajo: *"Intérprete: Dora Alexandra de Izquierdo"*.
 
-Lo escribió, y además lo dijo en voz alta. [¿Dónde lo declamaba? ¿En recitales, ante público? ¿Cómo reaccionaba la gente?]
+Lo escribió, y además lo dijo en voz alta, en público. Cuando lo declamaba, a la gente se le erizaba la piel.
 
 Hay que imaginarlo. Una mujer casada, madre de ocho hijos, en una ciudad conservadora y católica del Valle del Cauca, de pie en un escenario, diciendo: *"Heme aquí, / tendida sobre el lecho, / ansiosa de ser crucificada / en el lúbrico madero de tu cuerpo"*. Comparándose con Juana de Arco, ardiendo en el fuego de una pasión. Pidiendo, sin pedir permiso, que fuera *"ahora, hazlo ahora"*, porque mañana podía ser tarde.
 
@@ -72,7 +72,7 @@ Con el profesor Izquierdo estuvo casada cuarenta y tres años, y no todos fueron
 
 En esa frase están los dos. Ella, con su orgullo intacto y su hambre también. Él, callado, que se iba sin discutir y dejaba el plato.
 
-Era el hombre que le *"auspiciaba cuanto embeleco se le ocurría"* (ver el capítulo 8). Ella le decía **"mi viejo"**. [¿Cómo se trataban? ¿Él le decía de alguna forma? ¿Algún gesto de cariño que recuerden?]
+Era el hombre que le *"auspiciaba cuanto embeleco se le ocurría"* (ver el capítulo 8). Ella le decía **"mi viejo"**, y él, **"vieja"**. La amaba. Era su alcahueta, su fan número uno; y cuando ella declamaba *Heme aquí*, él estaba entre el público.
 
 ### No me inclino ante nada ni ante nadie
 

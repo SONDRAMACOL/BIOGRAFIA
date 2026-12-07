@@ -34,7 +34,7 @@
 
 ### Cesitar
 
-De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **César Augusto**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en el centro de Palmira [¿dirección exacta?]. En la casa todos le decían **Cesitar**.
+De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **Julio César**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en la esquina de la calle 31 con 32, en el centro de Palmira. En la casa todos le decían **Cesitar**.
 
 Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en Ginebra con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro In, por la afinidad artística.
 
@@ -46,9 +46,9 @@ Se enamoró perdidamente de una alumna de teatro de su mamá, **Delvy** [¿apell
 
 ### La billetera
 
-Era septiembre de 1995, un miércoles [¿fecha exacta?], noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
+Era el 24 de septiembre de 1995, noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
 
-Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde estaba todos los miércoles. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
+Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde solía estar a esa hora. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
 
 Parecía exagerado. No lo era.
 
@@ -98,7 +98,7 @@ Al salir, Dora le dijo a Magdalena que allí le habían reconocido que habían s
 
 Después de esa noche, Dora dejó de escribir y dejó de presentarse. El primer año fue de silencio total. La voz que había llenado teatros en Medellín, en Cartagena y en Panamá se quedó callada.
 
-Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era un miércoles de septiembre, a eso de las ocho de la noche.
+Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el 24 de septiembre, a eso de las ocho de la noche.
 
 [¿Qué pasó con la billetera? ¿Alguien la conserva?]
 
@@ -106,8 +106,8 @@ Años después escribió un poema lleno de preguntas sin respuesta. Habla de un 
 
 ## Preguntas para Sondra y la familia
 
-1. **Fecha exacta** de la muerte de César (¿un miércoles de septiembre de 1995?). Con la fecha se puede confirmar el día de la semana.
-2. **¿Dónde quedaba** la Casa de la Cultura donde ensayaba?
+1. ✅ **Fecha:** 24 de septiembre de 1995 (Sondra, 7 dic. 2026). Ese día fue domingo, así que se quitó "un miércoles" del texto.
+2. ✅ La Casa de la Cultura queda en la esquina de la calle 31 con 32, en Palmira. Del mariachi no recuerdan el nombre; no hay grabaciones; nadie guardó la billetera. **Capítulo aprobado** por los hermanos.
 3. **El mariachi:** ¿cómo se llamaba? ¿Qué canciones cantaba César? ¿Hay grabaciones o fotos de él cantando?
 4. **Un retrato de César:** ¿quién de los hermanos quiere escribir unas líneas sobre él?
 5. **La billetera:** ¿qué pasó con ella? ¿Alguien la conserva?

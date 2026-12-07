@@ -22,15 +22,15 @@
 
 ## Borrador
 
-La familia llegó a Palmira en diciembre de 1970 [Dorita] o en 1971 [Chelo]. Llegaron primero que nadie, Dora y Jaime con los ocho niños, desde Cartagena: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí.
+La familia llegó a Palmira hacia 1971. Llegaron primero que nadie, Dora y Jaime con los ocho niños, desde Cartagena: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí.
 
-Los comienzos fueron duros. Al principio vivieron los diez en un cuarto, en la Cuarenta y dos [¿calle o carrera?]. La plata no alcanzaba, y en 1972 Dora salió a viajar con sus recitales, *"por la situación económica"*, recuerda Chelo. Después se pasaron a la casa de **doña Pastora**, junto a la que después sería la casa de la abuela.
+Los comienzos fueron duros. Al principio vivieron los diez en un cuarto, en la calle Cuarenta y dos, muy cerca de donde después comprarían la casa de la esquina. La plata no alcanzaba, y en 1972 Dora salió a viajar con sus recitales, *"por la situación económica"*, recuerda Chelo. Después se pasaron a la casa de **doña Pastora**, junto a la que después sería la casa de la abuela.
 
 Porque la abuela Doralice todavía no estaba en Palmira: vivía en Santa Marta, con Mencha. Llegó después. Y un par de años más tarde llegó de Venezuela el tío **Humberto**, con su esposa, **Neida**, y los hijos. Uno a uno, los Pinto fueron quedando a pocas cuadras.
 
-La casa propia llegó con la voz de Dora. Hacia 1974, cuando volvió de Panamá, se ganó un premio de **setecientos dólares** [¿qué premio?], y con eso dieron la cuota inicial. El resto lo puso Jaime, con un préstamo para docentes (Chelo).
+La casa propia llegó con la voz de Dora. Hacia 1974, cuando volvió de Panamá, se ganó un premio de **setecientos dólares**, y con eso dieron la cuota inicial. El resto lo puso Jaime, con un préstamo para docentes (Chelo).
 
-En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
+En Palmira, en el barrio Estonia, había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
 
 Así que la casa creció. Le subieron un tercer piso y la llenaron de habitaciones, para que cupieran todos los hijos, aunque siempre compartiendo cuarto. En la esquina, para aprovechar la ubicación, construyeron un local comercial. Y aun así, en la casa de la esquina nunca sobró espacio, porque siempre llegaba alguien más.
 
@@ -38,7 +38,7 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 Llegó **Gloria, "la Chiqui"**, con unos ocho años, hacia diciembre de 1975, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
-Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños [¿Lilia Rosalba Turner Yau, hija del periodista Jorge Turner y de Lilia Yau, hermana de Julio Yao? Confirmar con Gloria Consuelo], pelirroja, hermosa, de grandes ojos verdes. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez.
+Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños: **Lilia Rosalba Turner Yau**, hija del periodista Jorge Turner y de Lilia Yau, y sobrina de Julio Yao; pelirroja, hermosa, de grandes ojos verdes. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez.
 
 Pero esa inocencia tan grande fue volviéndolos, sin que nadie lo decidiera, más hermanos que esposos. Poco a poco lo fueron asumiendo, sin dramas, como se aceptan las cosas que ya estaban escritas. Y Nancho volvió a apostarle al amor.
 
@@ -58,13 +58,11 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 >
 > Era de un carácter avasallador: *"Genio y figura hasta la sepultura"*, dice Sondra, y todos le corrían. Todo giraba a su alrededor. Nadie quería alejarse demasiado ni de la abuela Dora ni de la tía Dora, y todos vivían cerca. Cuando nació Sondra, Doralice anunció que la niña era la reencarnación de su abuelo Carlos.
 >
-> Murió el 24 de octubre de 2014, a los noventa y tres años, dos meses y medio antes que su hija Dora, que ya estaba muy enferma y a la que no se lo dijeron.
->
-> *[Faltan: el año exacto de nacimiento (¿1921?) y el pueblo del Tolima; lugar de la muerte y una foto.]*
+> Murió en una clínica de Cali el 24 de octubre de 2014, a los noventa y tres años, dos meses y medio antes que su hija Dora, que ya estaba muy enferma y a la que no se lo dijeron.
 
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 
-Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su esposo, José, y su hijo, Andrés Felipe, a ocupar su espacio en la casa.
+Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su esposo, José López Ebratt, el gestor cultural, y su hijo, Andrés Felipe, a ocupar su espacio en la casa.
 
 En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió a vivir en Colombia; solo regresaba de vacaciones.
 
@@ -78,7 +76,7 @@ Afuera, un antejardín grande servía para "parchar" con los amigos, para parque
 
 Después, Dora hizo reformas y la convirtió en una supercasa donde cada uno tenía su espacio. Le subió un tercer piso, y en el patio alternaba la terraza con sus emprendimientos. **El tío Jaime era el patrocinador; ella, la ejecutora.**
 
-En la esquina se hacían también las tertulias, y se jugaba ajedrez. Los mejores partidos eran entre el tío Jaime y Dora [Adriana Alexandra recuerda que, años después, jugaba con Nancho, con Carlitos y con su amiga Alcinaris; y en El Refugio, con Jaime, en el ajedrez de mármol de Carrara que Carlitos les regaló en Isla Margarita: ella nunca perdía, porque le hacía devolver las jugadas (cap. 14)], aunque de vez en cuando Nanchito se jugaba la vida contra los dos.
+En la esquina se hacían también las tertulias, y se jugaba ajedrez. Los mejores partidos eran entre el tío Jaime y Dora, aunque de vez en cuando Nanchito se jugaba la vida contra los dos. Años después, Adriana Alexandra la vería jugar con Nancho, con Carlitos y con su amiga de Palmira, Alcinaris; y en El Refugio, con Jaime, en el ajedrez de mármol de Carrara que Carlitos les regaló en Isla Margarita. Ella nunca perdía, porque le hacía devolver las jugadas.
 
 ### La casa que nunca se llenaba
 
@@ -92,13 +90,15 @@ Y estaban los perros del tío Jaime, libres como el viento, que entraban y salí
 
 Cada fin de semana había rumba en la casa de la esquina. Con los Izquierdo ya había quórum. La música la ponía **Jaime Eduardo**, el hijo bohemio, que era DJ de discos LP en los tiempos del tocadiscos: Pastor López, Lisandro Meza, Los 50 de Joselito, la música de diciembre y mucha salsa, *"con un sonido bestial"* (Sondra). Dora y Jaime preferían armar la fiesta en su propia casa, para tener cerca a sus hijos y a los amigos de sus hijos, y así cuidarlos de cualquier peligro. Esa era su forma de protegerlos: abrir la puerta en vez de cerrarla.
 
-### [Por escribir] Los días oscuros
-En esta casa velaron a César, en 1995, y a Jaime, en 2002. *(Se escribe con el material de los capítulos 9 y 10.)*
+### Los días oscuros
 
-### [Por escribir] El final de la casa
-Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó la casa. Tras la muerte de Dora se vendió en la sucesión. Hoy hay allí un edificio de cuatro pisos con apartamentos, y un restaurante en el primer piso.
+La casa que se abría para las fiestas también se abrió para los duelos. En ella velaron a César, en 1995, y a Jaime, en 2002. Doña Petronila, la mamá de Jaime, se había ido antes que él. *(Esas noches se cuentan en los capítulos 9 y 10.)*
 
-> **Imagen de cierre posible:** quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la mesa de ocho puestos en la que comían quince.
+### El final de la casa
+
+La casa se hizo poco a poco, piso a piso, como se hacen las casas de los que no tienen afán sino familia. Unos años después de la muerte de Jaime, la familia se fue a Cali y la arrendó. Tras la muerte de Dora se vendió en la sucesión. Hoy hay allí un edificio de cuatro pisos con apartamentos, y un restaurante en el primer piso.
+
+Quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la mesa de ocho puestos en la que comían quince.
 
 ---
 
