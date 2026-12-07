@@ -292,7 +292,7 @@ Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad d
 ---
 
 ### Gloria Daniela, "la Chiqui": la hija número nueve
-*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa a los cinco años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
+*19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa hacia diciembre de 1975, con unos ocho años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
 
 *[Foto F84: el encuentro de hermanos en Cartagena, que envió la Chiqui.]*
 
@@ -304,7 +304,7 @@ Un día mi tío me llevó a una fiesta en la casa de Dora Alexandra y Jaime Izqu
 
 De pronto en ese momento no lo entendía. Cuando crecí, cuando ya fui una mujer, entendí que ese día ellos me abrieron las puertas de su casa para ser su hija, a pesar de que tenían ocho hijos. Eso lo valoré entonces, lo valoro ahora y lo valoraré el día que me vaya de este mundo.
 
-Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los cinco años anteriores no recuerdo nada.
+Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los años anteriores no recuerdo nada.
 
 Me pusieron a estudiar; hice la primaria y el bachillerato con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
 

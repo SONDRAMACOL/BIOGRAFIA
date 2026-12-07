@@ -2,7 +2,7 @@
 
 **Fuentes:** borrador de Sondra (3 dic. 2026); relatos de Dorita, Magdalena, la Chiqui, Carlitos y Karena (`07-relatos-editados.md`); poema *Recuerdos*; cronología.
 **Estado:** primer borrador, para que Sondra lo corrija. Lo que está entre `[¿…?]` falta confirmarlo.
-**Período:** de 1959 (el primer hijo) a ~1973 (llega la Chiqui).
+**Período:** de 1959 (el primer hijo) a ~1975 (llega la Chiqui).
 **Para no repetir:** las anécdotas completas de los hijos van en el capítulo 14, en su voz. Aquí solo se asoman, contadas en tercera persona. Su carrera artística de esos años (Bellas Artes, el teatro, las tertulias, Cartagena) va en el capítulo 4.
 **Foto:** F2 a media página (si son Dora y Jaime con un niño). ❓ Una foto con los ocho hijos pequeños sería la ideal, a página completa.
 
@@ -88,13 +88,13 @@ Hacia 1971 [¿?], cuando a Doralice la trasladaron a Palmira, Dora y Jaime fuero
 
 ### La novena
 
-Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. [Consuelito cree que fue en **diciembre de 1976**, cuando tenía unos diez años. ⚠️ La Chiqui recuerda que llegó con unos cinco años; en 1976 tenía nueve. ¿Cuál es el año?] **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos cinco o seis años que no tenía ni papá ni mamá.
+Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. Fue hacia diciembre de 1975. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos ocho años que no tenía ni papá ni mamá.
 
 Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir. Consuelito, la anfitriona de la fiesta, fue la que pidió que se quedara, *"para que jugara conmigo"*: *"Como era más chica, la quería mandar y manejar… pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana"*.
 
 Dora y Jaime, que ya tenían ocho hijos, le abrieron la puerta a una más. Como ya había una Gloria, a la nueva le dijeron **"la Chiqui"**, de cariño y para poder administrar a *"nueve chinos del tacajo"*. La pusieron a estudiar, y con los Izquierdo hizo la primaria y el bachillerato. Le dieron una familia. El 27 de noviembre de 1999 se casó [¿la entregó el profesor Izquierdo en la iglesia?].
 
-Ella no recuerda nada de los cinco años anteriores. Dice que ese día la parió la tierra, que la parió Dora Alexandra.
+Ella no recuerda nada de los años anteriores. Dice que ese día la parió la tierra, que la parió Dora Alexandra.
 
 Ocho hijos que sumaban nueve.
 
@@ -104,7 +104,7 @@ Ocho hijos que sumaban nueve.
 
 1. ✅ **Las grabaciones de Bogotá:** radionovelas, con Érika Krum y Gaspar Ospina (Dorita). ¿Qué emisora?
 2. **Cartagena:** ¿en qué año se fueron y por qué? ¿Cuánto tiempo vivieron allí?
-3. **La primera comunión:** ✅ fue en Palmira; Dora hizo el vestido. Consuelito cree que fue en dic. 1976 (tenía ~10 años); la Chiqui recuerda que ella tenía ~5 (sería ~1972). ¿Cuál es el año?
+3. ✅ **La primera comunión:** en Palmira, hacia diciembre de 1975; Dora hizo el vestido. La Chiqui tenía unos ocho años (Carlitos, Gloria Consuelo y Sondra, 7 dic. 2026).
 4. ✅ **Pacho:** tío de sangre de la Chiqui y amigo de Dora. ¿Su nombre completo?
 5. **La boda de la Chiqui** (✅ 27 nov. 1999): ¿la entregó el profesor Izquierdo?
 6. **Una foto con los ocho hijos**, o con varios de ellos pequeños.

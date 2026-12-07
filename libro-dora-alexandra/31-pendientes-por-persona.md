@@ -79,7 +79,7 @@
 - [x] ✅ **Tu segundo nombre:** Daciela de nacimiento; ella misma se lo cambió a Daniela.
 - [x] ✅ **Tu tío:** Pacho, tío de sangre, amigo de Dora.
 - [ ] **Tu tío Pacho:** ¿cuál era su nombre completo? (cap. 3)
-- [ ] **La primera comunión** de Consuelito y Carlitos (✅ fue en Palmira): Consuelito cree que fue en **diciembre de 1976**, cuando ella tenía unos diez años; tú recuerdas que tenías unos cinco (sería ~1972). ¿Cuál de los dos años es? (cap. 3)
+- [x] ✅ **La primera comunión** de Consuelito y Carlitos: en Palmira, hacia diciembre de 1975; llegaste con unos ocho años.
 - [x] ✅ **Tu boda:** 27 nov. 1999. Falta: ¿te entregó el profesor Izquierdo? (cap. 3)
 - [ ] **Juan Pablo:** ¿en qué año nació? (caps. 3 y 15)
 - [ ] **La foto del encuentro de hermanos en Cartagena (F84):** ¿quiénes son, de izquierda a derecha (los cinco de atrás y los tres de adelante), y en qué año fue? (cap. 14)
@@ -125,7 +125,7 @@
 - [x] ✅ **Su relato** para el capítulo 14 (llegó el 6 dic. 2026: Los Santos 1992, la frase de "la gloria", lo que le diría).
 - [x] ✅ **Textos *in memoriam* de César y de Jaime Eduardo** (6 dic. 2026).
 - [x] ✅ **Tu primera comunión** y la llegada de la Chiqui (6 dic. 2026): ya está en los caps. 3 y 14.
-- [ ] **El año de la primera comunión:** dices que fue en dic. 1976, con unos diez años; la Chiqui recuerda que ella llegó con unos cinco (sería ~1972). ¿Pudo ser antes? ¿Carlitos lo recuerda? (cap. 3)
+- [x] ✅ **El año de la primera comunión:** hacia diciembre de 1975 (con Carlitos, 7 dic. 2026).
 - [ ] **¿Apruebas la versión editada** de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.
 - [ ] **Los Santos, 10 nov. 1992:** ¿fue en una iglesia o en otro recinto? ¿Qué declamó? ¿Quién la invitó? ¿Hay fotos, pancartas o recortes? (cap. 4b)
 - [ ] **César y el Mono Núñez:** ¿en qué año ganó con *América, América*? ¿Era el festival o un concurso paralelo en Ginebra? (cap. 14)

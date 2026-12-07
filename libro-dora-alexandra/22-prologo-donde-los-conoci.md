@@ -56,7 +56,7 @@ Este libro es otro inventario. Durante semanas les pedí a sus hijos, a sus niet
 - un paseo a Ecuador que terminó en Pasto;
 - una libreta con una flor en la portada, para escribir poemas;
 - "deje que la niña estudie lo que quiere";
-- una niña de cinco años que llegó a una primera comunión y se quedó para siempre;
+- una niña de ocho años que llegó a una primera comunión y se quedó para siempre;
 - "Dora, el Guaja, ¡nos tocó regaño!".
 
 Si ella hubiera hecho la cuenta con estos números, no le habría dado quiebra.

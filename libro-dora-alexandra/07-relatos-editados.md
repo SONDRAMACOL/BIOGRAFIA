@@ -51,7 +51,7 @@ Un día mi tío me llevó a una fiesta en la casa de Dora Alexandra y Jaime Izqu
 
 De pronto en ese momento no lo entendía. Cuando crecí, cuando ya fui una mujer, entendí que ese día ellos me abrieron las puertas de su casa para ser su hija, a pesar de que tenían ocho hijos. Eso lo valoré entonces, lo valoro ahora y lo valoraré el día que me vaya de este mundo.
 
-Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los cinco años anteriores no recuerdo nada.
+Ahí empezó una vida nueva para mí con la familia Izquierdo Pinto: Dora Alexandra, mi madre; Jaime Izquierdo, mi padre; y ocho hermanos, cuatro chicas y cuatro chicos, con los que compartimos muchísimas cosas. Yo creo que ese día nací. Volví a nacer, y hasta ahora lo entiendo: siento que ese día me parió la tierra, me parió Dora Alexandra. De los años anteriores no recuerdo nada. [Se quitó "cinco": llegó con unos ocho años, hacia dic. 1975.]
 
 Me pusieron a estudiar; hice la primaria y el bachillerato ✅ con ellos. Me inculcaron valores. Y no solo lo hacían conmigo: mucha gente visitaba la casa. Yo de niña no lo entendía, pero era por eso, por ese cariño, por esa bondad, por esa sensibilidad de ellos como pareja.
 

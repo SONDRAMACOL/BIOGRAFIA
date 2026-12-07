@@ -30,7 +30,7 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 ### Los que llegaron y se quedaron
 
-Llegó **Gloria, "la Chiqui"**, con unos cinco años, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
+Llegó **Gloria, "la Chiqui"**, con unos ocho años, hacia diciembre de 1975, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
 Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños [¿Lilia Rosalba Turner Yau, hija del periodista Jorge Turner y de Lilia Yau, hermana de Julio Yao? Confirmar con Gloria Consuelo], pelirroja, hermosa, de grandes ojos verdes. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez.
 
