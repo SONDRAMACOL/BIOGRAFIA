@@ -7,7 +7,7 @@
 - [x] Su relato y lo de Lili llegaron el 7 dic. 2026.
 - [x] El pasaje de las drogas y el alcohol va: él mismo lo contó para que se incluyera.
 - [x] El colegio de la abuela era el República de Venezuela, en su casa.
-- [x] Lo de Lili y Adriana Palacio se omite del libro (Sondra, 7 dic. 2026).
+- [x] Lili va en el cap. 6; se omite la parte de la separación y de Adriana Palacio (Sondra, 7 dic. 2026).
 
 ## 2. Alba, Javier Alejandro y Moniquita
 

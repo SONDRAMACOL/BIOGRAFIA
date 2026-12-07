@@ -38,6 +38,10 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 Llegó **Gloria, "la Chiqui"**, con unos ocho años, hacia diciembre de 1975, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
+Llegó **Lili Turner**, hacia 1987. Vino de un viaje a Panamá con Dora, que la conocía desde que era una niña: hija de los Turner, una familia de diplomáticos panameños: **Lilia Rosalba Turner Yau**, hija del periodista Jorge Turner y de Lilia Yau, y sobrina de Julio Yao; pelirroja, hermosa, de grandes ojos verdes, de unos treinta y tres años. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. Esos ojos hechizaron a Nanchito, y a finales de 1989 se casaron por lo civil. Lili fue la hija número diez.
+
+Vivió unos veinte años en la casa de la esquina, la casa de Jaime y de Dora, y se fue hacia 2006, por la misma época en que Dora se mudó a Cali, cuando su familia la llevó de vuelta a Panamá. *"Llegó por unos días y se quedó veinte años"*, dice Nancho.
+
 > ### 📜 Recuadro: la abuela Doralice
 >
 > **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Era tolimense y cumplía años el 5 de abril. Fue educadora del magisterio, y en 1957 tenía en Bogotá el Colegio Santa Teresita, donde estudiaban sus hijas Dora y Blanca Nelly, y allí le dio trabajo a un joven profesor que venía de Palmira, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó. Su padre se opuso; pagó la boda, pero no fue.
@@ -108,7 +112,7 @@ Quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la 
    - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
    - Una foto suya, si es posible con Dora.
    - Un recuerdo tuyo de ella, en una o dos frases, para cerrar el recuadro.
-4. ✅ **Lili Turner y Adriana Palacio:** por decisión de Sondra (7 dic. 2026), esa historia se omite del libro.
+4. ✅ **Lili Turner** (Nancho, 7 dic. 2026): llegó hacia 1987, con unos 33 años; se casaron por lo civil a finales de 1989; se fue hacia 2006. **Decisión de Sondra (7 dic. 2026):** Lili sí va entre los que llegaron y se quedaron, pero se omite la parte de la separación y de Adriana Palacio, para no causarles dolor a sus hijas.
 5. **¿En qué año** volvió Dorita de Barranquilla?
 6. **¿Tenían nombre los perros del tío Jaime?**
 7. **La rumba:** ¿qué música sonaba? ¿Dora declamaba en esas fiestas? ¿Jaime bailaba?
