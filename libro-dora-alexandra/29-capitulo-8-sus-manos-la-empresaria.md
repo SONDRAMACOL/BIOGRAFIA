@@ -52,7 +52,9 @@ El río Amaime a veces crece y se lleva el puente que comunica la finca con la v
 
 Después compró la loma de al lado.
 
-*[Foto F83: Dora, de negro, con la familia y los niños en lo alto de la loma, antes de lotearla, con el valle al fondo.]*
+*[Foto F83: en lo alto de la loma, antes de lotearla, con el valle al fondo. Dora, de negro, al lado de su hijo Nancho; Máximo, su trabajador, con sus dos hijos; y los nietos Oscar Eduardo y Marthica.]*
+
+La loma no se aplanó sola. **Máximo**, un trabajador de Dora, la ayudaba en las labores agrícolas antes de que la parcelara. [¿Cuántos años trabajó con ella? ¿Qué sembraban en la loma?]
 
 Y aquí está la imagen que la familia repite: **Dora manejando un buldócer**. Una mujer madura, poeta, declamadora, abuela, subida en una máquina, aplanando la loma ella misma. [¿Dónde aprendió? ¿El buldócer era suyo o alquilado? ¿Hay foto?]
 
@@ -100,7 +102,7 @@ Las manos de la poeta tenían tierra.
 2. **Los muebles:** ¿qué tipo? ¿Dónde estaba la fábrica? ¿Cuánto duró?
 3. **El buldócer:** ¿dónde aprendió a manejarlo? ¿Hay alguna foto?
 4. **Las orellanas:** ¿en qué años? ¿Cómo lo vivió cuando fracasó?
-5. **El Refugio:** ¿en qué año compró el barranco? ¿Y la loma? ¿Quiénes están en la foto F83, en la loma antes de lotearla, y de qué año es?
+5. **El Refugio:** ¿en qué año compró el barranco? ¿Y la loma? ✅ Foto F83: Dora, Nancho, Máximo y sus dos hijos, Oscar Eduardo y Marthica (Sondra, 7 dic. 2026). ¿De qué año es? ¿Qué sembraban en la loma?
 6. ✅ **Los cambalaches con Nancho:** el de la guacamaya, ~2001, en Zamorano, 80.000 pesos (Nancho, 6 dic. 2026). ¿Recuerda otros?
 7. ✅ **Pepa:** más de 10 años en la finca; ala rota; no hablaba; murió un año después que Dora (Adriana Alexandra, 6 dic. 2026).
 8. **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya?
