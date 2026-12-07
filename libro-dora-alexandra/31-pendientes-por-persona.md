@@ -126,7 +126,10 @@
 - [x] ✅ **Su relato** para el capítulo 14 (llegó el 6 dic. 2026: Los Santos 1992, la frase de "la gloria", lo que le diría).
 - [x] ✅ **Textos *in memoriam* de César y de Jaime Eduardo** (6 dic. 2026).
 - [x] ✅ **La llegada a Palmira** (7 dic. 2026): un cuarto en la Cuarenta y dos, después donde doña Pastora; la abuela llegó después, desde Santa Marta. Ya está en los caps. 3 y 6.
-- [ ] **La Cuarenta y dos:** ¿calle o carrera? ¿En qué año compraron la casa de la esquina? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
+- [x] ✅ **La casa de la esquina:** hacia 1974, con los 700 dólares de un premio de tu mamá como cuota inicial y un préstamo para docentes de tu papá.
+- [ ] **El premio de los 700 dólares:** ¿cuál fue? ¿En Panamá, en Bogotá? (cap. 6)
+- [ ] **Antes de Palmira:** además de Cartagena, ¿en qué otros lugares vivieron entre 1958 y 1970? (cap. 3)
+- [ ] **La Cuarenta y dos:** ¿calle o carrera? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
 - [x] ✅ **Tu primera comunión** y la llegada de la Chiqui (6 dic. 2026): ya está en los caps. 3 y 14.
 - [x] ✅ **El año de la primera comunión:** hacia diciembre de 1975 (con Carlitos, 7 dic. 2026).
 - [ ] **¿Apruebas la versión editada** de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.

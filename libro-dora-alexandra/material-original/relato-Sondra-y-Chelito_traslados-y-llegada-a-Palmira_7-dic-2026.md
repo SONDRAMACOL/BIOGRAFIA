@@ -17,3 +17,8 @@
 - Dora y Jaime **no siguieron** a Doralice a Palmira: llegaron primero (dic. 1970 o 1971). Doralice llegó después, desde Santa Marta.
 - La costa (Santa Marta, Puerto Colombia, Barranquilla) fue de Doralice **después de 1963**, cuando Dora ya estaba casada en Bogotá. Hay que revisar si el mar del poema *Recuerdos* es de la infancia de Dora.
 - El barrio de Bogotá: **Laureles** (antes "El Laurel").
+
+## Segundo mensaje (7 dic. 2026)
+
+> Entre 1958 que se casaron y el 71 que llegaron a Palmira, exploraron varios lugares; con 8 hijos, entre ellos Cartagena y pues la situación económica no era la mejor y mi tía decidió explorar opciones de trabajo en el exterior como declamadora y en el rebuste... se le medía a lo que fuera porque era muy creativa y habilidosa. No le quedaba grande nada. La casa de la Esquina la compraron cuando mami regresa de panamá. Como  en 1974 que Ganó 700 dólares de un premio. Y dieron la cuota inicial para comprar la casa
+> Luego papa hizo préstamo para docentes. Dice Chelito

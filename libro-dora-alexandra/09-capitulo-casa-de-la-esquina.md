@@ -28,7 +28,7 @@ Los comienzos fueron duros. Al principio vivieron los diez en un cuarto, en la C
 
 Porque la abuela Doralice todavía no estaba en Palmira: vivía en Santa Marta, con Mencha. Llegó después. Y un par de años más tarde llegó de Venezuela el tío **Humberto**, con su esposa, **Neida**, y los hijos. Uno a uno, los Pinto fueron quedando a pocas cuadras.
 
-Con un crédito del magisterio, Dora y Jaime compraron por fin una casa [¿en qué año?].
+La casa propia llegó con la voz de Dora. Hacia 1974, cuando volvió de Panamá, se ganó un premio de **setecientos dólares** [¿qué premio?], y con eso dieron la cuota inicial. El resto lo puso Jaime, con un préstamo para docentes (Chelo).
 
 En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
 
