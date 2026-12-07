@@ -40,7 +40,7 @@ En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el
 
 La niña de Rovira, la que creció entre los traslados de su madre por las playas del Caribe, la que llegó a Palmira detrás de la abuela Doralice con ocho hijos y un marido, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
 
-La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió. [¿Dónde murió Doralice, y de qué?]
+La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, a los noventa y tres años, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió. [¿Dónde murió Doralice, y de qué?]
 
 Lo vio en vida. Faltaban dos meses para su muerte.
 

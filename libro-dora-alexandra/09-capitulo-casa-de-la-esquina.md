@@ -42,7 +42,7 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 
 > ### 📜 Recuadro: la abuela Doralice
 >
-> **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Fue educadora del magisterio, y en 1957 tenía en Bogotá el Colegio Santa Teresita, donde estudiaban sus hijas Dora y Blanca Nelly, y allí le dio trabajo a un joven profesor que venía de Palmira, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó. Su padre se opuso; pagó la boda, pero no fue.
+> **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Era tolimense y cumplía años el 5 de abril. Fue educadora del magisterio, y en 1957 tenía en Bogotá el Colegio Santa Teresita, donde estudiaban sus hijas Dora y Blanca Nelly, y allí le dio trabajo a un joven profesor que venía de Palmira, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó. Su padre se opuso; pagó la boda, pero no fue.
 >
 > Tuvo con Carlos Julio Pinto cinco hijos: Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso. Carlos Julio murió joven, en 1963, de un tumor en el cerebro, y ella quedó sola con los cinco y con Bercelio, el hijo mayor de él, a quien había criado desde que nació, porque su madre murió en el parto. Ella misma había crecido con sus abuelos: su madre, María Teresa Muñoz de Ramírez, la dejó de niña. Se casó después con Rafael Bernal, con quien tuvo a Carmen Elena, "Mencha"; y más tarde llegó Vicente Bayona, el padre de Richard Ernesto.
 >
@@ -52,9 +52,9 @@ Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, 
 >
 > Era de un carácter avasallador: *"Genio y figura hasta la sepultura"*, dice Sondra, y todos le corrían. Todo giraba a su alrededor. Nadie quería alejarse demasiado ni de la abuela Dora ni de la tía Dora, y todos vivían cerca. Cuando nació Sondra, Doralice anunció que la niña era la reencarnación de su abuelo Carlos.
 >
-> Murió el 24 de octubre de 2014, dos meses y medio antes que su hija Dora, que ya estaba muy enferma y a la que no se lo dijeron.
+> Murió el 24 de octubre de 2014, a los noventa y tres años, dos meses y medio antes que su hija Dora, que ya estaba muy enferma y a la que no se lo dijeron.
 >
-> *[Faltan: fecha y lugar de nacimiento, lugar de la muerte y una foto.]*
+> *[Faltan: el año exacto de nacimiento (¿1921?) y el pueblo del Tolima; lugar de la muerte y una foto.]*
 
 Se quedaron también **Alba y sus tres hijos**: Jaimito, Javier y Moniquita. Alba era la primera esposa de **Jaime Eduardo**, el hijo mayor, a quien también le decían Jaimito: un bohemio. Un día se fue de la casa; unos decían que a Pereira, otros que a Bogotá. Alba se quedó. Muchos años después, Jaime Eduardo volvió con **Doris**, con quien tuvo a su último hijo, **Oscar Eduardo**. Dora les dio un terrenito en la loma de la finca para que levantaran su casa. Allí vivió él con Doris y Oscar hasta su muerte, en 2024, y allí sigue Doris.
 

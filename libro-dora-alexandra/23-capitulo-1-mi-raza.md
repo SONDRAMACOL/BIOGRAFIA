@@ -57,7 +57,7 @@ El zodiaco, decía, le había asignado la rebeldía. Era leo, nacida bajo el sol
 
 ### La familia Pinto Ramírez
 
-Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, primero en el Tolima y luego en otras partes: era el pagador, el que les pagaba a los profesores. [¿De dónde era?] Su madre, **Doralice Ramírez**, le dio el nombre: la niña se llamó Dora Lice, como ella.
+Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, primero en el Tolima y luego en otras partes: era el pagador, el que les pagaba a los profesores. [¿De dónde era?] Su madre, **Doralice Ramírez**, tolimense, nacida un 5 de abril, hacia 1921, le dio el nombre: la niña se llamó Dora Lice, como ella. Tenía unos veintidós años cuando nació Dora.
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa**; Dora; **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín, Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor, nacido el 21 de diciembre de 1954. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
