@@ -134,7 +134,7 @@ Del blog "Biblioteca Dora Alexandra Pinto de Izquierdo". Todas de 1600 px de anc
 |---|---|---|---|
 | F82 | **Pepa, la guacamaya**, en la rama de un árbol de mango en El Refugio: roja, con alas azules, verdes y amarillas. Foto nítida, de buena calidad | ⭐ | 8 (La guacamaya) o 13 (la despedida) |
 | F83 | **En la loma, antes de lotearla.** Dora, de negro, con una taza, al lado de **Nancho**; el señor de blanco es **Máximo**, trabajador de Dora, que ayudaba en las labores agrícolas de la loma antes de parcelarla; los dos niños del medio son **sus hijos**; en una esquina, **Oscar Eduardo** (hijo de Jaime Eduardo) y en la otra, **Marthica** (Martha Cecilia, hija de Nancho); el valle al fondo (Sondra, 7 dic. 2026). ❓ ¿De qué año es? | ⭐ | 8 (La loma de doña Dora) |
-| F84 | **Encuentro de hermanos en Cartagena** (la envió la Chiqui). Ocho personas, sonrientes; atrás, cinco de pie; adelante, tres agachados; dos con tapabocas negros, lo que sugiere 2020 a 2022. ❓ ¿Quiénes son, de izquierda a derecha, y en qué año fue? | ✅ | 14 (la Chiqui) o cierre del 14 |
+| F84 | **Encuentro de hermanos en Cartagena** (la envió la Chiqui). Arriba, de izquierda a derecha: **Martha, Luis Carlos, Dorita, Chelo y Jaimito** (Jaime Eduardo); abajo: **la Chiqui, Magdalena y Nanchito** (Sondra, 7 dic. 2026). Están los siete hijos vivos y la Chiqui: los ocho hermanos que quedaban después de Cesitar. Dos llevan tapabocas, lo que sugiere 2020 a 2022; Jaime Eduardo murió en 2024, así que puede ser una de las últimas fotos de los ocho juntos. ❓ ¿En qué año fue? | ✅ | 14 (la Chiqui) o cierre del 14 |
 
 ⚠️ **F82:** Sondra la mandó en el chat el 7 dic. 2026, pero el archivo no quedó guardado. Hay que enviarla por correo o subirla como archivo.
 

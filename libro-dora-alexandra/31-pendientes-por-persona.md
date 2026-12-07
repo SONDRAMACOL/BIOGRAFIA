@@ -82,7 +82,7 @@
 - [x] ✅ **La primera comunión** de Consuelito y Carlitos: en Palmira, hacia diciembre de 1975; llegaste con unos ocho años.
 - [x] ✅ **Tu boda:** 27 nov. 1999. Falta: ¿te entregó el profesor Izquierdo? (cap. 3)
 - [ ] **Juan Pablo:** ¿en qué año nació? (caps. 3 y 15)
-- [ ] **La foto del encuentro de hermanos en Cartagena (F84):** ¿quiénes son, de izquierda a derecha (los cinco de atrás y los tres de adelante), y en qué año fue? (cap. 14)
+- [ ] **La foto del encuentro de hermanos en Cartagena (F84):** ✅ ya sabemos quiénes son. ¿En qué año fue el encuentro? (cap. 14)
 - [ ] **"La finca"** de tus Navidades, ¿es El Refugio?
 - [x] ✅ La frase incomprensible del audio era tu *in memoriam* para Cesitar: ya está en el cap. 14.
 - [ ] Tus respuestas llegaron precedidas de "Barquitos de papel": ¿es el poema que elegiste para ella?

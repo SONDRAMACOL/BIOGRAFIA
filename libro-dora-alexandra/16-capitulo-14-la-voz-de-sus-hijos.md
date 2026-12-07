@@ -294,7 +294,7 @@ Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad d
 ### Gloria Daniela, "la Chiqui": la hija número nueve
 *19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa hacia diciembre de 1975, con unos ocho años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
 
-*[Foto F84: el encuentro de hermanos en Cartagena, que envió la Chiqui.]*
+*[Foto F84: el encuentro de hermanos en Cartagena, que envió la Chiqui. Arriba: Martha, Luis Carlos, Dorita, Chelo y Jaimito; abajo: la Chiqui, Magdalena y Nanchito. Los ocho hermanos que quedaban, juntos.]*
 
 Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
 
