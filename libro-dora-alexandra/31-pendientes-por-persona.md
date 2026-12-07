@@ -13,10 +13,11 @@
 - [ ] **Epílogo:** propuse que lo cierres tú, con unas líneas a tu tía, y que la última palabra sea suya: *Heme aquí*. ¿Te gusta? Falta tu frase: lo que le dirías hoy. (epílogo)
 - [ ] **"Váyase, pero deje la comida ahí":** propongo dejarla solo en el cap. 5, contada completa, para no repetirla en la voz de Magdalena. ¿De acuerdo? (caps. 5 y 14)
 - [ ] **"El camino recto acorta distancias":** ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?
-- [ ] **Cap. 15:** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí? ¿Subtítulo *19 nietos y 5 bisnietos*?
+- [ ] **Cap. 15 (*Mi yaya*):** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí para abrirlo? ¿Le ponemos el subtítulo *19 nietos y 5 bisnietos*?
 - [ ] **Profamilia:** ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
-- [ ] **El mar de *Recuerdos* (cap. 1):** con el recorrido que me diste, tu tía no vivió en la costa de niña: la abuela se fue para allá después de 1963, y tu tía conoció el mar ya casada, en Puerto Colombia y en Cartagena. ¿Lo dejamos así ("allí volvió a ser niña"), o sí vivió en la costa de pequeña?
-- [ ] **Foto F83 (la loma antes de lotearla):** ✅ Dora, Nancho, Máximo y sus dos hijos, Oscar Eduardo y Marthica. Falta: ¿de qué año es? ¿Qué sembraban en la loma con Máximo? (cap. 8)
+- [ ] **El mar de *Recuerdos* (cap. 1):** tu tía conoció el mar ya casada, en Puerto Colombia y en Cartagena. ¿Dejamos la frase "No era de allí, pero allí volvió a ser niña", o sí vivió en la costa de pequeña?
+- [ ] **Tu sueño (cap. 13):** lo escribí en primera persona, como lo de Profamilia en el cap. 12. ¿Te gusta así?
+- [ ] **La foto de la loma (F83):** ¿de qué año es? ¿Qué sembraban en la loma con Máximo, y cuántos años trabajó con tu tía? (cap. 8)
 
 ## 2. Sondra: tus recuerdos
 
@@ -26,7 +27,7 @@
 - [ ] **¿En qué año volviste a Palmira**, a los 11 años, y de dónde venían? (prólogo)
 - [ ] **La Florida:** ¿en qué año te fuiste a Orlando? ¿Dónde se presentó ella, en Orlando y en Miami? ¿Hay fotos, videos o programas de esos recitales? (cap. 12)
 - [ ] **La noche de 1995:** el "Jaimito" que salió con tu mamá a buscar a Cesitar, ¿era Jaime Eduardo, el hijo? (cap. 9)
-- [ ] **El homenaje del 7 nov. 2014:** el programa dice que cantaste en el "recorrido musical" con Nemesio, Dorita, Diva María y Javier Alejandro. ¿Qué cantaste? ¿Qué declamó tu tía esa noche? ¿Quién la coronó de laurel? ¿Quién es Diva María? (cap. 13)
+- [ ] **El homenaje del 7 nov. 2014:** el programa te pone en el "recorrido musical", pero estabas en EE. UU. esperando la residencia. ¿Cantaste por video, o fue otra persona? ¿Qué declamó tu tía esa noche? ¿Quién la coronó de laurel? ¿Quién es Diva María? (cap. 13)
 - [ ] **Discogs** sigue sin abrir: bloquea los accesos automáticos. ¿Puedes mandar una captura de la lista de temas (lado A y lado B), o una foto de la contracarátula del disco del baúl? (cap. 4b)
 - [ ] **Los videos y grabaciones** que dices que sí tienen: ¿quién los tiene? ¿Me los pueden mandar, con fecha, lugar y poema, para los códigos QR? (caps. 4b, 16b)
 
@@ -39,14 +40,13 @@
 - [ ] **Carlos Julio:** ¿dónde está enterrado? ¿De dónde era? (cap. 1)
 - [x] ✅ **Respondido el 7 dic. 2026:** nació el 1 may. 1948 en Junín, Tolima; José Bercelio Pinto Varela; el teatro en casa; el Colegio Santa Teresita; Jaime, normalista de Palmira; el papá se opuso a la boda; los pajecitos; la abuela Teresa.
 - [x] ✅ **También respondido:** Junín es del Tolima; el teatro en casa fue en todas las casas mientras vivió el abuelo; la abuela Teresa Ramírez; Doralice era dueña del colegio; la boda fue en Bogotá; nadie sabe quién es el cuarto pajecito; el periódico con un hueco; la guaca (quiénes estaban, las vasijas para Aldemar Ramírez, el yogur de José Hugo).
-- [ ] **El teatro en casa:** ¿qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
-- [ ] **El colegio:** ¿se escribe Santa Teresita y El Laurel? (caps. 1 y 2)
+- [ ] **El teatro en casa, en Chicoral:** ¿qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
 - [ ] **La boda:** ¿en qué iglesia de Bogotá? ¿Quiénes fueron los padrinos? (cap. 2)
 - [ ] **La guaca:** ¿Nancho salió corriendo con José Hugo, o estaba entre los detenidos? ¿Quién más estaba? ¿Aldemar Ramírez conserva las vasijas, y está de acuerdo con que se cuente? (cap. 8b)
-- [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ✅ Recorrido: Chicoral, Bogotá (Laureles), la costa (cap. 1). ⚠️ ¿Dora vivió en la costa de niña? El poema *Recuerdos* habla de una niña en la playa con pescadores (cap. 1)
+- [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira para Chicoral? (cap. 1)
 - [ ] **El noviazgo:** ¿cómo empezó? ¿Quién dio el primer paso? (cap. 2)
 - [ ] **La noche de la guaca:** ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
-- [ ] **Miami, 2000:** ¿en qué mes viajaron y cuánto tiempo se quedaron? (cap. 10)
+- [ ] **Miami, 2000:** ¿en qué mes viajaron, y cuánto tiempo se quedaron con la tía Teresa? (cap. 10)
 
 ## 4. Dorita
 
@@ -54,7 +54,7 @@
 - [ ] **Los últimos meses:** ¿dónde vivieron tu mamá y tú: en la finca, en Cali, en Palmira? ¿Apruebas que el libro cuente "Dorita es mi compañerita"? (cap. 12)
 - [ ] **Nigeria Rentería:** ¿le pedimos permiso para nombrarla, o lo contamos sin su nombre? (cap. 14)
 - [ ] **La frase del funcionario de la Fiscalía:** la transcripción dice "no sabemos quién dura Alexandra". ¿Era "sabemos quién es Dora Alexandra y sabemos de su dolor, pero llévensela…"? (cap. 9)
-- [ ] **El homenaje del 7 nov. 2014 (pregunta aclarada):** en el programa impreso del acto de la biblioteca hay una parte llamada "Recorrido Musical", donde aparecen Nemessio, Doralice (¿tú?), Diva María y Javier Alejandro Izquierdo, y también Sondra. ¿Cantaste esa noche? ¿Qué canciones? (cap. 13)
+- [ ] **El homenaje del 7 nov. 2014:** en el programa hay un "Recorrido musical" con Nemesio, Diva María, Javier Alejandro y tú. ¿Qué cantaron? ¿Quién es Diva María? (cap. 13)
 - [ ] **Las radionovelas:** ¿en qué emisora? ¿Recuerdas el nombre de alguna? (caps. 3 y 4)
 - [ ] **"Hasta mi tahitica":** así llegó en la transcripción, hablando de la gira con Campitos. ¿Qué quisiste decir? (cap. 4)
 - [ ] **"Este formato de canto declamado lo creó José":** ¿José, tu esposo? (caps. 4 y 16b)
@@ -81,9 +81,10 @@
 - [x] ✅ **Tu tío:** Pacho, tío de sangre, amigo de Dora.
 - [ ] **Tu tío Pacho:** ¿cuál era su nombre completo? (cap. 3)
 - [x] ✅ **La primera comunión** de Consuelito y Carlitos: en Palmira, hacia diciembre de 1975; llegaste con unos ocho años.
-- [x] ✅ **Tu boda:** 27 nov. 1999. Falta: ¿te entregó el profesor Izquierdo? (cap. 3)
+- [x] ✅ **Tu boda:** 27 nov. 1999.
+- [ ] **Tu boda:** ¿te entregó el profesor Izquierdo en la iglesia? (cap. 3)
 - [ ] **Juan Pablo:** ¿en qué año nació? (caps. 3 y 15)
-- [ ] **La foto del encuentro de hermanos en Cartagena (F84):** ✅ ya sabemos quiénes son. ¿En qué año fue el encuentro? (cap. 14)
+- [ ] **El encuentro de hermanos en Cartagena (foto F84):** ¿en qué año fue? (cap. 14)
 - [ ] **"La finca"** de tus Navidades, ¿es El Refugio?
 - [x] ✅ La frase incomprensible del audio era tu *in memoriam* para Cesitar: ya está en el cap. 14.
 - [ ] Tus respuestas llegaron precedidas de "Barquitos de papel": ¿es el poema que elegiste para ella?
@@ -92,7 +93,6 @@
 
 - [x] ✅ **Isla Margarita** (7 dic. 2026): La Restinga, los castillos, Conejeros, el ajedrez de mármol de Carrara.
 - [ ] **¿Apruebas tu texto** de Isla Margarita, con la ortografía corregida? ¿En qué año fue el viaje? (cap. 14)
-- [ ] **Isla Margarita:** ¿cuándo fue ese viaje? ¿Qué hicieron? (cap. 14)
 
 ## 8. Karena Ugas
 
@@ -128,8 +128,8 @@
 - [x] ✅ **La llegada a Palmira** (7 dic. 2026): un cuarto en la Cuarenta y dos, después donde doña Pastora; la abuela llegó después, desde Santa Marta. Ya está en los caps. 3 y 6.
 - [x] ✅ **La casa de la esquina:** hacia 1974, con los 700 dólares de un premio de tu mamá como cuota inicial y un préstamo para docentes de tu papá.
 - [ ] **El premio de los 700 dólares:** ¿cuál fue? ¿En Panamá, en Bogotá? (cap. 6)
-- [ ] **Antes de Palmira:** ✅ Puerto Colombia y Cartagena. ¿En qué años? ¿Hubo otros lugares? (cap. 3)
-- [ ] **La Cuarenta y dos:** ¿calle o carrera? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
+- [ ] **Antes de Palmira:** ¿en qué años vivieron en Puerto Colombia y en Cartagena? ¿Hubo otros lugares? (cap. 3)
+- [ ] **La Cuarenta y dos:** ¿era calle o carrera? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
 - [x] ✅ **Tu primera comunión** y la llegada de la Chiqui (6 dic. 2026): ya está en los caps. 3 y 14.
 - [x] ✅ **El año de la primera comunión:** hacia diciembre de 1975 (con Carlitos, 7 dic. 2026).
 - [ ] **¿Apruebas la versión editada** de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.
@@ -151,7 +151,8 @@
 ## 13. Alba, Javier Alejandro y Moniquita
 
 - [ ] **Un retrato de Jaimito vivo**: cómo era, qué le gustaba, qué hacía con su abuela. (caps. 12 y 15)
-- [x] ✅ **Su novia:** Ana (por Magdalena). ¿Se le pide permiso para nombrarla? (cap. 12)
+- [x] ✅ **Su novia:** Ana (por Magdalena).
+- [ ] **Ana, la novia de Jaimito:** ¿le pedimos permiso para nombrarla, o la contamos sin su nombre? (cap. 12)
 - [x] ✅ **El 24 de junio de 2005:** velado en una sala de velación de Palmira; sepultado en el Cementerio de Palmira.
 - [x] ✅ **Las cenizas de Jaimito** están en el Cementerio Central de Palmira. Falta: ¿en qué sala de velación? (cap. 12)
 - [x] ✅ **La hija de Moniquita:** Paulina, "Pau", 6 años.
@@ -205,11 +206,9 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya? (cap. 8)
 
 **La casa de la esquina**
-- [ ] **Dirección exacta:** ¿Carrera 31 n.º 45-07, barrio Estonia? (✅ La compraron hacia 1974.) ¿En qué año construyeron el tercer piso? ¿En qué año se fueron a Cali? (cap. 6)
-- [ ] **¿Tenían nombre los perros** del tío Jaime? ¿Qué música sonaba en las rumbas? (cap. 6)
-- [ ] **La abuela Doralice:** ✅ murió el 24 oct. 2014 y la cremaron el 25; a tu tía no se lo dijeron. ✅ Tolimense; cumplía el 5 de abril; murió de 93 años (nació hacia 1921). Faltan: ¿en qué pueblo del Tolima nació? ¿Dónde murió y de qué? ¿Cuándo llegó a Palmira? (caps. 1, 6 y 13)
-- [ ] **Tu sueño (cap. 13):** lo escribí en primera persona, como lo de Profamilia en el cap. 12. ¿Te gusta así?
-- [ ] **El homenaje del 7 nov. 2014:** el programa te pone en el recorrido musical, pero estabas en EE. UU. esperando la residencia. ¿Cantaste por video, o fue otra persona? (cap. 13)
+- [ ] **La casa de la esquina:** ¿la dirección es Carrera 31 n.º 45-07, barrio Estonia? ¿En qué año hicieron el tercer piso y el local? ¿En qué año se fueron a Cali? (cap. 6)
+- [ ] **¿Tenían nombre los perros** callejeros que entraban y salían de la casa? (cap. 6)
+- [ ] **La abuela Doralice:** ¿en qué pueblo del Tolima nació? ¿Dónde murió y de qué? (caps. 1, 6 y 13)
 - [ ] **Doña Petronila:** ¿en qué año murió? (cap. 6 y epílogo)
 
 **Los años del duelo (1995 a 2014)**
@@ -220,7 +219,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **La enfermedad:** ¿qué tipo de cáncer? ¿Desde cuándo? (caps. 12 y 13)
 
 **La despedida**
-- [ ] **7 nov. 2014, la biblioteca:** ¿asistió? ¿Habló? ¿Hay fotos o placa? (cap. 13)
+- [ ] **La biblioteca:** ¿alguien tiene una foto de la placa o del letrero con su nombre? (cap. 13)
 - [x] ✅ **12 ene. 2015:** murió acompañada de Martha Cecilia y Gloria Consuelo (relato de Martha). Falta el lugar: se le pregunta a Martha.
 - [ ] **Las exequias:** ¿quiénes hablaron? ¿Alguien declamó? (cap. 13)
 - [ ] **El aniversario de 2016:** ¿quién lo organizó? (cap. 13)
@@ -234,8 +233,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [x] ✅ ***Epitafio*:** es una sola hoja; el poema termina allí.
 - [x] ✅ **Los poemarios:** nadie los tiene; no aparecen.
 - [ ] **Los poemarios:** ¿preguntar en la Biblioteca Dora Alexandra, en la Casa de la Cultura Ricardo Nieto o a José López Ebratt si conservan un ejemplar? (cap. 7)
-- [x] ✅ **Videos y grabaciones de recitales:** la familia sí los tiene.
-- [ ] **Videos y grabaciones:** ¿quién los tiene? Mandarlos con su ficha (fecha, lugar, poema, autor), para los códigos QR.
+- [x] ✅ **Videos y grabaciones de recitales:** la familia sí los tiene (la pregunta de quién los tiene va en tu sección).
 - [ ] **Archivos originales en alta resolución** de las fotos del libro. Las prioritarias están en `20-plan-de-fotos.md`.
 - [ ] **Fotos que faltan:** con los ocho hijos, con Jaime, de Cesitar cantando, de Jaimito con ella, del acto de la biblioteca, con los nietos en la finca, de las cerámicas, los muebles y el buldócer, de Doralice y de Dora niña.
 
