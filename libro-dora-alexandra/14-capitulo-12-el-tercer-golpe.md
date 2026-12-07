@@ -49,7 +49,7 @@ Lo velaron en una sala de velación de Palmira. Sus cenizas están en el Cemente
 
 ### Tres veces
 
-Diez años antes, un miércoles de septiembre, Dora había esperado a un hijo que no llegó a la cena. Tres años antes, había despertado junto a un esposo que no despertó. Y ahora, cuando había vuelto a los escenarios y su ciudad la exaltaba, le arrebataban al nieto que había criado como a un hijo.
+Diez años antes, una noche de septiembre, Dora había esperado a un hijo que no llegó a la cena. Tres años antes, había despertado junto a un esposo que no despertó. Y ahora, cuando había vuelto a los escenarios y su ciudad la exaltaba, le arrebataban al nieto que había criado como a un hijo.
 
 Dos de los tres murieron a balazos en las calles de Palmira. Ninguna de las dos muertes se aclaró nunca.
 
