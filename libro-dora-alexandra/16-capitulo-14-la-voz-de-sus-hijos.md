@@ -326,6 +326,8 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 **Lo que le diría hoy.** Mami, gracias por ser mi madre. Te amo.
 
+> 📝 **La edad:** ella recuerda que tenía unos cinco años, pero la primera comunión fue hacia dic. 1975 y tenía unos ocho. Era muy pequeña, de edad y de cuerpo (Sondra, 7 dic. 2026). Su frase "tendría unos cinco años" se deja como la recuerda.
+
 > 📝 **Fuente:** respuestas de la Chiqui a las tres preguntas, llegadas el 5 dic. 2026 junto con los mensajes de Karena (Sondra confirmó que son de la Chiqui).
 
 > 📝 **Nota editorial:** se quitó la frase dedicada a Sondra ("A mi prima Sondra le tengo toda la admiración…"): ✅ Sondra lo confirmó (7 dic. 2026), *"porque la protagonista es mi tía"*.

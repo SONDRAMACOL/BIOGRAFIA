@@ -88,7 +88,7 @@ Hacia 1971 [¿?], cuando a Doralice la trasladaron a Palmira, Dora y Jaime fuero
 
 ### La novena
 
-Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. Fue hacia diciembre de 1975. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos ocho años que no tenía ni papá ni mamá.
+Un día, en Palmira, hubo fiesta en la casa: la primera comunión de Consuelito y de Carlitos. Dora le hizo a Consuelito el vestido con sus propias manos, y hubo *"una gran fiesta"*. Fue hacia diciembre de 1975. **Pacho**, un amigo de Dora, llegó con una sobrina suya, de sangre, una niña de unos ocho años que no tenía ni papá ni mamá. Era tan chiquita, de edad y de cuerpo, que ella misma recuerda haber llegado de cinco.
 
 Se llamaba Gloria Daniela González Silva. [Su nombre de nacimiento era Gloria **Daciela**; ella misma se lo cambió a Daniela.] Ese día entró en la casa y no volvió a salir. Consuelito, la anfitriona de la fiesta, fue la que pidió que se quedara, *"para que jugara conmigo"*: *"Como era más chica, la quería mandar y manejar… pero luego se convirtió en nuestra hermanita menor. Ese día conseguí otra hermana"*.
 
