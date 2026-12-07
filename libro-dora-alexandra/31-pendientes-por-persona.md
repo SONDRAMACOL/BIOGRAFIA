@@ -4,9 +4,10 @@
 
 ## 1. Nancho (Héctor Hernán)
 
-- [ ] **Su relato** para el capítulo 14, con las tres preguntas: ¿cómo era tu mamá contigo? ¿Qué recuerdo de ella te acompaña? ¿Qué te enseñó? (cap. 14)
-- [ ] **Lili Turner:** ¿en qué año llegó a Palmira? ¿Cuándo se casaron, y cuándo volvió ella a Panamá? (cap. 6)
+- [x] Su relato y lo de Lili llegaron el 7 dic. 2026.
+- [ ] **Leer y aprobar su texto** en el capítulo 14, en especial el pasaje de las drogas y el alcohol, y sus recuerdos de César (caps. 9 y 14).
 - [ ] **Leer y aprobar** el apartado de Lili y de Adriana Palacio, junto con Adriana. (cap. 6)
+- [ ] **"El colegio de la abuela":** ¿qué colegio era, y dónde quedaba? (cap. 14)
 
 ## 2. Alba, Javier Alejandro y Moniquita
 

@@ -11,8 +11,8 @@
 |---|---|---|
 | 1 | Jaime Eduardo, "Jaimito" (1959 a 2024) | ✅ *In memoriam*: carta de Gloria Consuelo (6 dic. 2026) |
 | 2 | Dora Lice, "Dorita" (1960) | ✅ Lo tenemos |
-| 3 | Héctor Hernán, "Nancho" (1961) | ❌ Falta |
-| 4 | Julio César, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: textos de Gloria Consuelo y de la Chiqui (6 dic. 2026) |
+| 3 | Héctor Hernán, "Nancho" (1961) | ✅ Lo tenemos (6 y 7 dic. 2026) |
+| 4 | Julio César, "Cesitar" (1962 a 1995) | ✅ *In memoriam*: textos de Gloria Consuelo, la Chiqui (6 dic. 2026) y Nancho (7 dic. 2026) |
 | 5 | Martha Cecilia, "Martica" (1964) | ✅ Lo tenemos, palabras exactas (7 dic. 2026) |
 | 6 | Magdalena, "Lendita" (1965) | ✅ Lo tenemos |
 | 7 | Gloria Consuelo, "Chelito" (1966) | ✅ Lo tenemos (6 dic. 2026) |
@@ -98,22 +98,46 @@ Ya luego, cuando murió mi mamá, estuve en Quito con la organización y me enco
 ---
 
 ### Héctor Hernán, "Nancho"
-*4 de noviembre de 1961. El tercero. Esposo de Lili Turner, con quien fue más hermano que esposo; padre de Adriana Alexandra, la nieta actriz.*
+*4 de noviembre de 1961. El tercero. El de los cambalaches, el más travieso, el que vio a su madre rebuscarse el sustento de todos. Padre de Adriana Alexandra, la nieta actriz.*
+
+**Los diez juntos**
+
+Como hijo, siempre vi en ella una mujer demasiado recursiva, emprendedora y autodidacta: lo que no sabía, se lo ingeniaba. Una mujer de carácter, con voz de mando. Ella hablaba y preguntaba una sola vez; a la segunda, uno ya sabía a qué atenerse.
+
+Lo que tengo siempre presente es que en todos los caminos que atravesamos, donde fuera y en todas las circunstancias, siempre fuimos los diez juntos. El amor de papá y mamá por nosotros siempre fue lo primero y lo más fuerte.
+
+Crecí viendo cómo papá y mamá se las ingeniaban para rebuscarse el sustento de todos. Ella siempre sacaba algo por hacer: tejer, vender lo que fuera; no se quedaba quieta. Recuerdo que, de pequeño, como no tenía con quién dejarnos a mi hermano César y a mí, nos llevaba a una fábrica de bolsas donde trabajó, y ahí le ayudábamos. También íbamos a buscarle la marmolina para las cerámicas y le ayudábamos con el horno. Ayudar a mamá siempre fue como un *hobby* para mí.
+
+De niño yo era el más travieso. Me ataba a la máquina de coser para que no me escapara y poder vigilarme mientras ella trabajaba.
+
+**La moto**
+
+Una vez, estando muy joven, en una de mis tantas locuras, tomé "prestada" sin permiso una moto que estaba mal parqueada, o eso diría yo. Mamá, al darse cuenta, se molestó demasiado, y en lugar de solo regañarme y dejar que devolviera la moto, me entregó a la policía, para que aprendiera que ella no iba a tener en su casa hijos con malas mañas.
+
+En los años en que caí en el mundo de las drogas y el alcohol, la familia sufrió mucho, especialmente ella. Desde su impotencia, su dolor y su zozobra, al saber que yo estaba tan perdido en la calle y que no podía hacer nada para sacarme de ahí, me lo manifestaba todo a través del enojo y la indiferencia. Yo, al ver que ella actuaba así conmigo, tomé una postura igual, y chocábamos. Nuestra relación de madre e hijo se vio muy afectada.
+
+Cuando logré salir, mamá y papá estuvieron ahí. Como hijo, tengo la satisfacción de saber que salí de ese mundo y que ellos alcanzaron a verme enderezado, con una vida sana y una familia. Siempre estuvieron ahí.
+
+**Los cambalaches**
+
+Cuando empecé a trabajar en electrónica, guardaba cosas que podían servirme de repuestos o para otros equipos. Ahí encontré un punto de conexión con mamá: yo veía equipos que podían servirle, y como ella era tan recursiva, le rescataba las cosas que otras personas ya no usaban y desechaban, y se las mostraba. Siempre había algo que le servía. Así empezaron nuestros primeros cambalaches. Era una manera en que ella también me ayudaba.
+
+Los cambalaches con mamá eran de todo. Llegaba a mi taller y se ponía a ver qué le podía servir, qué le hacía falta y qué podía comprar: televisores, máquinas de construcción, equipos de sonido, proyectores, hasta el carro. En algún momento me llegó a proponer que abriéramos una chatarrería.
+
+Llegué a tener el taller en el garaje de su casa, y a mitad de cuadra estaba la casa de la abuelita. Cada vez que pasaba para la finca, se arrimaba a saludar a la abuelita y se quedaba conmigo un rato en el taller, viendo qué nuevo cambalache podíamos hacer. Siempre se llevaba algo. Una vez, antes de enfermarse, llegó al taller y me vio tan lleno de cosas, más de lo normal, que empezó a ayudarme a organizar para sacar televisores, y ella aprovechó para clasificar lo que le podía servir.
 
 **La guacamaya**
 
-La guacamaya fue un cambalache fallido. Una señora del barrio Zamorano quería comprarme un VHS de segunda y pagarme con la guacamaya. Yo le dije a mi mamá que, si la quería, se la daba para la finca, y mi mamá me dijo que no perdiera plata con animales.
+A ella le gustaban mucho los animales. Una vez le llevé a la finca, en modo cambalache, muchas gallinas, patos y algunas tortugas. En una de esas, una clienta del barrio Zamorano me ofreció una guacamaya por un VHS. Lo primero que hice fue preguntarle a mamá si la quería, y ella me dijo que no, que no gastara en animales.
 
-A los días me pidió que la acompañara a Zamorano a hacer una vuelta, y allá me preguntó dónde era lo de la guacamaya. Le preguntó a la señora cuánto era, y la señora dijo que ochenta mil pesos. Yo le dije a mi mamá que no era necesario pagar, que yo le daba el VHS a la señora. Pero ella se "picó": ya no quiso el cambalache, sino la plata. Y le pagó los ochenta mil por la guacamaya.
+A los días me pidió que la acompañara a Zamorano por unas máquinas, y estando allá me dijo que la llevara donde la señora de la guacamaya. Terminó enamorada. Yo le dije que no era necesario pagar, que yo le daba el VHS a la señora, pero ella se "picó": ya no quiso el cambalache, sino pagar, y le dio a la señora ochenta mil pesos. Así llegó Pepa a la familia, hacia 2001 o 2002.
 
-Fue como en el año 2001. Esa guacamaya era Pepa.
-
-> 📝 **Fuente:** mensaje de Nancho transcrito por Sondra, 6 dic. 2026 (original en `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`). Redacción pulida, en su voz. ✅ Donde el original dice "mi tía", quería decir su mamá (Sondra, 7 dic. 2026). [❌ Falta el resto de su relato: las tres preguntas.]
+> 📝 **Fuente:** dos mensajes de Nancho enviados por Sondra: la guacamaya (6 dic. 2026, `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`) y su relato completo (7 dic. 2026, `material-original/relato-Nancho_su-mama-Cesitar-y-Lili_7-dic-2026.md`). Se corrigieron ortografía y puntuación, se ordenó por temas y se unieron las dos versiones de la guacamaya; las palabras son suyas. Sus recuerdos de César van en el *in memoriam* de su hermano, más abajo, y en el capítulo 9. ⚠️ **Nancho debe aprobar este texto**, en especial el pasaje de las drogas y el alcohol, que él mismo contó.
 
 ---
 
 ### Julio César, "Cesitar"
-*12 de diciembre de 1962 a septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
+*12 de diciembre de 1962 a 24 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
 *Le escribe su hermana Gloria Consuelo:*
 
@@ -133,6 +157,20 @@ Guardo los mejores recuerdos del mundo: un hombre muy divertido, que a todo le s
 
 > 📝 **Fuente:** texto de la Chiqui transcrito por Sondra, 6 dic. 2026 (`material-original/mensajes-Chiqui_foto-y-Cesitar_6-dic-2026.md`). Era la frase que la transcripción de su audio había dejado incomprensible. Solo se corrigieron tildes y puntuación. El 12 de diciembre es el cumpleaños de César.
 
+
+*Le escribe su hermano Nancho:*
+
+A mamá le gustaba vestirnos a todos igual. A César y a mí nos vestía como gemelos, para que no peleáramos por los colores, y al final peleábamos por cuál estaba limpio y cuál sucio. Papá nos decía *los coicos*.
+
+De niños organizábamos obras de teatro y espectáculos, donde él era el cantante, el payaso y el mago. Todos los hermanos teníamos un papel en los eventos: vendíamos las boletas, recolectábamos fondos, y papá nos quitaba el dinero para devolvérselo a la gente. Hacíamos caranganos: íbamos a los barrios a recoger plata para el año viejo y dulces. Íbamos a pedir panela a los trapiches. Le gustaba acompañarme al río, hasta que un día casi se ahoga, y no volvimos a ir solos.
+
+Cuando estudiaba en el colegio de la abuela, se subía al apartamento de ella para no entrar a clase, y se quedaba ahí. También se metía debajo de la cama para evadir la clase. Era como si se escondiera de algo.
+
+A mi hermano César no le gustaba mucho salir. Era reservado, tranquilo, todo lo contrario a mí, y le sacaba chiste a la gente. Prestó servicio en el ejército unos dieciocho meses. Cuando salió, trabajó en seguridad en un ingenio, y con eso se compró sus cosas, entre ellas una bicicleta y una guitarra, porque le gustaba mucho la música. Hizo parte de dos agrupaciones musicales, una de ellas **Tapisca**. Participaba en concursos y siempre quedaba en los primeros lugares. Su música favorita eran las baladas románticas. Llegó a hacer tertulias donde cantaba con mamá y con Dorita. Era muy cercano a Jaimito.
+
+La muerte de César nos traumatizó a todos. Fueron golpes muy fuertes y muy cercanos para mamá.
+
+> 📝 **Fuente:** relato de Nancho, 7 dic. 2026 (`material-original/relato-Nancho_su-mama-Cesitar-y-Lili_7-dic-2026.md`). En el original algunos párrafos venían dos veces; se unieron. Se corrigieron ortografía y puntuación. Nancho pidió "un capitulito especial para César": sus recuerdos también enriquecen el retrato del capítulo 9.
 ---
 
 ### Martha Cecilia, "Martica"

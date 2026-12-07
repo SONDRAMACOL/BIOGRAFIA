@@ -36,6 +36,10 @@
 
 De los ocho hijos de Dora Alexandra, solo uno heredó el escenario. **Julio César**, el cuarto, nacido el 12 de diciembre de 1962, era cantante y guitarrista. Introvertido, de pocas palabras, pero cuando cantaba se le notaba de quién era hijo. Cantaba en un mariachi, y los ensayos eran en la Casa de la Cultura, en la esquina de la calle 31 con 32, en el centro de Palmira. En la casa todos le decían **Cesitar**.
 
+De niños, Dora los vestía a él y a Nancho como gemelos, para que no pelearan por los colores, y terminaban peleando por cuál camisa estaba limpia y cuál sucia. Jaime les decía *los coicos*. En los espectáculos que los hermanos montaban en la casa, con boletas vendidas a los vecinos (que el profesor Izquierdo, muy serio, les devolvía después a la gente), César era el cantante, el payaso y el mago. Era reservado, no le gustaba mucho salir, y sin embargo a todo el mundo le sacaba un chiste.
+
+Prestó servicio en el ejército unos dieciocho meses. Al salir trabajó como vigilante en un ingenio, y con ese sueldo se compró una bicicleta y una guitarra. Tocó en dos agrupaciones, una de ellas **Tapisca**; se presentaba a concursos y casi siempre quedaba en los primeros lugares. Lo suyo eran las baladas románticas. Era muy cercano a su hermano Jaimito.
+
 Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en Ginebra con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro In, por la afinidad artística.
 
 El último Día de la Madre antes de morir, César le llevó a Dora una serenata muy linda, con una canción que él mismo le había escrito. Nunca la encontraron escrita. [Dorita guarda otras canciones de César: ¿se puede incluir alguna?]

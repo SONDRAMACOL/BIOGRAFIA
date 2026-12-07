@@ -38,13 +38,13 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 Llegó **Gloria, "la Chiqui"**, con unos ocho años, hacia diciembre de 1975, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
-Llegó **Lili Turner**. Vino de un viaje a Panamá con Dora: hija de los Turner, una familia de diplomáticos panameños: **Lilia Rosalba Turner Yau**, hija del periodista Jorge Turner y de Lilia Yau, y sobrina de Julio Yao; pelirroja, hermosa, de grandes ojos verdes. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. Se casaron y vivieron muchos años en la casa de la esquina, y Lili fue la hija número diez.
+Llegó **Lili Turner**, hacia 1987. Vino de un viaje a Panamá con Dora, que la conocía desde que era una niña: hija de los Turner, una familia de diplomáticos panameños: **Lilia Rosalba Turner Yau**, hija del periodista Jorge Turner y de Lilia Yau, y sobrina de Julio Yao; pelirroja, hermosa, de grandes ojos verdes, de unos treinta y tres años. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. A finales de 1989 se casaron por lo civil, y Lili fue la hija número diez. *"Llegó por unos días y se quedó veinte años"*, dice Nancho.
 
-Pero esa inocencia tan grande fue volviéndolos, sin que nadie lo decidiera, más hermanos que esposos. Poco a poco lo fueron asumiendo, sin dramas, como se aceptan las cosas que ya estaban escritas. Y Nancho volvió a apostarle al amor.
+Estuvieron juntos unos cinco años. Esa inocencia tan grande fue volviéndolos, sin que nadie lo decidiera, más hermanos que esposos. Poco a poco lo fueron asumiendo, sin dramas, como se aceptan las cosas que ya estaban escritas. Y Nancho volvió a apostarle al amor.
 
 Esta vez el amor no vino de lejos. **Adriana Palacio** era pupila de la abuela Dora, la mamá de la poetisa, que vivía a mitad de cuadra de la casa de la esquina. Allí Adriana iba todas las noches al grupo de oración de la abuela. Porque esta familia, de alguna extraña manera, siempre se las arreglaba para vivir lo más cerca posible los unos de los otros.
 
-Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili, con esa inocencia suya que no conocía el rencor, siguió viviendo unos años más en la casa de la esquina, hasta que su familia decidió llevarla de vuelta a Panamá.
+Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili, con esa inocencia suya que no conocía el rencor, siguió viviendo unos quince años más en la casa de la esquina, la casa de Jaime y de Dora. Se fue hacia 2006, por la misma época en que Dora se mudó a Cali, cuando su familia decidió llevarla de vuelta a Panamá.
 
 > ### 📜 Recuadro: la abuela Doralice
 >
@@ -116,7 +116,7 @@ Quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la 
    - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
    - Una foto suya, si es posible con Dora.
    - Un recuerdo tuyo de ella, en una o dos frases, para cerrar el recuadro.
-4. **Lili Turner:** ¿en qué año llegó? ¿Cuándo se casó con Nanchito y cuándo volvió a Panamá?
+4. ✅ **Lili Turner** (Nancho, 7 dic. 2026): llegó hacia 1987, con unos 33 años; Dora la conocía desde niña, en Panamá. Se casaron por lo civil a finales de 1989 y estuvieron juntos unos cinco años. Ella vivió unos quince años más en la casa y se fue hacia 2006, cuando Dora se mudó a Cali.
 5. **¿En qué año** volvió Dorita de Barranquilla?
 6. **¿Tenían nombre los perros del tío Jaime?**
 7. **La rumba:** ¿qué música sonaba? ¿Dora declamaba en esas fiestas? ¿Jaime bailaba?
