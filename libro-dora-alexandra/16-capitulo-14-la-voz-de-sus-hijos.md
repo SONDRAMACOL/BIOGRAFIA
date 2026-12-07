@@ -132,7 +132,7 @@ A ella le gustaban mucho los animales. Una vez le llevé a la finca, en modo cam
 
 A los días me pidió que la acompañara a Zamorano por unas máquinas, y estando allá me dijo que la llevara donde la señora de la guacamaya. Terminó enamorada. Yo le dije que no era necesario pagar, que yo le daba el VHS a la señora, pero ella se "picó": ya no quiso el cambalache, sino pagar, y le dio a la señora ochenta mil pesos. Así llegó Pepa a la familia, hacia 2001 o 2002.
 
-> 📝 **Fuente:** dos mensajes de Nancho enviados por Sondra: la guacamaya (6 dic. 2026, `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`) y su relato completo (7 dic. 2026, `material-original/relato-Nancho_su-mama-Cesitar-y-Lili_7-dic-2026.md`). Se corrigieron ortografía y puntuación, se ordenó por temas y se unieron las dos versiones de la guacamaya; las palabras son suyas. Sus recuerdos de César van en el *in memoriam* de su hermano, más abajo, y en el capítulo 9. ⚠️ **Nancho debe aprobar este texto**, en especial el pasaje de las drogas y el alcohol, que él mismo contó.
+> 📝 **Fuente:** dos mensajes de Nancho enviados por Sondra: la guacamaya (6 dic. 2026, `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`) y su relato completo (7 dic. 2026, `material-original/relato-Nancho_su-mama-Cesitar-y-Lili_7-dic-2026.md`). Se corrigieron ortografía y puntuación, se ordenó por temas y se unieron las dos versiones de la guacamaya; las palabras son suyas. Sus recuerdos de César van en el *in memoriam* de su hermano, más abajo, y en el capítulo 9. ✅ El pasaje de las drogas y el alcohol lo contó Nancho para que se incluyera: es una etapa superada de su vida (Sondra, 7 dic. 2026).
 
 ---
 
@@ -164,7 +164,7 @@ A mamá le gustaba vestirnos a todos igual. A César y a mí nos vestía como ge
 
 De niños organizábamos obras de teatro y espectáculos, donde él era el cantante, el payaso y el mago. Todos los hermanos teníamos un papel en los eventos: vendíamos las boletas, recolectábamos fondos, y papá nos quitaba el dinero para devolvérselo a la gente. Hacíamos caranganos: íbamos a los barrios a recoger plata para el año viejo y dulces. Íbamos a pedir panela a los trapiches. Le gustaba acompañarme al río, hasta que un día casi se ahoga, y no volvimos a ir solos.
 
-Cuando estudiaba en el colegio de la abuela, se subía al apartamento de ella para no entrar a clase, y se quedaba ahí. También se metía debajo de la cama para evadir la clase. Era como si se escondiera de algo.
+Cuando estudiaba en el colegio de la abuela, el República de Venezuela, que funcionaba en su casa, a mitad de cuadra de la esquina, se subía al apartamento de ella para no entrar a clase, y se quedaba ahí. También se metía debajo de la cama para evadir la clase. Era como si se escondiera de algo.
 
 A mi hermano César no le gustaba mucho salir. Era reservado, tranquilo, todo lo contrario a mí, y le sacaba chiste a la gente. Prestó servicio en el ejército unos dieciocho meses. Cuando salió, trabajó en seguridad en un ingenio, y con eso se compró sus cosas, entre ellas una bicicleta y una guitarra, porque le gustaba mucho la música. Hizo parte de dos agrupaciones musicales, una de ellas **Tapisca**. Participaba en concursos y siempre quedaba en los primeros lugares. Su música favorita eran las baladas románticas. Llegó a hacer tertulias donde cantaba con mamá y con Dorita. Era muy cercano a Jaimito.
 

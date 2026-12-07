@@ -5,9 +5,9 @@
 ## 1. Nancho (Héctor Hernán)
 
 - [x] Su relato y lo de Lili llegaron el 7 dic. 2026.
-- [ ] **Leer y aprobar su texto** en el capítulo 14, en especial el pasaje de las drogas y el alcohol, y sus recuerdos de César (caps. 9 y 14).
-- [ ] **Leer y aprobar** el apartado de Lili y de Adriana Palacio, junto con Adriana. (cap. 6)
-- [ ] **"El colegio de la abuela":** ¿qué colegio era, y dónde quedaba? (cap. 14)
+- [x] El pasaje de las drogas y el alcohol va: él mismo lo contó para que se incluyera.
+- [x] El colegio de la abuela era el República de Venezuela, en su casa.
+- [x] Lo de Lili y Adriana Palacio se omite del libro (Sondra, 7 dic. 2026).
 
 ## 2. Alba, Javier Alejandro y Moniquita
 

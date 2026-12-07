@@ -38,21 +38,13 @@ Así que la casa creció. Le subieron un tercer piso y la llenaron de habitacion
 
 Llegó **Gloria, "la Chiqui"**, con unos ocho años, hacia diciembre de 1975, el día de la primera comunión de Consuelito y Carlitos. Llegó para quedarse y se convirtió en la hija número nueve. Ella misma lo cuenta en este libro.
 
-Llegó **Lili Turner**, hacia 1987. Vino de un viaje a Panamá con Dora, que la conocía desde que era una niña: hija de los Turner, una familia de diplomáticos panameños: **Lilia Rosalba Turner Yau**, hija del periodista Jorge Turner y de Lilia Yau, y sobrina de Julio Yao; pelirroja, hermosa, de grandes ojos verdes, de unos treinta y tres años. Tenía algo de niña que nunca terminó de crecer: una inocencia sin defensas, que se creía todo y se asombraba de todo, como si el mundo acabara de estrenarse para ella. En la casa de la esquina nadie quiso corregírsela; la cuidaron como se cuida una vela encendida. El mismo día en que llegó, esos ojos hechizaron a Nanchito. A finales de 1989 se casaron por lo civil, y Lili fue la hija número diez. *"Llegó por unos días y se quedó veinte años"*, dice Nancho.
-
-Estuvieron juntos unos cinco años. Esa inocencia tan grande fue volviéndolos, sin que nadie lo decidiera, más hermanos que esposos. Poco a poco lo fueron asumiendo, sin dramas, como se aceptan las cosas que ya estaban escritas. Y Nancho volvió a apostarle al amor.
-
-Esta vez el amor no vino de lejos. **Adriana Palacio** era pupila de la abuela Dora, la mamá de la poetisa, que vivía a mitad de cuadra de la casa de la esquina. Allí Adriana iba todas las noches al grupo de oración de la abuela. Porque esta familia, de alguna extraña manera, siempre se las arreglaba para vivir lo más cerca posible los unos de los otros.
-
-Nancho y Adriana formaron un hogar y tuvieron dos hijas: **Adriana Alexandra**, en honor a la poetisa, y **Martha Cecilia**. Lili, con esa inocencia suya que no conocía el rencor, siguió viviendo unos quince años más en la casa de la esquina, la casa de Jaime y de Dora. Se fue hacia 2006, por la misma época en que Dora se mudó a Cali, cuando su familia decidió llevarla de vuelta a Panamá.
-
 > ### 📜 Recuadro: la abuela Doralice
 >
 > **Doralice Ramírez**, a quien los nietos llamaban **"la abuela Dora"**, fue la madre de la poetisa y le dio su nombre: Dora Lice. Era tolimense y cumplía años el 5 de abril. Fue educadora del magisterio, y en 1957 tenía en Bogotá el Colegio Santa Teresita, donde estudiaban sus hijas Dora y Blanca Nelly, y allí le dio trabajo a un joven profesor que venía de Palmira, Jaime Izquierdo. Cuando su hija de 13 años se enamoró del maestro, Doralice no cerró la puerta: un año después, con 15 años, Dora se casó. Su padre se opuso; pagó la boda, pero no fue.
 >
 > Tuvo con Carlos Julio Pinto cinco hijos: Carlos, María Teresa, Dora Lice, Blanca Nelly y Humberto Alonso. Carlos Julio murió joven, en 1963, de un tumor en el cerebro, y ella quedó sola con los cinco y con Bercelio, el hijo mayor de él, a quien había criado desde que nació, porque su madre murió en el parto. Ella misma había crecido con sus abuelos: su madre, María Teresa Muñoz de Ramírez, la dejó de niña. Se casó después con Rafael Bernal, con quien tuvo a Carmen Elena, "Mencha"; y más tarde llegó Vicente Bayona, el padre de Richard Ernesto.
 >
-> En Palmira vivió a mitad de cuadra de la casa de la esquina. Todas las noches reunía en su casa a un grupo de oración, al que llegaban vecinos y pupilas; una de ellas, Adriana Palacio, terminaría casada con su nieto Nancho. Sus nietos la recuerdan como "una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás" (Gloria, "la Chiqui").
+> En Palmira vivió a mitad de cuadra de la casa de la esquina. En el primer piso de su casa funcionaba el **Colegio República de Venezuela**, donde estudiaron varios de sus nietos. Todas las noches reunía allí a un grupo de oración, al que llegaban vecinos y pupilas. Sus nietos la recuerdan como "una mujer maravillosa, solidaria, bondadosa, siempre ayudando a los demás" (Gloria, "la Chiqui").
 >
 > Si Dora Alexandra fue la voz de la familia, Doralice fue su oración.
 >
@@ -116,13 +108,11 @@ Quien hoy almuerza en ese restaurante no sabe que está sentado donde estuvo la 
    - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
    - Una foto suya, si es posible con Dora.
    - Un recuerdo tuyo de ella, en una o dos frases, para cerrar el recuadro.
-4. ✅ **Lili Turner** (Nancho, 7 dic. 2026): llegó hacia 1987, con unos 33 años; Dora la conocía desde niña, en Panamá. Se casaron por lo civil a finales de 1989 y estuvieron juntos unos cinco años. Ella vivió unos quince años más en la casa y se fue hacia 2006, cuando Dora se mudó a Cali.
+4. ✅ **Lili Turner y Adriana Palacio:** por decisión de Sondra (7 dic. 2026), esa historia se omite del libro.
 5. **¿En qué año** volvió Dorita de Barranquilla?
 6. **¿Tenían nombre los perros del tío Jaime?**
 7. **La rumba:** ¿qué música sonaba? ¿Dora declamaba en esas fiestas? ¿Jaime bailaba?
 
 ## ⚠️ Cuidado antes de publicar
 
-- **Lili Turner:** su condición se cuenta de forma poética, sin nombrarla ("algo de niña que nunca terminó de crecer"), como pidió Sondra. Aun así, conviene que su familia lo lea antes de publicar.
-- **La separación de Nanchito y Lili** y la nueva relación con Adriana: conviene que Nanchito y Adriana lean el texto y lo aprueben.
 - **Alba y sus hijos:** también deben aprobar lo que se cuente.
