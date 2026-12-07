@@ -56,7 +56,7 @@ Ella había dicho que quería volver a la vida como un árbol o como un rosal [�
 
 Es una palma.
 
-La mujer que llegó a Palmira detrás de su madre en 1971, a la que la prensa llamó "hija adoptiva de la Villa de las Palmas", terminó convertida en una palma, en una loma del Valle, a media hora de la ciudad que le puso su nombre a una biblioteca. [¿Quién sembró la palma? ¿Cuándo? ¿Se eligió a propósito?]
+La mujer que llegó a Palmira en 1971 con ocho hijos y un marido, a vivir en un cuarto, a la que la prensa llamó "hija adoptiva de la Villa de las Palmas", terminó convertida en una palma, en una loma del Valle, a media hora de la ciudad que le puso su nombre a una biblioteca. [¿Quién sembró la palma? ¿Cuándo? ¿Se eligió a propósito?]
 
 No tuvo losa ni epitafio. Tuvo raíces.
 

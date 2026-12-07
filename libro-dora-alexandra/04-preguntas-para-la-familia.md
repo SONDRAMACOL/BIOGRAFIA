@@ -72,7 +72,7 @@ Tú dijiste que lo gestionas:
 
 ## 🟢 Vida en Palmira (tú lo averiguas)
 
-- [x] **¿Por qué Palmira?** ✅ Siguieron a Doralice, trasladada allí. Falta el año exacto (la prensa sugiere ~1971).
+- [x] **¿Por qué Palmira?** ✅ Corregido (7 dic. 2026): Dora y Jaime llegaron primero (dic. 1970 o 1971), por el nombramiento de Jaime; Doralice llegó después, desde Santa Marta.
 - [ ] Acto del **7 de noviembre de 2014**, cuando la biblioteca recibió su nombre: fotos, quiénes hablaron, si ella asistió.
 - [ ] Nombres y contacto de **alumnas, alumnos o colegas** que puedan dar su testimonio.
 - [ ] ¿Hay alguna placa, retrato o exhibición suya en la biblioteca?

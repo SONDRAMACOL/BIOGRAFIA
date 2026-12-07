@@ -15,6 +15,7 @@
 - [ ] **"El camino recto acorta distancias":** ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?
 - [ ] **Cap. 15:** ¿te sirve el fragmento de *Mi hermosa Colombia* que elegí? ¿Subtítulo *19 nietos y 5 bisnietos*?
 - [ ] **Profamilia:** ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
+- [ ] **El mar de *Recuerdos* (cap. 1):** con el recorrido que me diste, tu tía no vivió en la costa de niña: la abuela se fue para allá después de 1963, y tu tía conoció el mar ya casada, en Cartagena. ¿Lo dejamos así ("allí volvió a ser niña"), o sí vivió en la costa de pequeña?
 - [ ] **Foto F83 (la loma antes de lotearla):** ✅ Dora, Nancho, Máximo y sus dos hijos, Oscar Eduardo y Marthica. Falta: ¿de qué año es? ¿Qué sembraban en la loma con Máximo? (cap. 8)
 
 ## 2. Sondra: tus recuerdos
@@ -42,7 +43,7 @@
 - [ ] **El colegio:** ¿se escribe Santa Teresita y El Laurel? (caps. 1 y 2)
 - [ ] **La boda:** ¿en qué iglesia de Bogotá? ¿Quiénes fueron los padrinos? (cap. 2)
 - [ ] **La guaca:** ¿Nancho salió corriendo con José Hugo, o estaba entre los detenidos? ¿Quién más estaba? ¿Aldemar Ramírez conserva las vasijas, y está de acuerdo con que se cuente? (cap. 8b)
-- [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ¿En qué orden vivieron en Barranquilla, Puerto Colombia y Cartagena? (cap. 1)
+- [ ] **Su infancia con Dora:** un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira? ✅ Recorrido: Chicoral, Bogotá (Laureles), la costa (cap. 1). ⚠️ ¿Dora vivió en la costa de niña? El poema *Recuerdos* habla de una niña en la playa con pescadores (cap. 1)
 - [ ] **El noviazgo:** ¿cómo empezó? ¿Quién dio el primer paso? (cap. 2)
 - [ ] **La noche de la guaca:** ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
 - [ ] **Miami, 2000:** ¿en qué mes viajaron y cuánto tiempo se quedaron? (cap. 10)
@@ -124,6 +125,8 @@
 - [ ] **Tu correo a tus hermanas** cuando el diagnóstico (2011 o 2012): ¿apruebas que el libro cite dos frases? (cap. 12) La parte en que pedías que no te llamaran no va.
 - [x] ✅ **Su relato** para el capítulo 14 (llegó el 6 dic. 2026: Los Santos 1992, la frase de "la gloria", lo que le diría).
 - [x] ✅ **Textos *in memoriam* de César y de Jaime Eduardo** (6 dic. 2026).
+- [x] ✅ **La llegada a Palmira** (7 dic. 2026): un cuarto en la Cuarenta y dos, después donde doña Pastora; la abuela llegó después, desde Santa Marta. Ya está en los caps. 3 y 6.
+- [ ] **La Cuarenta y dos:** ¿calle o carrera? ¿En qué año compraron la casa de la esquina? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
 - [x] ✅ **Tu primera comunión** y la llegada de la Chiqui (6 dic. 2026): ya está en los caps. 3 y 14.
 - [x] ✅ **El año de la primera comunión:** hacia diciembre de 1975 (con Carlitos, 7 dic. 2026).
 - [ ] **¿Apruebas la versión editada** de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.

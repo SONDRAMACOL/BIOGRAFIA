@@ -23,7 +23,7 @@
 
 ### Panamá, septiembre de 1972
 
-En septiembre de 1972 llegó a Panamá. Llevaba una recomendación de **Jorge Artel**, el gran poeta negro de Cartagena, para un poeta panameño joven: **Julio Yao**.
+En septiembre de 1972 llegó a Panamá. En Palmira, la familia vivía en un cuarto y la plata no alcanzaba: su hija Chelo recuerda que ese año salió a viajar *"por la situación económica"*. Llevaba una recomendación de **Jorge Artel**, el gran poeta negro de Cartagena, para un poeta panameño joven: **Julio Yao**.
 
 Yao era entonces asesor personal del canciller **Juan Antonio Tack**, que negociaba con Estados Unidos un nuevo tratado del Canal en el gobierno de Omar Torrijos. La Cancillería le organizó a Dora un recital en el **Paraninfo Universitario** [⚠️ Yao lo sitúa "entre septiembre y octubre de 1972"; la prensa tiene un recital en el paraninfo el 17 sep. 1973: ¿fueron dos?]. Esa noche declamó a los panameños Gaspar Octavio Hernández, Demetrio Herrera Sevillano, Demetrio Korsi y Rogelio Sinán; a los colombianos Jorge Artel, Porfirio Barba Jacob y José Asunción Silva; a Alfonsina Storni. Y presentó por primera vez en público, como poeta, a Julio Yao: *Lloras, Panamá querida*, *Manos que amasan el día*, *Desnudo en hambriento llano*, *¡Llegaron los carnavales!* y el *Canto a Camilo*. Según Yao, al final de la noche el canciller Tack, *"sumamente emocionado"*, le ofreció la nacionalidad panameña y le pidió que fuera embajadora cultural de Panamá dondequiera que se presentara.
 

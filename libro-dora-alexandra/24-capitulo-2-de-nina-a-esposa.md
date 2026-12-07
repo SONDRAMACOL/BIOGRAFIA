@@ -46,7 +46,7 @@ Lo decía ella, que había sido exactamente lo contrario: la estudiante que se c
 
 ### El colegio de Doralice
 
-En 1957, Doralice Ramírez tenía un colegio en Bogotá: el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben?], del que era la dueña. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve. Y allí le dio trabajo a un profesor joven que venía de Palmira: **Jaime Izquierdo**.
+En 1957, Doralice Ramírez tenía un colegio en Bogotá: el **Santa Teresita**, en el barrio **Laureles**, del que era la dueña. La familia vivía allí, con el abuelo Carlos Julio. Allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve. Y allí le dio trabajo a un profesor joven que venía de Palmira: **Jaime Izquierdo**.
 
 Había nacido en 1936. Era normalista y todavía no terminaba la licenciatura. Era un hombre negro, serio, de pocas palabras y muy culto: en la familia lo recuerdan como un erudito. Fue profesor de las dos hermanas; a Blanca Nelly le enseñaba matemáticas.
 
@@ -111,7 +111,7 @@ Los barquitos de papel de la niña que esperaba una respuesta se quedaron en la 
 
 ## Preguntas para Sondra y la familia
 
-1. ✅ **El colegio:** Santa Teresita, barrio El Laurel (confirmar ortografía); Doralice era la dueña.
+1. ✅ **El colegio:** Santa Teresita, barrio Laureles; Doralice era la dueña.
 2. **Jaime Izquierdo:** ✅ venía de Palmira, normalista; enseñaba matemáticas a Blanca Nelly. ¿Qué le enseñaba a Dora?
 3. **El noviazgo:** ¿cómo empezó? ✅ El padre se opuso, pagó la boda y no fue.
 4. **La boda:** ¿dónde fue, en qué iglesia? ✅ Pajecitos: Amparo Ramírez, Diana Ferreira y Humberto. ¿La foto F15 es la suya? ¿Quién es el cuarto pajecito?

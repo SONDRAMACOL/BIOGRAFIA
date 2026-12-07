@@ -38,7 +38,7 @@
 
 En noviembre de 2014, la Administración Municipal de Palmira, que encabezaba el alcalde José Ritter López Peña, decidió que la biblioteca del **Centro Cultural Guillermo Barney Materón** llevaría su nombre. Así lo dejó escrito la Alcaldía: fue *"un sentido y merecido reconocimiento"*, para *"rendir tributo a su trayectoria, aporte cultural y amor por la ciudad de Palmira"*.
 
-La niña de Rovira, la que creció entre los traslados de su madre por las playas del Caribe, la que llegó a Palmira detrás de la abuela Doralice con ocho hijos y un marido, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
+La niña de Rovira, la que creció entre los traslados de su madre, la que llegó a Palmira con ocho hijos y un marido a vivir en un cuarto, tenía ahora su nombre en la puerta de una biblioteca de la ciudad que la adoptó.
 
 La abuela Doralice no alcanzó a verlo. Había muerto dos semanas antes, el 24 de octubre de 2014, a los noventa y tres años, y la cremaron al día siguiente. A Dora no se lo dijeron: ya estaba muy malita. Pero ella lo presentía. En el alma sabía que algo le había pasado a su madre. Dos meses y medio después, la siguió. [¿Dónde murió Doralice, y de qué?]
 

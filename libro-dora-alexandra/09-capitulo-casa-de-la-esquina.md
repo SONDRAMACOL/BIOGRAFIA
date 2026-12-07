@@ -22,7 +22,13 @@
 
 ## Borrador
 
-La familia llegó a Palmira detrás de la abuela Doralice. Maestra del magisterio, la trasladaban cada dos años; cuando la mandaron a Palmira, decidió quedarse. Uno a uno fueron llegando sus hijos, y los primeros fueron Dora y Jaime, que venían de Cartagena con los ocho niños, en diciembre de 1970: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí. Se instalaron en el mismo barrio de la abuela y, con un crédito del magisterio, compraron una casa.
+La familia llegó a Palmira en diciembre de 1970 [Dorita] o en 1971 [Chelo]. Llegaron primero que nadie, Dora y Jaime con los ocho niños, desde Cartagena: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí.
+
+Los comienzos fueron duros. Al principio vivieron los diez en un cuarto, en la Cuarenta y dos [¿calle o carrera?]. La plata no alcanzaba, y en 1972 Dora salió a viajar con sus recitales, *"por la situación económica"*, recuerda Chelo. Después se pasaron a la casa de **doña Pastora**, junto a la que después sería la casa de la abuela.
+
+Porque la abuela Doralice todavía no estaba en Palmira: vivía en Santa Marta, con Mencha. Llegó después. Y un par de años más tarde llegó de Venezuela el tío **Humberto**, con su esposa, **Neida**, y los hijos. Uno a uno, los Pinto fueron quedando a pocas cuadras.
+
+Con un crédito del magisterio, Dora y Jaime compraron por fin una casa [¿en qué año?].
 
 En Palmira, en el barrio [¿Estonia?], había una casa esquinera de dos plantas y tres habitaciones. Para cualquier otra familia habría sido suficiente. Para los Izquierdo Pinto, a quienes la gente del barrio llamaba **"los bastantes"**, se quedó pequeña muy pronto.
 
@@ -106,7 +112,7 @@ Unos años después de la muerte de Jaime, la familia se fue a Cali y arrendó l
 3b. **Recuadro de la abuela Doralice:**
    - ¿Fechas y lugar de nacimiento y de muerte? ¿Murió en Palmira?
    - ✅ Se casó con Rafael Bernal (padre de Carmen Elena, 1 oct. 1964) y después estuvo con Vicente Bayona (padre de Richard Ernesto, 6 oct. 1971).
-   - ¿Cuándo llegó a Palmira? ¿Siguió a Dora o llegó antes?
+   - ✅ Llegó a Palmira **después** de Dora, desde Santa Marta, donde vivía con Mencha (Chelo, 7 dic. 2026). ¿En qué año?
    - ¿El grupo de oración tenía nombre o era de alguna parroquia? ¿Qué rezaban (el rosario)?
    - Una foto suya, si es posible con Dora.
    - Un recuerdo tuyo de ella, en una o dos frases, para cerrar el recuadro.

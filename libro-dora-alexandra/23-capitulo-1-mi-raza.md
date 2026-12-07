@@ -71,9 +71,11 @@ Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa m
 
 Doralice era **maestra del magisterio**, y al magisterio lo trasladaban cada dos años. La familia la seguía. Así que la infancia de Dora fue una sucesión de casas, de escuelas y de ciudades.
 
-Varias de ellas estaban junto al mar: **Barranquilla, Puerto Colombia, Cartagena**. [¿En qué orden? ¿Hubo otras ciudades?]
+Nació en Rovira, pero el pueblo de su infancia fue **Chicoral**, en el Tolima. Allí, en la sala de la casa, su papá les armaba el teatro. Después vino **Bogotá**: vivieron con la abuela y el abuelo en el barrio **Laureles**, y allí Dora conoció a Jaime Izquierdo. En Bogotá murió el padre.
 
-De esa vida itinerante le quedaron dos cosas. Una, la capacidad de llegar a un lugar nuevo y hacerlo suyo, que repetiría en Bogotá, en Cartagena y en Palmira. La otra, el ejemplo de una madre que trabajaba, que mandaba en un colegio y que no le tenía miedo a empezar de nuevo.
+Viuda, Doralice se trasladó a la costa, entre **Santa Marta y Puerto Colombia**, con los hijos que todavía vivían con ella. Dora ya no la siguió: estaba casada y tenía su propia casa llena de niños. La costa la conocería después, con Jaime, en Cartagena. [¿Vivió Dora en la costa de niña, antes de Chicoral o entre los traslados? ¿Hubo otros pueblos?]
+
+De esa vida itinerante le quedaron dos cosas. Una, la capacidad de llegar a un lugar nuevo y hacerlo suyo, que repetiría en Cartagena y en Palmira. La otra, el ejemplo de una madre que trabajaba, que mandaba en un colegio y que no le tenía miedo a empezar de nuevo.
 
 ### El mar
 
@@ -89,13 +91,13 @@ Si Rovira fue el pueblo que no conoció, el mar fue el que nunca olvidó. Muchos
 > *mientras observa mi pupila inquieta*
 > *la inmensa red para sacar pescado;*
 
-Una niña morena, descalza, despeinada, mirando a los pescadores recoger la red. *"¡Oh, mi loca intensidad de niña…!, / haciendo siempre sobre el mar castillos"*. La prensa diría después que tenía "profundas raíces cartageneras". No era de allí, pero allí fue niña.
+Una niña morena, descalza, despeinada, mirando a los pescadores recoger la red. *"¡Oh, mi loca intensidad de niña…!, / haciendo siempre sobre el mar castillos"*. La prensa diría después que tenía "profundas raíces cartageneras". No era de allí. [⚠️ Revisar: según el recorrido de la familia (Sondra, 7 dic. 2026), Doralice llegó a la costa después de 1963, cuando Dora ya estaba casada, y Dora vivió en Cartagena ya adulta, con Jaime y los niños. ¿La niña del poema es un recuerdo de infancia (algún viaje, algún traslado temprano) o es la Dora de Cartagena, que volvió a ser niña frente al mar? Si es lo segundo, la frase quedaría: "No era de allí, pero allí volvió a ser niña".]
 
 El mar le volvió muchas veces: en el *"abrazo caribe"* de *Chisss… Pummm…*, en los barquitos de papel de otro poema. Era su paisaje de antes de todo.
 
 ### La niña que declamaba
 
-Su primer escenario fue la casa. En todas las casas donde vivieron, mientras él vivió, Carlos Julio Pinto armaba un teatro en la sala y les cobraba la entrada a sus amigos para que fueran a ver a sus hijos, *"como un cine de verdad"*, recuerda Blanca Nelly. Allí los ponía a hacer cosas artísticas. Y la estrella de la declamación, desde muy niña, era Dora.
+Su primer escenario fue la casa. En Chicoral, y en todas las casas donde vivieron mientras él vivió, Carlos Julio Pinto armaba un teatro en la sala y les cobraba la entrada a sus amigos para que fueran a ver a sus hijos, *"como un cine de verdad"*, recuerda Blanca Nelly. Allí los ponía a hacer cosas artísticas. Y la estrella de la declamación, desde muy niña, era Dora.
 
 [¿Qué declamaba? ¿Qué hacían los demás hermanos?]
 
@@ -103,7 +105,7 @@ Ya entonces tenía la voz. Lo que le faltaba era el escenario, y lo iba a encont
 
 ### Bogotá, 1957
 
-Después, el magisterio llevó a Doralice a Bogotá [¿en qué año?]. En 1957 era la dueña de un colegio, el **Santa Teresita**, en el barrio **El Laurel** [¿así se escriben?], y allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve.
+Después, el magisterio llevó a Doralice a Bogotá [¿en qué año?]. En 1957 era la dueña de un colegio, el **Santa Teresita**, en el barrio **Laureles**, donde vivían con el abuelo Carlos Julio, y allí estudiaban sus dos hijas: Dora, de trece años, y Blanca Nelly, de nueve.
 
 Doralice le dio trabajo a un profesor joven que venía de Palmira: negro, serio y muy culto. Se llamaba Jaime Izquierdo.
 
@@ -117,8 +119,8 @@ Doralice le dio trabajo a un profesor joven que venía de Palmira: negro, serio 
 2. ✅ **Carlos Julio Pinto:** pagador de Rentas del gobierno (Tolima y otras partes); armaba el teatro en casa; murió a los 41 años, el 24 abr. 1963, de un tumor cerebral, en el Hospital San Juan de Dios de Bogotá (Blanca Nelly, 7 dic. 2026). [¿Dónde está enterrado? ¿De dónde era?]
 3. **Los hermanos:** ¿en qué orden nacieron? ¿Dora era la segunda, la tercera?
 4. ✅ **Los medios hermanos:** Carmen Elena (Bernal) y Richard Ernesto (Bayona). ¿Apellido completo de cada uno? ✅ Bercelio: José Bercelio Pinto Varela; su madre murió al darlo a luz y lo crió Doralice.
-5. **Los traslados:** ¿en qué orden vivieron en Barranquilla, Puerto Colombia, Cartagena? ¿Hubo otros lugares?
-6. ✅ **El colegio de Bogotá:** Santa Teresita, barrio El Laurel (confirmar ortografía).
+5. ✅ **Los traslados:** Rovira, Chicoral (el teatro en casa), Bogotá (barrio Laureles; allí muere el padre); después, ya sin Dora, la costa entre Santa Marta y Puerto Colombia (Sondra, 7 dic. 2026). ⚠️ Falta aclarar el mar de *Recuerdos*: ¿lo vivió de niña?
+6. ✅ **El colegio de Bogotá:** Santa Teresita, barrio Laureles.
 7. **La sangre pijao:** ¿había un antepasado indígena conocido, o era una forma de decir que era tolimense?
 8. **Recuerdos de tu mamá:** Blanca Nelly creció con ella. ¿Te contó algo de su infancia? Un juego, una travesura, la primera vez que la vio declamar.
 9. **Fotos:** ¿hay alguna de Dora niña, de las hermanas juntas o de Doralice joven?
