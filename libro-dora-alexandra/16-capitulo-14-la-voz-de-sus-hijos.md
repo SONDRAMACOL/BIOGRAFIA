@@ -108,7 +108,7 @@ A los días me pidió que la acompañara a Zamorano a hacer una vuelta, y allá 
 
 Fue como en el año 2001. Esa guacamaya era Pepa.
 
-> 📝 **Fuente:** mensaje de Nancho transcrito por Sondra, 6 dic. 2026 (original en `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`). Redacción pulida, en su voz. ❓ El original dice "mi tía le preguntó a la señora"; se leyó como su mamá. [❌ Falta el resto de su relato: las tres preguntas.]
+> 📝 **Fuente:** mensaje de Nancho transcrito por Sondra, 6 dic. 2026 (original en `material-original/mensajes-Nancho_la-guacamaya_6-dic-2026.md`). Redacción pulida, en su voz. ✅ Donde el original dice "mi tía", quería decir su mamá (Sondra, 7 dic. 2026). [❌ Falta el resto de su relato: las tres preguntas.]
 
 ---
 

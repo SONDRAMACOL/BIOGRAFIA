@@ -105,7 +105,7 @@
 
 - [ ] **Su relato** para el capítulo 14 (las tres preguntas).
 - [x] **Los cambalaches** con su mamá: ✅ la guacamaya, ~2001 (6 dic. 2026). ¿Recuerda otro?
-- [ ] **Confirmar:** en su mensaje dice "mi tía le preguntó a la señora": ¿fue su mamá? (cap. 8 y 14)
+- [x] ✅ "Mi tía le preguntó a la señora": quería decir su mamá.
 - [ ] **Los últimos días:** estuvo con ella cuando dijo "deje que la niña estudie lo que quiere". ¿Dónde estaba ella? ¿Quiénes la cuidaban? (cap. 13)
 - [ ] **Lili Turner:** ¿en qué año llegó? ¿Cuándo se casaron, y cuándo volvió ella a Panamá? (cap. 6)
 - [ ] **Leer y aprobar** el apartado de Lili y Adriana Palacio, junto con Adriana. (cap. 6)
