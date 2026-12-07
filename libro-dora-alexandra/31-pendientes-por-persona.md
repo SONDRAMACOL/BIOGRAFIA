@@ -205,7 +205,7 @@ Las mismas tres preguntas (un recuerdo de tu abuela que nadie más tiene, algo q
 - [ ] **Las fotos F7 (la fuente) y F5 (la obra en construcción):** ¿son obra suya? (cap. 8)
 
 **La casa de la esquina**
-- [ ] **Dirección exacta:** ¿Carrera 31 n.º 45-07, barrio Estonia? ¿En qué año la compraron? ¿En qué año construyeron el tercer piso? ¿En qué año se fueron a Cali? (cap. 6)
+- [ ] **Dirección exacta:** ¿Carrera 31 n.º 45-07, barrio Estonia? (✅ La compraron hacia 1974.) ¿En qué año construyeron el tercer piso? ¿En qué año se fueron a Cali? (cap. 6)
 - [ ] **¿Tenían nombre los perros** del tío Jaime? ¿Qué música sonaba en las rumbas? (cap. 6)
 - [ ] **La abuela Doralice:** ✅ murió el 24 oct. 2014 y la cremaron el 25; a tu tía no se lo dijeron. ✅ Tolimense; cumplía el 5 de abril; murió de 93 años (nació hacia 1921). Faltan: ¿en qué pueblo del Tolima nació? ¿Dónde murió y de qué? ¿Cuándo llegó a Palmira? (caps. 1, 6 y 13)
 - [ ] **Tu sueño (cap. 13):** lo escribí en primera persona, como lo de Profamilia en el cap. 12. ¿Te gusta así?
