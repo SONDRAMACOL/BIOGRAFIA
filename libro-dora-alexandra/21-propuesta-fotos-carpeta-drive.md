@@ -21,21 +21,29 @@ Revisadas las 39 fotos. **Ninguna se ha insertado todavía en el manuscrito**: s
 | Arbol Genealogico | Cap. 15 | Página completa | El árbol de Dora Alexandra. |
 | DORA EN PRESENTACION RECITAL | Cap. 16 (apertura) | Página completa | — |
 
-## B. Fotos que necesitan contexto (preguntas a Sondra)
+## B. Contexto confirmado por Sondra (9 dic 2026)
 
-1. **Cesitar y su Mariachi / Cesitar en una presentación**: ¿cuál de los hombres es Cesitar? ¿Año y lugar?
-2. **Dora Recital.png** (programa del homenaje de la Fundación Omar Torrijos a Rogelio Sinán por sus 90 años): ¿fue en Panamá, en 1992?
-3. **familia1.JPG / centro in.JPG** (fiesta de disfraces): ¿qué celebración era, en qué año, y es la Tertulia Centro In de Isabel Luna?
-4. **DORA Y JULIO YAO**: ¿dónde y cuándo? ¿Es el 1 de mayo de 2004 en Palmira?
-5. **Dora en una presentacion** (blanco y negro, joven, brazos abiertos en una azotea de tejas): ¿dónde fue? ¿Cartagena? ¿Año aproximado?
-6. **Community event with speakers and piano** (mujer de negro con micrófono en un salón colonial con piano de cola): ¿es Dora? ¿Qué evento y dónde? ¿Quiénes son las dos señoras y el señor de la derecha?
-7. **Archival construction crew beside cement mixer** (siete hombres en una obra, con columnas y mezcladora): ¿es la construcción de El Refugio? ¿Está Jaime entre ellos? ¿Año?
-8. **Dora, Dorita, Catalina, Martica, Abuela Dora y Magdalena**: ¿qué celebración era y en qué año? ¿Quién es quién? (Hay 6 personas; la abuela está en silla de ruedas.)
-9. **DORA, MENCHA, LA ABUELA DORA, RICHARD Y NELIN**: ¿era el cumpleaños de la abuela? ¿Año?
-10. **Abuela Dora y Tía Dora** (en mecedoras, en Navidad): ¿quién es quién y en qué año? ¿Va en el recuadro de Doralice o en los últimos años de Dora?
-11. **ALAIA REGANDO LA PALMA**: parece retocada o generada con inteligencia artificial. ¿Es una foto real? Si no lo es, sugiero no usarla o aclararlo en el pie de foto.
-12. **Jardin EL REFUGIO**: se ve la placa de un carro (ENO 780). Propongo recortarla.
-13. Varias fotos fueron mejoradas o ampliadas digitalmente. Si existen los originales escaneados, es mejor usarlos para la imprenta.
+| Foto | Contexto | Lugar en el libro | Pie de foto |
+|---|---|---|---|
+| Cesitar y su Mariachi / Cesitar en una presentación | Cesitar con su mariachi clásico, hacia 1994 | Cap. 9 | Cesitar con su mariachi, hacia 1994. |
+| Dora Recital.png (programa homenaje a Rogelio Sinán, Fundación Omar Torrijos) | Fecha no confirmada; posiblemente 1992 | Cap. 4b | Programa del homenaje a Rogelio Sinán. (Sin año.) |
+| familia1.JPG | Cumpleaños temático de los años setenta que la familia le celebró a Dora en Palmira | Cap. 15 o «La Florida» | Su cumpleaños «de los setenta», en Palmira. |
+| centro in.JPG | Dora con sus amigos de Centro In, entre ellos Isabel Luna | Cap. donde aparece Centro In / Isabel Luna | Con sus amigos de Centro In. |
+| DORA Y JULIO YAO | Lugar y fecha desconocidos | Capítulo donde Julio Yao habla de Dora | Dora Alexandra y Julio Yao. |
+| Dora en una presentacion (brazos abiertos, azotea) | Presentación en Cartagena, hacia 1968 o 1969 | Cap. 4 / apertura de «Su obra» | En Cartagena, hacia 1968. |
+| Community event with speakers and piano | Es Dora en un recital de juventud | Cap. 4 | Dora Alexandra en recital. |
+| Archival construction crew beside cement mixer | Construcción de El Refugio; los trabajadores al mando de Dora (Jaime no aparece) | Cap. 8 | La construcción de El Refugio, con los trabajadores que ella dirigía. |
+| Dora, Dorita, Catalina, Martica, Abuela Dora y Magdalena | Un fin de semana cualquiera; los nombres van en el orden del rótulo | Cap. 15 / recuadro de Doralice | Dora, Dorita, Catalina, Martica, la abuela Dora y Magdalena. |
+| Dora, Mencha, la abuela Dora, Richard y Nelin | Cumpleaños de la abuela Dora en su casa de Palmira, hacia 2005–2006 | Recuadro de Doralice / cap. 15 | En el cumpleaños de la abuela Dora, Palmira, hacia 2005. |
+| Abuela Dora y Tía Dora | Izquierda: la abuela; derecha: la tía Dora | Recuadro de Doralice | La abuela Dora y su hija Dora. |
+| ALAIA REGANDO LA PALMA | Foto real, iluminación retocada | Epílogo | Alaia regando la palma. |
+| Jardin EL REFUGIO | Placa borrosa: `fotos/drive/jardin-el-refugio_placa-borrosa.png` | Cap. 8 | El jardín de El Refugio. |
+| Fotos mejoradas con IA | No hay originales escaneados; se usan las mejoradas | — | — |
+| Collage de discos LP (nuevo) | Hecho con IA, para el capítulo de Jaimito | Cap. 12 «Jaimito, el verdadero», página completa | — |
+
+**Pendiente:**
+- La portada es solo un esbozo y se diseña al final.
+- Faltan más fotos de Dora que Sondra está restaurando, y un álbum completo.
 
 ## C. Capítulo 16 «Su obra»: un poema por página, con foto
 
