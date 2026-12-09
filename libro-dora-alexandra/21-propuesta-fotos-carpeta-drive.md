@@ -61,3 +61,5 @@ Hay 29 poemas en cinco partes y unas 12 fotos de Dora aptas. Propuesta:
   - (c) foto del álbum que aún falta.
 
 Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
+
+**Decisión (9 dic 2026):** las fotos de los poemas de «Su obra» esperan las fotos restauradas y el álbum. No se repiten fotos.
