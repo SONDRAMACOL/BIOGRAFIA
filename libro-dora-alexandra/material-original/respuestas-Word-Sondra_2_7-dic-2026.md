@@ -1,0 +1,292 @@
+# Respuestas de Sondra y la familia en el Word de preguntas (7 dic. 2026)
+
+**Fuente:** `Preguntas-para-la-familia_Heme-aqui.docx` respondido por Sondra y subido el 7 dic. 2026. Cada pregunta con su respuesta, tal cual (texto exacto, sin corregir).
+
+- **[1. Sondra: decisiones]** Epílogo: propuse que lo cierres tú, con unas líneas a tu tía, y que la última palabra sea suya: Heme aquí. ¿Te gusta? Falta tu frase: lo que le dirías hoy. (epílogo)
+  - **Respuesta:** Si. Mi tía era un volcán hecho mujer
+- **[1. Sondra: decisiones]** "Váyase, pero deje la comida ahí": propongo dejarla solo en el cap. 5, contada completa, para no repetirla en la voz de Magdalena. ¿De acuerdo? (caps. 5 y 14)
+  - **Respuesta:** si
+- **[1. Sondra: decisiones]** "El camino recto acorta distancias": ya va en el cap. 3, junto a la frase del tío Jaime. ¿La ponemos también como epígrafe del libro, o al cierre del cap. 14?
+  - **Respuesta:** Epigrafe
+- **[1. Sondra: decisiones]** Cap. 15 (Mi yaya): ¿te sirve el fragmento de Mi hermosa Colombia que elegí para abrirlo? ¿Le ponemos el subtítulo 19 nietos y 5 bisnietos?
+  - **Respuesta:** Si, ponlo de subtitulo
+- **[1. Sondra: decisiones]** Profamilia: ¿cuál de las tres formas de contar la frase de Dorita prefieres? ¿Va lo de tu carta de revolución solar? (cap. 12)
+  - **Respuesta:** Si, carta de revolucion solar
+- **[1. Sondra: decisiones]** El mar de Recuerdos (cap. 1): tu tía conoció el mar ya casada, en Puerto Colombia y en Cartagena. ¿Dejamos la frase "No era de allí, pero allí volvió a ser niña", o sí vivió en la costa de pequeña?
+  - **Respuesta:** Usa la frase de volvió a ser niña
+- **[1. Sondra: decisiones]** Tu sueño (cap. 13): lo escribí en primera persona, como lo de Profamilia en el cap. 12. ¿Te gusta así?
+  - **Respuesta:** si
+- **[1. Sondra: decisiones]** La foto de la loma (F83): ¿de qué año es? ¿Qué sembraban en la loma con Máximo, y cuántos años trabajó con tu tía? (cap. 8)
+  - **Respuesta:** Eso no importa. No pongamos detalles.
+- **[2. Sondra: tus recuerdos]** Profamilia: ¿la fecha exacta (mes y año)? ¿Qué tipo de cáncer era? (cap. 12)
+  - **Respuesta:** Marzo de 2011. Cancer de utero
+- **[2. Sondra: tus recuerdos]** ¿En qué año volviste a Palmira, a los 11 años, y de dónde venían? (prólogo)
+  - **Respuesta:** Viviamos en Bogotá y nos fuimos a vivir con mi abuela a Palmira
+- **[2. Sondra: tus recuerdos]** La Florida: ¿en qué año te fuiste a Orlando? ¿Dónde se presentó ella, en Orlando y en Miami? ¿Hay fotos, videos o programas de esos recitales? (cap. 12)
+  - **Respuesta:** Me fui en julio de 2013 a Orlando y ella se presentó en la Tertulia 4 gatos, en la municipalidad el 20 de Julio y en varios lugares de colombianos en Miami y en Orlando
+- **[2. Sondra: tus recuerdos]** La noche de 1995: el "Jaimito" que salió con tu mamá a buscar a Cesitar, ¿era Jaime Eduardo, el hijo? (cap. 9)
+  - **Respuesta:** Si
+- **[2. Sondra: tus recuerdos]** El homenaje del 7 nov. 2014: el programa te pone en el "recorrido musical", pero estabas en EE. UU. esperando la residencia. ¿Cantaste por video, o fue otra persona? ¿Qué declamó tu tía esa noche? ¿Quién la coronó de laurel? ¿Quién es Diva María? (cap. 13)
+  - **Respuesta:** No fui. Es cierto. No canté en ese hoenaje. La coronaron los organizadores. Diva es una cantante
+- **[2. Sondra: tus recuerdos]** Discogs sigue sin abrir: bloquea los accesos automáticos. ¿Puedes mandar una captura de la lista de temas (lado A y lado B), o una foto de la contracarátula del disco del baúl? (cap. 4b)
+  - **Respuesta:** Si, es la que mandó Julio Yao.
+- **[2. Sondra: tus recuerdos]** Los videos y grabaciones que dices que sí tienen: ¿quién los tiene? ¿Me los pueden mandar, con fecha, lugar y poema, para los códigos QR? (caps. 4b, 16b)
+  - **Respuesta:** Tengo los enlaces y te los compartí
+- **[Lo que ella te haya contado, o]** Carlos Julio: ¿dónde está enterrado? ¿De dónde era? (cap. 1)
+  - **Respuesta:** Era santandereano. Enterrado en Bogota. No importan mas detalles
+- **[Lo que ella te haya contado, o]** El teatro en casa, en Chicoral: ¿qué declamaba Dora? ¿Qué hacían los otros hermanos? (cap. 1)
+  - **Respuesta:** No recuerda. Solo menciona eso
+- **[Lo que ella te haya contado, o]** La boda: ¿en qué iglesia de Bogotá? ¿Quiénes fueron los padrinos? (cap. 2)
+  - **Respuesta:** No recuerdan. Solo menciona lo que tenemos
+- **[Lo que ella te haya contado, o]** La guaca: ¿Nancho salió corriendo con José Hugo, o estaba entre los detenidos? ¿Quién más estaba? ¿Aldemar Ramírez conserva las vasijas, y está de acuerdo con que se cuente? (cap. 8b)
+  - **Respuesta:** Nancho se fue con Jose Hugo. No se si Aldemar conserva las vasijas. No sabemos. Mi mama, mi tia, cesitar, nelly izquierdo cuñada de mi tia, Richard.
+- **[Lo que ella te haya contado, o]** Su infancia con Dora: un juego, una travesura, la primera vez que la vio declamar. ¿A qué edad salieron de Rovira para Chicoral? (cap. 1)
+  - **Respuesta:** Cuando eran muy chiquitas, No recuerdan
+- **[Lo que ella te haya contado, o]** El noviazgo: ¿cómo empezó? ¿Quién dio el primer paso? (cap. 2)
+  - **Respuesta:** No saben
+- **[Lo que ella te haya contado, o]** La noche de la guaca: ¿Qué dijo Dora al salir de la estación? ¿Fue en Malagana, en 1992? ¿Quién es el señor de camisa a rayas en la foto F1? (cap. 8b)
+  - **Respuesta:** EN el bolo, por Palmira. En 1992. El de rayas es Cesitar.
+- **[Lo que ella te haya contado, o]** Miami, 2000: ¿en qué mes viajaron, y cuánto tiempo se quedaron con la tía Teresa? (cap. 10)
+  - **Respuesta:** Casi un año entero en el 2000
+- **[4. Dorita]** Los últimos meses: ¿dónde vivieron tu mamá y tú: en la finca, en Cali, en Palmira? ¿Apruebas que el libro cuente "Dorita es mi compañerita"? (cap. 12)
+  - **Respuesta:** En Palmira en la casa de Dorita
+- **[4. Dorita]** Nigeria Rentería: ¿le pedimos permiso para nombrarla, o lo contamos sin su nombre? (cap. 14)
+  - **Respuesta:** Cuentalo que ya le pedí el permiso.
+- **[4. Dorita]** La frase del funcionario de la Fiscalía: la transcripción dice "no sabemos quién dura Alexandra". ¿Era "sabemos quién es Dora Alexandra y sabemos de su dolor, pero llévensela…"? (cap. 9)
+  - **Respuesta:** Si Dora Alexandra.
+- **[4. Dorita]** El homenaje del 7 nov. 2014: en el programa hay un "Recorrido musical" con Nemesio, Diva María, Javier Alejandro y tú. ¿Qué cantaron? ¿Quién es Diva María? (cap. 13)
+  - **Respuesta:** Diva es una cantante amiga de la casa y yo no canté
+- **[4. Dorita]** Las radionovelas: ¿en qué emisora? ¿Recuerdas el nombre de alguna? (caps. 3 y 4)
+  - **Respuesta:** No recuerdan
+- **[4. Dorita]** "Hasta mi tahitica": así llegó en la transcripción, hablando de la gira con Campitos. ¿Qué quisiste decir? (cap. 4)
+  - **Respuesta:** Si. Todas le llamabamos Taitica a mi papá.
+- **[4. Dorita]** "Este formato de canto declamado lo creó José": ¿José, tu esposo? (caps. 4 y 16b)
+  - **Respuesta:** Si. Jose Lopez
+- **[4. Dorita]** Las canciones de César que guardas: ¿podrías buscarlas? Una podría ir en el libro. (cap. 9)
+  - **Respuesta:** Musica de Julio iglesias, niño bravo, música de la epoca
+- **[4. Dorita]** El poema de Roldanillo: ¿cuál es, y en qué año fue? (cap. 16b)
+  - **Respuesta:** No recuerdo
+- **[4. Dorita]** El CD Entre el corazón y la piel: según el perfil de López Ebratt, hiciste con tu mamá un montaje cantodeclamado de Angelitos negros. ¿De qué año es? ¿Tienes el CD o el audio? (caps. 4 y 16b)
+  - **Respuesta:** Si lo tengo, fue como en el 2008. Lo tengo. Lo subiremos en youtube para un código qr
+- **[4. Dorita]** Isabel: ¿quién era? ¿En qué año fue la hipoteca? ¿Ese "último diciembre" fue el de 2014? ¿Tu papá nunca lo supo? Y la frase "lo supieron en centro In okay", que llegó mal en la transcripción: ¿qué querías decir? ¿Era "en el Centro In", la tertulia de Isabel Luna? ¿Esa Isabel es la de la hipoteca? (cap. 14)
+  - **Respuesta:** Centro Inn era el tertuliadero de Isabel Luna y todos nos reuníamos allí a declarar, cantar, escuchar música y beber
+- **[4. Dorita]** Los poemas de los siete años de silencio: ¿dónde están? ¿Poema de ausencia es de esa época? (caps. 10 y 16)
+  - **Respuesta:** Nadie los tiene.
+- **[5. Magdalena]** El poema de Cata, "Una rosa de invierno" (sexto grado, 2004): ella cree que tú lo tienes guardado. ¿Lo puedes buscar, con la libreta de la flor en 3D? Sería precioso para el libro. (cap. 15)
+  - **Respuesta:** No lo encuentro Solo mencionalo
+- **[5. Magdalena]** El día de Profamilia (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
+  - **Respuesta:** Solo que nos cayó un balde de agua fria
+- **[5. Magdalena]** El video de Paulina en la finca no llegó: ¿se lo puedes mandar a Sondra? (cap. 15)
+  - **Respuesta:** Si.
+- **[5. Magdalena]** Delvy: ¿su apellido? ¿Se le puede nombrar en el libro? ¿Alguien conserva la carta que llegó de Argentina? (cap. 9)
+  - **Respuesta:** Nadie la tiene, solo nombrarla sin apellido
+- **[5. Magdalena]** La tienda escolar: ¿qué abuelita se la entregó? ¿Dónde quedaba el colegio República de Venezuela? (cap. 14)
+  - **Respuesta:** En la mitad de la cuadra de mi casa. Mi abuela vivió allí. Calle 45 Nro 31 -66
+- **[6. Gloria, "la Chiqui"]** Tu tío Pacho: ¿cuál era su nombre completo? (cap. 3)
+  - **Respuesta:** Solo Pacho. Asi lo mencinaremos
+- **[6. Gloria, "la Chiqui"]** Tu boda: ¿te entregó el profesor Izquierdo en la iglesia? (cap. 3)
+  - **Respuesta:** Si
+- **[6. Gloria, "la Chiqui"]** Juan Pablo: ¿en qué año nació? (caps. 3 y 15)
+  - **Respuesta:** 2001
+- **[6. Gloria, "la Chiqui"]** El encuentro de hermanos en Cartagena (foto F84): ¿en qué año fue? (cap. 14)
+  - **Respuesta:** Creo que en el 2021 creo.
+- **[6. Gloria, "la Chiqui"]** "La finca" de tus Navidades, ¿es El Refugio?
+  - **Respuesta:** SI
+- **[6. Gloria, "la Chiqui"]** Tus respuestas llegaron precedidas de "Barquitos de papel": ¿es el poema que elegiste para ella?
+  - **Respuesta:** Si
+- **[7. Carlitos]** ¿Apruebas tu texto de Isla Margarita, con la ortografía corregida? ¿En qué año fue el viaje? (cap. 14)
+  - **Respuesta:** Si corrige. No recuerdo el año. No lo menciones con fecha
+- **[8. Karena Ugas]** "Karena, de tu tierra": ¿qué poemas venezolanos le declamaba? ¿Eran de Andrés Eloy Blanco? (caps. 4, 14 y 16b)
+  - **Respuesta:** Si eran esos
+- **[8. Karena Ugas]** El vestido a medio hacer: ¿fue en los 15 de Adrianita o en los de María Catalina? (cap. 14)
+  - **Respuesta:** De Maria Catalina
+- **[8. Karena Ugas]** El grado de abogado: ¿de Jaime Eduardo? ¿En qué año y en qué universidad? (cap. 14)
+  - **Respuesta:** Fue de la Santiago de Cali como en el 2008
+- **[8. Karena Ugas]** La despedida: ¿en qué fecha salió de la finca por última vez? ¿Dónde pasó los últimos días, y quiénes estaban cuando se despidió de cada uno? (cap. 13)
+  - **Respuesta:** Un año antes de morir, todos los hijos en la casa de Dorita en Palmira en diciembre 12 de 2014.
+- **[9. Nancho (Héctor Hernán)]** Su relato para el capítulo 14 (las tres preguntas).
+  - **Respuesta:** Pendiente
+- **[9. Nancho (Héctor Hernán)]** Los últimos días: estuvo con ella cuando dijo "deje que la niña estudie lo que quiere". ¿Dónde estaba ella? ¿Quiénes la cuidaban? (cap. 13)
+  - **Respuesta:** En la casa de Dorita, donde pasó sus últimos meses
+- **[9. Nancho (Héctor Hernán)]** Lili Turner: ¿en qué año llegó? ¿Cuándo se casaron, y cuándo volvió ella a Panamá? (cap. 6)
+  - **Respuesta:** pendiente
+- **[9. Nancho (Héctor Hernán)]** Leer y aprobar el apartado de Lili y Adriana Palacio, junto con Adriana. (cap. 6)
+  - **Respuesta:** pendiente
+- **[10. Martica (Martha Cecilia)]** El día de Profamilia (2011 o 2012): Sondra te llamó para que fueras. ¿Qué recuerdas? ¿Recuerdas la fecha? (cap. 12)
+  - **Respuesta:** El peor dia de la vida
+- **[10. Martica (Martha Cecilia)]** El nefrólogo: ¿cómo se llamaba, y en qué clínica o ciudad fue esa última cita? ¿Cuándo le quitaron el riñón? (caps. 12 y 13)
+  - **Respuesta:** No recuerdo
+- **[10. Martica (Martha Cecilia)]** El 12 ene. 2015: ¿dónde fue: en la casa, en una clínica? (cap. 13)
+  - **Respuesta:** EN la casa de Dorita en su cama con sus hijos y algunos nietos
+- **[10. Martica (Martha Cecilia)]** José Hugo Sandoval: ¿quiere contar su versión de la guaca? (cap. 8b)
+  - **Respuesta:** Jose murió cuando Dianita tenia 4 meses
+- **[11. Gloria Consuelo]** Tu correo a tus hermanas cuando el diagnóstico (2011 o 2012): ¿apruebas que el libro cite dos frases? (cap. 12) La parte en que pedías que no te llamaran no va.
+  - **Respuesta:** Si
+- **[11. Gloria Consuelo]** El premio de los 700 dólares: ¿cuál fue? ¿En Panamá, en Bogotá? (cap. 6)
+  - **Respuesta:** No lo recuerdo. Pero sabemos que fue un premio.
+- **[11. Gloria Consuelo]** Antes de Palmira: ¿en qué años vivieron en Puerto Colombia y en Cartagena? ¿Hubo otros lugares? (cap. 3)
+  - **Respuesta:** Cuando estaba muy chiquita pero antes de 1971. Puerto Colombia. Tambien para la misma epoca
+- **[11. Gloria Consuelo]** La Cuarenta y dos: ¿era calle o carrera? ¿En qué año llegó la abuela Doralice a Palmira? (cap. 6)
+  - **Respuesta:** Calle 42, muy cerca de donde se compró la casa de la esquina
+- **[11. Gloria Consuelo]** ¿Apruebas la versión editada de tus textos en el capítulo 14? Solo se corrigieron tildes y puntuación. Quitamos el párrafo sobre el presidente Endara, porque no es un recuerdo tuyo.
+  - **Respuesta:** Si. Aprobado.
+- **[11. Gloria Consuelo]** Los Santos, 10 nov. 1992: ¿fue en una iglesia o en otro recinto? ¿Qué declamó? ¿Quién la invitó? ¿Hay fotos, pancartas o recortes? (cap. 4b)
+  - **Respuesta:** Un recinto. No recuerdo que declamó, ni quien la invitó, ni tengo recortes.
+- **[11. Gloria Consuelo]** César y el Mono Núñez: ¿en qué año ganó con América, América? ¿Era el festival o un concurso paralelo en Ginebra? (cap. 14)
+  - **Respuesta:** Era el de Ginebra y fue en los 80’s
+- **[11. Gloria Consuelo]** Jaime Eduardo y los barrios: ¿se escriben así: Estonia, Berlín, La Benedita, Zamorano, Santa Isabel? (cap. 14)
+  - **Respuesta:** Benedicta. Los demás están bien
+- **[11. Gloria Consuelo]** Panamá, en tus palabras: ¿quiénes eran los amigos de tu mamá allá? Lo que mandaste viene casi todo de internet. Necesitamos tus recuerdos: ¿a quién visitaban? ¿Los Turner, los Yau, Vicente Archibold? (caps. 4b y 14b)
+  - **Respuesta:** Esos eran los amigos. No tengo mas datos
+- **[11. Gloria Consuelo]** Lili Turner: ¿es Lilia Rosalba Turner Yau, hija de Jorge Turner y de Lilia Yau, y sobrina de Julio Yao? (cap. 6)
+  - **Respuesta:** Si
+- **[11. Gloria Consuelo]** Fotos de la fiesta de los años 60 (2011): ¿quiénes salen? ¿Es tu mamá la de diadema rosada que corta la torta? ¿Quién es el "Elvis"? ¿Qué se celebraba y dónde? (F66 a F77)
+  - **Respuesta:** Elvis era Jose Lopez
+- **[12. Los hermanos de Cesitar (q]** La fecha exacta de su muerte, en septiembre de 1995. (cap. 9)
+  - **Respuesta:** 24
+- **[12. Los hermanos de Cesitar (q]** El mariachi: ¿cómo se llamaba? ¿Dónde quedaba la Casa de la Cultura donde ensayaba? ¿Hay fotos o grabaciones de él cantando? (cap. 9)
+  - **Respuesta:** No recordamos. La casa de la cultura queda en la esquina de la calle 31 con 32 en Palmira. No tenemos grabaciones.
+- **[12. Los hermanos de Cesitar (q]** La billetera: ¿alguien la conserva? (cap. 9)
+  - **Respuesta:** Nadie la guardó. No sabemos que se hizo
+- **[12. Los hermanos de Cesitar (q]** Leer y aprobar el capítulo 9 antes de publicar.
+  - **Respuesta:** Aprobado
+- **[13. Alba, Javier Alejandro y M]** Un retrato de Jaimito vivo: cómo era, qué le gustaba, qué hacía con su abuela. (caps. 12 y 15)
+  - **Respuesta:** Pendiente
+- **[13. Alba, Javier Alejandro y M]** Ana, la novia de Jaimito: ¿le pedimos permiso para nombrarla, o la contamos sin su nombre? (cap. 12)
+  - **Respuesta:** Ana asi sin apellido
+- **[13. Alba, Javier Alejandro y M]** Leer y aprobar el capítulo 12 y lo que se cuenta de Alba en el capítulo 6.
+  - **Respuesta:** pendiente
+- **[14. Doris y Oscar Eduardo]** Los discos: ¿se conservan sus LP o el tocadiscos? (cap. 6)
+  - **Respuesta:** pendiente
+- **[15. Adriana Alexandra]** La academia: tu frase llegó así: "En estudio de actores, en calidad de en enero deel 2015". ¿Cómo se llama la academia y en qué ciudad? ¿Cómo quieres que quede la frase? (caps. 13 y 15)
+  - **Respuesta:** Academia de actuación Estudio de Actores en Cali. Arregla la frase.
+- **[15. Adriana Alexandra]** Alcinaris: ¿su nombre completo? ¿De dónde era amiga de tu abuela? (cap. 6)
+  - **Respuesta:** De Palmira. No se el apellido
+- **[16. María Catalina]** El colegio del concurso: ¿cuál era? (cap. 15, opcional)
+  - **Respuesta:** No recuerdo
+- **[16. María Catalina]** Tus 15: ¿en qué año fue la fiesta, y dónde? En la foto de las amigas (F79), ¿eres la del vestido verde limón? (cap. 15)
+  - **Respuesta:** 2010. Soy la de verde limon y las demás son mis primas
+- **[Las mismas tres preguntas (un ]** Andrés Felipe: ¿cómo se llama su hijo o hija? (cap. 15)
+  - **Respuesta:** Juan Jose
+- **[Las mismas tres preguntas (un ]** Todos: el año de nacimiento de cada uno, para ordenarlos.
+  - **Respuesta:** pendiente
+- **[Su obra y su carrera]** Bellas Artes y el teatro: ¿en qué años? ¿Qué obras hizo con Campitos o con el Teatro Popular Ambulante? (cap. 4)
+  - **Respuesta:** pendiente
+- **[Su obra y su carrera]** Medellín, 1965 (León de Greiff) y Caracas, 1972 (Berta Singerman): ¿algún recuerdo? (caps. 4 y 16b)
+  - **Respuesta:** no
+- **[Su obra y su carrera]** Premio "Luis Carlos López": ¿1967 o 1971? Y ¿en qué año fue el premio "Guaca de Oro"? (cap. 4)
+  - **Respuesta:** si
+- **[Su obra y su carrera]** Dónde enseñó: ¿en qué años estuvo en Cartago, en Maracaibo, en Miami? (cap. 7)
+  - **Respuesta:** En varios momentos de la vida
+- **[Su obra y su carrera]** Alumnos o colegas que quieran dar su testimonio. (cap. 7)
+  - **Respuesta:** no
+- **[Su obra y su carrera]** Heme aquí: ¿lo declamaba en público? ¿Cómo reaccionaba la gente? ¿Qué decía el tío Jaime? (cap. 5)
+  - **Respuesta:** Si, la gente se erizaba. La amaba, era su alcahueta, su fan numero 1
+- **[Su obra y su carrera]** Los poemas que declamaba: un recuerdo de cómo decía el «Romance de la viuda enamorada», «El duelo del mayoral» y «Profecía». ¿Cómo era la risa de «Despecho»? (cap. 16b)
+  - **Respuesta:** Eran brutal, excepcional
+- **[Su obra y su carrera]** El regreso, 2003 y 2004: ¿fue a México? ¿Qué declamó en Chinú y en Panamá? ¿Quién la animó a volver? (cap. 11)
+  - **Respuesta:** Dorita la animó
+- **[Su obra y su carrera]** Narval: ¿quién era el poeta de «Puño libertario»? (cap. 11)
+  - **Respuesta:** No tengo informacion
+- **[Sus negocios y El Refugio]** Las cerámicas: ¿qué hacía? ¿Quién conserva piezas? (cap. 8)
+  - **Respuesta:** No hay piezas
+- **[Sus negocios y El Refugio]** Los muebles: ¿qué tipo? ¿Dónde estaba la fábrica? (cap. 8)
+  - **Respuesta:** EN la casa de la esquina
+- **[Sus negocios y El Refugio]** El buldócer: ¿dónde aprendió a manejarlo? (cap. 8)
+  - **Respuesta:** EN la finca ella misma
+- **[Sus negocios y El Refugio]** Las orellanas: ¿en qué años? ¿Cómo vivió el fracaso? (cap. 8)
+  - **Respuesta:** Varios años entre el 2005 y 2008, como todo en la vida. Lo que sigue… sin mente.
+- **[Sus negocios y El Refugio]** El barranco y la loma: ¿en qué años los compró? (caps. 8 y epílogo)
+  - **Respuesta:** Como en 1992 mas o menos primero el barranco y a los años negoció la loma
+- **[Sus negocios y El Refugio]** Las fotos F7 (la fuente) y F5 (la obra en construcción): ¿son obra suya? (cap. 8)
+  - **Respuesta:** Si, todas son obras suyas con sus propias manos
+- **[La casa de la esquina]** La casa de la esquina: ¿la dirección es Carrera 31 n.º 45-07, barrio Estonia? ¿En qué año hicieron el tercer piso y el local? ¿En qué año se fueron a Cali? (cap. 6)
+  - **Respuesta:** Poco a poco la fueron construyendo y se fueron para Cali unos años después de la muerte de Jaime esposo
+- **[La casa de la esquina]** ¿Tenían nombre los perros callejeros que entraban y salían de la casa? (cap. 6)
+  - **Respuesta:** Si, pero no lso recuerdo
+- **[La casa de la esquina]** La abuela Doralice: ¿en qué pueblo del Tolima nació? ¿Dónde murió y de qué? (caps. 1, 6 y 13)
+  - **Respuesta:** No recuerdo el pueblo, murió en Cali en una clínica y al dia siguiente la cremaron
+- **[La casa de la esquina]** Doña Petronila: ¿en qué año murió? (cap. 6 y epílogo)
+  - **Respuesta:** No se. Antes que Jaime
+- **[Los años del duelo (1995 a 201]** "Las ventanas cerradas": ¿el título viene de algo real? (cap. 10)
+  - **Respuesta:** Se cerró al mundo un tiempo
+- **[Los años del duelo (1995 a 201]** El 18 de abril de 2002: ¿quién encontró al tío Jaime? ¿Qué hizo tu tía? (cap. 10)
+  - **Respuesta:** Ella estaba en la cama con él y no se despertó
+- **[Los años del duelo (1995 a 201]** ¿Escribió algo para su viejo, para César o para Jaimito? (caps. 9, 10 y 12)
+  - **Respuesta:** No se.
+- **[Los años del duelo (1995 a 201]** De 2005 a 2014: ¿dónde vivía? ¿Siguió declamando? (cap. 12)
+  - **Respuesta:** Si, cuando la invitaban o hacíamos reuniones
+- **[Los años del duelo (1995 a 201]** La enfermedad: ¿qué tipo de cáncer? ¿Desde cuándo? (caps. 12 y 13)
+  - **Respuesta:** Utero, se lo descubrieron en marzo de 2011
+- **[La despedida]** La biblioteca: ¿alguien tiene una foto de la placa o del letrero con su nombre? (cap. 13)
+  - **Respuesta:** No
+- **[La despedida]** Las exequias: ¿quiénes hablaron? ¿Alguien declamó? (cap. 13)
+  - **Respuesta:** No recuerdo
+- **[La despedida]** El aniversario de 2016: ¿quién lo organizó? (cap. 13)
+  - **Respuesta:** No recuerdo
+- **[La despedida]** La palma: ¿quién la sembró, cuándo y por qué una palma? ¿A quién le dijo que quería volver como un árbol o un rosal? (epílogo)
+  - **Respuesta:** Los hijos. Ella quería resurgir de las cenizas y sus hijos lo interpretaron en sembrar un árbol. Se eligió la palma
+- **[19. Material que hay que conse]** Transcripción de YouTube de Lloras, Panamá querida y foto de la contracarátula o de las etiquetas del disco (los diez poemas).
+  - **Respuesta:** SI, te los compartí,. Ya los tienes
+- **[19. Material que hay que conse]** Foto de cerca de la placa de la Alcaldía Mayor de Bogotá (en el baúl de El Refugio).
+  - **Respuesta:** No la tengo. avancemos
+- **[19. Material que hay que conse]** Foto con Adolfo Pérez Esquivel, como archivo adjunto.
+  - **Respuesta:** Si la tengo te la comparto
+- **[19. Material que hay que conse]** Los poemarios: ¿preguntar en la Biblioteca Dora Alexandra, en la Casa de la Cultura Ricardo Nieto o a José López Ebratt si conservan un ejemplar? (cap. 7)
+  - **Respuesta:** No aparecen,
+- **[19. Material que hay que conse]** Archivos originales en alta resolución de las fotos del libro. Las prioritarias están en 20-plan-de-fotos.md.
+  - **Respuesta:** Si. Las subiré
+- **[19. Material que hay que conse]** Fotos que faltan: con los ocho hijos, con Jaime, de Cesitar cantando, de Jaimito con ella, del acto de la biblioteca, con los nietos en la finca, de las cerámicas, los muebles y el buldócer, de Doralice y de Dora niña.
+  - **Respuesta:** Ok las consigo o trabajamos con las que tengamos
+- **[✅ Está vivo, vive en Panamá y ]** Permiso por escrito para publicar sus dos textos completos, con las décimas del Canto a Camilo Torres, y los diez poemas del disco (propuesta: un anexo, "Los poemas del disco").
+  - **Respuesta:** Si
+- **[✅ Está vivo, vive en Panamá y ]** El orden de los poemas en el disco, lado A y lado B. ¿Se grabaron todos con la guitarra de Gentil Montaña? ¿En qué año: 1973 o 1974?
+  - **Respuesta:** El orden fue el que mandó 1973
+- **[✅ Está vivo, vive en Panamá y ]** Erratas para que él decida (no se toca nada sin su visto bueno): "RAIGO" y "TRAIGO" en Para mitigar el llanto; "estremercerse"; "Sembrado n tu geografía"; "ÁL OTRO LADO"; "´pavorosa"; la llamada "(1)" sin nota en Lloras, Panamá querida. ¿Para mitigar el llanto tiene fecha?
+  - **Respuesta:** Dejarlo exacto como lo mandó
+- **[✅ Está vivo, vive en Panamá y ]** Su cargo: en 1972 era asesor del canciller Juan Antonio Tack; el programa de 2014 lo llama "ex canciller" y el blog "ex embajador". ¿Cómo quiere que lo presentemos?
+  - **Respuesta:** Si
+- **[✅ Está vivo, vive en Panamá y ]** Panamá, 1972 y 1973: él recuerda el recital del paraninfo "entre septiembre y octubre de 1972"; la prensa tiene uno el 17 sep. 1973. ¿Fueron dos?
+  - **Respuesta:** si
+- **[✅ Está vivo, vive en Panamá y ]** El Canto: en un texto dice "cuarenta versos adicionales" y en otro "cinco estrofas adicionales, para un total de 60 versos". El poema que envió tiene cinco décimas (50 versos). ¿Hay una versión más larga?
+  - **Respuesta:** No se. No lo tengo
+- **[✅ Está vivo, vive en Panamá y ]** El 1 de mayo de 2004 en Palmira, el homenaje a Desnudo en hambriento llano: ¿estuvo él? ¿Dora lo declamó? ¿Es la foto F45?
+  - **Respuesta:** Si. Estuvo y ella declamó eso
+- **[✅ Está vivo, vive en Panamá y ]** ¿En qué fecha escribió "Las garzas"? (Parece de 2012.) ¿Dónde se publicó el texto de Camilo Torres?
+  - **Respuesta:** No lo se.
+- **[✅ Está vivo, vive en Panamá y ]** ¿Tiene fotos con Dora?
+  - **Respuesta:** Si te las comparto
+- **[✅ Está vivo, vive en Panamá y ]** Diferencias de fechas: Yao dice que murió el 15 de enero, en Cali. Los documentos oficiales dicen 12 de enero, en Palmira. ¿Dónde murió? (✅ El homenaje fue el 7 de noviembre: lo confirma la invitación.)
+  - **Respuesta:** Murio el 12 de enero de 2015. Se equivocó. Murió en su casa en Palmira. Donde Dorita
+- **[✅ Está vivo, vive en Panamá y ]** Para la familia: en su carta, Yao llama "Julio César" a Cesitar. ¿Él lo llamaba así? ¿Dora pasaba temporadas en Panamá?
+  - **Respuesta:** Si, se llamaba Julio Cesar pero todos le decíamos Cesitar
+- **[✅ Su "Carta a mi hermana colom]** ¿Cómo y cuándo se conocieron? ¿En Maracaibo, cuando Dora enseñaba teatro allá?
+  - **Respuesta:** Eran amigas de muchos años. No se cuantos
+- **[✅ Su "Carta a mi hermana colom]** ¿Vive? ¿Hay contacto con ella? Hace falta su permiso, o el de su familia, para publicar la carta.
+  - **Respuesta:** No se si aun vive
+- **[✅ Su "Carta a mi hermana colom]** ¿Por qué la carta está fechada en Cali? ¿Vivía allá, o vino a acompañar a Dora?
+  - **Respuesta:** Vino a acompañar a mi tia unos dias
+- **[✅ Su "Carta a mi hermana colom]** ¿Tiene fotos con Dora, o algún recuerdo más que quiera contar?
+  - **Respuesta:** Si. La de la moto
+- **[✅ Le envió a Sondra en agosto ]** ¿Escribió él el perfil "Dora Alexandra Pinto de Izquierdo, por siempre la maestra de la declamación latinoamericana"? ¿Se publicó en algún lugar? ¿Se puede citar?
+  - **Respuesta:** Si en un blog.
+- **[✅ Le envió a Sondra en agosto ]** ¿Quién tomó las fotos del 15 sep. 2014? ¿Quién es Camilo, el joven de la foto F41?
+  - **Respuesta:** Camilo Jose es hijo de Dorita y Jose, No se quien tomó la foto
+- **[✅ Le envió a Sondra en agosto ]** Los videos y los audios que consiguió: ¿puede mandar los archivos? Desde aquí no se pueden abrir YouTube ni Facebook.
+  - **Respuesta:** Si los tengo
+- **[✅ Le envió a Sondra en agosto ]** Su testimonio como alumno o colega, si quiere (cap. 7).
+  - **Respuesta:** Como yerno, colega, alumno, admirador
+- **[✅ Le envió a Sondra en agosto ]** Datos del perfil para confirmar: Chinú dos veces y "Ganador de Ganadores" frente a Uriel Salazar; un segundo lugar en Bogotá "siendo apenas una adolescente"; Víctor Lerma "Nemesio"; la Tertulia Centro In de Isabel Luna; la lista de alumnos.
+  - **Respuesta:** Si. Centro Inn de Isabel. No tengo lista de alumnos.
+- **[✅ Su carta del 13 oct. 2014 va]** ¿Quién es? ¿Cómo conoció a Dora? ¿Vive? Hace falta su permiso para publicarla.
+  - **Respuesta:** Fue novio de marthica después de que enviudó de Jose Hugo. Dará el permiso
+- **[19f. Fotos y enlaces nuevos (c]** F45: foto de un acto oficial con tres personas frente a la bandera de Colombia y otra verde y amarilla con un escudo. ¿Quiénes son? ¿El señor de la izquierda es Julio Yao? ¿La señora de rosado es Dora? Pista: podría ser el homenaje de Palmira del 1 de mayo de 2004 al poema de Yao Desnudo en hambriento llano.
+  - **Respuesta:** Trato de conseguilo
+- **[19f. Fotos y enlaces nuevos (c]** F46: Dora declamando, en blanco y negro (miniatura de un video de YouTube, baja resolución). ¿Alguien tiene la foto original?
+  - **Respuesta:** ok
+- **[19f. Fotos y enlaces nuevos (c]** Siguen sin abrir: Discogs (bloquea los accesos automáticos), Centro Cultural Sol (responde "prohibido"), YouTube y Facebook. El blog enlaza 8 videos de YouTube; el más importante es el del nombre de la biblioteca. Otro blog, cantodeclamado.blogspot.com, falta por revisar.
+  - **Respuesta:** ok
+- **[19f. Fotos y enlaces nuevos (c]** Fotos del blog en alta resolución: ¿quién las tomó? ¿José López Ebratt o "Asesor", el que publicaba en el blog? Las fotos del homenaje y las antiguas (Pérez Esquivel, Cartagena, Zulia) sirven a media página; a página completa hace falta el original.
+  - **Respuesta:** ok
+- **[19f. Fotos y enlaces nuevos (c]** El enlace de Facebook de la "Coordinadora Victoriano Lorenzo" no llegó en el correo de Gloria Consuelo.
+  - **Respuesta:** ok

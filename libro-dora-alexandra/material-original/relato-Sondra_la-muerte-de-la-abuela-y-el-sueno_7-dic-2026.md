@@ -1,0 +1,5 @@
+# Relato de Sondra: la muerte de la abuela Doralice y el sueño del 12 de enero de 2015
+
+**Escrito por Sondra en el chat, 7 dic. 2026. Texto exacto, sin corregir.**
+
+> Mi abuela murió y no le dijimos a mi tía. Ya estaba muy malita. Aunque ella lo presentía, ella en su alma sabía que algo le había pasado a mi abuela. Yo no pude estar fisicamente en ninguno de los dos entierros porque estaba esperando mu residencia en los Estados Unidos, pero estuve muy pendiente de las dos. A mi tía, el dia de su muerte me conecté por Skype y le conté un sueño que tuve con ella, con Cesitar, Con Jaime, en un escenario con una luz increiblemente blanca incandecente, donde ella era la protagonista y todos la veían actuar y ya no habia dolor, ni angustia, ni nada. Era el mensaje para que aceptara irse y estar mejor. Y para ese dia ya no hablaba y Dorita la tenia tomada de la mano y yo le pregunté si me había escuchado y DOrita me dijo que había movido la mano. 3 horas después murió. A mi abuela la cremaron al dia siguiente de morir, el 25 de octubre pero no le dijimos nada a ella. Mi tía murió dos meses y medio despues
