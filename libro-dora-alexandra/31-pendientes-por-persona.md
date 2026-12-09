@@ -32,7 +32,7 @@
 
 - [x] **La fecha:** fue el miércoles 20 de septiembre de 1995 (Sondra, 9 dic. 2026).
 - [ ] **La edad:** Dorita dice 33 años; con las fechas tenía 32. (Se dejó 32.)
-- [ ] ***América, América*:** Gloria Consuelo dice que ganó en Ginebra (Mono Núñez); Dorita, en un festival en Buga. ¿Fueron dos premios?
+- [x] ***América, América*:** fue en el Festival de Buga; el Mono Núñez es de música colombiana (Sondra, 9 dic. 2026).
 
 ## 6. Material prometido (cuando se pueda)
 

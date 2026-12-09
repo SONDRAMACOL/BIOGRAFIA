@@ -141,7 +141,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 
 *Le escribe su hermana Gloria Consuelo:*
 
-A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste el concurso de la canción del Mono Núñez, en Ginebra, con la canción *América, América*, de Nino Bravo, en los años ochenta.
+A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste con la canción *América, América*, de Nino Bravo, en el Festival de Buga, en los años ochenta.
 
 Siempre te recuerdo. Cuando querías hacerme feliz, me decías: *"Deja de ser amargada"*. Y si no: *"Que venga un príncipe azul, gris, morado o el que sea, pero que te lleve y seas feliz"*.
 

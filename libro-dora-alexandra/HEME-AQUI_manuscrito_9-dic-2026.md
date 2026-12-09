@@ -973,7 +973,7 @@ Prestó servicio en el ejército unos dieciocho meses. Al salir trabajó como vi
 
 Había empezado a cantar a los seis años, en Cartagena, en las casetas improvisadas del barrio San Diego durante las fiestas del 11 de noviembre. Ya en Palmira aprendió solo la guitarra, y después el piano, la bandola y el tiple. Compuso muchas canciones que nunca llegó a grabar.
 
-Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era *"sano como el pan de Dios"*. Ganó un concurso de canción en el Valle con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro Inn, por la afinidad artística.
+Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era "sano como el pan de Dios". Ganó el Festival de Buga con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro Inn, por la afinidad artística.
 
 El último Día de la Madre antes de morir, César le llevó a mi tía Dora una serenata muy linda, con una canción que él mismo le había escrito. Nunca la encontraron escrita.
 
@@ -1449,7 +1449,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 
 *Le escribe su hermana Gloria Consuelo:*
 
-A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste el concurso de la canción del Mono Núñez, en Ginebra, o cuando ganaste con la canción *América, América*, de Nino Bravo, en los años ochenta.
+A mi querido hermano: heredaste de nuestra madre su vena artística, y me siento orgullosa de que fueras nuestro hermano. Estaba feliz cuando ganaste con la canción *América, América*, de Nino Bravo, en el Festival de Buga, en los años ochenta.
 
 Siempre te recuerdo. Cuando querías hacerme feliz, me decías: *"Deja de ser amargada"*. Y si no: *"Que venga un príncipe azul, gris, morado o el que sea, pero que te lleve y seas feliz"*.
 
