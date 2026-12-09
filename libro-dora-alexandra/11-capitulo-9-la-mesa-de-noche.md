@@ -50,7 +50,7 @@ Se enamoró perdidamente de una alumna de teatro de su mamá, **Delvy** [¿apell
 
 ### La billetera
 
-Era el 24 de septiembre de 1995, noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
+Era el miércoles 20 de septiembre de 1995, noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
 
 Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde solía estar a esa hora. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
 
@@ -102,7 +102,7 @@ Al salir, Dora le dijo a Magdalena que allí le habían reconocido que habían s
 
 Después de esa noche, Dora dejó de escribir y dejó de presentarse. El primer año fue de silencio total. La voz que había llenado teatros en Medellín, en Cartagena y en Panamá se quedó callada.
 
-Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el 24 de septiembre, a eso de las ocho de la noche.
+Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el miércoles 20 de septiembre, a eso de las ocho de la noche.
 
 [¿Qué pasó con la billetera? ¿Alguien la conserva?]
 
@@ -110,7 +110,7 @@ Años después escribió un poema lleno de preguntas sin respuesta. Habla de un 
 
 ## Preguntas para Sondra y la familia
 
-1. ✅ **Fecha:** 24 de septiembre de 1995 (Sondra, 7 dic. 2026). Ese día fue domingo, así que se quitó "un miércoles" del texto.
+1. ✅ **Fecha:** miércoles 20 de septiembre de 1995 (Dorita, confirmado por Sondra, 9 dic. 2026).
 2. ✅ La Casa de la Cultura queda en la esquina de la calle 31 con 32, en Palmira. Del mariachi no recuerdan el nombre; no hay grabaciones; nadie guardó la billetera. **Capítulo aprobado** por los hermanos.
 3. **El mariachi:** ¿cómo se llamaba? ¿Qué canciones cantaba César? ¿Hay grabaciones o fotos de él cantando?
 4. **Un retrato de César:** ¿quién de los hermanos quiere escribir unas líneas sobre él?

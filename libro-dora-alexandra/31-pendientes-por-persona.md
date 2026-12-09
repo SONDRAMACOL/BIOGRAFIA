@@ -27,11 +27,10 @@
 ## 5. La familia en general (quien sepa)
 
 - [ ] **Bellas Artes y el teatro:** ¿en qué años estudió? ¿Qué obras hizo con Campitos o con el Teatro Popular Ambulante? (cap. 4)
-- [ ] **Cesitar:** el 24 de septiembre de 1995 fue domingo. ¿Era noche de ensayo del mariachi? (cap. 9; por ahora el texto no dice el día de la semana)
 
 ## 5b. Cesitar (Dorita, 9 dic. 2026)
 
-- [ ] **La fecha:** Dorita dice que murió el **20 de septiembre de 1995**, que fue miércoles, como en el primer relato de la noche de ensayo. Antes se había respondido el 24, que fue domingo. ¿Cuál dejamos? (caps. 9 y 14; por ahora el texto de Dorita dice solo "septiembre de 1995")
+- [x] **La fecha:** fue el miércoles 20 de septiembre de 1995 (Sondra, 9 dic. 2026).
 - [ ] **La edad:** Dorita dice 33 años; con las fechas tenía 32. (Se dejó 32.)
 - [ ] ***América, América*:** Gloria Consuelo dice que ganó en Ginebra (Mono Núñez); Dorita, en un festival en Buga. ¿Fueron dos premios?
 

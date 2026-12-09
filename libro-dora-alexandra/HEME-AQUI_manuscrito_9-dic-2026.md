@@ -983,7 +983,7 @@ Se enamoró perdidamente de una alumna de teatro de su mamá, **Delvy**. Al comi
 
 ## La billetera
 
-Era el 24 de septiembre de 1995, noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, mi tía Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
+Era el miércoles 20 de septiembre de 1995, noche de ensayo. En la casa de la esquina la cena se servía puntualmente a las siete, en el comedor de ocho puestos donde siempre comían como quince. Cesitar no llegó a la cena. A eso de las ocho, mi tía Dora empezó a preguntar por él, y su angustia les pareció exagerada a todos los que estaban en la casa.
 
 Nadie le vio sentido a la pregunta. Era temprano, y él estaba donde solía estar a esa hora. Pero esa noche Cesitar había salido sin sus papeles: **había dejado la billetera en la mesa de noche**. Y mi tía Dora, que la vio ahí, tuvo un mal presentimiento que no supo explicar y que nadie quiso tomar en serio.
 
@@ -1031,7 +1031,7 @@ Al salir, mi tía Dora le dijo a Magdalena que allí le habían reconocido que h
 
 Después de esa noche, mi tía Dora dejó de escribir y dejó de presentarse. El primer año fue de silencio total. La voz que había llenado teatros en Medellín, en Cartagena, en Panamá y en otro tanto de ciudades en distintos países, se quedó callada.
 
-Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el 24 de septiembre, a eso de las ocho de la noche.
+Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el miércoles 20 de septiembre, a eso de las ocho de la noche.
 
 # Capítulo 10: Las ventanas cerradas
 
@@ -1445,7 +1445,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 
 ## Julio César, "Cesitar"
 
-*12 de diciembre de 1962 a 24 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi y música para planchar. Sus cenizas fueron las primeras en llegar a El Refugio.*
+*12 de diciembre de 1962 a 20 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi y música para planchar. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
 *Le escribe su hermana Gloria Consuelo:*
 
@@ -1491,7 +1491,7 @@ Interpretaba muy bien a Raphael y, sobre todo, a Nino Bravo: con *América, Amé
 
 Era un ser profundamente sensible frente a las injusticias sociales, y siempre hablaba del amor a la paz. En las tertulias de la casa, cuando cantaba, terminaba siempre con el *Himno de la alegría*. Decía que era una profecía que algún día se iba a cumplir.
 
-Murió en Palmira, en septiembre de 1995, a los treinta y dos años.
+Murió en Palmira el 20 de septiembre de 1995, a los treinta y dos años.
 
 ## Martha Cecilia, "Martica"
 

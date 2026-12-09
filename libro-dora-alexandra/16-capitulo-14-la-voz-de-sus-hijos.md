@@ -137,7 +137,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 ---
 
 ### Julio César, "Cesitar"
-*12 de diciembre de 1962 a 24 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
+*12 de diciembre de 1962 a 20 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
 *Le escribe su hermana Gloria Consuelo:*
 
