@@ -667,6 +667,14 @@ Llevaba el pelo negro suelto, *"siempre libre"*, en los escenarios. Escribía en
 
 Lo había dicho en *Mi raza*, de muy joven: *"no me inclino ante nada ni ante nadie"*. Lo cumplió.
 
+## El ángel y el demonio
+
+Mi tía y yo éramos muy unidas. Me sentía representada en ella, porque yo también he sido rebelde, libre y auténtica. Las mujeres de mi casa han sido muy especiales: su fuerza y su fortaleza las convirtieron en las cabezas de sus hogares. En la casa de la esquina, el tío Jaime era el proveedor, pero ella era la directora de la orquesta. Y él vivió para amarla y complacerla.
+
+De alguna manera, mi tía fue una visionaria, una mujer adelantada a su época, una mujer liberada y, al mismo tiempo, conservadora. El yin y el yang. La luz y la oscuridad. El ángel y el demonio. Creo que eso al tío le apasionaba tanto como a ella serlo.
+
+Retó a la sociedad, al tiempo, a lo tradicional, a la familia, a las autoridades migratorias y a quien se le pusiera al frente. Era una divinidad de persona: alegre, irreverente, sin filtro, sin pelos en la lengua. Una mujer de armas tomar, digna de admirar y de emular.
+
 ## El vaso en alto
 
 Hay una foto suya, a color, con un vestido negro con dorado, un vaso en la mano y la mirada en el cielo. Ese vestido que ella misma cosió la noche anterior, con seguridad, con maestría y con la convicción de lucir increíble en su presentación. No se dónde la tomaron ni qué estaba diciendo. Pero parece la ilustración de otro de sus poemas, el que firmó como "Yajaira":
@@ -1228,6 +1236,44 @@ Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella 
 Después, cuando yo me fui a vivir a Orlando, en julio de 2013, ella empezó a visitarme. Venía a escaparse un poco de la rutina en que se le había convertido la vida: de médico en médico, de terapia en terapia.
 
 En Orlando y en Miami yo le buscaba presentaciones: la Tertulia 4 Gatos, la celebración del 20 de Julio en la municipalidad, y varios lugares de colombianos. Podía tener el dolor más terrible, doblarse del ardor, pero si alguien le hablaba de un recital, se le acababan los males, al menos por un par de horas. La declamación era su álter ego. En el escenario se transformaba, se le olvidaban el mundo y su sufrimiento: apasionada y maravillosa. Así compartimos muchas veces en la Florida, para tratar de apoyarla, de hacerle la vida un ratico más amable y de disfrutarla por instantes.
+
+Hablábamos mucho de los sueños, de ir en contra de la corriente. Declamábamos al calor de una buena botella de vino, frente a una chimenea, después de una cena que yo le preparaba con cariño. Me la disfruté mucho. Nos reíamos, me sacaba una que otra lágrima con sus poemas y sus historias, y me sorprendía con su capacidad para enfrentar tareas nuevas: nada le quedaba grande. Era absurdamente habilidosa para todo. Y me hacía llorar de la risa con sus ocurrencias, sobre todo cuando salíamos de compras, porque ella creía que entendía inglés y respondía sin saber qué le estaban diciendo.
+
+## "¡Ese celular es mío!"
+
+Un día fuimos a un Best Buy, porque quería preguntar por un celular nuevo. El que tenía era muy lindo, chiquito, de esos que se abren por la mitad y quedan con la pantalla completa. Me descuidé un momento, y cuando volví a mirar estaba alegando con la vendedora, iracunda, a los gritos:
+
+—¡Ese celular es mío! ¡Yo lo traje de mi casa! ¿Qué le pasa? ¡Es mío!
+
+Me acerqué preocupada, y la vendedora, muy amable, me dijo: "I am telling her that that cell phone is very nice". Le estaba elogiando el celular. Yo no podía de la risa, y entre sollozos se lo expliqué. Ella nunca bajó la guardia. Salió de la tienda alegando, y repetía:
+
+—¡Es que yo lo traje de mi casa!
+
+## Two, two, two
+
+Otro día la dejé con mi mamá en un almacén de telas. Se pasaban horas y horas mirando telas y ropa, y yo no tenía tanta paciencia, así que las dejaba y al rato pasaba a recogerlas. Cuando llegué, mi tía estaba en la caja, alegando con la cajera:
+
+—Two —y le mostraba dos dedos.
+
+—Two —y otra vez los dos dedos.
+
+Y por tercera vez, enojada y con voz recia:
+
+—¡Two! —y la mano en alto, con el número dos.
+
+Recibió el paquete, pagó y nos fuimos. Ya en el carro me dijo:
+
+—Mija, devolvámonos, que esa vieja me robó.
+
+Le dije que eso era imposible, que si algo tienen aquí en los Estados Unidos es que son muy honestos, y que me explicara qué había pasado. Le habían cobrado el triple. Nos devolvimos, y la cajera me explicó que "la señora" había pedido dos, dos y dos yardas de esa tela, y que por eso le habían empacado y cobrado seis. Mi tía, furiosa, le decía tarada: que cómo se le ocurría que iba a pedir seis, que eran DOS, "TWO, TWO, TWO", no seis. Al final logramos que le devolvieran las yardas de más, y se llevó solo dos.
+
+## El water
+
+Otro día las dejé a ella y a mi mamá en el Salvation Army, una tienda de segunda que a las dos les encantaba, porque allí se conseguían cosas usadas como nuevas, o nuevas a precio de usadas. Solo que había que ir con tiempo, con paciencia y con muy buen ojo. Yo nunca tuve esa paciencia, pero las dejaba para que compraran lo que quisieran y se demoraran lo que les diera la gana.
+
+Cuatro horas después pasé a recogerlas, y las dos venían llorando de la risa, descompuestas, cogiéndose el estómago. Me contagiaron. Les pregunté qué pasaba, y mi mamá, con la palabra cortada, me contó que necesitaban el baño, que ya no aguantaban más, y que en vez del baño les daban agua, porque mi tía preguntaba por el "water". "¿Dónde está el water?", y la vendedora le traía un vasito de agua. Y ellas, ya sin poder aguantar las ganas de orinar: "¡No queremos agua, queremos el water!".
+
+Eso fue épico.
 
 # Capítulo 13: Su nombre en la biblioteca
 
