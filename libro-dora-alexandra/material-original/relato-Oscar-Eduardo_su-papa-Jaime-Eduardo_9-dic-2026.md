@@ -1,6 +1,6 @@
-# Texto de Dorita sobre su hermano Jaime Eduardo
+# Texto de Oscar Eduardo sobre su papá, Jaime Eduardo
 
-**Recibido:** 9 dic. 2026, enviado por Sondra en el chat ("Dorita agregó lo siguiente sobre su hermano Jaime"). Texto original sin cambios.
+**Recibido:** 9 dic. 2026, enviado por Sondra en el chat. Primero llegó como de Dorita; Sondra aclaró que es de **Oscar Eduardo, el hijo de Jaime, para su memoria**. En el libro, "mi mamá" se leyó como "mi abuela" (Dora) y "mi papá" como "su papá" (Jaime Izquierdo), para que se entienda en la voz del hijo. Texto original sin cambios.
 
 ---
 

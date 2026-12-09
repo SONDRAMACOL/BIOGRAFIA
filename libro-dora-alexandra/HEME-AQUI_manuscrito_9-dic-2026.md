@@ -1375,13 +1375,13 @@ Gracias a tus bailes aprendí a bailar. Gracias, hermano, porque fuiste un herma
 
 Pero sí te digo, hermano: te extraño. Y recuerdo tu última llamada; siempre la llevo en mi corazón. Me enseñaste a ser humilde, como siempre fuiste: un hombre que vivió humilde siempre, pero que nos enseñó que las posesiones son otras, como compartir, vivir y hacer que los demás estén cómodos, así tú no lo estuvieras. Gracias, hermano. Te extraño.
 
-*Le escribe su hermana Dorita:*
+*Le escribe su hijo Oscar Eduardo:*
 
 Jaime nació el 26 de septiembre de 1959 y murió el 11 de septiembre de 2024. Pensando un poco en su vida, creo que Jaime vivió como él quiso. Desde pequeño hizo siempre su voluntad, aunque lo castigaran. Era un excelente estudiante, aunque no llevaba ni un cuaderno. Tenía el sueño de ser abogado, y lo logró.
 
-Lo que cuenta Karena es muy cierto: en las travesías de Cali a la finca, la charla con mi mamá venía siempre con regaños, porque él tomaba trago. Él le respondía con silencio, porque en el fondo sabía que ella tenía razón.
+Lo que cuenta Karena es muy cierto: en las travesías de Cali a la finca, la charla con mi abuela venía siempre con regaños, porque él tomaba trago. Él le respondía con silencio, porque en el fondo sabía que ella tenía razón.
 
-Hasta el final dijo que su dolor más grande había sido perder a su hijo Jaimito, y después a mi papá y a César, a quien recordó todo el tiempo. Sin duda se refugió en la música, que lograba sacarlo de su realidad. Y así se fue: cuatro días antes de partir, todavía entonaba *El cóndor herido*, de Diomedes Díaz.
+Hasta el final dijo que su dolor más grande había sido perder a su hijo Jaimito, mi hermano, y después a su papá y a su hermano César, a quien recordó todo el tiempo. Sin duda se refugió en la música, que lograba sacarlo de su realidad. Y así se fue: cuatro días antes de partir, todavía entonaba *El cóndor herido*, de Diomedes Díaz.
 
 ## Dora Lice, "Dorita"
 
