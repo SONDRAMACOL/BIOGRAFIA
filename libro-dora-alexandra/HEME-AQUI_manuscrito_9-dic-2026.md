@@ -1365,7 +1365,7 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 
 ## Jaime Eduardo, "Jaimito"
 
-*26 de septiembre de 1959 a 2024. El mayor. Bohemio, DJ de discos de acetato, padre de Jaimito el nieto, Javier Alejandro, Mónica y de Oscar Eduardo. Sus cenizas están en El Refugio. Aunque en su juventud, sus decisiones sacaron una que otra lágrima a mis tíos, en su madurez decidió regalar a mi tía lo que más la haría feliz: Un título de abogado en la Universidad Santiago de Cali, con tarjeta profesional aprobada y lista para ser usada. Mi tía se sentía la madre más orgullosa y feliz. “Mi hijo mayor es abogado”. Se que se sentía plena y realizada de ver a su hijo profesional, pavoneando su tarjeta de abogado y litigando.*
+*26 de septiembre de 1959 a 11 de septiembre de 2024. El mayor. Bohemio, DJ de discos de acetato, padre de Jaimito el nieto, Javier Alejandro, Mónica y de Oscar Eduardo. Sus cenizas están en El Refugio. Aunque en su juventud, sus decisiones sacaron una que otra lágrima a mis tíos, en su madurez decidió regalar a mi tía lo que más la haría feliz: Un título de abogado en la Universidad Santiago de Cali, con tarjeta profesional aprobada y lista para ser usada. Mi tía se sentía la madre más orgullosa y feliz. “Mi hijo mayor es abogado”. Se que se sentía plena y realizada de ver a su hijo profesional, pavoneando su tarjeta de abogado y litigando.*
 
 *Le escribe su hermana Gloria Consuelo:*
 
@@ -1374,6 +1374,14 @@ Hermano, gracias, porque tú también desarrollaste tu vena artística. Fuiste u
 Gracias a tus bailes aprendí a bailar. Gracias, hermano, porque fuiste un hermano que jamás opinó nada malo de nadie. Siempre fuiste respetuoso en tus opiniones, cosa que heredaste de nuestro padre, que en paz descanse.
 
 Pero sí te digo, hermano: te extraño. Y recuerdo tu última llamada; siempre la llevo en mi corazón. Me enseñaste a ser humilde, como siempre fuiste: un hombre que vivió humilde siempre, pero que nos enseñó que las posesiones son otras, como compartir, vivir y hacer que los demás estén cómodos, así tú no lo estuvieras. Gracias, hermano. Te extraño.
+
+*Le escribe su hermana Dorita:*
+
+Jaime nació el 26 de septiembre de 1959 y murió el 11 de septiembre de 2024. Pensando un poco en su vida, creo que Jaime vivió como él quiso. Desde pequeño hizo siempre su voluntad, aunque lo castigaran. Era un excelente estudiante, aunque no llevaba ni un cuaderno. Tenía el sueño de ser abogado, y lo logró.
+
+Lo que cuenta Karena es muy cierto: en las travesías de Cali a la finca, la charla con mi mamá venía siempre con regaños, porque él tomaba trago. Él le respondía con silencio, porque en el fondo sabía que ella tenía razón.
+
+Hasta el final dijo que su dolor más grande había sido perder a su hijo Jaimito, y después a mi papá y a César, a quien recordó todo el tiempo. Sin duda se refugió en la música, que lograba sacarlo de su realidad. Y así se fue: cuatro días antes de partir, todavía entonaba *El cóndor herido*, de Diomedes Díaz.
 
 ## Dora Lice, "Dorita"
 
