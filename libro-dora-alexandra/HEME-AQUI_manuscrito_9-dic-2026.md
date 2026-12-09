@@ -36,7 +36,7 @@
 
 [Capítulo 14b: La voz de sus amigos [112](#capítulo-14b-la-voz-de-sus-amigos)](#capítulo-14b-la-voz-de-sus-amigos)
 
-[Capítulo 15: Mi yaya. 19 nietos y 5 bisnietos [123](#capítulo-15-mi-yaya.-19-nietos-y-5-bisnietos)](#capítulo-15-mi-yaya.-19-nietos-y-5-bisnietos)
+[Capítulo 15: Mi yaya. 19 nietos y 6 bisnietos [123](#capítulo-15-mi-yaya.-19-nietos-y-6-bisnietos)](#capítulo-15-mi-yaya.-19-nietos-y-6-bisnietos)
 
 [Capítulo 16: Su obra [130](#capítulo-16-su-obra)](#capítulo-16-su-obra)
 
@@ -1429,6 +1429,12 @@ Lo que cuenta Karena es muy cierto: en las travesías de Cali a la finca, la cha
 
 Hasta el final dijo que su dolor más grande había sido perder a su hijo Jaimito, mi hermano, y después a su papá y a su hermano César, a quien recordó todo el tiempo. Sin duda se refugió en la música, que lograba sacarlo de su realidad. Y así se fue: cuatro días antes de partir, todavía entonaba *El cóndor herido*, de Diomedes Díaz.
 
+*Le escribe su prima Sondra:*
+
+Jaimito, bohemio y loco, finalmente maduró y decidió hacer realidad uno de sus sueños frustrados: convertirse en abogado. Lo logró, y no solo consiguió su tarjeta profesional, sino que hizo a mi tía Dora la mujer más feliz del mundo. Recuerdo con qué orgullo me llamó a contarme que Jaimito se graduaba: "¡Mija! Tenemos otro abogado en la familia. ¡Jaime ahora es el doctor Izquierdo!". Yo me emocioné mucho, no solo porque quiero que todos sean abogados, sino porque sé el esfuerzo que hay que hacer cuando uno tiene múltiples obligaciones y una vida ya hecha, y además tiene que sacar tiempo para estudiar. Lo elogié, lo felicité y también lo disfruté; no tanto como mi tía, pero sí con toda la honestidad de saber que ya teníamos otro abogado en la familia.
+
+A pesar de todas las dificultades económicas que se vivieron en la casa de los Izquierdo, lo que sí se puede decir es que no faltó la educación. Estudiosos, trabajadores y honestos: fruto de la labor de mi tío Jaime y de la templanza de mi tía Dora. Una pareja digna de admirar, de emular, de imitar y de seguir. Fueron, son y serán un ejemplo para todos.
+
 ## Dora Lice, "Dorita"
 
 *16 de octubre de 1960. La segunda, y la que lleva el nombre de la madre y de la abuela.*
@@ -1538,6 +1544,12 @@ Interpretaba muy bien a Raphael y, sobre todo, a Nino Bravo: con *América, Amé
 Era un ser profundamente sensible frente a las injusticias sociales, y siempre hablaba del amor a la paz. En las tertulias de la casa, cuando cantaba, terminaba siempre con el *Himno de la alegría*. Decía que era una profecía que algún día se iba a cumplir.
 
 Murió en Palmira el 20 de septiembre de 1995, a los treinta y dos años.
+
+*Le escribe su prima Sondra:*
+
+De Cesitar tengo los mejores recuerdos, y algo de sus habilidades. Aunque en mi casa se decía que mi amor por la guitarra y por la música "vieja" era una herencia reencarnada (mi abuela decía que yo soy la reencarnación de mi abuelo Carlos Julio Pinto, que tocaba guitarra y cantaba boleros), lo cierto es que Cesitar fue mi primer maestro de guitarra y de técnica vocal. En los años que compartí con él, antes de irme a vivir a Cali, se pasaba tardes enteras enseñándome a poner los dedos en el diapasón, los tiempos, las notas.
+
+Cesitar era una cajita de música: risueño, chistoso, siempre dispuesto, pero a la vez muy introvertido, reservado y callado. Su forma más frecuente de hablar era a través de las notas musicales. En las reuniones familiares no podían faltar las canciones de Nino Bravo, de Raphael y otras baladas, con las que todas hacíamos el oficio que nos tocaba el fin de semana. Sus recuerdos todavía viven entre nosotros, y perdurarán mientras respiremos.
 
 ## Martha Cecilia, "Martica"
 
@@ -1869,7 +1881,7 @@ Maracaibo -Venezuela
 
 Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, una gran artista, una gran persona y una gran mujer. Sos una mama grande; abarcas la extensa historia de amor por tu familia; tu fantasía de guardar contra natura todos tus hijos en tu seno, logró que ellos te lleven en lo más profundo de sus corazones, atados por la admiración de tu tesón con tus proyectos. Eres una gran artista: Siempre me asombras con el alcance de tus manos, la plasticidad, la fuerza, la determinación para moldear tus decisiones y obras; más me maravilla el juego de tu palabra; disfrutas de llevarla a todos los rincones de la condición humana. Eres una gran persona; en estos días admiro tu valentía para asumir con humildad tu destino; he aprendido mucho de vos; nos das "sopa y seco" con tu capacidad para asumirte en comprensión y esperanza; fluyes atendiendo a la conciencia de este turbulento momento con ejemplar claridad y aceptación buscando la paz del amor por encima del dolor. Eres una mujer muy grande, no dejas de crear, de cuidar y de animar a los tuyos, a la naturaleza que te rodea, a los que llegan a tu puerta, pero sobre todo eres una gran mujer porque te mantienes hermosa, atractiva, poseedora desde tu espíritu femenino. Le diste continuidad al compromiso con tu compañero de proyecto de vida y lograste la mayor parte de las metas que se trazaron juntos, me lo imagino orgulloso de ti.. Serán eternos sus amores.. Tus logros que son voluminosos; todo ello como tus pecados, tus desaciertos o tus equivocaciones es escuela rica de aprendizajes para quienes hemos decidido aprender de ti. Te siento tranquila porque haz sembrado más de un árbol, haz entregado hijos al servicio de la obra creadora y haz escrito en abundancia para dignificar tu alma. Te amo mi gran amiga de causas nobles y soberbias convicciones, respira con satisfacción. Marco Fidel.
 
-# Capítulo 15: Mi yaya. 19 nietos y 5 bisnietos
+# Capítulo 15: Mi yaya. 19 nietos y 6 bisnietos
 
 > *En mi hermosa Colombia de extensas dimensiones* *siempre habrá un lugar para el viajero errante,* *\[…\]* *Y si no quieres mirar tanta injusticia,* *ve y dona tu pupila en cualquier banco;* *así harás que una parte de tu cuerpo* *logre sobrevivir por muchos años.*
 >
@@ -1877,7 +1889,7 @@ Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, un
 
 ## Entrada
 
-*Sus nietos mayores le decían* **"Mi yaya"**. *Fueron diecinueve: diecisiete de sus ocho hijos, contando a Migue, el hijo de crianza de Carlitos, y dos de la Chiqui. Alcanzó a conocer a dos bisnietos. Hoy son cinco.*
+*Sus nietos mayores le decían* **"Mi yaya"**. *Fueron diecinueve: diecisiete de sus ocho hijos, contando a Migue, el hijo de crianza de Carlitos, y dos de la Chiqui. Alcanzó a conocer a dos bisnietos. Hoy son seis.*
 
 *Para ellos no era la declamadora de los teatros ni la mujer de las resoluciones del Concejo. Era la que esperaba con el desayuno en la finca, la del regaño fijo del día, la que ponía apodos y la que daba la bendición en el portón.*
 
@@ -1961,7 +1973,7 @@ Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me d
 
 *\[Foto F79: María Catalina, de verde limón, con sus primas, en sus quince años, en 2010.\]*
 
-## Diana
+## Dianita Sandoval
 
 *Hija de Martica y de José Hugo Sandoval, que murió cuando ella tenía cuatro meses. A los dieciséis años se fue a vivir a Panamá.*
 
@@ -2443,7 +2455,7 @@ Si alguien pregunta por ella, en la Villa de las Palmas o en una loma de Los Cei
 
 ## Tía Dora
 
-Tía Dora: hice el inventario. Conté los platos que serviste en una mesa de ocho puestos donde comíamos quince, los poemas que dijiste con dolor y sin él, los nietos que te dicen todavía "Mi yaya", la palma que riega Alaia. No te dio quiebra.
+Tía Dora: hice el inventario. Conté los platos que serviste en una mesa de ocho puestos donde comíamos quince o más, los poemas que dijiste con dolor y sin él, los nietos que te dicen todavía "Mi yaya", la palma que riega Alaia. No te dio quiebra.
 
 Fuiste un volcán hecho mujer.
 
