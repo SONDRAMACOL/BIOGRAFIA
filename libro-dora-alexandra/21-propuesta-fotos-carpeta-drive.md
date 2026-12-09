@@ -63,3 +63,13 @@ Hay 29 poemas en cinco partes y unas 12 fotos de Dora aptas. Propuesta:
 Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 
 **Decisión (9 dic 2026):** las fotos de los poemas de «Su obra» esperan las fotos restauradas y el álbum. No se repiten fotos.
+
+## D. Estado (9 dic 2026, tarde)
+
+- **Insertadas en el manuscrito, con pie de foto:** 27 fotos, todas con contexto confirmado. Las copias para imprenta (JPG, máximo 2400 px) están en `fotos/drive/`. La boda se reemplazó por la versión restaurada.
+- **«Su obra»:** cada poema empieza en página nueva, en verso, alineado a la izquierda, con el corte de versos y estrofas de los originales. «Inventario» sigue en prosa poética. Cada parte (I a V) abre en su propia página, reservada para la foto que llegue.
+- **Pendientes:**
+  - *centro in.JPG*: la historia de la hipoteca de Isabel Luna solo se nombra en el prólogo y no se cuenta en ningún capítulo.
+  - *Cesitar en una presentación* (no usada).
+  - Barranco, piscina, portón, jardín zen, pasillo, dos sillas y las fotos de recital en blanco y negro: reservadas para las páginas de los poemas.
+  - Miniaturas de baja resolución que conviene reemplazar para imprenta: Cesitar con el mariachi (30 KB).
