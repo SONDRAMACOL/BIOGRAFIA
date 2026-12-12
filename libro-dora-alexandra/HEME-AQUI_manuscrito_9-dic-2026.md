@@ -779,6 +779,14 @@ Y así era todo. Los hijos, sus parejas y los nietos giraban alrededor de mi tí
 
 Y estaban los perros del tío Jaime, libres como el viento, que entraban y salían a su antojo. No tenían pedigrí ni vacunas, pero sí muchas pulgas y, sobre todo, mucho amor y buena comida.
 
+## La hipoteca
+
+Lo contó la misma Isabel Luna, su amiga de Centro In. Un día tuvo un problema, y mi tía hipotecó la casa para ayudarla. No se lo dijo a nadie, ni siquiera a su esposo. Isabel le cumplió, y mi tía dio, sin anunciarlo, la muestra más grande de lealtad y de amistad que se puede dar.
+
+![](manuscrito-imagenes/media/image30.jpg){width="5.118110236220472in" height="3.839816272965879in"}
+
+*Con sus amigos de Centro In; entre ellos, Isabel Luna.*
+
 ## La rumba de los sábados
 
 Cada fin de semana había rumba en la casa de la esquina. Con los Izquierdo ya había quórum. La música la ponía **Jaime Eduardo**, el hijo bohemio, que era DJ de discos LP en los tiempos del tocadiscos. Mi tía Dora y Jaime preferían armar la fiesta en su propia casa, para tener cerca a sus hijos y a los amigos de sus hijos, y así cuidarlos de cualquier peligro. Esa era su forma de protegerlos: abrir la puerta en vez de cerrarla.
@@ -1575,7 +1583,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 
 *12 de diciembre de 1962 a 20 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi y música para planchar. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
-![](manuscrito-imagenes/media/image23.jpg){width="3.543307086614173in" height="2.204724409448819in"}
+![](manuscrito-imagenes/media/image23.jpg){width="4.724409448818897in" height="2.9396325459317585in"}
 
 *Cesitar con su mariachi, hacia 1994.*
 
