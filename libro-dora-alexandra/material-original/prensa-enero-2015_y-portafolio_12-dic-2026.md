@@ -27,3 +27,5 @@
 - **Discrepancias para confirmar:**
   - El portafolio llama al poemario «Un grito desesperado»; el libro dice «Un grito liberado».
   - La foto del recital con piano está rotulada «Ganadora segundo puesto internacional de poesía, año 2003». En el libro tiene el pie «recital de sus años mozos».
+
+**Resuelto (Sondra, 12 dic. 2026):** el título correcto es «Un grito liberado», y el portafolio está equivocado. La foto del piano conserva el pie «recital de sus años mozos».
