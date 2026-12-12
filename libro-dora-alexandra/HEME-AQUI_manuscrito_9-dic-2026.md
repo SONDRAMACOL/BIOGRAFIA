@@ -1225,6 +1225,8 @@ Al volver, Palmira la recibió con tres actos en un mismo mes:
 
 Ese día, la mujer que se había encerrado en su silencio estaba de pie frente a su ciudad, recibiendo un poema escrito para ella.
 
+Dos meses después volvió a Maracaibo, la ciudad donde había enseñado teatro y expresión corporal. El afiche la anunciaba como *"Dora Alexandra, declamadora, actriz y poetisa colombiana"*, en el **Recital del Reencuentro**: el jueves 15 de julio de 2004 en la Escuela de Teatro Inés Laredo, y el viernes 30 en el Grupo de Teatro Mampara.
+
 Volvió a nacer. Y apenas un año después llegaría el tercer golpe.
 
 # Capítulo 12: El tercer golpe
@@ -1452,6 +1454,10 @@ El **Concejo Municipal** expidió la Resolución 131, *"por la cual se lamenta u
 La **Alcaldía** expidió su propia resolución, que reconocía su vida dedicada *"a servir y orientar a la comunidad"*, *"inculcando principios de filantropía, amor al arte y a la educación"*. Y enviaba su condolencia *"a su esposo, el licenciado Jaime Izquierdo, sus hijos y toda una familia"*.
 
 El profesor Izquierdo llevaba casi trece años muerto. La resolución se equivocaba, y aun así decía algo cierto: en la memoria de Palmira, mis tíos Dora y Jaime seguían siendo una pareja y una leyenda que quedaría en los corazones de todos los que los conocimos, por siempre.
+
+También escribió la prensa. El viernes 16 de enero, el periódico *Extra* tituló: **"Un adiós a Dora Alexandra Pinto. Vendrán homenajes en la ciudad"**. Recordó la polémica de finales de 2014, cuando a la biblioteca del Centro Cultural Guillermo Barney Materón se le quería poner el nombre de *Biblioteca Manuelita*, contrario a lo que había estipulado el Concejo, y fue el edil de la cultura, Aldemar Ramírez, quien emprendió la lucha para que llevara el nombre de ella. *"Este homenaje fue de lo más grande del Teatro Materón, con lleno total. Esa fue una lucha que finalmente resultó a favor del arte"*, dijo. Y anunció lo que venía: una exposición de fotografías de Dora Alexandra en el Centro Cultural, junto a la corona de laureles que le habían entregado, y la propuesta de establecer en Palmira el *Día de Dora Alexandra*.
+
+Un semanario de la ciudad, en su edición del 17 al 23 de enero, tituló **"Falleció la declamadora Dora Alexandra"**. La llamó *"poetisa, declamadora, directora de teatro y educadora palmirana"*, *"considerada una de las mejores exponentes del género a nivel de Latinoamérica"*, y recordó que había sido cofundadora y docente de la Casa de la Cultura Ricardo Nieto y profesora de una generación de artistas palmiranos: Luis Mario Orejuela Díaz, Andrés Bustamante, Juan Carlos Hoyos, Teresita Escandón y Gustavo Vargas, entre otros. Citó también a Aldemar Ramírez: el premio Nobel de Paz Adolfo Pérez Esquivel, en un encuentro artístico en Panamá, la había declarado la mejor declamadora de Latinoamérica.
 
 ## Las exequias
 
