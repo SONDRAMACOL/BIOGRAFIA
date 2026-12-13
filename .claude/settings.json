@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git push origin claude/pensive-davinci-lpsy7s)",
+      "Bash(git push -q origin claude/pensive-davinci-lpsy7s)",
+      "Bash(git push -u origin claude/pensive-davinci-lpsy7s)"
+    ]
+  }
+}
