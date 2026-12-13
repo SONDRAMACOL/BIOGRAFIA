@@ -1402,6 +1402,11 @@ Esa noche la coronaron de laurel. Hay fotos de ella con la corona, rodeada de lo
 
 > *"El amor de ustedes mi mejor regalo. Los quiero mucho."*
 
+![](manuscrito-imagenes/media/image32.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+
+*Escanea el código con la cámara de tu celular para ver en YouTube el video del homenaje del 7 de noviembre de 2014, en el Centro Cultural Guillermo Barney Materón, con la participación de Julio Yao.*\
+https://www.youtube.com/watch?v=9Kbg46TblMo&t=236s
+
 ## "¡Vive Dora, Vive!"
 
 Llevaba ya dos años larguitos en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y ese mismo día José López Ebratt – su yerno - les envió a amigos y familia las fotos del encuentro: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
