@@ -1726,6 +1726,28 @@ Tu presencia permanece en mi corazón, tu ejemplo ilumina mi camino y tu recuerd
 
 Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en diciembre. Ella no quiso morir en diciembre, ese último diciembre de 2014, el 12 nos reunió a todos, como para despedirse. El 12 de enero de 2015, a las 9:20 pm partió, que creemos lo hizo como un acto de unión con nuestro hermano Cesitar que se supone que a esa hora, mas o menos - según la autopsia - murió.
 
+**José Hugo y Mamita: un viaje a Cuba**
+
+Esta anécdota mezcla generosidad, humor y espontaneidad, y sus protagonistas son José Hugo, mi esposo, y Mamita, mi mamá.
+
+Una vez, compartiendo con unos amigos, José Hugo contó que iba a ir a un congreso en Cuba. Mamita, emocionada, dijo que le encantaría conocer ese país. Entonces José Hugo le preguntó:
+
+—¿Quiere ir, suegra?
+
+Y Mamita, sin pensarlo dos veces, respondió:
+
+—¡Claro que sí!
+
+—¡Pues vamos! —le contestó José Hugo.
+
+Dicho y hecho: le compró los tiquetes, y tres días después iban rumbo a Cuba.
+
+En el hotel, José Hugo conoció a unas jóvenes que trabajaban allí, y se conmovió al oírlas contar lo difícil que era conseguir maquillaje, ropa bonita y otras cosas de mujer. Desde su corazón generoso, solo pensó en alegrarles la vida, y lo logró por un momento: les regaló el maquillaje, la ropa elegante y los zapatos de Mamita. Mejor dicho, casi toda su maleta. Y con toda la tranquilidad del mundo le dijo:
+
+—Tranquila, suegra, yo se los compro en Colombia.
+
+Aquel viaje se convirtió en una aventura de pura generosidad.
+
 ## Magdalena, "Lendita"
 
 *23 de junio de 1965. La sexta. La del negocio de pollos en la casa de la esquina.*
