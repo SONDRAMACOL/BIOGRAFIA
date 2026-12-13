@@ -87,3 +87,6 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/hermanos-cartagena_atardecer.jpg` | Encuentro de hermanos en Cartagena, balcón frente al mar | Cap. 14, sección de la Chiqui (antes del marcador F84) |
 | `fotos/F84_encuentro-de-hermanos-Cartagena.jpg` | Encuentro de hermanos en Cartagena (nombres de la Chiqui) | Cap. 14, sección de la Chiqui, sustituye el marcador F84 |
 | `fotos/drive/hermanos-cartagena_fiesta-blanco.jpg` | Fiesta de blanco; contexto sin confirmar | No usada (reservada) |
+| `fotos/drive/familia-pinto-ramirez.jpg` | Doralice, Carlos Julio y algunos de sus hijos (sin identificar posiciones) | Cap. 1, «La familia Pinto Ramírez» |
+| `fotos/drive/mama-teresa.jpg` | Mamá Teresa (María Teresa Muñoz de Ramírez) | Cap. 1, «La familia Pinto Ramírez» |
+| `fotos/drive/cinco-generaciones.jpg` | Doralice, Dora, Alba, Mónica y Nicolle | Cap. 15, «Los bisnietos», con párrafo nuevo de las cinco generaciones |

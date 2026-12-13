@@ -136,7 +136,15 @@ Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, prim
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa; Dora;** **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín (o al menos eso dice su partida de nacimiento), Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor, nacido el 21 de diciembre de 1954. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
+![](manuscrito-imagenes/media/image49.jpg){width="3.579478346456693in" height="5.118110236220472in"}
+
+*La familia de Dora: su mamá, Doralice Ramírez; su papá, Carlos Julio Pinto, y algunos de sus hijos.*
+
 Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Muñoz de Ramírez**, a quien la familia llamaba **Mamá Teresa**, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos. Después crio a otros tres, Jaime, Enrique y Ofelia, como hijos "adoptados"; nunca nadie lo confirmó.
+
+![](manuscrito-imagenes/media/image50.jpg){width="4.330708661417323in" height="3.5836614173228347in"}
+
+*Mamá Teresa, María Teresa Muñoz de Ramírez, la madre de Doralice.*
 
 Carlos Julio murió joven, a los cuarenta y un años. Un día llegó a la casa malito; Doralice lo llevó al Hospital San Juan de Dios de Bogotá, y ya no regresó. Murió el 24 de abril de 1963, de un tumor en el cerebro, y está enterrado en Bogotá. Nelita tenía quince años. Dora, con diecinueve, ya estaba casada y tenía cuatro hijos. Doralice quedó sola con los cinco. Después se casó con **Rafael Bernal**, y de esa unión nació **Carmen Elena**, "Mencha", el 1 de octubre de 1964; Bernal no se quedó mucho. Después llegó **Vicente Bayona**, *"un joven encantador que flechó a mi abuela"*, cuenta Sondra, y de allí nació **Richard Ernesto**, el 6 de octubre de 1971, casi de la edad de Sondra.
 
@@ -2195,6 +2203,12 @@ Cambiaron la casa, la ciudad y los niños. Los pies cansados de mi abuela Dora A
 ## Los bisnietos
 
 Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Javier Alejandro – el hijo de Jaime Eduardo. Después llegaron cuatro más: **Juan José**, el hijo de Andrés Felipe – el mayor de Dorita; **Paulina**, la hija de Moniquita – la menor de Jaime Eduardo; **Emma**, la hija de Marthica – la de Nancho y **Alaia**, la hija de Luisa – hija de Carlitos.
+
+Al final logramos algo que pocas familias alcanzan: reunir cinco generaciones. Muchas veces, en las navidades, en los fines de año y en los cumpleaños, estuvimos todos en la misma casa: la abuela Dora, Doralice; mi tía Dora; sus hijos, con sus esposas y sus esposos; sus nietos, y los primeros bisnietos. Doralice, que de niña no tuvo a su madre cerca, vivió para conocer a su tataranieta Nicolle.
+
+![](manuscrito-imagenes/media/image51.jpg){width="3.5570866141732282in" height="5.118110236220472in"}
+
+*Cinco generaciones. Sentada, la abuela Dora (Doralice Ramírez); de pie, mi tía Dora y Alba, la primera esposa de Jaime Eduardo; Mónica, la hija de Alba y Jaime Eduardo, con su sobrina Nicolle, la hija de Javier Alejandro.*
 
 A Paulina, "Pau", su tía abuela Magdalena la describe así: *"una niña brillante de una inteligencia superior, es artista y primera en su clase. Pau toca piano, canta, dibuja y es de un grado de madurez que parece vieja"*. Tiene seis años. Hoy son seis.
 
