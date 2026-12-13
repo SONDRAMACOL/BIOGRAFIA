@@ -1,48 +1,48 @@
 # Contenido {#contenido .TOC-Heading}
 
-[Prólogo: El inventario contrario [3](#prólogo-el-inventario-contrario)](#prólogo-el-inventario-contrario)
+[Prólogo: El inventario contrario 4](#prólogo-el-inventario-contrario)
 
-[Capítulo 1: Mi raza [7](#capítulo-1-mi-raza)](#capítulo-1-mi-raza)
+[Capítulo 1: Mi raza 10](#capítulo-1-mi-raza)
 
-[Capítulo 2: De niña a esposa [12](#capítulo-2-de-niña-a-esposa)](#capítulo-2-de-niña-a-esposa)
+[Capítulo 2: De niña a esposa 18](#capítulo-2-de-niña-a-esposa)
 
-[Capítulo 3: Madre de ocho, que sumaban nueve [16](#capítulo-3-madre-de-ocho-que-sumaban-nueve)](#capítulo-3-madre-de-ocho-que-sumaban-nueve)
+[Capítulo 3: Madre de ocho, que sumaban nueve 25](#capítulo-3-madre-de-ocho-que-sumaban-nueve)
 
-[Capítulo 4: El despertar de una artista [21](#capítulo-4-el-despertar-de-una-artista)](#capítulo-4-el-despertar-de-una-artista)
+[Capítulo 4: El despertar de una artista 31](#capítulo-4-el-despertar-de-una-artista)
 
-[Capítulo 4b: Lloras, Panamá querida [26](#capítulo-4b-lloras-panamá-querida)](#capítulo-4b-lloras-panamá-querida)
+[Capítulo 5: Lloras, Panamá querida 40](#capítulo-5-lloras-panamá-querida)
 
-[Capítulo 5: La mujer apasionada [40](#capítulo-5-la-mujer-apasionada)](#capítulo-5-la-mujer-apasionada)
+[Capítulo 6: La mujer apasionada 57](#capítulo-6-la-mujer-apasionada)
 
-[Capítulo 6: La casa de la esquina [44](#capítulo-6-la-casa-de-la-esquina)](#capítulo-6-la-casa-de-la-esquina)
+[Capítulo 7: La casa de la esquina 63](#capítulo-7-la-casa-de-la-esquina)
 
-[Capítulo 7: La maestra y la poeta rebelde [51](#capítulo-7-la-maestra-y-la-poeta-rebelde)](#capítulo-7-la-maestra-y-la-poeta-rebelde)
+[Capítulo 8: La maestra y la poeta rebelde 75](#capítulo-8-la-maestra-y-la-poeta-rebelde)
 
-[Capítulo 8: Sus manos. La empresaria [56](#capítulo-8-sus-manos.-la-empresaria)](#capítulo-8-sus-manos.-la-empresaria)
+[Capítulo 9: Sus manos. La empresaria 80](#capítulo-9-sus-manos.-la-empresaria)
 
-[Capítulo 8b: Dora, la guaquera [61](#capítulo-8b-dora-la-guaquera)](#capítulo-8b-dora-la-guaquera)
+[Capítulo 10: Dora, la guaquera 91](#capítulo-10-dora-la-guaquera)
 
-[Capítulo 9: La mesa de noche [64](#capítulo-9-la-mesa-de-noche)](#capítulo-9-la-mesa-de-noche)
+[Capítulo 11: La mesa de noche 95](#capítulo-11-la-mesa-de-noche)
 
-[Capítulo 10: Las ventanas cerradas [70](#capítulo-10-las-ventanas-cerradas)](#capítulo-10-las-ventanas-cerradas)
+[Capítulo 12: Las ventanas cerradas 102](#capítulo-12-las-ventanas-cerradas)
 
-[Capítulo 11: Volver a nacer [74](#capítulo-11-volver-a-nacer)](#capítulo-11-volver-a-nacer)
+[Capítulo 13: Volver a nacer 108](#capítulo-13-volver-a-nacer)
 
-[Capítulo 12: El tercer golpe [78](#capítulo-12-el-tercer-golpe)](#capítulo-12-el-tercer-golpe)
+[Capítulo 14: El tercer golpe 113](#capítulo-14-el-tercer-golpe)
 
-[Capítulo 13: Su nombre en la biblioteca [83](#capítulo-13-su-nombre-en-la-biblioteca)](#capítulo-13-su-nombre-en-la-biblioteca)
+[Capítulo 15: Su nombre en la biblioteca 127](#capítulo-15-su-nombre-en-la-biblioteca)
 
-[Capítulo 14: La voz de sus hijos [91](#capítulo-14-la-voz-de-sus-hijos)](#capítulo-14-la-voz-de-sus-hijos)
+[Capítulo 16: La voz de sus hijos 139](#capítulo-16-la-voz-de-sus-hijos)
 
-[Capítulo 14b: La voz de sus amigos [112](#capítulo-14b-la-voz-de-sus-amigos)](#capítulo-14b-la-voz-de-sus-amigos)
+[Capítulo 17: La voz de sus amigos 171](#capítulo-17-la-voz-de-sus-amigos)
 
-[Capítulo 15: Mi yaya. 19 nietos y 6 bisnietos [123](#capítulo-15-mi-yaya.-19-nietos-y-6-bisnietos)](#capítulo-15-mi-yaya.-19-nietos-y-6-bisnietos)
+[Capítulo 18: Mi yaya. 19 nietos y 6 bisnietos 185](#capítulo-18-mi-yaya.-19-nietos-y-6-bisnietos)
 
-[Capítulo 16: Su obra [130](#capítulo-16-su-obra)](#capítulo-16-su-obra)
+[Capítulo 19: Su obra 203](#capítulo-19-su-obra)
 
-[Capítulo 16b: Su voz. Los poemas que la gente asociaba con ella [150](#capítulo-16b-su-voz.-los-poemas-que-la-gente-asociaba-con-ella)](#capítulo-16b-su-voz.-los-poemas-que-la-gente-asociaba-con-ella)
+[Capítulo 20: Su voz. Los poemas que la gente asociaba con ella 257](#capítulo-20-su-voz.-los-poemas-que-la-gente-asociaba-con-ella)
 
-[Epílogo: La palma [155](#epílogo-la-palma)](#epílogo-la-palma)
+[Epílogo: La palma 266](#epílogo-la-palma)
 
 *«El camino recto acorta distancias. Recuerden eso. Así debe andar uno por la vida, sin desvíos, el camino recto.»*
 
@@ -80,9 +80,9 @@ Yo soy hija de Nelita, hermana de la tía Dora y cinco años menor que ella. Mi 
 
 Las dos hermanas no se soltaron nunca. Mi mamá estuvo con ella en el hueco de la guaquería, en un cañaduzal de Palmira, y estuvo con ella en Miami, cuidando a su hermana mayor, María Teresa, en sus últimos días. Por eso esta historia me llegó desde dos lados: por lo que vi en la casa de la esquina, y por lo que me contaba mi mamá.
 
-![](manuscrito-imagenes/media/image54.jpg){width="5.511811023622047in" height="3.886337489063867in"}
+![](manuscrito-imagenes/media/image2.jpeg){width="5.511805555555555in" height="3.886111111111111in"}
 
-*El cumpleaños de mi mamá en Palmira, en 2006. De izquierda a derecha: Mencha, mi mamá, la abuela Dora y, detrás de ella, mi tío Richard Ernesto, hermano de mi mamá; luego yo, mi tía Dora y la Nena Palomino, amiga de mi tía, que ya falleció.*
+*El cumpleaños de mi mamá en Palmira, en 2006. De izquierda a derecha: Mencha, mi mamá, la abuela Dora, yo, mi tía Dora y la Nena Palomino, amiga de mi tía, que ya falleció.*
 
 Yo le decía **tía Dora**.
 
@@ -140,13 +140,13 @@ Su padre fue **Carlos Julio Pinto**. Trabajaba para el gobierno, en Rentas, prim
 
 Fue la tercera de cinco hermanos: **Carlos**, el mayor; **María Teresa; Dora;** **Blanca Nelly**, nacida el 1 de mayo de 1948 en Junín (o al menos eso dice su partida de nacimiento), Tolima, cinco años menor, la hermana con la que se acompañaría toda la vida; y **Humberto Alonso**, el menor, nacido el 21 de diciembre de 1954. Tenían además un hermano mayor por parte de padre, **José Bercelio Pinto Varela**. Su madre murió al darlo a luz, y Doralice lo crió como a uno más de los suyos.
 
-![](manuscrito-imagenes/media/image49.jpg){width="3.579478346456693in" height="5.118110236220472in"}
+![](manuscrito-imagenes/media/image3.jpeg){width="3.579861111111111in" height="5.118055555555555in"}
 
 *La familia de Dora: su mamá, Doralice Ramírez; su papá, Carlos Julio Pinto, y algunos de sus hijos.*
 
 Doralice tampoco había tenido una madre cerca. La suya, **María Teresa Muñoz de Ramírez**, a quien la familia llamaba **Mamá Teresa**, la dejó desde muy niña al cuidado de los abuelos y no vivía con ellos. Después crio a otros tres, Jaime, Enrique y Ofelia, como hijos "adoptados"; nunca nadie lo confirmó.
 
-![](manuscrito-imagenes/media/image50.jpg){width="4.330708661417323in" height="3.5836614173228347in"}
+![](manuscrito-imagenes/media/image4.jpeg){width="4.330555555555556in" height="3.5840277777777776in"}
 
 *Mamá Teresa, María Teresa Muñoz de Ramírez, la madre de Doralice.*
 
@@ -200,7 +200,7 @@ Doralice le dio trabajo a un profesor joven que venía de Palmira: negro, serio 
 >
 > **Dora Alexandra**, *Barquitos de papel*
 
-## ![](manuscrito-imagenes/media/image2.jpeg){width="4.527083333333334in" height="6.055555555555555in"}
+## ![](manuscrito-imagenes/media/image5.jpeg){width="4.527083333333334in" height="6.055555555555555in"}
 
 24 de diciembre de 1958, Bogotá. Boda de Dora y Jaime.
 
@@ -210,7 +210,7 @@ Años después, Dora les repetía un refrán a sus hijas. La Chiqui todavía se 
 
 Lo decía ella, que había sido exactamente lo contrario: la estudiante que se casó con su profesor.
 
-![](manuscrito-imagenes/media/image40.jpg){width="3.2467957130358704in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image6.jpeg){width="3.2465277777777777in" height="4.7243055555555555in"}
 
 *Jaime y Dora, del brazo, por una calle de Bogotá.*
 
@@ -320,7 +320,7 @@ Y les enseñó cosas que no se aprenden en el colegio: - a Dorita, el valor de l
 
 Jaime le decía **"Vieja"**, y ella le respondía igual: **"Viejo"**. Él era un hombre decente, tranquilo y diplomático, todo un caballero y un gran proveedor. Para él, ofender estaba de más. Cuando se enojaba, su frase favorita era una sola:
 
-![](manuscrito-imagenes/media/image7.jpg){width="4.880567585301837in" height="4.330708661417323in"}
+![](manuscrito-imagenes/media/image7.jpeg){width="4.8805555555555555in" height="4.330555555555556in"}
 
 *Dora y Jaime, a los cuarenta años de casados.*
 
@@ -338,7 +338,7 @@ Con ocho hijos, la plata nunca alcanzaba. Y Dora, que era muy creativa y muy há
 
 Atender a ocho muchachos y al trabajo le exigió, como dice Dorita, su mayor esfuerzo. Pero seguía clara en lo que quería conseguir.
 
-En diciembre de 1970 o en 1971 llegaron a Palmira con los ocho: a Jaime lo habían nombrado director de una escuela. Fueron los primeros de la familia en llegar; la abuela Doralice, que vivía en Santa Marta, llegó después. Al principio vivieron los diez en un cuarto (ver el capítulo 6).
+En diciembre de 1970 o en 1971 llegaron a Palmira con los ocho: a Jaime lo habían nombrado director de una escuela. Fueron los primeros de la familia en llegar; la abuela Doralice, que vivía en Santa Marta, llegó después. Al principio vivieron los diez en un cuarto (ver el capítulo 7).
 
 ## La novena
 
@@ -382,7 +382,7 @@ La que creyó en ella desde el primer día fue **Judith Porto de González**, la
 
 Y allí, según Dorita, *"nació como declamadora"*: en el estudio de los pintores **Pedro Ángel González y Juan Marichal**, frente a la plaza Santander, donde se reunían una vez por semana poetas, músicos y artistas. Los dos eran profesores del INEM de Cartagena, amigos desde su juventud e inseparables toda la vida; años después irían varias veces a visitarla a Palmira. Fueron ellos quienes la impulsaron a declamar. La fueron conociendo, la empezaron a invitar, y de esas tertulias salió hacia los encuentros del país.
 
-![](manuscrito-imagenes/media/image3.jpg){width="2.6588932633420823in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image8.jpeg){width="2.6590277777777778in" height="4.7243055555555555in"}
 
 *En una presentación en Cartagena, hacia 1968 o 1969.*
 
@@ -400,9 +400,9 @@ Cuando ella viajaba, los ocho quedaban al cuidado de mamita Petronila y de la ab
 
 ## 1973
 
-El año siguiente fue el más grande de su carrera: - ganó el **primer lugar de Declamadores Nacionales** en la Universidad de los Andes, en Bogotá; - el **17 de septiembre**, llenó el paraninfo de la **Universidad de Panamá**, con un programa de García Lorca, José Asunción Silva, Pablo Neruda, Alfonsina Storni y otros; - y grabó un disco (capítulo 4b).
+El año siguiente fue el más grande de su carrera: - ganó el **primer lugar de Declamadores Nacionales** en la Universidad de los Andes, en Bogotá; - el **17 de septiembre**, llenó el paraninfo de la **Universidad de Panamá**, con un programa de García Lorca, José Asunción Silva, Pablo Neruda, Alfonsina Storni y otros; - y grabó un disco (capítulo 5).
 
-![](manuscrito-imagenes/media/image41.jpg){width="3.9829516622922134in" height="5.511811023622047in"}
+![](manuscrito-imagenes/media/image9.jpeg){width="3.9833333333333334in" height="5.511805555555555in"}
 
 *Programa del recital poético de Dora Alexandra en el paraninfo de la Universidad de Panamá, 17 de septiembre de 1973. Abría con «La sangre derramada», de Federico García Lorca.*
 
@@ -416,11 +416,11 @@ Panamá no la olvidó. Volvería muchas veces: al homenaje a Rogelio Sinán, a l
 
 En los años siguientes se presentó en Venezuela, Ecuador, Perú, Chile, Cuba, El Salvador, Costa Rica, Estados Unidos y México.
 
--   **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá (ver el capítulo 4b).
+-   **1975:** segundo puesto en el Concurso Internacional de Declamadores de la Alcaldía Mayor de Bogotá (ver el capítulo 5).
 
 -   **1983:** primer puesto en el Encuentro de Declamadores Internacionales, en el Museo Guayasamín de Quito.
 
-En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. *"El Estado Zulia la acogió desde muy joven"*, dice el blog de su biblioteca: su espacio fue el grupo **Mampara** de Maracaibo, el de su amiga **Yazmina Jiménez**, primera actriz y fundadora (ver capítulo 14b). Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
+En Venezuela enseñó teatro en la Casa de la Cultura Andrés Eloy Blanco de Maracaibo y en la Universidad del Zulia. *"El Estado Zulia la acogió desde muy joven"*, dice el blog de su biblioteca: su espacio fue el grupo **Mampara** de Maracaibo, el de su amiga **Yazmina Jiménez**, primera actriz y fundadora (ver capítulo 17). Por eso, años después, cuando declamaba a los poetas venezolanos, se volteaba hacia su nuera Karena y le decía: *"Karena, de tu tierra"*.
 
 Aunque tengo que reconocer que vengo de familia de artistas, porque no solo mi tía Dora hizo gira nacional actuando, sino que mi madre hizo su incursión en el mundo del espectáculo en la gira nacional con la Compañía de Revistas Musicales de “Campitos” Carlos Emilio Campos, reconocido dramaturgo, humorista y actor colombiano; en esa gira también participó mi tío Jaime – contado por Dorita “hasta mi Tahitica, la acompañó y lo contrataron”. El tío Jaime debió divertirse mucho con las locuras de mi tía y estoy seguro que a pesar de las dificultades, de los corre corres, de las incertidumbres, fue muy feliz a su lado.
 
@@ -428,13 +428,13 @@ Aunque tengo que reconocer que vengo de familia de artistas, porque no solo mi t
 
 Los que la oyeron la recuerdan igual: histriónica, con voz recia y fuerte, el pelo negro suelto y los brazos en el aire. No recitaba: se transformaba. En el Guaja era una madre negra regañando a su hijo; en «Despecho», una mujer que se reía a carcajadas para no llorar.
 
-![](manuscrito-imagenes/media/image4.jpg){width="5.511811023622047in" height="3.674540682414698in"}
+![](manuscrito-imagenes/media/image10.jpeg){width="5.511805555555555in" height="3.6743055555555557in"}
 
 *Dora Alexandra en un recital de sus años mozos.*
 
 En 2003 se lo dijo a un periodista de Palmira en una frase: *"Ser poeta es lo que siempre quise"*.
 
-# Capítulo 4b: Lloras, Panamá querida
+# Capítulo 5: Lloras, Panamá querida
 
 > *LLORAS, PANAMÁ QUERIDA,* *PUES DE TI SE ESTÁN BURLANDO* *ALGUNOS, ESPECULANDO* *CON TU ENTRAÑA DOLORIDA.*
 >
@@ -456,7 +456,7 @@ Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. 
 
 Ese disco todavía existe. Se conserva en un baúl en El Refugio, junto a un radio antiguo, una lámpara de petróleo y una placa de la Alcaldía Mayor de Bogotá.
 
-![](manuscrito-imagenes/media/image31.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+![](manuscrito-imagenes/media/image11.png){width="1.575in" height="1.575in"}
 
 *Escanea el código con la cámara de tu celular para ver el video de* Lloras, Panamá querida *en YouTube.*\
 https://www.youtube.com/watch?v=o-arUraOENE
@@ -464,15 +464,19 @@ https://www.youtube.com/watch?v=o-arUraOENE
 Los diez poemas son décimas de Julio Yao, escritas entre 1958 y 1972, cuando él tenía entre 19 y 33 años:
 
 1.  *¡La tierra me están quitando!*: los campesinos de Pacora echados de sus ranchos.
-2.  *¡Llegaron los carnavales!*
-3.  *Lloras, Panamá querida*: el 9 de enero de 1964.
-4.  *Manos que amasan el día*: para Ascanio Arosemena, el primer mártir de enero.
-5.  *Tratado fatal*: el tratado del Canal de 1903.
-6.  *Desnudo en hambriento llano*: el hambre de los niños campesinos.
-7.  *¡De la zona me han sacado!*: los campesinos expulsados de la Zona del Canal en 1967.
-8.  *Escucha, yanqui asesino*.
-9.  *Para mitigar el llanto*: a Floyd Britton, el líder estudiantil muerto en la isla penal de Coiba.
-10. *Canto a Camilo Torres*.
+
+```{=html}
+<!-- -->
+```
+1.  *¡Llegaron los carnavales!*
+2.  *Lloras, Panamá querida*: el 9 de enero de 1964.
+3.  *Manos que amasan el día*: para Ascanio Arosemena, el primer mártir de enero.
+4.  *Tratado fatal*: el tratado del Canal de 1903.
+5.  *Desnudo en hambriento llano*: el hambre de los niños campesinos.
+6.  *¡De la zona me han sacado!*: los campesinos expulsados de la Zona del Canal en 1967.
+7.  *Escucha, yanqui asesino*.
+8.  *Para mitigar el llanto*: a Floyd Britton, el líder estudiantil muerto en la isla penal de Coiba.
+9.  *Canto a Camilo Torres*.
 
 Uno de ellos volvería a buscarla: el 1 de mayo de 2004, Palmira homenajeó *Desnudo en hambriento llano*.
 
@@ -486,7 +490,7 @@ Esa placa del segundo puesto es, en realidad, la prueba de un primer puesto que 
 
 ## Una época dorada
 
-![](manuscrito-imagenes/media/image6.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image12.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *Su rincón de recuerdos, en El Refugio.*
 
@@ -494,7 +498,7 @@ Esa placa del segundo puesto es, en realidad, la prueba de un primer puesto que 
 
 Panamá no la olvidó. Veinte años después del disco, el 10 de noviembre de 1992, la invitaron a La Villa de Los Santos para la conmemoración del Primer Grito de Independencia de 1821. Su hija Gloria Consuelo iba con ella. La recibieron con pancartas de su tamaño real, y cuando entraron al recinto donde iba a declamar, el pueblo se arrodilló y gritaba: *"¡Te amamos, Dora Alexandra!"*.
 
-![](manuscrito-imagenes/media/image5.jpg){width="3.1496062992125986in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image13.jpeg){width="3.1493055555555554in" height="4.7243055555555555in"}
 
 *Programa del recital de la Fundación Omar Torrijos en homenaje a Rogelio Sinán, por sus noventa años (Panamá, hacia 1992).*
 
@@ -508,11 +512,14 @@ COMPA, ¡QUÉ DOLOR EL MÍO! ¡LA TIERRA ME ESTAN QUITANDO! MIS POBRES HIJOS LLO
 
 (1) Hace más de veinte años abandoné mi tierruca. Con una pequeña “muca” me vine a suelos extraños. Por los montes aledaños donde siempre hubiera un río paré un humilde bohío y me puse a socolar, y hoy me quieren sacar, COMPA, ¡QUÉ DOLOR EL MIO!
 
-(2) Recuerdo bien la montaña, ¡virgen como una doncella! y yo la abrazaba a ella contento por la mañana. Por eso, compa, me extraña lo que ahora está pasando: la oligarquía despojando a los pobres campesinos, que entre ricos y asesinos ¡LA TIERRA ME ESTAN QUITANDO!
+```{=html}
+<!-- -->
+```
+(1) Recuerdo bien la montaña, ¡virgen como una doncella! y yo la abrazaba a ella contento por la mañana. Por eso, compa, me extraña lo que ahora está pasando: la oligarquía despojando a los pobres campesinos, que entre ricos y asesinos ¡LA TIERRA ME ESTAN QUITANDO!
 
-(3) Con un fusil vino un peón que han pagado pa’ sacarme pero resolví quedarme a pesar de su gestión. agüeitaron la ocasión cuando estaba trabajando. Mi mujer quedó lavando al pie de un ancho espavé y a la vuelta me encontré MIS POBRES HIJOS LLORANDO.
+(2) Con un fusil vino un peón que han pagado pa’ sacarme pero resolví quedarme a pesar de su gestión. agüeitaron la ocasión cuando estaba trabajando. Mi mujer quedó lavando al pie de un ancho espavé y a la vuelta me encontré MIS POBRES HIJOS LLORANDO.
 
-(4) Vinieron unos salvajes armados hasta los dientes. Con querosín en torrentes rociaron los enramajes. Hicieron muchos ultrajes incendiando el caserío, pero, compa, yo confío que si esa gente arremete, voy a amolar mi machete ÁL OTRO LADO DEL RÍO.
+(3) Vinieron unos salvajes armados hasta los dientes. Con querosín en torrentes rociaron los enramajes. Hicieron muchos ultrajes incendiando el caserío, pero, compa, yo confío que si esa gente arremete, voy a amolar mi machete ÁL OTRO LADO DEL RÍO.
 
 (A mis amigos campesinos de Juan Gil, Carriazo y San Miguel de Pacora, a la familia de Nicolás Castro, de Las Guabas de Los Santos, quienes fueron los primeros en ocupar estas tierras selváticas y han sido atropellados por gente rica que los ha echado de sus ranchos. (San Miguel de Pacora, 1958). 19 años.
 
@@ -522,13 +529,25 @@ LLEGARON LOS CARNAVALES CON SUS COMPARSAS DE HARAPOS. BAJO ESCANDALOSOS TRAPOS, 
 
 (1) El pueblo, que está cansado de padecer sin reposo, ansía horas de gozo en su vivir endeudado; y aunque al pueblo lo han privado de cosas elementales, prefiere gastar sus reales olvidando sus cadenas pues, para aumentar sus penas, ¡LLEGARON LOS CARNAVALES!
 
-(2) Callará el pueblo su lengua rumiando infeliz mendrugo si bien su eterno verdugo no descansa ni da tregua. Irá el rico en una yegua con su procesión de “sapos” y al pueblo darán sopapos desde el usurpado lomo: viene llorando Dios Momo CON SUS COMPARSAS DE HARAPOS.
+```{=html}
+<!-- -->
+```
+(1) Callará el pueblo su lengua rumiando infeliz mendrugo si bien su eterno verdugo no descansa ni da tregua. Irá el rico en una yegua con su procesión de “sapos” y al pueblo darán sopapos desde el usurpado lomo: viene llorando Dios Momo CON SUS COMPARSAS DE HARAPOS.
 
-(3) El pueblo, preso de histeria, se vengará en la Avenida. La rabia con la bebida se jumarán en su arteria. En un toldo, la miseria su danza de esparadrapos iniciará entre guiñapos y máscaras de muñecas, ahogando sus torvas muecas BAJO ESCANDALOSOS TRAPOS.
+```{=html}
+<!-- -->
+```
+(1) El pueblo, preso de histeria, se vengará en la Avenida. La rabia con la bebida se jumarán en su arteria. En un toldo, la miseria su danza de esparadrapos iniciará entre guiñapos y máscaras de muñecas, ahogando sus torvas muecas BAJO ESCANDALOSOS TRAPOS.
 
-(4) Tras la dicha pasajera vendrán amargos sabores. Retornarán los dolores después que la risa muera. Las estufas de la espera, ¡apagados sus fanales! soñarán con los cereales, el pan, la carne y la harina, mientras bebe en la cantina MOMO, LLORANDO A RAUDALES.
+```{=html}
+<!-- -->
+```
+(1) Tras la dicha pasajera vendrán amargos sabores. Retornarán los dolores después que la risa muera. Las estufas de la espera, ¡apagados sus fanales! soñarán con los cereales, el pan, la carne y la harina, mientras bebe en la cantina MOMO, LLORANDO A RAUDALES.
 
-(5) 26 años.
+```{=html}
+<!-- -->
+```
+(1) 26 años.
 
 LLORAS, PANAMÁ QUERIDA
 
@@ -536,11 +555,20 @@ LLORAS, PANAMÁ QUERIDA, PUES DE TI SE ESTÁN BURLANDO ALGUNOS, ESPECULANDO CON 
 
 (1) Cuando recuerdo el ultraje tras de la cerca de malla y los nidos de metralla ocultos en el follaje, la ira enciende un fogaje en mi garganta oprimida, pues abierta está la herida por la cobarde agresión (1) y, desde aquella ocasión, LLORAS, PANAMÁ QUERIDA.
 
-(2) En los próceres del Tres hubo ingenuidad y engaño, y a demanda del extraño en coro dijeron, ¡yes! Tememos verte otra vez uncida al yugo nefando, pues tu suerte está jugando la servil oligarquía y hoy el pueblo desconfía PUES DE TÍ SE ESTÁN BURLANDO.
+```{=html}
+<!-- -->
+```
+(1) En los próceres del Tres hubo ingenuidad y engaño, y a demanda del extraño en coro dijeron, ¡yes! Tememos verte otra vez uncida al yugo nefando, pues tu suerte está jugando la servil oligarquía y hoy el pueblo desconfía PUES DE TÍ SE ESTÁN BURLANDO.
 
-(3) ¡Cómo te hiere el rastrero político oportunista! En su ambición egoísta te traiciona por dinero. A los Mártires de Enero ya los han ido olvidando, y es que hay muchos usurpando honores que no merecen: ¡qué triste cuadro te ofrecen ALGUNOS, ESPECULANDO!
+```{=html}
+<!-- -->
+```
+(1) ¡Cómo te hiere el rastrero político oportunista! En su ambición egoísta te traiciona por dinero. A los Mártires de Enero ya los han ido olvidando, y es que hay muchos usurpando honores que no merecen: ¡qué triste cuadro te ofrecen ALGUNOS, ESPECULANDO!
 
-(4) ¡Cuánta angustia aflige ahora a todo buen panameño! Pero un futuro risueño aguarda en la nueva aurora. Y cuando llegue esa hora, ¡oh, Patria no redimida! ofrendaremos la vida para un digno altar hacerte, salomando hasta la muerte CON TU ENTRAÑA DOLORIDA.
+```{=html}
+<!-- -->
+```
+(1) ¡Cuánta angustia aflige ahora a todo buen panameño! Pero un futuro risueño aguarda en la nueva aurora. Y cuando llegue esa hora, ¡oh, Patria no redimida! ofrendaremos la vida para un digno altar hacerte, salomando hasta la muerte CON TU ENTRAÑA DOLORIDA.
 
 (9 de enero de 1966). 27 años.
 
@@ -550,11 +578,20 @@ MANOS QUE AMASAN EL DÍA, OLOROSAS A SUDOR. MANOS CON SANGRE Y AMOR, ¡PLENAS DE
 
 (1) Son manos madrugadoras las manos del panadero. Son las del carretillero con su carreta de auroras. Son las manos pescadoras tarrayando en la bahía. Manos sin pan ni alegría de huérfanos sin razón: éstas, con ternura, son MANOS QUE AMASAN EL DÍA.
 
-(2) Las manos del canillita, ¡tempranas y anunciadoras! En las veinticuatro horas padecen hambre infinita. Manos de la cieguecita, pidiendo, ¡por el Señor! Manos del agricultor, hundidas en su sembrado y cuando hierran ganado, OLOROSAS A SUDOR.
+```{=html}
+<!-- -->
+```
+(1) Las manos del canillita, ¡tempranas y anunciadoras! En las veinticuatro horas padecen hambre infinita. Manos de la cieguecita, pidiendo, ¡por el Señor! Manos del agricultor, hundidas en su sembrado y cuando hierran ganado, OLOROSAS A SUDOR.
 
-(3) Las manos del estudiante, ¡sedientas de Patria nueva! Manos que la madre eleva en oración suplicante. Manos, las del militante, leales en el dolor. Manos de heroico valor que alzaron nuestra bandera bajo intensa balacera: MANOS CON SANGRE Y AMOR.
+```{=html}
+<!-- -->
+```
+(1) Las manos del estudiante, ¡sedientas de Patria nueva! Manos que la madre eleva en oración suplicante. Manos, las del militante, leales en el dolor. Manos de heroico valor que alzaron nuestra bandera bajo intensa balacera: MANOS CON SANGRE Y AMOR.
 
-(4) Manos que lleva la esposa en su maternal entraña: ¡manos que crearán mañana una patria generosa! Manos en prisión odiosa, torturadas noche y día. y manos de rebeldía con amor patrio en las venas, las de Ascanio Arosemena,\* ¡PLENAS DE SOBERANÍA!
+```{=html}
+<!-- -->
+```
+(1) Manos que lleva la esposa en su maternal entraña: ¡manos que crearán mañana una patria generosa! Manos en prisión odiosa, torturadas noche y día. y manos de rebeldía con amor patrio en las venas, las de Ascanio Arosemena,\* ¡PLENAS DE SOBERANÍA!
 
 (9 de enero de 1966) 27 años.
 
@@ -566,13 +603,25 @@ SOÑÓ PANAMA UN CANAL DE PRO MUNDI BENEFICIO. SOLAMENTE HUBO PERJUICIO CON EL T
 
 (1) Fue evidente tu destino de la historia, en el origen, cuando para el aborigen ya eras vínculo y camino. Núñez de Balboa vino y otro mar vio sin igual y al dar la buena señal de entrelazar los dos mares, al arrullo de palmares SOÑO PANAMÁ UN CANAL
 
-(2) España colonialista al sur llevó su poder y al Inca logró imponer un régimen esclavista. Con esta indigna conquista se iniciaba tu suplicio y al tránsito en sacrificio fue Panamá destinada y su cintura violada DE PROMUNDI BENEFICIO.
+```{=html}
+<!-- -->
+```
+(1) España colonialista al sur llevó su poder y al Inca logró imponer un régimen esclavista. Con esta indigna conquista se iniciaba tu suplicio y al tránsito en sacrificio fue Panamá destinada y su cintura violada DE PROMUNDI BENEFICIO.
 
-(3) Las Ferias de Portobelo y luego el Ferrocarril trajeron gente servil que se apoderó del suelo. Sembrando bajo tu cielo antros de juego y de vicio por un hondo precipicio fue la Patria despeñada ¡Ay!, Panamá desangrada! SOLAMENTE HUBO PERJUICIO.
+```{=html}
+<!-- -->
+```
+(1) Las Ferias de Portobelo y luego el Ferrocarril trajeron gente servil que se apoderó del suelo. Sembrando bajo tu cielo antros de juego y de vicio por un hondo precipicio fue la Patria despeñada ¡Ay!, Panamá desangrada! SOLAMENTE HUBO PERJUICIO.
 
-(4) Del yanqui el imperialismo se expandía por el mundo y sin perder un segundo sus garras clavó en el Istmo. Huérfana de patriotismo, la Junta Provisional les dio en bandeja un Canal sin consultar a la gente, hiriéndote arteramente CON EL TRATADO FATAL.
+```{=html}
+<!-- -->
+```
+(1) Del yanqui el imperialismo se expandía por el mundo y sin perder un segundo sus garras clavó en el Istmo. Huérfana de patriotismo, la Junta Provisional les dio en bandeja un Canal sin consultar a la gente, hiriéndote arteramente CON EL TRATADO FATAL.
 
-(5) 25 años. Julio Yao era secretario de Domingo H. Turner.
+```{=html}
+<!-- -->
+```
+(1) 25 años. Julio Yao era secretario de Domingo H. Turner.
 
 DESNUDO EN HAMBRIENTO LLANO
 
@@ -580,11 +629,20 @@ DESNUDO EN HAMBRIENTO LLANO UN NIÑO PEGA SU GRITO. SU TIERNO CORAZONCITO GOLPEA
 
 (1) Rasga la noche en un “llanto” su socavón de canela. Un aroma de ciruela marca el compás del quebranto. Desgrana el río entretanto sus lamentos en “mesano” . El viento posa su mano sobre su humilde cabeza: llora un niño su tristeza, DESNUDO EN HAMBRIENTO LLANO.
 
-(2) Sus ojos lloran estrellas al levantar la mirada. Con trapiches y cocadas sueñan sus pupilas bellas. Un tenue olor de grosellas perfuma su cuerpecito, y cual triste ternerito inválido en la llanura, en medio de su amargura UN NIÑO PEGA SU GRITO.
+```{=html}
+<!-- -->
+```
+(1) Sus ojos lloran estrellas al levantar la mirada. Con trapiches y cocadas sueñan sus pupilas bellas. Un tenue olor de grosellas perfuma su cuerpecito, y cual triste ternerito inválido en la llanura, en medio de su amargura UN NIÑO PEGA SU GRITO.
 
-(3) Prosigue el hondo camino su retorcida existencia. ¡Fríos fogones de ausencia en el hogar campesino! Un dolor sietemesino aúlla por el campito. Cual ruiseñor, el niñito quiere al dolor escapar y al cielo se echa a volar SU TIERNO CORAZONCITO.
+```{=html}
+<!-- -->
+```
+(1) Prosigue el hondo camino su retorcida existencia. ¡Fríos fogones de ausencia en el hogar campesino! Un dolor sietemesino aúlla por el campito. Cual ruiseñor, el niñito quiere al dolor escapar y al cielo se echa a volar SU TIERNO CORAZONCITO.
 
-(4) ¡Duele la queja nocturna de una enflaquecida teta! Rueda el hambre su carreta por la mesa taciturna. Es la ´pavorosa urna donde el campesino hermano comparte con el gusano una miseria que aterra: por los campos de mi tierra ¡GOLPEA UN DOLOR ANCIANO!
+```{=html}
+<!-- -->
+```
+(1) ¡Duele la queja nocturna de una enflaquecida teta! Rueda el hambre su carreta por la mesa taciturna. Es la ´pavorosa urna donde el campesino hermano comparte con el gusano una miseria que aterra: por los campos de mi tierra ¡GOLPEA UN DOLOR ANCIANO!
 
 (Marzo de 1966). 27 años.
 
@@ -596,11 +654,20 @@ El 1 de mayo de 2004, Día del Trabajador, estas décimas recibieron un extraord
 
 (1) ¡Ay, cuánta contradicción se ve en esta patria mía! Sembramos soberanía y cosechamos traición. En la actual negociación para hacer nuevo tratado, de mí nadie se ha acordado que en constante temor vivo, y haciéndome un fugitivo, ¡DE LA ZONA ME HAN SACADO!
 
-(2) Muchos años he vivido a la orilla del Canal. Allí sembré un arrozal y allí levanté mi nido. Mis hijos allí han crecido y jugado por la sierra; y con todo lo que encierra, sin importar cómo lo hace, para poner una base EL YANQUI QUIERE MI TIERRA.
+```{=html}
+<!-- -->
+```
+(1) Muchos años he vivido a la orilla del Canal. Allí sembré un arrozal y allí levanté mi nido. Mis hijos allí han crecido y jugado por la sierra; y con todo lo que encierra, sin importar cómo lo hace, para poner una base EL YANQUI QUIERE MI TIERRA.
 
-(3) Me asiste todo el derecho de quedarme donde piso. Aquí mi bandera izo, rebelde como mi pecho, y muy mal -- les digo -- ha hecho el gobierno si se aferra y piensa aflojar la tierra que mi sudor ha regado: ¡que se vayan a otro lado PARA HACER SU SUCIA GUERRA!
+```{=html}
+<!-- -->
+```
+(1) Me asiste todo el derecho de quedarme donde piso. Aquí mi bandera izo, rebelde como mi pecho, y muy mal -- les digo -- ha hecho el gobierno si se aferra y piensa aflojar la tierra que mi sudor ha regado: ¡que se vayan a otro lado PARA HACER SU SUCIA GUERRA!
 
-(4) Quieren bases militares para hacernos un fortín y aplastar con sus “maríns” \* nuestras luchas populares. De familias por millares a muchos han expulsado y el gobierno ya le ha dado al yanqui apoyo inmoral: ¡pisoteando mi arrozal AQUÍ SE ENTRENA UN SOLDADO!
+```{=html}
+<!-- -->
+```
+(1) Quieren bases militares para hacernos un fortín y aplastar con sus “maríns” \* nuestras luchas populares. De familias por millares a muchos han expulsado y el gobierno ya le ha dado al yanqui apoyo inmoral: ¡pisoteando mi arrozal AQUÍ SE ENTRENA UN SOLDADO!
 
 “marines” (Del CD “Lloras, Panamá querida” en la voz de Dora Alexandra, poeta y declamadora internacional nacida en Colombia. Se negociaban los Tratados Robles-Johnson de 1967). (1967) 28 años.
 
@@ -610,13 +677,25 @@ ESCUCHA, YANQUI ASESINO: SI CON LA PATRIA TE METES, BAJARÁN MUCHOS MACHETES POR
 
 (1) ¡Ya está bueno de relajo! ¡No aguantamos la agresión ni la discriminación que impones en el trabajo! Ya está bueno, ¡qué carajo! ¡Ansiamos otro destino! no tu dinero mezquino con que a muchos has comprado: que los tiempos han cambiado ESCUCHA, YANQUI ASESINO.
 
-(2) Estudiantes en enero ametrallaste a traición. En la próxima ocasión, veremos quién cae primero. Tú, con fusil y mortero y los mortíferos cohetes. Nosotros, con los machetes y el pecho duro y dispuesto, te pondremos en tu puesto SI CON LA PATRIA TE METES.
+```{=html}
+<!-- -->
+```
+(1) Estudiantes en enero ametrallaste a traición. En la próxima ocasión, veremos quién cae primero. Tú, con fusil y mortero y los mortíferos cohetes. Nosotros, con los machetes y el pecho duro y dispuesto, te pondremos en tu puesto SI CON LA PATRIA TE METES.
 
-(3) En toditos los rincones del combativo interior una ola de furor rugirá en los corazones. Vendrán a pie y en camiones a enseñarte que respetes, tú que siempre te entrometes donde no has sido invitado, ponle a este verso cuidado: BAJARÁN MUCHOS MACHETES.
+```{=html}
+<!-- -->
+```
+(1) En toditos los rincones del combativo interior una ola de furor rugirá en los corazones. Vendrán a pie y en camiones a enseñarte que respetes, tú que siempre te entrometes donde no has sido invitado, ponle a este verso cuidado: BAJARÁN MUCHOS MACHETES.
 
-(4) Cuando la soberanía no sea humo de incienso, el Cholo Mártir Lorenzo vendrá de la serranía. Renacerá la poesía a convocar los destinos, y los niños campesinos, con el cuaderno en la mano, cantarán a Victoriano POR LOS MONTES Y CAMINOS.
+```{=html}
+<!-- -->
+```
+(1) Cuando la soberanía no sea humo de incienso, el Cholo Mártir Lorenzo vendrá de la serranía. Renacerá la poesía a convocar los destinos, y los niños campesinos, con el cuaderno en la mano, cantarán a Victoriano POR LOS MONTES Y CAMINOS.
 
-(5) 28 años. (Del CD “Lloras, Panamá Querida” en la voz de Dora Alexandra, primerísima declamadora internacional nacida en Colombia).
+```{=html}
+<!-- -->
+```
+(1) 28 años. (Del CD “Lloras, Panamá Querida” en la voz de Dora Alexandra, primerísima declamadora internacional nacida en Colombia).
 
 PARA MITIGAR EL LLANTO QUE RUGE POR TUS HERIDAS MIS REDES RAIGO TEJIDAS CON LA CUERDA DE MI CANTO.
 
@@ -652,7 +731,7 @@ Por eso, rebelde y fiera, ya la masa se levanta, lucha, muere, vive y canta al c
 
 Panamá, febrero 1966 y septiembre de 1972. 33 años.
 
-# Capítulo 5: La mujer apasionada
+# Capítulo 6: La mujer apasionada
 
 > *Heme aquí,* *tendida sobre el lecho,* *ansiosa de ser crucificada* *en el lúbrico madero de tu cuerpo.*
 >
@@ -700,7 +779,7 @@ Con el profesor Izquierdo estuvo casada cuarenta y tres años, y no todos fueron
 
 En esa frase están los dos. Ella, con su orgullo intacto y su hambre también. Él, callado, que se iba sin discutir y dejaba el plato.
 
-Era el hombre que le *"auspiciaba cuanto embeleco se le ocurría"* (ver el capítulo 8). Ella le decía **"mi viejo"**, y él, **"vieja"**. La amaba. Era su alcahueta, su fan número uno; y cuando ella declamaba *Heme aquí*, él estaba entre el público, embelesado.
+Era el hombre que le *"auspiciaba cuanto embeleco se le ocurría"* (ver el capítulo 9). Ella le decía **"mi viejo"**, y él, **"vieja"**. La amaba. Era su alcahueta, su fan número uno; y cuando ella declamaba *Heme aquí*, él estaba entre el público, embelesado.
 
 ## No me inclino ante nada ni ante nadie
 
@@ -724,13 +803,13 @@ Retó a la sociedad, al tiempo, a lo tradicional, a la familia, a las autoridade
 
 Hay una foto suya, a color, con un vestido negro con dorado, un vaso en la mano y la mirada en el cielo. Ese vestido que ella misma cosió la noche anterior, con seguridad, con maestría y con la convicción de lucir increíble en su presentación. No se dónde la tomaron ni qué estaba diciendo. Pero parece la ilustración de otro de sus poemas, el que firmó como "Yajaira":
 
-![](manuscrito-imagenes/media/image8.jpg){width="3.543307086614173in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image14.jpeg){width="3.5430555555555556in" height="4.7243055555555555in"}
 
 *Dora Alexandra en recital.*
 
 > *¡Salud, mi buen amigo!* *Brindemos por la vida…*
 
-# Capítulo 6: La casa de la esquina
+# Capítulo 7: La casa de la esquina
 
 > *Amigo mío, recibe este puñado* *de vida que te traigo.* \[…\] *Esfuérzate un poco en recibirme* *este puñado de vida que te traigo* *y vamos juntos a iniciar, mañana,* *un largo viaje por la vida.*
 >
@@ -738,7 +817,7 @@ Hay una foto suya, a color, con un vestido negro con dorado, un vaso en la mano 
 
 La familia llegó a Palmira hacia 1971. Llegaron primero que nadie, Dora y Jaime con los ocho niños, desde Cartagena: a Jaime lo habían nombrado director de la **Escuela Domingo Irurita**. Era licenciado en Filosofía e Historia. Enseñó poco, filosofía, porque después lo nombraron **director de núcleo de Tienda Nueva**: supervisaba todas las escuelas y colegios de ese núcleo, y su oficina quedaba allí.
 
-![](manuscrito-imagenes/media/image9.jpg){width="3.2044094488188977in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image15.jpeg){width="3.2041666666666666in" height="4.7243055555555555in"}
 
 *Dora, al manubrio de su Kawasaki, con Yazmina, frente a la casa de la esquina.*
 
@@ -772,11 +851,11 @@ Vivió unos veinte años en la casa de la esquina, la casa los Izquierdo, y se f
 >
 > Murió en una clínica de Cali el 24 de octubre de 2014, a los noventa y tres años, dos meses y medio antes que mi tía Dora, que ya estaba muy enferma y a la que no se lo dijeron para no empeorar su estado de salud; pero si recuerdo que ella lo supo en su alma, porque extrañamente comenzó a preguntar por mi abuela de una manera poco usual, como si supiera que algo le había pasado.
 
-![](manuscrito-imagenes/media/image11.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image16.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *Dora, Mencha, la abuela Dora, Richard y Nelin, en el cumpleaños de la abuela, en su casa de Palmira, hacia 2005 o 2006.*
 
-![](manuscrito-imagenes/media/image10.jpg){width="5.118110236220472in" height="2.8839173228346455in"}
+![](manuscrito-imagenes/media/image17.jpeg){width="5.118055555555555in" height="2.884027777777778in"}
 
 *La abuela Dora (izquierda) y la tía Dora.*
 
@@ -786,7 +865,7 @@ Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su
 
 En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió a vivir en Colombia; solo regresaba de vacaciones.
 
-![](manuscrito-imagenes/media/image59.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image18.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *Gloria Consuelo, Dora Alexandra y Dorita, en casa de Gloria Consuelo, en Panamá.*
 
@@ -812,7 +891,7 @@ Y estaban los perros del tío Jaime, libres como el viento, que entraban y salí
 
 Lo contó la misma Isabel Luna, su amiga de Centro In. Un día tuvo un problema, y mi tía hipotecó la casa para ayudarla. No se lo dijo a nadie, ni siquiera a su esposo. Isabel le cumplió, y mi tía dio, sin anunciarlo, la muestra más grande de lealtad y de amistad que se puede dar.
 
-![](manuscrito-imagenes/media/image30.jpg){width="5.118110236220472in" height="3.839816272965879in"}
+![](manuscrito-imagenes/media/image19.jpeg){width="5.118055555555555in" height="3.839583333333333in"}
 
 *Con sus amigos de Centro In; entre ellos, Isabel Luna.*
 
@@ -828,7 +907,7 @@ La casa que se abría para las fiestas también se abrió para los duelos. En el
 
 La casa se hizo poco a poco, piso a piso, como se hacen las casas de los que no tienen afán sino familia. Unos años después de la muerte del tío Jaime, la familia se fue a Cali y se rentó. Tras la muerte de mi tía Dora se vendió en la sucesión. Hoy hay allí un edificio de cuatro pisos con apartamentos, y un restaurante en el primer piso, que tuve la oportunidad de conocer hace unos días cuando fui a visitar a mi tía Mencha, junto con mi madre y la invité a almorzar justo allí, en la esquina, donde tantas veces almorcé, cené o desayuné gratis, en compañía de mi familia.
 
-# Capítulo 7: La maestra y la poeta rebelde
+# Capítulo 8: La maestra y la poeta rebelde
 
 > *No, compañero:* *no solo disparando un fusil en sitio de combate,* *o apretando con saña sobre un cuello,* *integrando un escuadrón que marche al frente…* *podrás ser útil, compañero.*
 >
@@ -904,7 +983,7 @@ Después publicó un segundo poemario en Cali: **Desde mi propio corazón**. Si 
 
 En 2004, la Alcaldía de Palmira, en su Resolución 220, exaltó su trabajo literario y la puso *"como ejemplo para las nuevas generaciones"*. Entre sus obras nombró *Libertad*, *La risa del mico*, *Amiguito cara sucia* y *Jugando con palabras*: los poemas de los que nadie mira.
 
-# Capítulo 8: Sus manos. La empresaria
+# Capítulo 9: Sus manos. La empresaria
 
 > *¿Qué es esto? ¡Prodigio! Mis manos florecen.* *Rosas, rosas, rosas a mis dedos crecen.*
 >
@@ -936,13 +1015,13 @@ Mientras tanto, hacia 1992, empezó El Refugio.
 
 En Los Ceibos, un corregimiento de El Cerrito, a media hora de Palmira y cerca del **río Amaime**, había un terreno por el que nadie daba un peso: un barranco. Ella lo compró. Y allí, con sus propias manos y con unos obreros, levantó muros de piedra de río, hizo un puente blanco sobre la quebrada, una piscina, una mesa con bancos en forma de hongo y, en lo alto, la casa. Todo eso es obra de sus manos.
 
-![](manuscrito-imagenes/media/image12.jpg){width="5.511811023622047in" height="3.7998643919510062in"}
+![](manuscrito-imagenes/media/image20.jpeg){width="5.511805555555555in" height="3.8in"}
 
 *La construcción de El Refugio, con los trabajadores que ella dirigía.*
 
 El río Amaime a veces crece y se lleva el puente que comunica la finca con la vía principal, pero igualmente siempre llegábamos al sancocho del domingo y hoy, aun después de tantos años, se conserva el Refugio y los primos hacen el deber de llegar a la reunión familiar para aprovechar y visitar a quienes ya han partido pero permanecen.
 
-![](manuscrito-imagenes/media/image13.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image21.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *El puente que hizo en El Refugio.*
 
@@ -950,7 +1029,9 @@ El río Amaime a veces crece y se lleva el puente que comunica la finca con la v
 
 Unos años después negoció la loma de al lado.
 
-*\[Foto F83: en lo alto de la loma, antes de lotearla, con el valle al fondo. Dora, de negro, al lado de su hijo Nancho; Máximo, su trabajador, con sus dos hijos; y los nietos Oscar Eduardo y Marthica.\]*
+![](manuscrito-imagenes/media/image22.jpeg){width="5.118055555555555in" height="3.6347222222222224in"}
+
+*En lo alto de la loma, antes de lotearla, con el valle al fondo: Dora, de negro, al lado de su hijo Nancho; Máximo, su trabajador, con sus dos hijos, y los nietos Oscar Eduardo y Marthica.*
 
 La loma no se aplanó sola. **Máximo**, un trabajador de Dora, la ayudaba en las labores agrícolas antes de que la parcelara.
 
@@ -960,11 +1041,11 @@ La loma aplanada la parceló: **le dio un lote a cada hijo**, y lo demás lo ven
 
 El barranco y la loma eran dos sueños distintos. El barranco era para ella: su Refugio, donde quería pasar sus últimos años. La loma era para los demás: una forma de tener cerca a la familia y a los amigos, cada uno en su lote, todos al alcance de un grito.
 
-![](manuscrito-imagenes/media/image14.jpg){width="2.952755905511811in" height="3.937007874015748in"} ![](manuscrito-imagenes/media/image15.jpg){width="2.952755905511811in" height="2.2145669291338583in"}
+![](manuscrito-imagenes/media/image23.jpeg){width="2.952777777777778in" height="3.9368055555555554in"} ![](manuscrito-imagenes/media/image24.jpeg){width="2.952777777777778in" height="2.214583333333333in"}
 
 *El comedor y la fuente que hizo con sus manos en El Refugio.*
 
-![](manuscrito-imagenes/media/image60.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image25.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Una tarde tranquila en El Refugio, hacia 2010: Dora Alexandra lee un poema. La grabó José López Ebratt. Escanea el código con la cámara de tu celular para verla en YouTube.*\
 https://www.youtube.com/watch?v=zi3CqmbpYrE
@@ -991,7 +1072,7 @@ El más recordado le salió al revés. Hacia 2001, una señora del barrio Zamora
 
 ## La guacamaya
 
-![](manuscrito-imagenes/media/image39.jpg){width="3.091535433070866in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image26.jpeg){width="3.091666666666667in" height="4.7243055555555555in"}
 
 *Pepa, en un árbol de El Refugio.*
 
@@ -1001,7 +1082,7 @@ Cuando supo que no volvería a la finca, también se despidió de Pepa. Después
 
 Las manos de la poeta tenían tierra.
 
-# Capítulo 8b: Dora, la guaquera
+# Capítulo 10: Dora, la guaquera
 
 > *Chisss… Pummm…* *¡Onomatopéyico golpe de la ola que restalla* *sobre la totalidad de los sentidos y del alma!*
 >
@@ -1053,13 +1134,13 @@ Treinta y tantos años después, la anécdota está en un libro.
 
 Esa noche en la estación es, en el fondo, otra historia de las dos hermanas. Nellyn – como le dicen mis hijos, que de niña vigilaba a la hermana Dora y a Jaime detrás de un periódico con un hueco para espiarla, fue al hueco con ella, como iría años después a Miami, a cuidar a María Teresa. Siempre juntas, para lo bueno, lo triste y lo absurdo.
 
-![](manuscrito-imagenes/media/image16.jpg){width="5.118110236220472in" height="3.4427285651793524in"}
+![](manuscrito-imagenes/media/image27.jpeg){width="5.118055555555555in" height="3.4430555555555555in"}
 
 *Las dos hermanas: Dora y Nelly en la guaca.*
 
 Y mi tía Dora, que en un poema le había pedido al mar *"escóndeme en el cofre cerrado de la ostra… arrástrame hasta lo profundo"*, terminó una noche en lo profundo de un hueco, buscando un tesoro, con su hermana al lado. No encontró oro. Encontró una historia.
 
-# Capítulo 9: La mesa de noche
+# Capítulo 11: La mesa de noche
 
 > *¿Quién quiere extinguir este siglo abominable* *y el ruido ensordecedor de estas metrallas?…* *¿Quién saciará a la muerte en su avaricia?* *¿Quién desciende a la entraña de la tierra* *para engendrar la paz y la justicia?* *¿En qué garganta se estará gestando…* *el patético no de nuestro hartazgo?* *¿Quién devuelve la irrigación a los cerebros?* *¿Dónde encontrar el reposo a este cansancio?…* *¿Quién acciona este eje enmohecido?…*
 >
@@ -1077,7 +1158,7 @@ Prestó servicio en el ejército unos dieciocho meses. Al salir trabajó como vi
 
 Había empezado a cantar a los seis años, en Cartagena, en las casetas improvisadas del barrio San Diego durante las fiestas del 11 de noviembre. Ya en Palmira aprendió solo la guitarra, y después el piano, la bandola y el tiple. Compuso muchas canciones que nunca llegó a grabar.
 
-Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era "sano como el pan de Dios". Ganó el Festival de Buga con *América, América*, de Nino Bravo (cap. 14). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro Inn, por la afinidad artística.
+Era la campanita de la casa, recuerda Magdalena: los hacía reír mucho, siempre tenía la chispa adelantada a la burla, y era "sano como el pan de Dios". Ganó el Festival de Buga con *América, América*, de Nino Bravo (cap. 16). En los recitales de su mamá, él siempre la acompañaba con la guitarra; con Dorita era con quien más compartía, en la tertulia del Centro Inn, por la afinidad artística.
 
 El último Día de la Madre antes de morir, César le llevó a mi tía Dora una serenata muy linda, con una canción que él mismo le había escrito. Nunca la encontraron escrita.
 
@@ -1137,7 +1218,7 @@ Después de esa noche, mi tía Dora dejó de escribir y dejó de presentarse. El
 
 Años después escribió un poema lleno de preguntas sin respuesta. Habla de un reloj que *"se ha detenido en mitad de nuestra angustia / a la hora exacta de un grito amordazado"*. Lo declamó en 2003, cuando volvió a los escenarios. Quien lo oyó no necesitaba saber a qué hora se le había detenido a ella el reloj: era el miércoles 20 de septiembre, a eso de las ocho de la noche.
 
-# Capítulo 10: Las ventanas cerradas
+# Capítulo 12: Las ventanas cerradas
 
 > *Lúgubre y fría esta noche se me antoja:* *quieto está el viento… las calles, silenciosas…* *la luna egoísta se ha ocultado,* *y las estrellas titilan pesarosas.* *El monótono tic-tac de un reloj* *que a la distancia el paso lento* *de las horas va indicando* *es el único sonido que acompaña* *el imperceptible latir del corazón acongojado.* \[…\] *en esta hora de inmensa soledad* *en que mi alma, doblegada al dolor que da la ausencia,* *no ha dejado escapar ni siquiera un sollozo* *que interrumpa esta calma.*
 >
@@ -1165,7 +1246,7 @@ La primera vez que Dora salió del silencio no fue para subir a un escenario, si
 
 En el año 2000, María Teresa, la hermana mayor, estaba enferma en Miami de un cáncer de estómago muy agresivo. Mi tía Dora y mi mamá viajaron para acompañarla y cuidarla durante el tratamiento. *"Todas las Pinto han sido muy berraquitas"*, siempre lo digo. La última vez que mi tía María Teresa salió para el hospital, con sus dos hermanas, manejó ella misma su carro, con un dolor insoportable, porque ni mi tía Dora ni mi mamá sabían manejar. *"Así de dura era la tía Teresa, y así fue mi tía Dora, hasta el final: aferrada a la vida, templada, con una fuerza inagotable."* Un día salieron a pasear las tres y entraron a un estudio de fotos de época. Se vistieron de damas antiguas, con sombreros de plumas, encajes y faldas de tafetán, y cada una se hizo su retrato. Cada una guardó el suyo.
 
-![](manuscrito-imagenes/media/image17.jpg){width="3.1496062992125986in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image28.jpeg){width="3.1493055555555554in" height="4.7243055555555555in"}
 
 *Dora Alexandra en Miami.*
 
@@ -1175,7 +1256,7 @@ Mi tía Teresa murió en Miami en el año 2000.
 
 Las hermanas Pinto siempre fueron muy unidas. Se amaron mucho, y se cuidaron unas a otras hasta el final.
 
-![](manuscrito-imagenes/media/image58.jpg){width="3.937007874015748in" height="3.678185695538058in"}
+![](manuscrito-imagenes/media/image29.jpeg){width="3.9368055555555554in" height="3.678472222222222in"}
 
 *Mi tía Dora con mi tía Teresa en Miami, en el año 2000, cuando fue a acompañarla y cuidarla.*
 
@@ -1183,7 +1264,7 @@ Las hermanas Pinto siempre fueron muy unidas. Se amaron mucho, y se cuidaron una
 
 En marzo de 2001, la Fundación Casa del Poeta y del Artista de Guadalajara de Buga le entregó una mención "como reconocimiento a su talento artístico y literario", por su participación en el VII Encuentro Departamental de Poesía. Era la primera señal en años: Dora Alexandra estaba volviendo.
 
-![](manuscrito-imagenes/media/image18.jpg){width="4.724409448818897in" height="3.1496062992125986in"}
+![](manuscrito-imagenes/media/image30.jpeg){width="4.7243055555555555in" height="3.1493055555555554in"}
 
 *La mención de la Fundación Casa del Poeta y del Artista de Guadalajara de Buga, marzo de 2001.*
 
@@ -1201,7 +1282,7 @@ Las ventanas, que apenas se estaban abriendo, se cerraron otra vez. La prensa de
 
 Pero esta vez el silencio duró menos. Un año y medio después, en septiembre de 2003, el periódico *Palmira Hoy* publicaba un titular que parecía imposible: *"Dora Alexandra, una poetisa que 'volvió a nacer'"*.
 
-# Capítulo 11: Volver a nacer
+# Capítulo 13: Volver a nacer
 
 > *Te estoy mirando,* *y me duele tu piel,* *que en silencio se marchita,* *descontando amaneceres sin sorpresa,* \[…\] *Solo en el momento en que decidas* *asomarte hasta el fondo de ti misma,* *reconocerte en tu entraña palpitante…* *y asumas con valor la propiedad de tu universo,* *solo entonces, mujer…* *de toda culpa,* *de toda culpa,* *¡yo te absuelvo!*
 >
@@ -1251,7 +1332,7 @@ En 1973, una joven declamadora colombiana había llenado el paraninfo de la Univ
 
 En abril de 2004, el Servicio de Paz y Justicia que preside el Nobel de Paz argentino **Adolfo Pérez Esquivel** la invitó a declamar en ese mismo paraninfo, en el evento "Desafíos en la construcción de una cultura de paz". La foto del periódico la muestra sonriendo junto a él, con un papel en las manos.
 
-![](manuscrito-imagenes/media/image43.jpg){width="3.6707753718285216in" height="5.118110236220472in"}
+![](manuscrito-imagenes/media/image31.jpeg){width="3.6708333333333334in" height="5.118055555555555in"}
 
 *Dora Alexandra con Adolfo Pérez Esquivel, Nobel de la Paz, en el evento «Desafíos en la construcción de una cultura de paz», Universidad de Panamá, abril de 2004. Foto publicada en Palmirahoy (El País), 1 de mayo de 2004; restaurada digitalmente sin IA.*
 
@@ -1265,8 +1346,14 @@ Al volver, Palmira la recibió con tres actos en un mismo mes:
 
 -   El **1 de mayo de 2004**, la ciudad homenajeó el poema de Julio Yao *Desnudo en hambriento llano*. Yao estuvo allí, y ella lo declamó.
 
+```{=html}
+<!-- -->
+```
 -   El **14 de mayo de 2004**, la Alcaldía de Palmira expidió la **Resolución 220**, "por la cual se exalta un trabajo literario", y la puso "como ejemplo para las nuevas generaciones".
 
+```{=html}
+<!-- -->
+```
 -   El **20 de mayo de 2004**, la Villa de las Palmas le rindió homenaje en Comfaunión. Allí el poeta **Narval** le dedicó un poema, *Puño libertario*.
 
 Ese día, la mujer que se había encerrado en su silencio estaba de pie frente a su ciudad, recibiendo un poema escrito para ella.
@@ -1275,7 +1362,7 @@ Dos meses después volvió a Maracaibo, la ciudad donde había enseñado teatro 
 
 Volvió a nacer. Y apenas un año después llegaría el tercer golpe.
 
-# Capítulo 12: El tercer golpe
+# Capítulo 14: El tercer golpe
 
 > *Tal vez mañana estos reposen,* *al igual que mi pluma, en un rincón,* *y marchitos mis labios ya no rocen* *en un pómulo fresco la ilusión.*
 >
@@ -1287,7 +1374,7 @@ Volvió a nacer. Y apenas un año después llegaría el tercer golpe.
 
 El 30 de mayo de 1980 nació el primer nieto: **Jaime Izquierdo Córdoba**, hijo de Jaime Eduardo y de Alba Córdoba. En la familia ya había un Jaime, el abuelo, y un Jaimito, el padre. Pero desde ese día, el Jaimito verdadero fue él, y el padre pasó al segundo puesto.
 
-![](manuscrito-imagenes/media/image19.jpg){width="2.8664916885389324in" height="4.921259842519685in"}
+![](manuscrito-imagenes/media/image32.jpeg){width="2.8666666666666667in" height="4.9215277777777775in"}
 
 *Dora con Jaimito, su primer nieto, en 1980.*
 
@@ -1297,7 +1384,7 @@ Creció y se convirtió en la compañía permanente de "los viejos": el conducto
 
 Me consta que mi tía Dora lo amó mucho. Fue su primer nieto, y ella era muy joven. Jaimito la llevaba a todos lados, con mucha paciencia, y nunca le contradecía nada (Magdalena).
 
-![](manuscrito-imagenes/media/image20.jpg){width="2.7682086614173227in" height="4.921259842519685in"}
+![](manuscrito-imagenes/media/image33.jpeg){width="2.7680555555555557in" height="4.9215277777777775in"}
 
 *Dora y Jaime con Jaimito.*
 
@@ -1325,7 +1412,7 @@ Sus nietos la recuerdan en esos años en la finca, en El Refugio: levantándose 
 
 Adriana Alexandra la veía *"invencible, como un roble, que nada la podía doblegar"*.
 
-Entre 2005 y 2008 se le midió a su sueño más grande, el de las orellanas (capítulo 8). Y siguió declamando: cuando la invitaban o la contrataban, o cuando la familia se reunía, se ponía de pie.
+Entre 2005 y 2008 se le midió a su sueño más grande, el de las orellanas (capítulo 9). Y siguió declamando: cuando la invitaban o la contrataban, o cuando la familia se reunía, se ponía de pie.
 
 ## El roble
 
@@ -1349,7 +1436,7 @@ Allí empezó su lucha por vivir.
 
 A los pocos días, Gloria Consuelo les escribió a sus hermanas: *"es el momento de poner a prueba nuestra fe, nuestra hermandad y nuestro amor por el ser que permitió su vida para que nosotros viviéramos... si ella nos ve fortalecidas vamos a superar esto"*.
 
-![](manuscrito-imagenes/media/image21.jpg){width="5.118110236220472in" height="3.839816272965879in"}
+![](manuscrito-imagenes/media/image34.jpeg){width="5.118055555555555in" height="3.839583333333333in"}
 
 *El cumpleaños «de los setenta» que la familia le celebró en Palmira.*
 
@@ -1357,7 +1444,7 @@ En medio de todo, su mamá le había dicho:
 
 *"Mija yo las quiero a todas... las amo profundamente pero Dorita es mi compañerita yo prefiero que ella se venga a estar conmigo"*.
 
-Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 14). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. Y Dorita se quedó. Cuando su mamá entró en la etapa final, rechazó un contrato en Bogotá que ya estaba listo para firmar: *"Este tiempo es de mi mamá"* (capítulo 14). Los últimos meses, mi tía Dora los pasó en la casa de Dorita, en Palmira.
+Dorita, la mayor, su primera hija, y también su amiga, la que guardó con ella el secreto de la casa de Estonia (capítulo 16). Para lo que venía, la mujer que nunca se dejó cuidar pidió tenerla cerca. Y Dorita se quedó. Cuando su mamá entró en la etapa final, rechazó un contrato en Bogotá que ya estaba listo para firmar: *"Este tiempo es de mi mamá"* (capítulo 16). Los últimos meses, mi tía Dora los pasó en la casa de Dorita, en Palmira.
 
 ## La Florida
 
@@ -1369,7 +1456,7 @@ Hablábamos mucho de los sueños, de ir en contra de la corriente. Declamábamos
 
 Una Navidad las invité a Miami, a ella y a mi mamá. Yo vivía en un piso 35, y las saqué al balcón: les daba susto mirar hacia abajo, pero la pasamos increíble.
 
-![](manuscrito-imagenes/media/image57.jpg){width="4.330708661417323in" height="3.248031496062992in"}
+![](manuscrito-imagenes/media/image35.jpeg){width="4.330555555555556in" height="3.247916666666667in"}
 
 *Navidad de 2013 en Miami: mi mamá y mi tía Dora en el balcón del piso 35.*
 
@@ -1409,15 +1496,15 @@ Cuatro horas después pasé a recogerlas, y las dos venían llorando de la risa,
 
 Eso fue épico.
 
-![](manuscrito-imagenes/media/image55.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image36.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *Uno de los últimos cumpleaños que le festejaron sus hijos: sus setenta años, en julio de 2013. Faltó Chelo.*
 
-![](manuscrito-imagenes/media/image56.jpg){width="3.937007874015748in" height="2.952755905511811in"}
+![](manuscrito-imagenes/media/image37.jpeg){width="3.9368055555555554in" height="2.952777777777778in"}
 
 *Mi tía Dora, el día de sus setenta años.*
 
-# Capítulo 13: Su nombre en la biblioteca
+# Capítulo 15: Su nombre en la biblioteca
 
 > *Cuando yo me muera,* *en el sitio donde coloquen* *mi maltratada osamenta,* *que no olviden escribir,* *sobre la fría losa,* *muy claro y en letras negras,* *a manera de epitafio,* *este mensaje que reza:*
 >
@@ -1457,20 +1544,20 @@ Esa noche la coronaron de laurel. Hay fotos de ella con la corona, rodeada de lo
 
 > *"El amor de ustedes mi mejor regalo. Los quiero mucho."*
 
-![](manuscrito-imagenes/media/image32.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+![](manuscrito-imagenes/media/image38.png){width="1.575in" height="1.575in"}
 
 *Escanea el código con la cámara de tu celular para ver en YouTube el video del homenaje del 7 de noviembre de 2014, en el Centro Cultural Guillermo Barney Materón, con la participación de Julio Yao.*\
 https://www.youtube.com/watch?v=9Kbg46TblMo&t=236s
 
 ## "¡Vive Dora, Vive!"
 
-Llevaba ya dos años larguitos en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y ese mismo día José López Ebratt – su yerno - les envió a amigos y familia las fotos del encuentro: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
+Llevaba ya dos años larguitos en tratamiento (ver el capítulo 14). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 17.)* Tres días antes habían estado juntas en Cali, y ese mismo día José López Ebratt – su yerno - les envió a amigos y familia las fotos del encuentro: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
 
-![](manuscrito-imagenes/media/image42.jpg){width="3.411334208223972in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image39.jpeg){width="3.411111111111111in" height="4.7243055555555555in"}
 
 *Dorita, de pie, con Yazmina Jiménez y Dora Alexandra. Cali, septiembre de 2014.*
 
-El 13 de octubre le escribió otro amigo de mi tía y de la familia, Marco Fidel Orozco: *"en estos días admiro tu valentía para asumir con humildad tu destino"*. Y terminaba: *"respira con satisfacción"*. *(También en el capítulo 14b.)*
+El 13 de octubre le escribió otro amigo de mi tía y de la familia, Marco Fidel Orozco: *"en estos días admiro tu valentía para asumir con humildad tu destino"*. Y terminaba: *"respira con satisfacción"*. *(También en el capítulo 17.)*
 
 ## La última palabra
 
@@ -1492,7 +1579,7 @@ Dora Alexandra murió en Palmira el 12 de enero de 2015, de cáncer, en su cama,
 
 La enfermedad había vuelto con fuerza: ya le habían tenido que quitar un riñón, y comprometía varios órganos. En la última cita, el médico le preguntó si sabía lo que le esperaba. *"Sí, doctor. No tengo miedo"*, le dijo. *"Lo único que me duele es dejar a mis hijos"*.
 
-Supo despedirse. Cuando sintió que no volvería a El Refugio, recorrió la finca que tanto amaba, mirando cada espacio, agradeciendo y con tristeza, y se despidió también de Pepa, la guacamaya. Luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Uno o dos días antes de morir, pidió que pasaran todos los que estaban en la casa, uno por uno, para despedirse de cada uno (Karena Ugas, cap. 14).
+Supo despedirse. Cuando sintió que no volvería a El Refugio, recorrió la finca que tanto amaba, mirando cada espacio, agradeciendo y con tristeza, y se despidió también de Pepa, la guacamaya. Luego les dijo a los que estaban con ella: *"¡Estoy lista! Vamos"*. Uno o dos días antes de morir, pidió que pasaran todos los que estaban en la casa, uno por uno, para despedirse de cada uno (Karena Ugas, cap. 16).
 
 El 12 de diciembre de 2014, día en que César habría cumplido cincuenta y dos años, reunió a todos sus hijos en la casa de Dorita, como para despedirse. No quiso morir en diciembre.
 
@@ -1512,7 +1599,7 @@ Tres horas después, murió.
 
 ## La hora
 
-Murió el 12 de enero de 2015, a las 9:20 de la noche, junto a sus hijos; Martha Cecilia y Gloria Consuelo estaban a su lado. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 14.
+Murió el 12 de enero de 2015, a las 9:20 de la noche, junto a sus hijos; Martha Cecilia y Gloria Consuelo estaban a su lado. Sus hijos creen que escogió la fecha y la hora: un 12, como el día en que nació Cesitar, y más o menos a la hora en que, según la autopsia, él había muerto. *"Ella decidió morir el 12"*, dice Martha. Lo cuenta con sus propias palabras en el capítulo 16.
 
 ## Lo que escribió la ciudad
 
@@ -1542,7 +1629,7 @@ El 12 de enero de 2016, al cumplirse un año de su muerte, la familia y los amig
 
 Abajo decía: *"Recordando a la gran Mujer que sembró a su paso vida y amor"*.
 
-![](manuscrito-imagenes/media/image34.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+![](manuscrito-imagenes/media/image40.png){width="1.575in" height="1.575in"}
 
 *Escanea el código con la cámara de tu celular para ver en YouTube el programa especial de La Q Digital dedicado a Dora Alexandra, realizado por José López Ebratt.*\
 https://www.youtube.com/watch?v=yz1OYADhiOc
@@ -1557,7 +1644,7 @@ Ella misma había pedido, en un poema, que sobre su tumba escribieran que esper�
 
 No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 
-# Capítulo 14: La voz de sus hijos
+# Capítulo 16: La voz de sus hijos
 
 > *¡Salud, mi buen amigo!* *Brindemos por la vida,* *porque, pródigo, el amor* *se refugie en nuestros pechos* *y un sendero nos depare de alegría,* *\[…\]* *porque el día llegue en que, con voz segura,* *gritemos al mundo nuestro amor inmenso* *y juntos, tomados de las manos,* *emprendamos un viaje de progreso.*
 >
@@ -1573,7 +1660,7 @@ No tuvo losa. Tuvo una palma. Pero la pregunta sigue ahí.
 
 *26 de septiembre de 1959 a 11 de septiembre de 2024. El mayor. Bohemio, DJ de discos de acetato, padre de Jaimito el nieto, Javier Alejandro, Mónica y de Oscar Eduardo. Sus cenizas están en El Refugio. Aunque en su juventud, sus decisiones sacaron una que otra lágrima a mis tíos, en su madurez decidió regalar a mi tía lo que más la haría feliz: Un título de abogado en la Universidad Santiago de Cali, con tarjeta profesional aprobada y lista para ser usada. Mi tía se sentía la madre más orgullosa y feliz. “Mi hijo mayor es abogado”. Se que se sentía plena y realizada de ver a su hijo profesional, pavoneando su tarjeta de abogado y litigando.*
 
-![](manuscrito-imagenes/media/image22.jpg){width="6.062992125984252in" height="6.634399606299213in"}
+![](manuscrito-imagenes/media/image41.jpeg){width="6.063194444444444in" height="6.634027777777778in"}
 
 *Memorias de Jaime Eduardo: sus discos de acetato.*
 
@@ -1663,7 +1750,7 @@ A los días me pidió que la acompañara a Zamorano por unas máquinas, y estand
 
 *12 de diciembre de 1962 a 20 de septiembre de 1995. El cuarto. El único que heredó el escenario: cantante y guitarrista de mariachi y música para planchar. Sus cenizas fueron las primeras en llegar a El Refugio.*
 
-![](manuscrito-imagenes/media/image23.jpg){width="4.724409448818897in" height="2.9396325459317585in"}
+![](manuscrito-imagenes/media/image42.jpeg){width="4.7243055555555555in" height="2.939583333333333in"}
 
 *Cesitar con su mariachi, hacia 1994.*
 
@@ -1873,11 +1960,11 @@ Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad d
 
 *19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa hacia diciembre de 1975, con unos ocho años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
 
-![](manuscrito-imagenes/media/image47.jpg){width="5.511811023622047in" height="3.1003937007874014in"}
+![](manuscrito-imagenes/media/image43.jpeg){width="5.511805555555555in" height="3.1006944444444446in"}
 
 *El encuentro de los hermanos en Cartagena, frente al mar, al atardecer.*
 
-![](manuscrito-imagenes/media/image48.jpg){width="3.241278433945757in" height="4.330708661417323in"}
+![](manuscrito-imagenes/media/image44.jpeg){width="3.2416666666666667in" height="4.330555555555556in"}
 
 *El encuentro de hermanos en Cartagena. Arriba: Martha, Luis Carlos, Dorita, Chelo y Jaimito; abajo: la Chiqui, Magdalena y Nanchito. Los ocho hermanos que quedaban, juntos.*
 
@@ -1917,9 +2004,9 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 *Ella brindó una vez por el amor, "sola". Aquí brindan ellos.*
 
-# Capítulo 14b: La voz de sus amigos
+# Capítulo 17: La voz de sus amigos
 
-## Entrada
+## Entrada {#entrada}
 
 *Dos amigos de fuera le escribieron. Uno desde Panamá, donde ella llevó el duelo de enero en un disco; otra desde Maracaibo, donde enseñó teatro. Aquí van sus cartas, tal como las escribieron.*
 
@@ -1927,7 +2014,7 @@ Gracias, familia. Los amo con locura. Gracias por ser mi familia. ¿Qué más pu
 
 *Poeta panameño. Conoció a Dora Alexandra en septiembre de 1972, cuando ella llegó a Panamá con una carta de Jorge Artel. De esa amistad salieron el* Canto a Camilo Torres *y el disco* Lloras, Panamá querida. *Fue su amigo durante cuarenta y dos años, y estuvo con ella en el homenaje de la biblioteca y en sus últimos días.*
 
-![](manuscrito-imagenes/media/image24.jpg){width="3.690944881889764in" height="4.921259842519685in"}
+![](manuscrito-imagenes/media/image45.jpeg){width="3.6909722222222223in" height="4.9215277777777775in"}
 
 *Dora Alexandra y Julio Yao.*
 
@@ -2037,19 +2124,31 @@ Dora Alexandra, que llevó la causa panameña a la gran Patria Bolivariana, fall
 
 (1) No te conocí, Camilo/ sacerdote guerrillero/ pero me lanzo al sendero/ que desbrozaba tu filo./ No fue mi sueño tranquilo/ desde que miré tu suerte,/ y al acercarme y al verte/ como a un Jesús fusilado,/ de ti me vi uniformado/ y no le temí a la muerte.
 
-(2) No fuiste en vida mi amigo,/ cura revolucionario./ De tu glorioso calvario/ el fusil llevo conmigo./ ¡Duros contra el enemigo/ emprenderemos la lucha!/ Camilo Torres, escucha/ lo que el pueblo te promete:/ que por librarnos del foete/ la sangre no será mucha.
+```{=html}
+<!-- -->
+```
+(1) No fuiste en vida mi amigo,/ cura revolucionario./ De tu glorioso calvario/ el fusil llevo conmigo./ ¡Duros contra el enemigo/ emprenderemos la lucha!/ Camilo Torres, escucha/ lo que el pueblo te promete:/ que por librarnos del foete/ la sangre no será mucha.
 
-(3) Tu sangre abona la tierra/ y atemoriza a soldados./ ¡Mil por ti multiplicados/ subiremos a la sierra!/ Tu sangre-semilla encierra/ la esperanza del mañana;/ Camilo Torres, entraña/ de Colombia escarnecida:/ al igual que tú la vida/ jugamos en la montaña.
+```{=html}
+<!-- -->
+```
+(1) Tu sangre abona la tierra/ y atemoriza a soldados./ ¡Mil por ti multiplicados/ subiremos a la sierra!/ Tu sangre-semilla encierra/ la esperanza del mañana;/ Camilo Torres, entraña/ de Colombia escarnecida:/ al igual que tú la vida/ jugamos en la montaña.
 
-(4) ¡Qué más da perder la vida/ trozados por la metralla/ si por doquiera se halla/ la muerte bien repartida!/ El hambre es perenne herida/ que mata angustiosamente;/ es la metralla silente/ de la social estructura/ que lleva a la sepultura/ no menos rápidamente.
+```{=html}
+<!-- -->
+```
+(1) ¡Qué más da perder la vida/ trozados por la metralla/ si por doquiera se halla/ la muerte bien repartida!/ El hambre es perenne herida/ que mata angustiosamente;/ es la metralla silente/ de la social estructura/ que lleva a la sepultura/ no menos rápidamente.
 
-(5) Por eso, rebelde y fiera,/ ya la masa se levanta,/ lucha, muere, vive y canta/ al calor de tu bandera./ Cual reto en la cordillera/ flamea tu pabellón,/ Camilo, revolución/de la América explotada/ que avanza como una oleada/ hacia la liberación.
+```{=html}
+<!-- -->
+```
+(1) Por eso, rebelde y fiera,/ ya la masa se levanta,/ lucha, muere, vive y canta/ al calor de tu bandera./ Cual reto en la cordillera/ flamea tu pabellón,/ Camilo, revolución/de la América explotada/ que avanza como una oleada/ hacia la liberación.
 
 Panamá, febrero 1966 y septiembre de 1972.
 
 ## II. Yazmina Jiménez
 
-*Dramaturga venezolana, de Maracaibo, primera actriz y fundadora del grupo Mampara y exdirectora de la Escuela Inés Laredo del Zulia, amiga de Dora desde hacía muchos años. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 6). Le escribió esta carta en septiembre de 2014, en Cali, adonde vino a acompañarla unos días, cuando Dora ya estaba enferma. Siete semanas después habló en el homenaje de la biblioteca, en Palmira. Cuatro meses después, Dora murió.*
+*Dramaturga venezolana, de Maracaibo, primera actriz y fundadora del grupo Mampara y exdirectora de la Escuela Inés Laredo del Zulia, amiga de Dora desde hacía muchos años. Es la misma Yazmina que maneja la moto en la foto frente a la casa de la esquina (cap. 7). Le escribió esta carta en septiembre de 2014, en Cali, adonde vino a acompañarla unos días, cuando Dora ya estaba enferma. Siete semanas después habló en el homenaje de la biblioteca, en Palmira. Cuatro meses después, Dora murió.*
 
 Cali , Colombia , 18 de Septiembre de 2014.
 
@@ -2081,17 +2180,17 @@ Maracaibo -Venezuela
 
 Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, una gran artista, una gran persona y una gran mujer. Sos una mama grande; abarcas la extensa historia de amor por tu familia; tu fantasía de guardar contra natura todos tus hijos en tu seno, logró que ellos te lleven en lo más profundo de sus corazones, atados por la admiración de tu tesón con tus proyectos. Eres una gran artista: Siempre me asombras con el alcance de tus manos, la plasticidad, la fuerza, la determinación para moldear tus decisiones y obras; más me maravilla el juego de tu palabra; disfrutas de llevarla a todos los rincones de la condición humana. Eres una gran persona; en estos días admiro tu valentía para asumir con humildad tu destino; he aprendido mucho de vos; nos das "sopa y seco" con tu capacidad para asumirte en comprensión y esperanza; fluyes atendiendo a la conciencia de este turbulento momento con ejemplar claridad y aceptación buscando la paz del amor por encima del dolor. Eres una mujer muy grande, no dejas de crear, de cuidar y de animar a los tuyos, a la naturaleza que te rodea, a los que llegan a tu puerta, pero sobre todo eres una gran mujer porque te mantienes hermosa, atractiva, poseedora desde tu espíritu femenino. Le diste continuidad al compromiso con tu compañero de proyecto de vida y lograste la mayor parte de las metas que se trazaron juntos, me lo imagino orgulloso de ti.. Serán eternos sus amores.. Tus logros que son voluminosos; todo ello como tus pecados, tus desaciertos o tus equivocaciones es escuela rica de aprendizajes para quienes hemos decidido aprender de ti. Te siento tranquila porque haz sembrado más de un árbol, haz entregado hijos al servicio de la obra creadora y haz escrito en abundancia para dignificar tu alma. Te amo mi gran amiga de causas nobles y soberbias convicciones, respira con satisfacción. Marco Fidel.
 
-# Capítulo 15: Mi yaya. 19 nietos y 6 bisnietos
+# Capítulo 18: Mi yaya. 19 nietos y 6 bisnietos
 
 > *En mi hermosa Colombia de extensas dimensiones* *siempre habrá un lugar para el viajero errante,* *\[…\]* *Y si no quieres mirar tanta injusticia,* *ve y dona tu pupila en cualquier banco;* *así harás que una parte de tu cuerpo* *logre sobrevivir por muchos años.*
 >
 > **Dora Alexandra** (firmado "Yajaira"), *Mi hermosa Colombia*
 
-## Entrada
+## Entrada {#entrada-1}
 
 *Sus nietos mayores le decían* **"Mi yaya"**. *Fueron diecinueve: diecisiete de sus ocho hijos, contando a Migue, el hijo de crianza de Carlitos, y dos de la Chiqui. Alcanzó a conocer a dos bisnietos. Hoy son seis.*
 
-![](manuscrito-imagenes/media/image26.jpg){width="5.019685039370079in" height="6.692913385826771in"}
+![](manuscrito-imagenes/media/image46.jpeg){width="5.019444444444445in" height="6.6930555555555555in"}
 
 *El árbol de la familia Izquierdo Pinto.*
 
@@ -2099,7 +2198,7 @@ Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, un
 
 *Algunos crecieron en la casa de la esquina, entre "los peludos" del abuelo Jaime. Otros llegaban de vacaciones. A uno lo crió como a un hijo.*
 
-![](manuscrito-imagenes/media/image25.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image47.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *Un fin de semana cualquiera: Dora, Dorita, Catalina, Martica, la abuela Dora y Magdalena.*
 
@@ -2127,7 +2226,7 @@ Mi gran amiga de causas nobles y soberbias convicciones. Sos una mama grande, un
 
 ## Jaimito, el primero
 
-*30 de mayo de 1980 a 24 de junio de 2005. El primer nieto. Lo criaron mis tíos Dora y Jaime como a un hijo menor; fue su conductor, su compañía y su alcahuete. Su historia está en el capítulo 12.*
+*30 de mayo de 1980 a 24 de junio de 2005. El primer nieto. Lo criaron mis tíos Dora y Jaime como a un hijo menor; fue su conductor, su compañía y su alcahuete. Su historia está en el capítulo 14.*
 
 ## Adriana Alexandra
 
@@ -2169,7 +2268,7 @@ Hablar de mi abuela no es fácil para mí porque siento que es una sombra que se
 
 Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Y ante su incrédula aprobación, yo me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación y me gané el segundo puesto con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
 
-![](manuscrito-imagenes/media/image53.jpg){width="2.951298118985127in" height="4.330708661417323in"}
+![](manuscrito-imagenes/media/image48.jpeg){width="2.951388888888889in" height="4.330555555555556in"}
 
 *María Catalina declama, en una reunión familiar, el poema que escribió en la libreta que le regaló su abuela.*
 
@@ -2179,11 +2278,17 @@ Mi fiesta de 15 años. Este fue el vestido de cambio de mis 15. Me lo confeccion
 
 Fuimos las dos a un almacén de telas unos dos meses antes porque mi abuela me dijo que su regalo para mí iba a ser el vestido de cambio con el diseño que yo eligiera. Yo le mostré uno de una revista de moda y ella al fin me hizo el que ella quiso. Porque dijo que el que yo quería me iba a quedar feo para mis facciones.
 
-*\[Foto F81, la foto oficial: María Catalina con el vestido inicial, naranja, con sus dos abuelas: a la izquierda, Martha Chica de Roldán, la mamá de su papá; a la derecha, de blanco, su abuela Dora.\]*
+![](manuscrito-imagenes/media/image49.jpeg){width="5.118055555555555in" height="3.5430555555555556in"}
 
-*\[Foto F80: la abuela Dora, de blanco y con el micrófono, da el discurso de los 15. A su lado, María Catalina, de naranja. Detrás de ella, sus papás, Magdalena y Luis Carlos; al lado de la abuela, de corbata, el tío Nanchito con su esposa, Adriana; adelante, de blanco, Moniquita.\]*
+*La foto oficial de los quince: María Catalina, con el vestido inicial, naranja, entre sus dos abuelas: a la izquierda, Martha Chica de Roldán, la mamá de su papá; a la derecha, de blanco, su abuela Dora.*
 
-*\[Foto F79: María Catalina, de verde limón, con sus primas, en sus quince años, en 2010.\]*
+![](manuscrito-imagenes/media/image50.jpeg){width="5.118055555555555in" height="3.6847222222222222in"}
+
+*La abuela Dora, de blanco y con el micrófono, da el discurso de los quince. A su lado, María Catalina, de naranja. Detrás de ella, sus papás, Magdalena y Luis Carlos; al lado de la abuela, de corbata, el tío Nanchito con su esposa, Adriana; adelante, de blanco, Moniquita.*
+
+![](manuscrito-imagenes/media/image51.jpeg){width="4.7243055555555555in" height="3.03125in"}
+
+*María Catalina, de verde limón, con el vestido de cambio que le hizo su abuela, con sus primas, en sus quince años, en 2010.*
 
 ## Dianita Sandoval
 
@@ -2239,7 +2344,7 @@ Alcanzó a conocer a dos bisnietos: **Nicolle** y **Alejandro**, los hijos de Ja
 
 Al final logramos algo que pocas familias alcanzan: reunir cinco generaciones. Muchas veces, en las navidades, en los fines de año y en los cumpleaños, estuvimos todos en la misma casa: la abuela Dora, Doralice; mi tía Dora; sus hijos, con sus esposas y sus esposos; sus nietos, y los primeros bisnietos. Doralice, que de niña no tuvo a su madre cerca, vivió para conocer a su tataranieta Nicolle.
 
-![](manuscrito-imagenes/media/image51.jpg){width="3.5570866141732282in" height="5.118110236220472in"}
+![](manuscrito-imagenes/media/image52.jpeg){width="3.5569444444444445in" height="5.118055555555555in"}
 
 *Cinco generaciones. Sentada, la abuela Dora (Doralice Ramírez); de pie, mi tía Dora y Alba, la primera esposa de Jaime Eduardo; Mónica, la hija de Alba y Jaime Eduardo, con su sobrina Nicolle, la hija de Javier Alejandro.*
 
@@ -2247,11 +2352,11 @@ A Paulina, "Pau", su tía abuela Magdalena la describe así: *"una niña brillan
 
 Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. Nunca oyó su voz ni la vio declamar. Pero cuando va a El Refugio, riega la palma, pero esto lo contaré en detalle al final de esta hermosa historia.
 
-# Capítulo 16: Su obra
+# Capítulo 19: Su obra
 
 *Escribió durante décadas, en cuadernos, a máquina, en hojas que firmaba "Dora Alexandra" o "Yajaira". Publicó dos poemarios, "Un grito liberado" (1984) y "Desde mi propio corazón", y gran parte de su obra quedó en hojas sueltas que la familia guardó.* *Esto es lo que hemos podido reunir. No está todo. Pero aquí está su voz cuando no la estaba prestando a otros poetas: la de la niña del mar, la mujer que amaba sin pedir permiso, la poeta que denunciaba y la madre que se quedó en silencio.*
 
-## I. Raíces y mar
+## I. Raíces y mar 
 
 ### Mi raza
 
@@ -2382,7 +2487,7 @@ Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. N
 > las quejas, que en esos barcos,\
 > escribí con tinta negra.
 
-![](manuscrito-imagenes/media/image33.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image53.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* Barquitos de papel*.*\
 https://www.youtube.com/watch?v=AkfKpvcxv0U
@@ -2408,7 +2513,7 @@ https://www.youtube.com/watch?v=AkfKpvcxv0U
 > el sentimiento, y mi rostro verás…\
 > ¡como un fantasma!
 
-## II. Brindemos por la vida
+## II. Brindemos por la vida 
 
 ### No empañes
 
@@ -2439,7 +2544,7 @@ https://www.youtube.com/watch?v=AkfKpvcxv0U
 > que, por pertenecer a este tronco caminante,\
 > se han manchado a lo largo de este viaje.
 
-![](manuscrito-imagenes/media/image44.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image54.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* No empañes*.*\
 https://www.youtube.com/watch?v=GvBAyWQGfJo
@@ -2606,7 +2711,7 @@ https://www.youtube.com/watch?v=GvBAyWQGfJo
 > y vamos juntos a iniciar, mañana,\
 > un largo viaje por la vida.
 
-## III. Un grito liberado
+## III. Un grito liberado 
 
 ### Libertad
 
@@ -3025,12 +3130,12 @@ https://www.youtube.com/watch?v=GvBAyWQGfJo
 > Tiene rota la cuerda de los sueños…\
 > y mudo el tic-tac de nuestro canto.
 
-![](manuscrito-imagenes/media/image35.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image55.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* Quién*.*\
 https://www.youtube.com/watch?v=48vYkp96eTg
 
-## IV. Inventario de un corazón
+## IV. Inventario de un corazón 
 
 ### Poema de ausencia
 
@@ -3159,7 +3264,7 @@ https://www.youtube.com/watch?v=48vYkp96eTg
 > por qué la paz es patrimonio\
 > de quienes todo lo tienen
 
-## V. Heme aquí
+## V. Heme aquí 
 
 ### Mujer
 
@@ -3198,7 +3303,7 @@ https://www.youtube.com/watch?v=48vYkp96eTg
 > de toda culpa,\
 > ¡yo te absuelvo!
 
-### Heme aquí
+### Heme aquí {#heme-aquí}
 
 > Heme aquí,\
 > tendida sobre el lecho,\
@@ -3232,12 +3337,12 @@ https://www.youtube.com/watch?v=48vYkp96eTg
 > Levanta luego mi exangüe anatomía\
 > y ofréndala a tu Dios en holocausto.
 
-![](manuscrito-imagenes/media/image38.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image56.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para ver a Dora Alexandra declamar varios de sus poemas, entre ellos* Heme aquí*.*\
 https://www.youtube.com/watch?v=JltbezmHSGo&t=279s
 
-## Cierre
+## Cierre 
 
 ### Mini poema
 
@@ -3255,13 +3360,13 @@ https://www.youtube.com/watch?v=JltbezmHSGo&t=279s
 > para no despertar de manera tan frecuente\
 > y con la misma frecuencia estar llorando.
 
-# Capítulo 16b: Su voz. Los poemas que la gente asociaba con ella
+# Capítulo 20: Su voz. Los poemas que la gente asociaba con ella
 
-## Entrada
+## Entrada {#entrada-2}
 
 *No los escribió ella, pero eran suyos de otra manera.*
 
-![](manuscrito-imagenes/media/image27.jpg){width="3.7808759842519684in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image57.jpeg){width="3.7805555555555554in" height="4.7243055555555555in"}
 
 *Dora Alexandra en recital.*
 
@@ -3301,7 +3406,7 @@ Poeta y letrista de la copla española, del trío Quintero, León y Quiroga, aut
 
 **Cómo lo decía Dora Alexandra.** Se apropiaba del papel, ella en sí misma se convertía en esa viuda palpitante de deseo, lujuriosa y liberada. Era monumental su transformación, su tono de voz, su histrionismo, que lograba llevarte al lugar, ponerte en contexto y hasta tomar partido por la protagonista.
 
-![](manuscrito-imagenes/media/image37.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image58.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para ver a Dora Alexandra declamar el* Romance de la viuda enamorada *en CNC Noticias.*\
 https://www.youtube.com/watch?v=8fCjhgG6uKM
@@ -3346,7 +3451,7 @@ Poeta, abogado y político venezolano, que conoció la cárcel y el exilio. Es u
 
 **Cómo lo decía Dora Alexandra.** Lo decía la mujer de Jaime Izquierdo, madre de ocho hijos de piel morena. Hacia 2008 lo grabó con su hija Dorita en un montaje cantodeclamado, en el CD *Entre el corazón y la piel*: Dorita cantaba y ella declamaba. El formato lo creó José López, el esposo de Dorita. Al final, cuando yo la escuchaba clamando por que los angelitos negros estuviesen en los cuadros de los santos, imaginaba que ella clamaba también por los suyos – que aunque no eran negros – tenían sangre afrodescendiente, sangre negra, aguerrida y recia. Como la del tío Jaime, como la que llevan en parte sus hijos, sus nietos y sus bisnietos.
 
-![](manuscrito-imagenes/media/image36.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image59.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para escuchar* Angelitos negros*, cantada por Dorita y declamada por Dora Alexandra.*\
 https://www.youtube.com/watch?v=BMmUInkOEqY
@@ -3361,7 +3466,7 @@ Ignacio Sánchez Mejías era un torero sevillano. También escribía teatro, y e
 
 **Cómo lo decía Dora Alexandra.** Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973: fue el primero de los once del programa (capítulo 4). Cuarenta años después, hacia 2013, dos años antes de morir, lo grabó en Palmira, en el estudio de su nieto Javier Alejandro, junto con su poema *No empañes*. Ella se transformaba: se convertía en lo que declamaba. Parecía que Ignacio fuera su hijo o alguien de su familia, que lo hubiera conocido de toda la vida; lo sufría, y te metía en la situación. Yo podía ver a Ignacio tendido en la arena, lleno de sangre, y hasta se me aguaban los ojos. Ella lograba que quien la escuchara llorara con ella si el poema era triste, o riera a carcajadas si era jocoso.
 
-![](manuscrito-imagenes/media/image46.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+![](manuscrito-imagenes/media/image60.png){width="1.3777777777777778in" height="1.3777777777777778in"}
 
 *Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* La sangre derramada*, de Federico García Lorca.*\
 https://www.youtube.com/watch?v=JBsy6sYJAwM
@@ -3384,13 +3489,13 @@ En Los Ceibos, un corregimiento de El Cerrito, a media hora de Palmira y cerca d
 
 Allí, con sus propias manos y con unos pocos obreros, levantó muros de piedra de río, hizo un puente, una piscina y una casa. Le puso **El Refugio**. Lo quería para ella: para pasar allí sus últimos años, con su café de madrugada, sus botas negras y su guacamaya, su “Viejo”, sus hijos, nietos, bisnietos y los colados – me incluyo con todo y mis dos hijos.
 
-![](manuscrito-imagenes/media/image28.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image61.jpeg){width="5.118055555555555in" height="3.838888888888889in"}
 
 *El jardín de El Refugio.*
 
 Después compró la loma de al lado. La aplanó con un buldócer que manejaba ella misma y la repartió: un lote para cada hijo, y lo demás, barato, para los familiares y los amigos. Me incluyo en esa repartición. Me vendió un terreno, que también era un barranco, y yo, como ella, lo transformé en una finquita hermosa, adonde iba todos los fines de semana. Desde allí se veía todo el Valle del Cauca, y pasábamos noches maravillosas. El barranco era su refugio; la loma era su manera de tener a la familia junta.
 
-![](manuscrito-imagenes/media/image52.jpg){width="3.1627296587926508in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image62.jpeg){width="3.1625in" height="4.7243055555555555in"}
 
 *Mi lote en la loma, con la casa en construcción. Me acompaña mi amiga Andrea Triana.*
 
@@ -3426,7 +3531,7 @@ La familia sigue subiendo a El Refugio. Llegan los hijos, los nietos y los bisni
 
 Pero cuando va a El Refugio, toma una regadera y riega la palma.
 
-![](manuscrito-imagenes/media/image29.jpg){width="2.124721128608924in" height="4.724409448818897in"}
+![](manuscrito-imagenes/media/image63.jpeg){width="2.125in" height="4.7243055555555555in"}
 
 *Alaia regando la palma.*
 
@@ -3434,7 +3539,7 @@ Una de sus nietas, María Catalina, escribió una vez, en sexto grado, en una li
 
 Alaia todavía no lo sabe, pero lo que riega es ese parasol. El fresco sigue llegando.
 
-## Heme aquí
+## Heme aquí {#heme-aquí-1}
 
 Dora Alexandra quería morirse soñando con un inmenso amor, para no despertar llorando.
 

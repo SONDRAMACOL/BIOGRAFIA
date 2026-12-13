@@ -92,7 +92,7 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/cinco-generaciones.jpg` | Doralice, Dora, Alba, Mónica y Nicolle | Cap. 15, «Los bisnietos», con párrafo nuevo de las cinco generaciones |
 | `fotos/drive/finquita-sondra-loma_mejorada.jpg` | El lote de Sondra en la loma, con su amiga Andrea Triana | Epílogo, «El barranco», con frase nueva sobre la finquita |
 | `fotos/drive/catalina-declamando_mejorada.jpg` | María Catalina declamando su poema en una reunión familiar (corrección de color y ruido, sin IA) | Cap. 15, sección de María Catalina |
-| `fotos/drive/cumple-nelly-2006_mejorada.jpg` | Cumpleaños de Nelita, Palmira, 2006; detrás de la abuela, el tío Richard Ernesto | Prólogo, «Mi tía» |
+| `fotos/drive/cumple-nelly-2006_mejorada.jpg` | Cumpleaños de Nelita, Palmira, 2006 | Prólogo, «Mi tía» |
 | `fotos/drive/cumple-70-con-sus-hijos_mejorada.jpg` | Sus setenta años (velas «70»), con sus hijos; faltó Chelo. Julio de 2013; pie: «uno de los últimos cumpleaños que le festejaron sus hijos» (decisión de Sondra, 13-dic-2026) | Final del cap. 12 |
 | `fotos/drive/cumple-70-dora_mejorada.jpg` | La tía el día de sus setenta años | Final del cap. 12 |
 | `fotos/drive/miami-navidad-2013-balcon_mejorada.jpg` | Nelita y la tía en el balcón del piso 35, Miami, Navidad de 2013 | Cap. 12, «La Florida», con frase nueva |
