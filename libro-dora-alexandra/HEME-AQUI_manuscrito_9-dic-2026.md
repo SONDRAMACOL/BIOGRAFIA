@@ -1730,7 +1730,7 @@ Ella decidió morir el 12. Era el día en que Cesitar nació un 12 - pero en dic
 
 Esta anécdota mezcla generosidad, humor y espontaneidad, y sus protagonistas son José Hugo, mi esposo, y Mamita, mi mamá.
 
-Una vez, compartiendo con unos amigos, José Hugo contó que iba a ir a un congreso en Cuba. Mamita, emocionada, dijo que le encantaría conocer ese país. Entonces José Hugo le preguntó:
+Una vez, hacia 1993, compartiendo con unos amigos, José Hugo contó que iba a ir a un congreso en Cuba. Mamita, emocionada, dijo que le encantaría conocer ese país. Entonces José Hugo le preguntó:
 
 —¿Quiere ir, suegra?
 

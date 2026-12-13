@@ -1,6 +1,6 @@
 # Anécdota de Martha: «José Hugo y Mamita: un viaje a Cuba»
 
-Recibida el 13-dic-2026 (captura de imagen: `anecdota-Martha_jose-hugo-y-mamita-cuba.jpg`). Mamita = Dora (confirmado por Sondra). Insertada en el cap. 14, sección de Martha, al final. Pendiente opcional: año del viaje.
+Recibida el 13-dic-2026 (captura de imagen: `anecdota-Martha_jose-hugo-y-mamita-cuba.jpg`). Mamita = Dora (confirmado por Sondra). Insertada en el cap. 14, sección de Martha, al final. Año: hacia 1993 (Sondra).
 
 ## Texto original
 
