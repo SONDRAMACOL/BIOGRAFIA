@@ -2280,6 +2280,11 @@ Una de las que no la conoció es **Alaia**, hija de Luisa y nieta de Carlitos. N
 > las quejas, que en esos barcos,\
 > escribí con tinta negra.
 
+![](manuscrito-imagenes/media/image33.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* Barquitos de papel*.*\
+https://www.youtube.com/watch?v=AkfKpvcxv0U
+
 ### "De un amarillento papel"
 
 > De un amarillento papel,\
