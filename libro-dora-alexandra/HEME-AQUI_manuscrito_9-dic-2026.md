@@ -774,6 +774,10 @@ Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su
 
 En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió a vivir en Colombia; solo regresaba de vacaciones.
 
+![](manuscrito-imagenes/media/image45.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+
+*Gloria Consuelo, Dora Alexandra y Dorita, en casa de Gloria Consuelo, en Panamá.*
+
 Y yo, Sondra, pasé allí la dieta de mi primer hijo, en 1995. Todos en la familia y algunos otros colados, tuvimos que ver directa o indirectamente con la casa de la esquina.
 
 ## Cómo era por dentro
@@ -2360,6 +2364,11 @@ https://www.youtube.com/watch?v=AkfKpvcxv0U
 > que, por pertenecer a este tronco caminante,\
 > se han manchado a lo largo de este viaje.
 
+![](manuscrito-imagenes/media/image44.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* No empañes*.*\
+https://www.youtube.com/watch?v=GvBAyWQGfJo
+
 ### El amor
 
 > ¡El amor! ¡Qué frase tan simple y tan compleja!\
@@ -3276,6 +3285,11 @@ https://www.youtube.com/watch?v=BMmUInkOEqY
 Ignacio Sánchez Mejías era un torero sevillano. También escribía teatro, y era amigo de los poetas de la Generación del 27. El 11 de agosto de 1934, un toro lo corneó en la plaza de Manzanares, en Ciudad Real, y murió dos días después en Madrid. García Lorca le escribió una elegía en cuatro partes: «La cogida y la muerte», «La sangre derramada», «Cuerpo presente» y «Alma ausente». En la segunda, el poeta se niega a mirar la sangre del amigo sobre la arena. Dos años después, en 1936, también mataron a Lorca.
 
 **Cómo lo decía Dora Alexandra.** Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973: fue el primero de los once del programa (capítulo 4). Cuarenta años después, hacia 2013, dos años antes de morir, lo grabó en Palmira, en el estudio de su nieto Javier Alejandro, junto con su poema *No empañes*. Ella se transformaba: se convertía en lo que declamaba. Parecía que Ignacio fuera su hijo o alguien de su familia, que lo hubiera conocido de toda la vida; lo sufría, y te metía en la situación. Yo podía ver a Ignacio tendido en la arena, lleno de sangre, y hasta se me aguaban los ojos. Ella lograba que quien la escuchara llorara con ella si el poema era triste, o riera a carcajadas si era jocoso.
+
+![](manuscrito-imagenes/media/image46.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* La sangre derramada*, de Federico García Lorca.*\
+https://www.youtube.com/watch?v=JBsy6sYJAwM
 
 ## Otras voces que prestó
 

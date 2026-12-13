@@ -1,6 +1,8 @@
 # Videos de homenaje a Dora Alexandra: textos para YouTube
 
-**Estado:** borradores creados en Buffer el 13-dic-2026 (mismo texto de este archivo); borrador, pendiente de la aprobación de Sondra. No se publica nada sin su visto bueno.
+**Publicados en YouTube** (13-dic-2026): No empañes https://www.youtube.com/watch?v=GvBAyWQGfJo · La sangre derramada https://www.youtube.com/watch?v=JBsy6sYJAwM. QR insertados en el manuscrito (cap. 16 y cap. 16b).
+
+**Estado anterior:** borradores creados en Buffer el 13-dic-2026 (mismo texto de este archivo); borrador, pendiente de la aprobación de Sondra. No se publica nada sin su visto bueno.
 **Canal:** LA ABOGADA DE HIERRO (YouTube, vía Buffer).
 **Formato:** 1920×1080, video normal (no Short). *La sangre derramada* dura más de 3 minutos, así que no puede subirse como Short.
 **Categoría sugerida:** Personas y blogs (22).
