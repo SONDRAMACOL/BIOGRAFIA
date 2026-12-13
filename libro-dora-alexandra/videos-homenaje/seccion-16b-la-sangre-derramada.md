@@ -1,3 +1,5 @@
+> **Ya insertada en el manuscrito** el 13-dic-2026, con el programa de 1973 y el recuerdo de Sondra sobre la grabación. Solo falta el código QR.
+
 # Borrador: nueva sección del capítulo 16b
 
 **Ubicación:** después de «7. Píntame angelitos negros» y antes de «Otras voces que prestó».

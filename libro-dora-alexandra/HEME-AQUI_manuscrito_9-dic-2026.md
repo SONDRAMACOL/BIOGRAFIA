@@ -3275,7 +3275,7 @@ https://www.youtube.com/watch?v=BMmUInkOEqY
 
 Ignacio Sánchez Mejías era un torero sevillano. También escribía teatro, y era amigo de los poetas de la Generación del 27. El 11 de agosto de 1934, un toro lo corneó en la plaza de Manzanares, en Ciudad Real, y murió dos días después en Madrid. García Lorca le escribió una elegía en cuatro partes: «La cogida y la muerte», «La sangre derramada», «Cuerpo presente» y «Alma ausente». En la segunda, el poeta se niega a mirar la sangre del amigo sobre la arena. Dos años después, en 1936, también mataron a Lorca.
 
-**Cómo lo decía Dora Alexandra.** Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973: fue el primero de los once del programa (capítulo 4). Hoy se puede escuchar en su voz.
+**Cómo lo decía Dora Alexandra.** Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973: fue el primero de los once del programa (capítulo 4). Cuarenta años después, hacia 2013, dos años antes de morir, lo grabó en Palmira, en el estudio de su nieto Javier Alejandro, junto con su poema *No empañes*. Ella se transformaba: se convertía en lo que declamaba. Parecía que Ignacio fuera su hijo o alguien de su familia, que lo hubiera conocido de toda la vida; lo sufría, y te metía en la situación. Yo podía ver a Ignacio tendido en la arena, lleno de sangre, y hasta se me aguaban los ojos. Ella lograba que quien la escuchara llorara con ella si el poema era triste, o riera a carcajadas si era jocoso.
 
 ## Otras voces que prestó
 

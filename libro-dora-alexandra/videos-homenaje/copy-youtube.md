@@ -1,6 +1,6 @@
 # Videos de homenaje a Dora Alexandra: textos para YouTube
 
-**Estado:** borrador, pendiente de la aprobación de Sondra. No se publica nada sin su visto bueno.
+**Estado:** borradores creados en Buffer el 13-dic-2026 (mismo texto de este archivo); borrador, pendiente de la aprobación de Sondra. No se publica nada sin su visto bueno.
 **Canal:** LA ABOGADA DE HIERRO (YouTube, vía Buffer).
 **Formato:** 1920×1080, video normal (no Short). *La sangre derramada* dura más de 3 minutos, así que no puede subirse como Short.
 **Categoría sugerida:** Personas y blogs (22).
@@ -17,7 +17,9 @@ No empañes · Poema y voz de Dora Alexandra (1943–2015) | Homenaje
 
 > «No empañes / la infinita transparencia de tu alma…»
 
-Esta es la voz de mi tía, **Dora Alexandra**, Dora Pinto Ramírez (Rovira, Tolima, 1943 – Cali, 2015). Poeta y declamadora, llevó la poesía a escenarios de Colombia, Panamá, Venezuela y medio continente. Aquí declama *No empañes*, un poema escrito por ella.
+Esta es la voz de mi tía, **Dora Alexandra**, Dora Pinto Ramírez (Rovira, Tolima, 1943 – Cali, 2015). Poeta y declamadora, llevó la poesía a escenarios de Colombia, Panamá, Venezuela y medio continente. Aquí declama *No empañes*, un poema escrito por ella. Lo grabó en Palmira, en el estudio de su nieto Javier Alejandro, dos años antes de morir.
+
+Ella se transformaba: se convertía en lo que declamaba. Lograba que quien la escuchara llorara con ella si el poema era triste, o riera a carcajadas si era jocoso.
 
 Hoy la escucho otra vez, y me cuesta creer que ya no esté. Su voz sigue aquí, intacta, y por eso la comparto: para que quien no la conoció la oiga, y para que quien la quiso la vuelva a sentir cerca.
 
@@ -27,7 +29,7 @@ Con amor y gratitud,
 Sondra Macollins, su sobrina
 
 ---
-🎙️ Poema y voz: Dora Alexandra (Dora Pinto Ramírez)
+🎙️ Poema y voz: Dora Alexandra (Dora Pinto Ramírez). Grabación: estudio de Javier Alejandro Izquierdo, Palmira.
 📷 Fotografías: archivo familiar. Algunas fueron restauradas digitalmente (con ayuda de IA) para recuperar fotos antiguas dañadas; no se alteró su rostro.
 🎬 Montaje: homenaje familiar, sin fines comerciales.
 
@@ -46,11 +48,11 @@ La sangre derramada · García Lorca en la voz de Dora Alexandra | Homenaje
 
 > «¡Que no quiero verla!»
 
-Mi tía, **Dora Alexandra**, Dora Pinto Ramírez (Rovira, Tolima, 1943 – Cali, 2015), declama *La sangre derramada*, la segunda parte del **«Llanto por Ignacio Sánchez Mejías»** de **Federico García Lorca**.
+Mi tía, **Dora Alexandra**, Dora Pinto Ramírez (Rovira, Tolima, 1943 – Cali, 2015), declama *La sangre derramada*, la segunda parte del **«Llanto por Ignacio Sánchez Mejías»** de **Federico García Lorca**. Lo grabó en Palmira, en el estudio de su nieto Javier Alejandro, dos años antes de morir.
 
 **Sobre el poema:** Ignacio Sánchez Mejías fue un torero sevillano, amigo de los poetas de la Generación del 27. El 11 de agosto de 1934 un toro lo corneó en la plaza de Manzanares (Ciudad Real), y murió dos días después en Madrid. Su amigo García Lorca le escribió esta elegía de cuatro partes, publicada en 1935: *La cogida y la muerte*, *La sangre derramada*, *Cuerpo presente* y *Alma ausente*. Un año después, en 1936, también mataron a Lorca.
 
-Mi tía declamó a García Lorca en muchos escenarios, entre ellos el paraninfo de la Universidad de Panamá, en 1973. Escucharla hoy, cuando ya no está, duele y consuela a la vez.
+Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973. Cuarenta años después lo volvió a decir, y se transformaba: parecía que Ignacio fuera su hijo, alguien de su familia, que lo hubiera conocido de toda la vida. Lo sufría, y te metía en la situación. Yo podía ver a Ignacio tendido en la arena, lleno de sangre, y hasta se me aguaban los ojos.
 
 Este video acompaña el libro **HEME AQUÍ**, la biografía de Dora Alexandra que estoy escribiendo. Los lectores llegan hasta aquí con el código QR impreso en el capítulo de los poemas que ella declamaba.
 
@@ -59,7 +61,7 @@ Sondra Macollins, su sobrina
 
 ---
 📜 Poema: Federico García Lorca (1898–1936), «Llanto por Ignacio Sánchez Mejías» (1935), II. La sangre derramada. Obra de dominio público.
-🎙️ Voz: Dora Alexandra (Dora Pinto Ramírez)
+🎙️ Voz: Dora Alexandra (Dora Pinto Ramírez). Grabación: estudio de Javier Alejandro Izquierdo, Palmira.
 📷 Fotografías: archivo familiar. Algunas fueron restauradas digitalmente (con ayuda de IA) para recuperar fotos antiguas dañadas; no se alteró su rostro.
 🎬 Montaje: homenaje familiar, sin fines comerciales.
 
