@@ -73,3 +73,14 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
   - *Cesitar en una presentación* (no usada).
   - Barranco, piscina, portón, jardín zen, pasillo, dos sillas y las fotos de recital en blanco y negro: reservadas para las páginas de los poemas.
   - Miniaturas de baja resolución que conviene reemplazar para imprenta: Cesitar con el mariachi (30 KB).
+
+## Actualización 13-dic-2026: fotos nuevas de Sondra
+
+| Foto | Contexto (de Sondra) | Dónde quedó |
+|---|---|---|
+| `fotos/drive/pepa-guacamaya.jpg` | Pepa, la guacamaya | Cap. 8, «La guacamaya» (sustituye el marcador F82) |
+| `fotos/drive/jaime-y-dora-bogota.jpg` | El tío Jaime y la tía Dora en Bogotá | Cap. 2, «La novia del estudiante» |
+| `fotos/drive/programa-recital-panama-1973.jpg` | Programa del recital de la Universidad de Panamá, 17-sep-1973 | Cap. 4, «1973»; además, nueva sección 8 del cap. 16b y programa completo en «Otras voces que prestó» |
+| `fotos/drive/dorita-yazmina-dora_cali-2014.jpg` | Dorita de pie; Yazmina y la tía sentadas. Cali, sep. 2014 (deducido por la blusa a rayas moradas del 15-sep-2014: **confirmar**) | Cap. 13, después de la carta de Yazmina |
+| `fotos/drive/dora-y-perez-esquivel_prensa-2004_restaurada.jpg` | Recorte de *Palmirahoy* (El País), 1-may-2004; restaurado sin IA, sin tocar rostros. Original: `recorte-palmirahoy-1-mayo-2004.jpg` | Cap. 11, «Panamá, treinta y un años después» |
+| `fotos/drive/gloria-consuelo-dora-dorita.jpg` | Gloria Consuelo, la tía y Dorita | **Pendiente:** falta el lugar y la fecha para ubicarla |

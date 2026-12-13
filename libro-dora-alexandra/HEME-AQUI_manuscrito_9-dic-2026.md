@@ -198,6 +198,10 @@ Años después, Dora les repetía un refrán a sus hijas. La Chiqui todavía se 
 
 Lo decía ella, que había sido exactamente lo contrario: la estudiante que se casó con su profesor.
 
+![](manuscrito-imagenes/media/image40.jpg){width="3.2467957130358704in" height="4.724409448818897in"}
+
+*Jaime y Dora, del brazo, por una calle de Bogotá.*
+
 ## El colegio de Doralice
 
 **Jaime Izquierdo** había nacido en 1936. Era normalista y todavía no terminaba la licenciatura. Era un hombre negro, serio, de pocas palabras y muy culto: en la familia lo recuerdan como un erudito. Fue profesor de las dos hermanas; a Nelita le enseñaba matemáticas.
@@ -385,6 +389,10 @@ Cuando ella viajaba, los ocho quedaban al cuidado de mamita Petronila y de la ab
 ## 1973
 
 El año siguiente fue el más grande de su carrera: - ganó el **primer lugar de Declamadores Nacionales** en la Universidad de los Andes, en Bogotá; - el **17 de septiembre**, llenó el paraninfo de la **Universidad de Panamá**, con un programa de García Lorca, José Asunción Silva, Pablo Neruda, Alfonsina Storni y otros; - y grabó un disco (capítulo 4b).
+
+![](manuscrito-imagenes/media/image41.jpg){width="3.9829516622922134in" height="5.511811023622047in"}
+
+*Programa del recital poético de Dora Alexandra en el paraninfo de la Universidad de Panamá, 17 de septiembre de 1973. Abría con «La sangre derramada», de Federico García Lorca.*
 
 ## Lloras, Panamá querida
 
@@ -962,7 +970,9 @@ El más recordado le salió al revés. Hacia 2001, una señora del barrio Zamora
 
 ## La guacamaya
 
-*\[Foto F82: Pepa, en un árbol de El Refugio.\]*
+![](manuscrito-imagenes/media/image39.jpg){width="3.091535433070866in" height="4.724409448818897in"}
+
+*Pepa, en un árbol de El Refugio.*
 
 Así llegó **Pepa**, que la acompañó en El Refugio durante más de diez años. Tenía un ala rota y no podía volar; vivía entre los árboles de la finca. No hablaba, pero reconocía a mi tía Dora y a Nanchito, y le encantaban las tostadas. Cada mañana, después del café, mi tía daba la ronda por la finca, saludaba a Pepa y se quedaba conversando con ella mientras estaba el desayuno. Después se ponía las botas negras y se iba a trabajar, a subir y bajar montañas.
 
@@ -1214,6 +1224,10 @@ En 1973, una joven declamadora colombiana había llenado el paraninfo de la Univ
 
 En abril de 2004, el Servicio de Paz y Justicia que preside el Nobel de Paz argentino **Adolfo Pérez Esquivel** la invitó a declamar en ese mismo paraninfo, en el evento "Desafíos en la construcción de una cultura de paz". La foto del periódico la muestra sonriendo junto a él, con un papel en las manos.
 
+![](manuscrito-imagenes/media/image43.jpg){width="3.6707753718285216in" height="5.118110236220472in"}
+
+*Dora Alexandra con Adolfo Pérez Esquivel, Nobel de la Paz, en el evento «Desafíos en la construcción de una cultura de paz», Universidad de Panamá, abril de 2004. Foto publicada en Palmirahoy (El País), 1 de mayo de 2004; restaurada digitalmente sin IA.*
+
 *"Fue una experiencia única"*, dijo al volver, *"por la calidez del pueblo panameño y el reconocimiento que de nuestro trabajo hizo Adolfo Pérez Esquivel."*
 
 La mujer que había escrito *Quién*, preguntando dónde se estaría gestando "el patético no de nuestro hartazgo", declamaba ahora en un evento por la paz, invitada por un Nobel de Paz.
@@ -1410,6 +1424,10 @@ https://www.youtube.com/watch?v=9Kbg46TblMo&t=236s
 ## "¡Vive Dora, Vive!"
 
 Llevaba ya dos años larguitos en tratamiento (ver el capítulo 12). El 18 de septiembre de 2014, en Cali, su amiga venezolana Yazmina Jiménez le escribió una carta: la imaginaba sana, caminando por El Refugio, hablando con Pepa, declamando. Terminaba así: *"¡Vive Dora , Vive!"*. *(La carta completa está en el capítulo 14b.)* Tres días antes habían estado juntas en Cali, y ese mismo día José López Ebratt – su yerno - les envió a amigos y familia las fotos del encuentro: Dora, de blusa a rayas moradas, con el pelo negro suelto, sonríe.
+
+![](manuscrito-imagenes/media/image42.jpg){width="3.411334208223972in" height="4.724409448818897in"}
+
+*Dorita, de pie, con Yazmina Jiménez y Dora Alexandra. Cali, septiembre de 2014.*
 
 El 13 de octubre le escribió otro amigo de mi tía y de la familia, Marco Fidel Orozco: *"en estos días admiro tu valentía para asumir con humildad tu destino"*. Y terminaba: *"respira con satisfacción"*. *(También en el capítulo 14b.)*
 
@@ -3249,9 +3267,19 @@ Poeta, abogado y político venezolano, que conoció la cárcel y el exilio. Es u
 *Escanea el código con la cámara de tu celular para escuchar* Angelitos negros*, cantada por Dorita y declamada por Dora Alexandra.*\
 https://www.youtube.com/watch?v=BMmUInkOEqY
 
+## 8. La sangre derramada
+
+> *¡Que no quiero verla!*
+
+**Federico García Lorca** (Fuente Vaqueros, Granada, 1898 a Víznar-Alfacar, Granada, 1936), «Llanto por Ignacio Sánchez Mejías» (Madrid, 1935), segunda parte: «La sangre derramada».
+
+Ignacio Sánchez Mejías era un torero sevillano. También escribía teatro, y era amigo de los poetas de la Generación del 27. El 11 de agosto de 1934, un toro lo corneó en la plaza de Manzanares, en Ciudad Real, y murió dos días después en Madrid. García Lorca le escribió una elegía en cuatro partes: «La cogida y la muerte», «La sangre derramada», «Cuerpo presente» y «Alma ausente». En la segunda, el poeta se niega a mirar la sangre del amigo sobre la arena. Dos años después, en 1936, también mataron a Lorca.
+
+**Cómo lo decía Dora Alexandra.** Con este poema abrió su recital en el paraninfo de la Universidad de Panamá, el 17 de septiembre de 1973: fue el primero de los once del programa (capítulo 4). Hoy se puede escuchar en su voz.
+
 ## Otras voces que prestó
 
-En el recital de la Universidad de Panamá, en 1973, y en otros escenarios, Dora declamó también a **Federico García Lorca**, **José Asunción Silva**, **Alfonsina Storni**, **Ismael Enrique Arciniegas** y **Porfirio Barba Jacob**, cuyos poemas ya son de dominio público en Colombia y podrían ir completos si se quiere; y a **Pablo Neruda**, **Nicolás Guillén** y **Julio Yao**, que todavía están protegidos.
+El programa del recital de la Universidad de Panamá, el 17 de septiembre de 1973, tuvo once poemas: «La sangre derramada» y «La casada infiel», de **Federico García Lorca**; «Penas y alegrías del amor», de **Rafael de León**; «Nocturnos», de **José Asunción Silva**; «El relato de Sergio Stepansky», de León de Greiff; «Intermezzo», de **Ismael Enrique Arciniegas**; «Tú me quieres blanca», de **Alfonsina Storni**; «La canción desesperada», de **Pablo Neruda**; «La parábola del retorno», de **Porfirio Barba Jacob**; «No sé por qué piensas tú», de **Nicolás Guillén**, y «Angelitos negros», de Andrés Eloy Blanco. En otros escenarios declamó también a **Julio Yao**. Lorca, Silva, Storni, Arciniegas y Barba Jacob ya son de dominio público en Colombia, y sus poemas podrían ir completos si se quiere; Rafael de León, Neruda, Guillén y Julio Yao todavía están protegidos.
 
 # Epílogo: La palma
 
