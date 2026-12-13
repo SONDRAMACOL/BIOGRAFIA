@@ -1483,6 +1483,11 @@ El 12 de enero de 2016, al cumplirse un año de su muerte, la familia y los amig
 
 Abajo decía: *"Recordando a la gran Mujer que sembró a su paso vida y amor"*.
 
+![](manuscrito-imagenes/media/image34.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+
+*Escanea el código con la cámara de tu celular para ver en YouTube el programa especial de La Q Digital dedicado a Dora Alexandra, realizado por José López Ebratt.*\
+https://www.youtube.com/watch?v=yz1OYADhiOc
+
 ## El epitafio
 
 Ella misma había pedido, en un poema, que sobre su tumba escribieran que esperó eternamente la respuesta a su pregunta. Y ya sabía cuál sería:
