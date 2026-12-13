@@ -80,6 +80,10 @@ Yo soy hija de Nelita, hermana de la tía Dora y cinco años menor que ella. Mi 
 
 Las dos hermanas no se soltaron nunca. Mi mamá estuvo con ella en el hueco de la guaquería, en un cañaduzal de Palmira, y estuvo con ella en Miami, cuidando a su hermana mayor, María Teresa, en sus últimos días. Por eso esta historia me llegó desde dos lados: por lo que vi en la casa de la esquina, y por lo que me contaba mi mamá.
 
+![](manuscrito-imagenes/media/image54.jpg){width="5.511811023622047in" height="3.886337489063867in"}
+
+*El cumpleaños de mi mamá en Palmira, en 2006. De izquierda a derecha: Mencha, mi mamá, la abuela Dora, yo, mi tía Dora y la Nena Palomino, amiga de mi tía, que ya falleció.*
+
 Yo le decía **tía Dora**.
 
 ## Por qué este libro
@@ -2140,6 +2144,10 @@ Hablar de mi abuela no es fácil para mí porque siento que es una sombra que se
 
 Mi abuela me regaló una libreta con una flor en 3D en la portada, cuando tenía tal vez 8 años y me dijo que era para escribir poemas. Yo ese oficio me lo tomé como una tarea muy seria y me pasé algunas tardes puliendo el único poema que escribí allí. Se llamaba "una rosa de invierno". Al sentir que estaba listo, se lo mostré a ella y ella dudó toda la tarde de que yo lo hubiera escrito sin ayuda. Y ante su incrédula aprobación, yo me animé a mostrárselo a mis profesoras de Español en el colegio, quienes me pidieron que lo declamara en un concurso intercolegial de poesía. Mi abuela me ayudó con mi técnica de declamación y me gané el segundo puesto con un lindo trofeo de cristal que muchos años después, en medio de una mudanza, se rompió en una convulsión de minúsculas partículas de recuerdos sin comprobante.
 
+![](manuscrito-imagenes/media/image53.jpg){width="2.951298118985127in" height="4.330708661417323in"}
+
+*María Catalina declama, en una reunión familiar, el poema que escribió en la libreta que le regaló su abuela.*
+
 **El vestido de cambio.**
 
 Mi fiesta de 15 años. Este fue el vestido de cambio de mis 15. Me lo confeccionó mi abuela la noche antes. Y en el camerino del salón de baile me terminó de poner alfileres para que no se me cayera, estaba a medio hacer cuando ya me tocaba salir a bailar.
@@ -3355,7 +3363,11 @@ Allí, con sus propias manos y con unos pocos obreros, levantó muros de piedra 
 
 *El jardín de El Refugio.*
 
-Después compró la loma de al lado. La aplanó con un buldócer que manejaba ella misma y la repartió: un lote para cada hijo, y lo demás, barato, para los familiares y los amigos. Me incluyo en esa repartición. Me vendió un terreno donde construí mi primera finquita, donde se veía todo el Valle del Cauca y pasábamos noches maravillosas. El barranco era su refugio; la loma era su manera de tener a la familia junta.
+Después compró la loma de al lado. La aplanó con un buldócer que manejaba ella misma y la repartió: un lote para cada hijo, y lo demás, barato, para los familiares y los amigos. Me incluyo en esa repartición. Me vendió un terreno, que también era un barranco, y yo, como ella, lo transformé en una finquita hermosa, adonde iba todos los fines de semana. Desde allí se veía todo el Valle del Cauca, y pasábamos noches maravillosas. El barranco era su refugio; la loma era su manera de tener a la familia junta.
+
+![](manuscrito-imagenes/media/image52.jpg){width="3.1627296587926508in" height="4.724409448818897in"}
+
+*Mi lote en la loma, con la casa en construcción. Me acompaña mi amiga Andrea Triana.*
 
 Los dos sueños se cumplieron. Más de lo que ella habría imaginado.
 

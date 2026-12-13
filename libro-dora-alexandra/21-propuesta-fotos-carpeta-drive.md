@@ -90,3 +90,6 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/familia-pinto-ramirez.jpg` | Doralice, Carlos Julio y algunos de sus hijos (sin identificar posiciones) | Cap. 1, «La familia Pinto Ramírez» |
 | `fotos/drive/mama-teresa.jpg` | Mamá Teresa (María Teresa Muñoz de Ramírez) | Cap. 1, «La familia Pinto Ramírez» |
 | `fotos/drive/cinco-generaciones.jpg` | Doralice, Dora, Alba, Mónica y Nicolle | Cap. 15, «Los bisnietos», con párrafo nuevo de las cinco generaciones |
+| `fotos/drive/finquita-sondra-loma_mejorada.jpg` | El lote de Sondra en la loma, con su amiga Andrea Triana | Epílogo, «El barranco», con frase nueva sobre la finquita |
+| `fotos/drive/catalina-declamando_mejorada.jpg` | María Catalina declamando su poema en una reunión familiar (corrección de color y ruido, sin IA) | Cap. 15, sección de María Catalina |
+| `fotos/drive/cumple-nelly-2006_mejorada.jpg` | Cumpleaños de Nelita, Palmira, 2006 | Prólogo, «Mi tía» |
