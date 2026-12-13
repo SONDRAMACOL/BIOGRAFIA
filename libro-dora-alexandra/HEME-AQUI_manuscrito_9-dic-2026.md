@@ -2925,7 +2925,7 @@ https://www.youtube.com/watch?v=AkfKpvcxv0U
 
 ![](manuscrito-imagenes/media/image35.png){width="1.3779527559055118in" height="1.3779527559055118in"}
 
-*Escanea el código con la cámara de tu celular para ver en YouTube el video del poema* Quién*.*\
+*Escanea el código con la cámara de tu celular para escuchar a Dora Alexandra declamar* Quién*.*\
 https://www.youtube.com/watch?v=48vYkp96eTg
 
 ## IV. Inventario de un corazón
