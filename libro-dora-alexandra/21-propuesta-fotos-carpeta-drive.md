@@ -84,3 +84,6 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/dorita-yazmina-dora_cali-2014.jpg` | Dorita de pie; Yazmina y la tía sentadas. Cali, sep. 2014 (deducido por la blusa a rayas moradas del 15-sep-2014: **confirmar**) | Cap. 13, después de la carta de Yazmina |
 | `fotos/drive/dora-y-perez-esquivel_prensa-2004_restaurada.jpg` | Recorte de *Palmirahoy* (El País), 1-may-2004; restaurado sin IA, sin tocar rostros. Original: `recorte-palmirahoy-1-mayo-2004.jpg` | Cap. 11, «Panamá, treinta y un años después» |
 | `fotos/drive/gloria-consuelo-dora-dorita.jpg` | Gloria Consuelo, la tía y Dorita, en casa de Gloria Consuelo, en Panamá | Cap. 6, después de «Gloria Consuelo se fue a Panamá en el año 2000». Resolución baja (604×453): se ve bien a 13 cm en pantalla; para imprenta, mejor el original si existe |
+| `fotos/drive/hermanos-cartagena_atardecer.jpg` | Encuentro de hermanos en Cartagena, balcón frente al mar | Cap. 14, sección de la Chiqui (antes del marcador F84) |
+| `fotos/F84_encuentro-de-hermanos-Cartagena.jpg` | Encuentro de hermanos en Cartagena (nombres de la Chiqui) | Cap. 14, sección de la Chiqui, sustituye el marcador F84 |
+| `fotos/drive/hermanos-cartagena_fiesta-blanco.jpg` | Fiesta de blanco; contexto sin confirmar | No usada (reservada) |

@@ -1836,7 +1836,13 @@ Algo muy hermoso para mí fue que Dios le dio a la señora Dora la oportunidad d
 
 *19 de abril de 1967. Nació Gloria Daciela; ella misma se cambió el nombre a Daniela. Llegó a la casa hacia diciembre de 1975, con unos ocho años, de la mano de su tío Pacho, amigo de Dora, el día de la primera comunión de Consuelito y Carlitos, y no se fue nunca. Como ya había una Gloria, le dijeron "la Chiqui". Es casi de la misma edad que Carlitos, el menor, pero en la casa siempre fue la novena. Se casó el 27 de noviembre de 1999; es la mamá de Juan Pablo, a quien alcanzó a conocer el profesor Izquierdo, y de Miguel Ángel, que nació en 2003.*
 
-*\[Foto F84: el encuentro de hermanos en Cartagena, que envió la Chiqui. Arriba: Martha, Luis Carlos, Dorita, Chelo y Jaimito; abajo: la Chiqui, Magdalena y Nanchito. Los ocho hermanos que quedaban, juntos.\]*
+![](manuscrito-imagenes/media/image47.jpg){width="5.511811023622047in" height="3.1003937007874014in"}
+
+*El encuentro de los hermanos en Cartagena, frente al mar, al atardecer.*
+
+![](manuscrito-imagenes/media/image48.jpg){width="3.241278433945757in" height="4.330708661417323in"}
+
+*El encuentro de hermanos en Cartagena. Arriba: Martha, Luis Carlos, Dorita, Chelo y Jaimito; abajo: la Chiqui, Magdalena y Nanchito. Los ocho hermanos que quedaban, juntos.*
 
 Yo me llamo Gloria Daniela González Silva y nací el 19 de abril de 1967.
 
