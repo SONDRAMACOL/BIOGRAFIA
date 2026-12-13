@@ -3234,6 +3234,11 @@ Poeta, abogado y político venezolano, que conoció la cárcel y el exilio. Es u
 
 **Cómo lo decía Dora Alexandra.** Lo decía la mujer de Jaime Izquierdo, madre de ocho hijos de piel morena. Hacia 2008 lo grabó con su hija Dorita en un montaje cantodeclamado, en el CD *Entre el corazón y la piel*: Dorita cantaba y ella declamaba. El formato lo creó José López, el esposo de Dorita. Al final, cuando yo la escuchaba clamando por que los angelitos negros estuviesen en los cuadros de los santos, imaginaba que ella clamaba también por los suyos – que aunque no eran negros – tenían sangre afrodescendiente, sangre negra, aguerrida y recia. Como la del tío Jaime, como la que llevan en parte sus hijos, sus nietos y sus bisnietos.
 
+![](manuscrito-imagenes/media/image36.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para escuchar* Angelitos negros*, cantada por Dorita y declamada por Dora Alexandra.*\
+https://www.youtube.com/watch?v=BMmUInkOEqY
+
 ## Otras voces que prestó
 
 En el recital de la Universidad de Panamá, en 1973, y en otros escenarios, Dora declamó también a **Federico García Lorca**, **José Asunción Silva**, **Alfonsina Storni**, **Ismael Enrique Arciniegas** y **Porfirio Barba Jacob**, cuyos poemas ya son de dominio público en Colombia y podrían ir completos si se quiere; y a **Pablo Neruda**, **Nicolás Guillén** y **Julio Yao**, que todavía están protegidos.
