@@ -3194,6 +3194,11 @@ Poeta y letrista de la copla española, del trío Quintero, León y Quiroga, aut
 
 **Cómo lo decía Dora Alexandra.** Se apropiaba del papel, ella en sí misma se convertía en esa viuda palpitante de deseo, lujuriosa y liberada. Era monumental su transformación, su tono de voz, su histrionismo, que lograba llevarte al lugar, ponerte en contexto y hasta tomar partido por la protagonista.
 
+![](manuscrito-imagenes/media/image37.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para ver a Dora Alexandra declamar el* Romance de la viuda enamorada *en CNC Noticias.*\
+https://www.youtube.com/watch?v=8fCjhgG6uKM
+
 ## 4. El duelo del mayoral
 
 > *¿Que cómo fue, señora…?* *Como son las cosas cuando son del alma.*
