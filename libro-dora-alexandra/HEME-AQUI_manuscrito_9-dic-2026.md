@@ -82,7 +82,7 @@ Las dos hermanas no se soltaron nunca. Mi mamá estuvo con ella en el hueco de l
 
 ![](manuscrito-imagenes/media/image54.jpg){width="5.511811023622047in" height="3.886337489063867in"}
 
-*El cumpleaños de mi mamá en Palmira, en 2006. De izquierda a derecha: Mencha, mi mamá, la abuela Dora, yo, mi tía Dora y la Nena Palomino, amiga de mi tía, que ya falleció.*
+*El cumpleaños de mi mamá en Palmira, en 2006. De izquierda a derecha: Mencha, mi mamá, la abuela Dora y, detrás de ella, mi tío Richard Ernesto, hermano de mi mamá; luego yo, mi tía Dora y la Nena Palomino, amiga de mi tía, que ya falleció.*
 
 Yo le decía **tía Dora**.
 
@@ -786,7 +786,7 @@ Regresó **Dorita**. Había vivido muchos años en Barranquilla y volvió con su
 
 En cambio, **Gloria Consuelo** se fue a Panamá en el año 2000 y nunca volvió a vivir en Colombia; solo regresaba de vacaciones.
 
-![](manuscrito-imagenes/media/image45.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+![](manuscrito-imagenes/media/image59.jpg){width="5.118110236220472in" height="3.838582677165354in"}
 
 *Gloria Consuelo, Dora Alexandra y Dorita, en casa de Gloria Consuelo, en Panamá.*
 
@@ -963,6 +963,11 @@ El barranco y la loma eran dos sueños distintos. El barranco era para ella: su 
 ![](manuscrito-imagenes/media/image14.jpg){width="2.952755905511811in" height="3.937007874015748in"} ![](manuscrito-imagenes/media/image15.jpg){width="2.952755905511811in" height="2.2145669291338583in"}
 
 *El comedor y la fuente que hizo con sus manos en El Refugio.*
+
+![](manuscrito-imagenes/media/image60.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Una tarde tranquila en El Refugio, hacia 2010: Dora Alexandra lee un poema. La grabó José López Ebratt. Escanea el código con la cámara de tu celular para verla en YouTube.*\
+https://www.youtube.com/watch?v=zi3CqmbpYrE
 
 ## Las orellanas
 
@@ -1406,7 +1411,7 @@ Eso fue épico.
 
 ![](manuscrito-imagenes/media/image55.jpg){width="5.118110236220472in" height="3.838582677165354in"}
 
-*El último cumpleaños que mi tía celebró con sus hijos: sus setenta años, en julio de 2013. Faltó Chelo.*
+*Uno de los últimos cumpleaños que le festejaron sus hijos: sus setenta años, en julio de 2013. Faltó Chelo.*
 
 ![](manuscrito-imagenes/media/image56.jpg){width="3.937007874015748in" height="2.952755905511811in"}
 

@@ -83,7 +83,7 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/programa-recital-panama-1973.jpg` | Programa del recital de la Universidad de Panamá, 17-sep-1973 | Cap. 4, «1973»; además, nueva sección 8 del cap. 16b y programa completo en «Otras voces que prestó» |
 | `fotos/drive/dorita-yazmina-dora_cali-2014.jpg` | Dorita de pie; Yazmina y la tía sentadas. Cali, sep. 2014 (deducido por la blusa a rayas moradas del 15-sep-2014: **confirmar**) | Cap. 13, después de la carta de Yazmina |
 | `fotos/drive/dora-y-perez-esquivel_prensa-2004_restaurada.jpg` | Recorte de *Palmirahoy* (El País), 1-may-2004; restaurado sin IA, sin tocar rostros. Original: `recorte-palmirahoy-1-mayo-2004.jpg` | Cap. 11, «Panamá, treinta y un años después» |
-| `fotos/drive/gloria-consuelo-dora-dorita.jpg` | Gloria Consuelo, la tía y Dorita, en casa de Gloria Consuelo, en Panamá | Cap. 6, después de «Gloria Consuelo se fue a Panamá en el año 2000». Resolución baja (604×453): se ve bien a 13 cm en pantalla; para imprenta, mejor el original si existe |
+| `fotos/drive/gloria-consuelo-dora-dorita_mejorada.jpg` | Gloria Consuelo, la tía y Dorita, en casa de Gloria Consuelo, en Panamá (mejorada sin IA el 13-dic-2026; original 604×453) | Cap. 6, después de «Gloria Consuelo se fue a Panamá en el año 2000» |
 | `fotos/drive/hermanos-cartagena_atardecer.jpg` | Encuentro de hermanos en Cartagena, balcón frente al mar | Cap. 14, sección de la Chiqui (antes del marcador F84) |
 | `fotos/F84_encuentro-de-hermanos-Cartagena.jpg` | Encuentro de hermanos en Cartagena (nombres de la Chiqui) | Cap. 14, sección de la Chiqui, sustituye el marcador F84 |
 | `fotos/drive/hermanos-cartagena_fiesta-blanco.jpg` | Fiesta de blanco; contexto sin confirmar | No usada (reservada) |
@@ -92,8 +92,9 @@ Primero hay que decidir si se pueden repetir fotos o si se espera el álbum.
 | `fotos/drive/cinco-generaciones.jpg` | Doralice, Dora, Alba, Mónica y Nicolle | Cap. 15, «Los bisnietos», con párrafo nuevo de las cinco generaciones |
 | `fotos/drive/finquita-sondra-loma_mejorada.jpg` | El lote de Sondra en la loma, con su amiga Andrea Triana | Epílogo, «El barranco», con frase nueva sobre la finquita |
 | `fotos/drive/catalina-declamando_mejorada.jpg` | María Catalina declamando su poema en una reunión familiar (corrección de color y ruido, sin IA) | Cap. 15, sección de María Catalina |
-| `fotos/drive/cumple-nelly-2006_mejorada.jpg` | Cumpleaños de Nelita, Palmira, 2006 | Prólogo, «Mi tía» |
-| `fotos/drive/cumple-70-con-sus-hijos_mejorada.jpg` | Sus setenta años (velas «70»), con sus hijos; faltó Chelo. Julio de 2013 (Sondra lo llama «el último cumple»: **confirmar** si fue el de 2013 o el de 2014) | Final del cap. 12 |
+| `fotos/drive/cumple-nelly-2006_mejorada.jpg` | Cumpleaños de Nelita, Palmira, 2006; detrás de la abuela, el tío Richard Ernesto | Prólogo, «Mi tía» |
+| `fotos/drive/cumple-70-con-sus-hijos_mejorada.jpg` | Sus setenta años (velas «70»), con sus hijos; faltó Chelo. Julio de 2013; pie: «uno de los últimos cumpleaños que le festejaron sus hijos» (decisión de Sondra, 13-dic-2026) | Final del cap. 12 |
 | `fotos/drive/cumple-70-dora_mejorada.jpg` | La tía el día de sus setenta años | Final del cap. 12 |
 | `fotos/drive/miami-navidad-2013-balcon_mejorada.jpg` | Nelita y la tía en el balcón del piso 35, Miami, Navidad de 2013 | Cap. 12, «La Florida», con frase nueva |
-| `fotos/drive/dora-y-teresa-usa-2000_mejorada.jpg` | La tía Dora y la tía Teresa en Miami, 2000 (el sello de la cámara dice «'94 4 2»: probablemente la fecha mal puesta en la cámara) | Cap. 10, «Miami», con frase nueva sobre las hermanas |
+| `fotos/drive/dora-y-teresa-usa-2000_mejorada.jpg` | La tía Dora y la tía Teresa en Miami, 2000 (confirmado por Sondra: año 2000; el sello «'94 4 2» de la cámara está errado) | Cap. 10, «Miami», con frase nueva sobre las hermanas |
+| `fotos/qr-video-tarde-poema.png` | QR del video https://www.youtube.com/watch?v=zi3CqmbpYrE: una tarde en El Refugio, hacia 2010, Dora lee un poema (no identificado); grabó José López Ebratt | Cap. 8, al final de «La loma de doña Dora», antes de «Las orellanas» |
