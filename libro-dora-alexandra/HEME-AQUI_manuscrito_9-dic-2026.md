@@ -436,6 +436,11 @@ Nueve años después, una declamadora colombiana le prestó su voz a ese duelo. 
 
 Ese disco todavía existe. Se conserva en un baúl en El Refugio, junto a un radio antiguo, una lámpara de petróleo y una placa de la Alcaldía Mayor de Bogotá.
 
+![](manuscrito-imagenes/media/image31.png){width="1.5748031496062993in" height="1.5748031496062993in"}
+
+*Escanea el código con la cámara de tu celular para ver el video de* Lloras, Panamá querida *en YouTube.*\
+https://www.youtube.com/watch?v=o-arUraOENE
+
 Los diez poemas son décimas de Julio Yao, escritas entre 1958 y 1972, cuando él tenía entre 19 y 33 años:
 
 1.  *¡La tierra me están quitando!*: los campesinos de Pacora echados de sus ranchos.
