@@ -3130,6 +3130,11 @@ https://www.youtube.com/watch?v=48vYkp96eTg
 > Levanta luego mi exangüe anatomía\
 > y ofréndala a tu Dios en holocausto.
 
+![](manuscrito-imagenes/media/image38.png){width="1.3779527559055118in" height="1.3779527559055118in"}
+
+*Escanea el código con la cámara de tu celular para ver a Dora Alexandra declamar varios de sus poemas, entre ellos* Heme aquí*.*\
+https://www.youtube.com/watch?v=JltbezmHSGo&t=279s
+
 ## Cierre
 
 ### Mini poema
