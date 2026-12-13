@@ -1168,6 +1168,12 @@ En el de la tía Dora, ella sonríe junto a un piano, con un ramito de flores en
 
 Mi tía Teresa murió en Miami en el año 2000.
 
+Las hermanas Pinto siempre fueron muy unidas. Se amaron mucho, y se cuidaron unas a otras hasta el final.
+
+![](manuscrito-imagenes/media/image58.jpg){width="3.937007874015748in" height="3.678185695538058in"}
+
+*Mi tía Dora con mi tía Teresa en Miami, en el año 2000, cuando fue a acompañarla y cuidarla.*
+
 ## Las ventanas se entreabren
 
 En marzo de 2001, la Fundación Casa del Poeta y del Artista de Guadalajara de Buga le entregó una mención "como reconocimiento a su talento artístico y literario", por su participación en el VII Encuentro Departamental de Poesía. Era la primera señal en años: Dora Alexandra estaba volviendo.
@@ -1356,6 +1362,12 @@ En Orlando y en Miami yo le buscaba presentaciones: la Tertulia 4 Gatos, la cele
 
 Hablábamos mucho de los sueños, de ir en contra de la corriente. Declamábamos al calor de una buena botella de vino, frente a una chimenea, después de una cena que yo le preparaba con cariño. Me la disfruté mucho. Nos reíamos, me sacaba una que otra lágrima con sus poemas y sus historias, y me sorprendía con su capacidad para enfrentar tareas nuevas: nada le quedaba grande. Era absurdamente habilidosa para todo. Y me hacía llorar de la risa con sus ocurrencias, sobre todo cuando salíamos de compras, porque ella creía que entendía inglés y respondía sin saber qué le estaban diciendo.
 
+Una Navidad las invité a Miami, a ella y a mi mamá. Yo vivía en un piso 35, y las saqué al balcón: les daba susto mirar hacia abajo, pero la pasamos increíble.
+
+![](manuscrito-imagenes/media/image57.jpg){width="4.330708661417323in" height="3.248031496062992in"}
+
+*Navidad de 2013 en Miami: mi mamá y mi tía Dora en el balcón del piso 35.*
+
 ## "¡Ese celular es mío!"
 
 Un día fuimos a un Best Buy, porque quería preguntar por un celular nuevo. El que tenía era muy lindo, chiquito, de esos que se abren por la mitad y quedan con la pantalla completa. Me descuidé un momento, y cuando volví a mirar estaba alegando con la vendedora, iracunda, a los gritos:
@@ -1391,6 +1403,14 @@ Otro día las dejé a ella y a mi mamá en el Salvation Army, una tienda de segu
 Cuatro horas después pasé a recogerlas, y las dos venían llorando de la risa, descompuestas, cogiéndose el estómago. Me contagiaron. Les pregunté qué pasaba, y mi mamá, con la palabra cortada, me contó que necesitaban el baño, que ya no aguantaban más, y que en vez del baño les daban agua, porque mi tía preguntaba por el "water". "¿Dónde está el water?", y la vendedora le traía un vasito de agua. Y ellas, ya sin poder aguantar las ganas de orinar: "¡No queremos agua, queremos el water!".
 
 Eso fue épico.
+
+![](manuscrito-imagenes/media/image55.jpg){width="5.118110236220472in" height="3.838582677165354in"}
+
+*El último cumpleaños que mi tía celebró con sus hijos: sus setenta años, en julio de 2013. Faltó Chelo.*
+
+![](manuscrito-imagenes/media/image56.jpg){width="3.937007874015748in" height="2.952755905511811in"}
+
+*Mi tía Dora, el día de sus setenta años.*
 
 # Capítulo 13: Su nombre en la biblioteca
 
