@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Inter Display Black,66,&H00FFFFFF,&H00FFFFFF,&H00832A5B,&H00832A5B,0,0,0,0,100,100,0,0,3,16,0,2,80,80,440,1
+Style: T,Inter,40,&H00FFFFFF,&H00FFFFFF,&H002082F5,&H002082F5,-1,0,0,0,100,100,0,0,3,14,0,7,80,80,170,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.60,S,,0,0,0,,{\fad(60,0)}Y listo,
+Dialogue: 0,0:00:02.60,0:00:05.60,S,,0,0,0,,{\fad(60,0)}así se prepara un almuerzo súper
+Dialogue: 0,0:00:06.40,0:00:08.00,S,,0,0,0,,{\fad(60,0)}mega rápido
+Dialogue: 0,0:00:08.54,0:00:09.14,S,,0,0,0,,{\fad(60,0)}Bueno,
+Dialogue: 0,0:00:09.14,0:00:10.59,S,,0,0,0,,{\fad(60,0)}como las mujeres de hoy no tenemos
+Dialogue: 0,0:00:10.59,0:00:12.51,S,,0,0,0,,{\fad(60,0)}tanto tiempo para cocinar hoy
+Dialogue: 0,0:00:12.77,0:00:14.67,S,,0,0,0,,{\fad(60,0)}día porque tenemos que atender
+Dialogue: 0,0:00:14.67,0:00:15.85,S,,0,0,0,,{\fad(60,0)}la casa,
+Dialogue: 0,0:00:15.85,0:00:17.11,S,,0,0,0,,{\fad(60,0)}la oficina,
+Dialogue: 0,0:00:17.11,0:00:18.17,S,,0,0,0,,{\fad(60,0)}los hijos,
+Dialogue: 0,0:00:18.17,0:00:19.48,S,,0,0,0,,{\fad(60,0)}el esposo,
+Dialogue: 0,0:00:19.73,0:00:21.85,S,,0,0,0,,{\fad(60,0)}los amigos y nuestro cuidado
+Dialogue: 0,0:00:21.85,0:00:22.75,S,,0,0,0,,{\fad(60,0)}personal pues
+Dialogue: 0,0:00:23.03,0:00:24.73,S,,0,0,0,,{\fad(60,0)}hay que aprender a ser muy prácticos
+Dialogue: 0,0:00:24.73,0:00:25.91,S,,0,0,0,,{\fad(60,0)}así que yo trato de ser súper
+Dialogue: 0,0:00:25.91,0:00:27.22,S,,0,0,0,,{\fad(60,0)}práctica por eso,
+Dialogue: 0,0:00:27.22,0:00:29.15,S,,0,0,0,,{\fad(60,0)}por eso yo les quiero enseñar
+Dialogue: 0,0:00:29.15,0:00:31.08,S,,0,0,0,,{\fad(60,0)}una súper mega receta rápida.
+Dialogue: 0,0:00:31.26,0:00:32.12,S,,0,0,0,,{\fad(60,0)}Primero lo
+Dialogue: 0,0:00:32.88,0:00:33.88,S,,0,0,0,,{\fad(60,0)}que quiero hacer es
+Dialogue: 0,0:00:34.11,0:00:36.03,S,,0,0,0,,{\fad(60,0)}una carne con unas verduras,
+Dialogue: 0,0:00:36.03,0:00:37.57,S,,0,0,0,,{\fad(60,0)}un arroz y una ensalada.
+Dialogue: 0,0:00:37.57,0:00:39.37,S,,0,0,0,,{\fad(60,0)}Yo hago el arroz toda la semana,
+Dialogue: 0,0:00:39.37,0:00:41.29,S,,0,0,0,,{\fad(60,0)}desde el primer día para toda
+Dialogue: 0,0:00:41.29,0:00:41.92,S,,0,0,0,,{\fad(60,0)}la semana,
+Dialogue: 0,0:00:41.92,0:00:44.22,S,,0,0,0,,{\fad(60,0)}en la arrocera completa y luego
+Dialogue: 0,0:00:44.22,0:00:46.00,S,,0,0,0,,{\fad(60,0)}los caliento para acá pedacito
+Dialogue: 0,0:00:46.00,0:00:47.26,S,,0,0,0,,{\fad(60,0)}que necesito pero los caliento
+Dialogue: 0,0:00:47.26,0:00:48.68,S,,0,0,0,,{\fad(60,0)}en el microondas para que no
+Dialogue: 0,0:00:48.68,0:00:50.18,S,,0,0,0,,{\fad(60,0)}se me dañe el resto del arroz.
+Dialogue: 0,0:00:50.30,0:00:52.24,S,,0,0,0,,{\fad(60,0)}Y para mí es súper importante
+Dialogue: 0,0:00:52.24,0:00:53.19,S,,0,0,0,,{\fad(60,0)}cocinar con
+Dialogue: 0,0:00:53.64,0:00:55.05,S,,0,0,0,,{\fad(60,0)}ensalada.
+Dialogue: 0,0:00:55.33,0:00:57.41,S,,0,0,0,,{\fad(60,0)}La ensalada es lo primero de hacer
+Dialogue: 0,0:00:57.41,0:00:59.42,S,,0,0,0,,{\fad(60,0)}en el almuerzo o en la cena
+Dialogue: 0,0:00:59.42,0:01:01.26,S,,0,0,0,,{\fad(60,0)}pero como no estamos tan acostumbrados
+Dialogue: 0,0:01:01.26,0:01:01.89,S,,0,0,0,,{\fad(60,0)}a comer
+Dialogue: 0,0:01:02.13,0:01:03.33,S,,0,0,0,,{\fad(60,0)}ensalada entonces yo siempre
+Dialogue: 0,0:01:03.33,0:01:05.05,S,,0,0,0,,{\fad(60,0)}le pongo una fruta,
+Dialogue: 0,0:01:05.05,0:01:07.75,S,,0,0,0,,{\fad(60,0)}ya sea manzana verde o fresa
+Dialogue: 0,0:01:07.75,0:01:08.79,S,,0,0,0,,{\fad(60,0)}o a
+Dialogue: 0,0:01:09.03,0:01:09.83,S,,0,0,0,,{\fad(60,0)}veces mango,
+Dialogue: 0,0:01:09.83,0:01:10.71,S,,0,0,0,,{\fad(60,0)}un mango pintón,
+Dialogue: 0,0:01:10.71,0:01:13.55,S,,0,0,0,,{\fad(60,0)}un mango que esté no tan maduro,
+Dialogue: 0,0:01:13.55,0:01:15.13,S,,0,0,0,,{\fad(60,0)}queda súper delicioso para las
+Dialogue: 0,0:01:15.13,0:01:15.75,S,,0,0,0,,{\fad(60,0)}comidas.
+Dialogue: 0,0:01:15.85,0:01:18.69,S,,0,0,0,,{\fad(60,0)}La espinaca a mucha gente no
+Dialogue: 0,0:01:18.69,0:01:20.75,S,,0,0,0,,{\fad(60,0)}le gusta pero la espinaca es
+Dialogue: 0,0:01:20.75,0:01:23.11,S,,0,0,0,,{\fad(60,0)}una opción increíble para las
+Dialogue: 0,0:01:23.11,0:01:23.92,S,,0,0,0,,{\fad(60,0)}ensaladas
+Dialogue: 0,0:01:23.92,0:01:25.84,S,,0,0,0,,{\fad(60,0)}porque tiene todo lo que uno
+Dialogue: 0,0:01:25.84,0:01:26.72,S,,0,0,0,,{\fad(60,0)}necesita para
+Dialogue: 0,0:01:27.03,0:01:28.09,S,,0,0,0,,{\fad(60,0)}suplir lo
+Dialogue: 0,0:01:28.71,0:01:30.09,S,,0,0,0,,{\fad(60,0)}que es el hierro,
+Dialogue: 0,0:01:30.09,0:01:31.23,S,,0,0,0,,{\fad(60,0)}las vitaminas,
+Dialogue: 0,0:01:31.23,0:01:32.46,S,,0,0,0,,{\fad(60,0)}bueno todo lo que se necesita
+Dialogue: 0,0:01:32.46,0:01:34.87,S,,0,0,0,,{\fad(60,0)}y queda muy rico cuando se combina
+Dialogue: 0,0:01:34.87,0:01:35.69,S,,0,0,0,,{\fad(60,0)}con fruta
+Dialogue: 0,0:01:35.87,0:01:38.87,S,,0,0,0,,{\fad(60,0)}Un poquito de balsámico
+Dialogue: 0,0:01:38.92,0:01:40.79,S,,0,0,0,,{\fad(60,0)}y aceite de oliva,
+Dialogue: 0,0:01:40.79,0:01:42.23,S,,0,0,0,,{\fad(60,0)}con eso es suficiente para que
+Dialogue: 0,0:01:42.23,0:01:43.16,S,,0,0,0,,{\fad(60,0)}quede delicioso.
+Dialogue: 0,0:01:43.26,0:01:45.44,S,,0,0,0,,{\fad(60,0)}A mí me encanta la carne término
+Dialogue: 0,0:01:45.44,0:01:46.16,S,,0,0,0,,{\fad(60,0)}medio,
+Dialogue: 0,0:01:46.40,0:01:47.52,S,,0,0,0,,{\fad(60,0)}que tiene que quedar por dentro
+Dialogue: 0,0:01:47.52,0:01:49.89,S,,0,0,0,,{\fad(60,0)}medio rojita y jugosita.
+Dialogue: 0,0:01:49.89,0:01:50.69,S,,0,0,0,,{\fad(60,0)}Pero las
+Dialogue: 0,0:01:50.69,0:01:52.02,S,,0,0,0,,{\fad(60,0)}partes de los gorditos tienen
+Dialogue: 0,0:01:52.02,0:01:53.69,S,,0,0,0,,{\fad(60,0)}que quedar bien cocinadas.
+Dialogue: 0,0:01:53.69,0:01:55.23,S,,0,0,0,,{\fad(60,0)}Y yo cocino y mi esposo lava
+Dialogue: 0,0:01:55.23,0:01:57.06,S,,0,0,0,,{\fad(60,0)}los platos porque esto es compartido.
+Dialogue: 1,0:00:31.18,0:00:32.12,T,,0,0,0,,{\fad(150,150)}TIP 1 · Arroz para toda la semana
+Dialogue: 1,0:00:50.28,0:00:53.19,T,,0,0,0,,{\fad(150,150)}TIP 2 · Ensalada primero, con fruta
+Dialogue: 1,0:01:15.85,0:01:18.95,T,,0,0,0,,{\fad(150,150)}TIP 3 · Espinaca: hierro y vitaminas
+Dialogue: 1,0:01:35.79,0:01:38.89,T,,0,0,0,,{\fad(150,150)}TIP 4 · Aderezo en 10 segundos
+Dialogue: 1,0:01:43.26,0:01:46.16,T,,0,0,0,,{\fad(150,150)}TIP 5 · La carne en su punto
