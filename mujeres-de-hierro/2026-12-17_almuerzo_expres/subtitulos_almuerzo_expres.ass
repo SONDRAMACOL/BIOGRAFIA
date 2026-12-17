@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00832A5B,&H00832A5B,-1,0,0,0,100,100,0,0,3,14,0,2,90,90,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:02.40,S,,0,0,0,,Como las mujeres de hoy
+Dialogue: 0,0:00:02.40,0:00:05.60,S,,0,0,0,,no tenemos tanto tiempo para cocinar
+Dialogue: 0,0:00:07.00,0:00:09.60,S,,0,0,0,,porque tenemos que atender la casa, la oficina,
+Dialogue: 0,0:00:09.60,0:00:12.20,S,,0,0,0,,los hijos, el esposo,
+Dialogue: 0,0:00:12.20,0:00:14.70,S,,0,0,0,,los amigos y nuestro cuidado personal
+Dialogue: 0,0:00:14.80,0:00:18.80,S,,0,0,0,,Primero, lo que quiero hacer
+Dialogue: 0,0:00:18.80,0:00:21.80,S,,0,0,0,,es una carne con verduras, arroz y ensalada
+Dialogue: 0,0:00:21.90,0:00:23.60,S,,0,0,0,,Yo hago el arroz toda la semana,
+Dialogue: 0,0:00:23.60,0:00:26.10,S,,0,0,0,,desde el primer día,
+Dialogue: 0,0:00:26.10,0:00:28.10,S,,0,0,0,,en la arrocera completa
+Dialogue: 0,0:00:28.20,0:00:30.10,S,,0,0,0,,Para mí es súper importante
+Dialogue: 0,0:00:30.10,0:00:32.30,S,,0,0,0,,cocinar con ensalada
+Dialogue: 0,0:00:32.30,0:00:34.30,S,,0,0,0,,Siempre le pongo una fruta,
+Dialogue: 0,0:00:34.30,0:00:35.70,S,,0,0,0,,ya sea manzana verde
+Dialogue: 0,0:00:35.80,0:00:38.20,S,,0,0,0,,Súper balanceado:
+Dialogue: 0,0:00:38.20,0:00:41.00,S,,0,0,0,,carbohidratos, proteína
+Dialogue: 0,0:00:41.00,0:00:43.00,S,,0,0,0,,y por supuesto la verdura
+Dialogue: 0,0:00:43.00,0:00:45.80,S,,0,0,0,,La espinaca es una opción increíble
+Dialogue: 0,0:00:45.80,0:00:48.40,S,,0,0,0,,para las ensaladas porque tiene
+Dialogue: 0,0:00:48.40,0:00:50.40,S,,0,0,0,,todo lo que uno necesita:
+Dialogue: 0,0:00:50.40,0:00:52.50,S,,0,0,0,,el hierro, las vitaminas
+Dialogue: 0,0:00:52.60,0:00:55.30,S,,0,0,0,,Un poquito de balsámico
+Dialogue: 0,0:00:56.30,0:00:58.30,S,,0,0,0,,y aceite de oliva,
+Dialogue: 0,0:00:58.30,0:01:00.50,S,,0,0,0,,con eso es suficiente. ¡Delicioso!
+Dialogue: 0,0:01:00.70,0:01:03.10,S,,0,0,0,,Ahí va la carnita,
+Dialogue: 0,0:01:03.10,0:01:05.10,S,,0,0,0,,ahora nos toca calentar el arroz
+Dialogue: 0,0:01:05.20,0:01:08.10,S,,0,0,0,,Me encanta la carne término medio:
+Dialogue: 0,0:01:08.10,0:01:12.70,S,,0,0,0,,por dentro rojita y jugosita
+Dialogue: 0,0:01:12.80,0:01:14.00,S,,0,0,0,,Yo cocino
+Dialogue: 0,0:01:14.00,0:01:16.00,S,,0,0,0,,y mi esposo lava los platos: esto es compartido
+Dialogue: 0,0:01:16.00,0:01:18.60,S,,0,0,0,,Y listo. Ya les muestro el resultado
+Dialogue: 0,0:01:18.70,0:01:22.10,S,,0,0,0,,Así se prepara un almuerzo
+Dialogue: 0,0:01:22.10,0:01:24.10,S,,0,0,0,,¡súper mega rápido!
